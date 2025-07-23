@@ -20,7 +20,7 @@ from typing import Dict, List, Set, Optional, Tuple, Iterator
 import pandas as pd
 import numpy as np
 import pytz
-from common import FileFilter, CommitFilter
+from code.aie.analysis.filters import FileFilter, CommitFilter
 
 
 @dataclass

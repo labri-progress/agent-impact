@@ -1,6 +1,6 @@
+# code/aie/analysis/filters.py
 import re
 import os
-
 
 class FileFilter:
     """Handles filtering of auto-generated and unwanted files"""
