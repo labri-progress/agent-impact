@@ -3,6 +3,9 @@ import os
 import subprocess
 import time
 import random
+import shutil
+import sys
+from typing import List
 from urllib.parse import urlparse
 from aie.git.repository import GitRepository
 
@@ -16,9 +19,9 @@ def _inject_pat(url: str, token: str) -> str:
         return f"https://{token}@{parsed.netloc}{parsed.path}"
     return url
 
-def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool = False, partial: bool = False, no_checkout: bool = False, max_retries: int = 3):
+def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool = False, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5) -> bool:
     """
-    Clones a repository with various strategies.
+    Clones a repository with various strategies and robust retry logic.
 
     Args:
         repo_url: The URL of the repository to clone.
@@ -28,10 +31,14 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
         partial: If True, performs a partial clone (--filter=blob:none).
         no_checkout: If True, performs a clone with --no-checkout.
         max_retries: Number of times to retry on failure.
+        retry_delay: Initial delay in seconds for retries.
+
+    Returns:
+        True if the clone was successful, False otherwise.
     """
     if os.path.exists(dest_path):
-        print(f"Skipping clone: {dest_path} already exists.")
-        return
+        print(f"⚠️  Skipping clone: {dest_path} already exists.")
+        return True  # Consider existing as a success
 
     repo_url_with_auth = _inject_pat(repo_url, token)
     
@@ -45,24 +52,108 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
     
     clone_command.extend([repo_url_with_auth, dest_path])
 
-    for attempt in range(1, max_retries + 1):
+    for attempt in range(max_retries):
         try:
-            subprocess.run(
-                clone_command,
-                check=True,
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL
-            )
-            print(f"Successfully cloned {repo_url} to {dest_path}")
-            return
-        except subprocess.CalledProcessError:
-            if attempt < max_retries:
-                wait_time = 2 ** attempt + random.uniform(0, 1)
-                print(f"Clone failed. Retrying in {wait_time:.1f}s...")
-                time.sleep(wait_time)
+            if attempt > 0:
+                print(f"🔄 Retrying '{repo_url}' (attempt {attempt + 1}/{max_retries})...")
             else:
-                print(f"Failed to clone {repo_url} after {max_retries} attempts.")
-                break
+                print(f"🔄 Cloning '{repo_url}'...")
+
+            result = subprocess.run(
+                clone_command,
+                capture_output=True,
+                text=True,
+                timeout=300,
+                encoding='utf-8',
+                errors='ignore'
+            )
+
+            if result.returncode == 0:
+                print(f"✅ Successfully cloned {repo_url} to {dest_path}")
+                return True
+            else:
+                error_msg = result.stderr.strip().lower()
+                if any(phrase in error_msg for phrase in ['rate limit', 'too many requests', '429', 'api rate limit']):
+                    if attempt < max_retries - 1:
+                        wait_time = retry_delay * (2 ** attempt)
+                        print(f"⏱️  Rate limited, waiting {wait_time} seconds before retry...", file=sys.stderr)
+                        time.sleep(wait_time)
+                        continue
+                    else:
+                        print(f"❌ Rate limited and max retries reached for {repo_url}", file=sys.stderr)
+                        return False
+                
+                print(f"❌ Failed to clone {repo_url}: {result.stderr.strip()}", file=sys.stderr)
+                return False
+
+        except subprocess.TimeoutExpired:
+            print(f"⏰ Timeout while cloning {repo_url}", file=sys.stderr)
+            if attempt < max_retries - 1:
+                time.sleep(retry_delay * (2 ** attempt))
+                continue
+            return False
+        except Exception as e:
+            print(f"❌ An unexpected error occurred while cloning {repo_url}: {str(e)}", file=sys.stderr)
+            if attempt < max_retries - 1:
+                time.sleep(retry_delay * (2 ** attempt))
+                continue
+            return False
+    
+    return False
+
+def get_file_list_by_clone(repo_url: str, token: str = None) -> List[str]:
+    """
+    Gets a repository's file list by performing a temporary shallow clone.
+    This is intended as a fallback for when the GitHub API is not viable (e.g., for very large repositories).
+
+    Args:
+        repo_url: The URL of the repository.
+        token: Optional GitHub personal access token.
+
+    Returns:
+        A list of file paths, or None if the operation fails.
+    """
+    repo_name = repo_url.rstrip("/").split("/")[-1].replace(".git", "")
+    temp_clone_dir = f"temp_clone_{repo_name}_{random.randint(1000, 9999)}"
+    
+    print(f"Attempting to get file list for '{repo_url}' via shallow clone...")
+    
+    try:
+        # Perform a shallow clone with no checkout into the temporary directory
+        clone_successful = clone_repo(
+            repo_url,
+            temp_clone_dir,
+            token=token,
+            shallow=True,
+            no_checkout=True
+        )
+
+        if not clone_successful:
+            raise RuntimeError("Failed to clone repository for file listing.")
+
+        # Run 'git ls-tree' to get the list of all files
+        result = subprocess.run(
+            ["git", "ls-tree", "-r", "--name-only", "HEAD"],
+            cwd=temp_clone_dir,
+            check=True,
+            capture_output=True,
+            text=True,
+            encoding='utf-8',
+            errors='ignore'
+        )
+        
+        file_paths = result.stdout.strip().split('\n') if result.stdout.strip() else []
+        print(f"✅ Successfully generated file list for {repo_url} via clone.")
+        return file_paths
+
+    except (subprocess.CalledProcessError, RuntimeError) as e:
+        print(f"❌ Failed to get file list for {repo_url} via clone: {e}", file=sys.stderr)
+        return None
+    finally:
+        # Clean up the temporary directory
+        if os.path.exists(temp_clone_dir):
+            shutil.rmtree(temp_clone_dir, ignore_errors=True)
+
 
 def update_repo(repo_path: str, repo_url: str, token: str = None):
     """

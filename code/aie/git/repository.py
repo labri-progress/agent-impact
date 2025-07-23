@@ -3,7 +3,7 @@ import os
 import re
 import subprocess
 from datetime import datetime
-from typing import List, Dict, Set
+from typing import List, Dict, Set, Optional
 
 class GitRepository:
     """A wrapper for a local Git repository."""
@@ -13,7 +13,7 @@ class GitRepository:
             raise ValueError(f"{repo_path} is not a valid Git repository.")
         self.repo_path = repo_path
 
-    def run_command(self, command: List[str]) -> str:
+    def run_command(self, command: List[str], check: bool = True) -> str:
         """Runs a Git command and returns its stdout."""
         try:
             result = subprocess.run(
@@ -21,15 +21,15 @@ class GitRepository:
                 cwd=self.repo_path,
                 capture_output=True,
                 text=True,
-                check=True,
+                check=check,
                 encoding='utf-8',
                 errors='ignore'
             )
             return result.stdout.strip()
         except subprocess.CalledProcessError as e:
             # Don't print for verify commands, they are expected to fail sometimes
-            if '--verify' not in command:
-                print(f"Error running git command {' '.join(command)} in {self.repo_path}: {e}")
+            if '--verify' not in command and check:
+                print(f"Error running git command {' '.join(command)} in {self.repo_path}: {e.stderr.strip()}")
             return ""
 
     def get_main_branch_name(self) -> str:
@@ -136,6 +136,29 @@ class GitRepository:
     def populate_index(self):
         """Populates the index with HEAD for file operations."""
         self.run_command(['read-tree', 'HEAD'])
+
+    def get_file_add_timestamp(self, file_path: str) -> Optional[int]:
+        """Gets the Unix timestamp of the first commit where the file was added."""
+        # --diff-filter=A shows only added files
+        # We get the last line in case the file was deleted and re-added
+        output = self.run_command(
+            ['log', '--diff-filter=A', '--format=%ct', '--', file_path],
+            check=False # This can fail if the file is not in git history
+        )
+        if output:
+            return int(output.splitlines()[-1])
+        return None
+
+    def get_file_modification_count(self, file_path: str) -> int:
+        """Counts the number of commits that have modified a file."""
+        # We subtract 1 because the first commit is the addition
+        output = self.run_command(
+            ['log', '--format=%H', '--', file_path],
+            check=False # This can fail if the file is not in git history
+        )
+        if output:
+            return max(0, len(output.splitlines()) - 1)
+        return 0
 
     def set_remote_url(self, remote_name: str, url: str):
         """Sets the URL for a given remote."""
