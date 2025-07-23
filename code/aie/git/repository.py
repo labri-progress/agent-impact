@@ -160,6 +160,101 @@ class GitRepository:
             return max(0, len(output.splitlines()) - 1)
         return 0
 
+    def get_file_history_metrics(self, file_paths: Optional[List[str]] = None) -> Dict[str, Dict[str, int]]:
+        """
+        Gets add timestamp and modification count for files in the repository.
+        If file_paths is provided, metrics are returned only for those files.
+        Otherwise, it processes all files.
+
+        Args:
+            file_paths: An optional list of file paths to restrict the search to.
+
+        Returns:
+            A dictionary where keys are file paths and values are dictionaries
+            with 'added_timestamp' and 'modifications' keys.
+        """
+        file_metrics: Dict[str, Dict[str, int]] = {}
+        
+        # Use --name-status to get file changes (A, M, D) and --no-renames for simplicity
+        # --no-merges to simplify history traversal
+        log_command = [
+            'log', '--all', '--pretty=format:"%H %ct"', '--name-status', '--no-merges', '--no-renames'
+        ]
+        
+        # If specific file paths are provided, add them to the command
+        if file_paths:
+            log_command.append('--')
+            log_command.extend(file_paths)
+
+        log_output = self.run_command(log_command)
+
+        if not log_output:
+            # If we specified files and got no output, initialize metrics for them
+            if file_paths:
+                for file_path in file_paths:
+                    file_metrics[file_path] = {'added_timestamp': None, 'modifications': 0}
+            return file_metrics
+
+        lines = log_output.splitlines()
+        current_commit_hash = None
+        current_commit_timestamp = None
+
+        for line in lines:
+            line = line.strip()
+            if not line:
+                continue
+
+            # Check for commit header line (e.g., "commit_hash timestamp")
+            if line.startswith('"') and line.endswith('"'):
+                parts = line.strip('"').split(' ')
+                if len(parts) == 2:
+                    current_commit_hash = parts[0]
+                    current_commit_timestamp = int(parts[1])
+                continue
+
+            # Process file status lines (e.g., "A	file/path.txt", "M	file/path.txt")
+            if current_commit_hash and current_commit_timestamp:
+                parts = line.split('	', 1)
+                if len(parts) == 2:
+                    status = parts[0]
+                    file_path = parts[1]
+
+                    if file_path not in file_metrics:
+                        file_metrics[file_path] = {
+                            'added_timestamp': None,
+                            'modifications': 0
+                        }
+                    
+                    # If file was added, record its timestamp
+                    if status == 'A' and file_metrics[file_path]['added_timestamp'] is None:
+                        file_metrics[file_path]['added_timestamp'] = current_commit_timestamp
+                    
+                    # Increment modification count for any change (A, M, D)
+                    file_metrics[file_path]['modifications'] += 1
+        
+        # Adjust modification count: subtract 1 for the initial 'A'ddition if it was counted
+        for file_path, metrics in file_metrics.items():
+            if metrics['added_timestamp'] is not None and metrics['modifications'] > 0:
+                # If the file was added and then modified, the 'A' counts as a modification.
+                # We want to count *subsequent* modifications.
+                # The current logic counts 'A' as 1 mod, then subsequent 'M's.
+                # So, if 'A' is the only change, mods = 1. If 'A' then 'M', mods = 2.
+                # We want 0 mods for just 'A', 1 mod for 'A' then 'M'.
+                # So, if mods > 0, subtract 1.
+                file_metrics[file_path]['modifications'] = max(0, metrics['modifications'] - 1)
+
+        return file_metrics
+
+    def get_file_content_from_blob(self, file_path: str) -> Optional[str]:
+        """Gets the content of a file directly from the Git index (blob)."""
+        # Use git show :<path> to get content from the index
+        # This assumes populate_index() has been called.
+        try:
+            content = self.run_command(['show', f':{file_path}'], check=False)
+            return content if content else None
+        except Exception:
+            return None
+
     def set_remote_url(self, remote_name: str, url: str):
         """Sets the URL for a given remote."""
         self.run_command(['remote', 'set-url', remote_name, url])

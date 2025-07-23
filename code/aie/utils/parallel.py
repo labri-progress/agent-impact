@@ -1,36 +1,54 @@
-# code/aie/utils/parallel.py
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from typing import Callable, Iterable, List
+"""
+A utility for running tasks in parallel using either threads or processes.
+"""
 
-def run_parallel(
-    func: Callable,
-    items: Iterable,
-    max_workers: int = 10
-) -> List:
+import sys
+from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor, as_completed
+from tqdm import tqdm
+
+def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str = 'thread', description: str = "Processing tasks"):
     """
-    Runs a function in parallel for a list of items using a ThreadPoolExecutor.
+    Runs a worker function over a list of tasks in parallel.
 
     Args:
-        func: The function to execute.
-        items: An iterable of items to pass to the function.
-        max_workers: The maximum number of threads to use.
+        worker_func: The function to execute for each task.
+        tasks: A list of tasks. Each task is a dict passed to the worker_func.
+        max_workers: The maximum number of parallel workers (threads or processes).
+        executor_type: The type of executor to use. Can be 'thread' (default) 
+                       or 'process'. Use 'process' for CPU-bound tasks.
+        description: A description to show in the progress bar.
 
     Returns:
-        A list of results from the function calls.
+        A list of results from the worker function.
     """
+    if executor_type == 'process':
+        Executor = ProcessPoolExecutor
+        print(f"Using ProcessPoolExecutor with {max_workers} workers.", file=sys.stderr)
+    elif executor_type == 'thread':
+        Executor = ThreadPoolExecutor
+        print(f"Using ThreadPoolExecutor with {max_workers} workers.", file=sys.stderr)
+    else:
+        raise ValueError("executor_type must be either 'thread' or 'process'")
+
     results = []
-    with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        # The function is expected to take a single dictionary argument
-        futures = [executor.submit(func, item) for item in items]
+    with Executor(max_workers=max_workers) as executor:
+        # Create a future for each task
+        future_to_task = {executor.submit(worker_func, task): task for task in tasks}
         
-        for i, future in enumerate(as_completed(futures), 1):
+        # Use tqdm for a progress bar
+        progress_bar = tqdm(as_completed(future_to_task), total=len(tasks), desc=description, unit="task")
+        
+        for future in progress_bar:
+            task = future_to_task[future]
             try:
                 result = future.result()
                 results.append(result)
-                # Simple progress indication
-                print(f"Processed {i}/{len(items)}: {result.get('url', '')} -> {result.get('status', '')}")
-            except Exception as e:
-                print(f"An error occurred for an item: {e}")
-                # Optionally log the item that caused the error
-                # Find which item corresponds to the future if needed
+                # Optionally update progress bar description with task info
+                if 'url' in task:
+                    progress_bar.set_postfix_str(task['url'].split('/')[-1])
+            except Exception as exc:
+                print(f"Task {task.get('url', 'unknown')} generated an exception: {exc}", file=sys.stderr)
+                # Optionally, you could append an error result here
+                # results.append({"error": str(exc), "task": task})
+
     return results

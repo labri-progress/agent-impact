@@ -24,23 +24,27 @@ The `aie` package is the central, reusable library for this project. It contains
 
 ## Key Workflows & Scripts
 
-The scripts in `1-adoption` follow a common multi-step workflow for data gathering.
+The scripts in `1-adoption` have been refactored into a sequential data processing pipeline orchestrated by the `run_pipeline.sh` script. This script manages the entire workflow, passing an enriched CSV file from one step to the next.
 
-1.  **File List Generation**: The first step is to get a list of all files in a set of repositories.
-    *   **Primary Script**: `1-adoption/generate-file-lists.py`
-    *   **Strategy**: This script is the main entry point. It uses an "API-first, clone-as-fallback" strategy. It attempts to use the very fast GitHub API and only falls back to a slower shallow clone if the API fails for a large repository.
-    *   **Output**: A directory of `_files.txt` files and a summary CSV.
+The pipeline consists of the following automated steps:
 
-2.  **File & Metadata Extraction**: Once file lists are generated, other scripts use them to extract specific files or metadata from partial clones.
-    *   **Primary Scripts**:
-        *   `1-adoption/extract-pattern-files.py`: Extracts the *content* of files whose paths match given regex patterns.
-        *   `1-adoption/extract-pattern-metadata.py`: Extracts *Git history metadata* (e.g., creation date, modification count) for files matching regex patterns.
-    *   **Prerequisite**: These scripts require that the repositories have already been cloned using a partial (`--filter=blob:none`) or shallow (`--no-checkout`) strategy.
+1.  **`generate-file-lists.py`**: Takes an initial CSV of repository URLs. It uses an "API-first, clone-as-fallback" strategy to produce a file list for each repository and outputs an enriched CSV (`1_file_lists.csv`) containing the status and path to these file lists.
+
+2.  **`find-tools.py`**: Consumes the CSV from the previous step and, based on a patterns file, identifies which repositories use specific tools. It enriches the CSV with boolean flags and match counts for each tool, producing `2_tools_found.csv`.
+
+3.  **`partial-clone-repos.py`**: Reads the enriched CSV and performs a partial clone (`--filter=blob:none`) of the repositories. It has an `--only-adopters` flag (used by default in the pipeline) to efficiently clone only those repos identified as using at least one tool. It outputs `3_cloned.csv` with the status and local path of each clone.
+
+4.  **`extract-pattern-metadata.py`**: Takes the data from the cloning step and extracts Git history metadata (e.g., creation date, modification count) for the files that match the tool patterns. It enriches the manifest further, producing `4_metadata_extracted.csv`. It can also generate a directory of detailed reports.
+
+5.  **`extract-pattern-files.py`**: Uses the same input to extract the full *content* of files matching the patterns, saving them to a structured output directory for manual inspection or further analysis. It produces the final data manifest, `5_files_extracted.csv`.
+
+6.  **`generate-visualizations.py`**: The final step reads the data from the detailed reports directory (generated in step 4) to create a series of plots, including per-tool adoption timelines and a summary stacked-area chart.
 
 ## Common Conventions & Data Flow
 
-*   **Data Input**: The primary input for most workflows is a CSV file containing a list of GitHub repository URLs.
-*   **Data Output**: The scripts typically generate multiple CSV files in a specified output directory. It's common to see per-project reports, a global summary report, and per-tool/pattern reports.
+*   **Data Input**: The primary input for the entire `1-adoption` workflow is a single CSV file (`repos.csv`) containing a list of GitHub repository URLs.
+*   **Data Flow**: The `run_pipeline.sh` script orchestrates the entire process. Each script takes a CSV file as input and produces a new, enriched CSV file as output for the next step. This creates a clear, traceable data flow.
+*   **Data Output**: The main output is a series of enriched CSV files that progressively add more data. The pipeline also generates directories for partial clones, extracted file contents, detailed metadata reports, and final visualizations.
 *   **Authentication**: Scripts that use the GitHub API rely on a list of hardcoded `GITHUB_TOKENS` defined at the top of the file. These must be populated with valid Personal Access Tokens to work correctly.
-*   **Parallelism**: Any script that processes a list of repositories should be parallelized using `aie.utils.parallel.run_parallel`. The standard pattern is to define a `worker` function that processes a single item and a `main` function that prepares and dispatches the tasks.
+*   **Parallelism**: Any script that processes a list of repositories is parallelized using `aie.utils.parallel.run_parallel`. The standard pattern is to define a `worker` function that processes a single item and a `main` function that prepares and dispatches the tasks.
 *   **Legacy Code**: Outdated or deprecated scripts are moved into a `legacy` subdirectory within their original folder to preserve them for historical context without cluttering the main workflow.
