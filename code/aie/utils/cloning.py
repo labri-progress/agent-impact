@@ -4,6 +4,7 @@ import subprocess
 import time
 import random
 from urllib.parse import urlparse
+from aie.git.repository import GitRepository
 
 def _inject_pat(url: str, token: str) -> str:
     """Injects a personal access token into a GitHub URL."""
@@ -11,6 +12,7 @@ def _inject_pat(url: str, token: str) -> str:
         return url
     parsed = urlparse(url.strip())
     if "github.com" in parsed.netloc:
+        # Ensure the path is included correctly
         return f"https://{token}@{parsed.netloc}{parsed.path}"
     return url
 
@@ -62,15 +64,33 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
                 print(f"Failed to clone {repo_url} after {max_retries} attempts.")
                 break
 
-def update_repo(repo_path: str, token: str = None):
-    """Pulls the latest changes for an existing repository."""
-    if not os.path.isdir(repo_path):
-        print(f"Skipping update: {repo_path} is not a directory.")
+def update_repo(repo_path: str, repo_url: str, token: str = None):
+    """
+    Pulls the latest changes for an existing repository.
+    
+    Args:
+        repo_path: The local path to the repository.
+        repo_url: The canonical URL of the repository (for auth injection).
+        token: Optional GitHub personal access token.
+    """
+    if not os.path.isdir(os.path.join(repo_path, '.git')):
+        print(f"Skipping update: {repo_path} is not a valid Git repository.")
         return
     
     print(f"Updating repository: {repo_path}")
     try:
-        # In a real implementation, we might need to update the remote URL with the token
-        subprocess.run(['git', 'pull'], cwd=repo_path, check=True, stdout=subprocess.DEVNULL)
-    except subprocess.CalledProcessError as e:
+        repo = GitRepository(repo_path)
+        
+        # Update remote URL with auth token to ensure access
+        if token:
+            authed_url = _inject_pat(repo_url, token)
+            repo.set_remote_url('origin', authed_url)
+        
+        # Fetch and pull
+        repo.fetch('origin')
+        repo.pull('origin')
+        
+        print(f"Successfully updated {repo_path}")
+
+    except Exception as e:
         print(f"Error updating {repo_path}: {e}")

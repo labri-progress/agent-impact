@@ -136,3 +136,20 @@ class GitRepository:
     def populate_index(self):
         """Populates the index with HEAD for file operations."""
         self.run_command(['read-tree', 'HEAD'])
+
+    def set_remote_url(self, remote_name: str, url: str):
+        """Sets the URL for a given remote."""
+        self.run_command(['remote', 'set-url', remote_name, url])
+
+    def fetch(self, remote_name: str = 'origin', prune: bool = True):
+        """Fetches from a remote."""
+        command = ['fetch', remote_name]
+        if prune:
+            command.append('--prune')
+        self.run_command(command)
+
+    def pull(self, remote_name: str = 'origin', branch_name: str = None):
+        """Pulls changes from a remote."""
+        if not branch_name:
+            branch_name = self.get_main_branch_name()
+        self.run_command(['pull', remote_name, branch_name])
