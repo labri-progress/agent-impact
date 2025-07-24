@@ -6,7 +6,7 @@ A comprehensive tool for analyzing developer productivity based on git repositor
 Tracks lines added/deleted, code churn, and productivity metrics over time.
 """
 
-import git
+# import git  <- REFACTORED: Removed GitPython dependency
 import re
 import os
 import datetime
@@ -20,8 +20,11 @@ from typing import Dict, List, Set, Optional, Tuple, Iterator
 import pandas as pd
 import numpy as np
 import pytz
-from code.aie.analysis.filters import FileFilter, CommitFilter
-
+# REFACTORED: Use project's standard modules
+from aie.analysis.filters import FileFilter, CommitFilter
+from aie.git.repository import GitRepository
+from aie.utils.parallel import run_parallel
+from aie.io import csv as csv_utils
 
 @dataclass
 class LineChange:
@@ -35,14 +38,15 @@ class LineChange:
     author: str
     category: str  # NEW: commit category
 
-    def __init__(self, commit, path, line_num, content, category, type):
-        self.commit_hash = commit.hexsha
-        self.timestamp = commit.committed_datetime
+    # REFACTORED: Changed 'commit' from a GitPython object to a 'commit_data' dictionary
+    def __init__(self, commit_data: dict, path: str, line_num: int, content: str, category: str, type: str):
+        self.commit_hash = commit_data['hash']
+        self.timestamp = commit_data['date']
         self.file_path = path
         self.line_number = line_num
         self.content_hash = hashlib.md5(content.strip().encode()).hexdigest()
         self.change_type = type
-        self.author = commit.author.email
+        self.author = commit_data['email']
         self.category = category
 
     def to_dict(self):
@@ -111,49 +115,34 @@ class CommitCategoryManager:
     def load_categories(self, csv_path: str):
         """Load commit categories from CSV file"""
         try:
-            with open(csv_path, 'r', newline='', encoding='utf-8') as f:
-                reader = csv.DictReader(f)
+            # REFACTORED: Use aie.io.csv for reading
+            data = csv_utils.read_csv(csv_path)
+            if not data:
+                raise ValueError("CSV file appears to be empty or malformed")
 
-                # Try to auto-detect column names
-                fieldnames = reader.fieldnames
-                if not fieldnames:
-                    raise ValueError(
-                        "CSV file appears to be empty or malformed")
+            headers = data[0].keys()
+            commit_col = next((h for h in headers if 'commit' in h.lower() or 'hash' in h.lower()), None)
+            category_col = next((h for h in headers if 'category' in h.lower() or 'type' in h.lower()), None)
 
-                # Look for commit hash column
-                commit_col = None
-                category_col = None
+            if not commit_col or not category_col:
+                if len(headers) >= 2:
+                    commit_col = list(headers)[0]
+                    category_col = list(headers)[1]
+                else:
+                    raise ValueError("CSV must have at least 2 columns for commit hash and category")
 
-                for field in fieldnames:
-                    field_lower = field.lower()
-                    if 'commit' in field_lower or 'hash' in field_lower:
-                        commit_col = field
-                    elif 'category' in field_lower or 'type' in field_lower:
-                        category_col = field
+            print(f"Using columns: commit='{commit_col}', category='{category_col}'")
 
-                if not commit_col or not category_col:
-                    # Fall back to positional if we can't detect
-                    if len(fieldnames) >= 2:
-                        commit_col = fieldnames[0]
-                        category_col = fieldnames[1]
-                    else:
-                        raise ValueError("CSV must have at least 2 columns")
+            for row in data:
+                commit_hash = row.get(commit_col, "").strip()
+                category = row.get(category_col, "").strip()
+                if commit_hash and category:
+                    self.categories[commit_hash] = category
 
-                print(
-                    f"Using columns: commit='{commit_col}', category='{category_col}'")
-
-                for row in reader:
-                    commit_hash = row[commit_col].strip()
-                    category = row[category_col].strip()
-
-                    if commit_hash and category:
-                        self.categories[commit_hash] = category
-
-                print(f"Loaded {len(self.categories)} commit categories")
+            print(f"Loaded {len(self.categories)} commit categories")
 
         except FileNotFoundError:
-            print(
-                f"Warning: Categories file {csv_path} not found, using default category only")
+            print(f"Warning: Categories file {csv_path} not found, using default category only")
         except Exception as e:
             print(f"Warning: Error loading categories file {csv_path}: {e}")
 
@@ -168,6 +157,9 @@ class CommitCategoryManager:
         return categories
 
 
+# REFACTORED: This class was entirely rewritten to remove GitPython.
+# It now uses `aie.git.repository.GitRepository` to run `git diff-tree`
+# and parses the raw text output, which is much more performant.
 class DiffProcessor:
     """Processes git diffs to extract line changes"""
 
@@ -175,102 +167,104 @@ class DiffProcessor:
         self.file_filter = file_filter
         self.category_manager = category_manager
 
-    def process_commit(self, commit, repo) -> List[LineChange]:
+    def process_commit(self, commit_data: dict, repo: GitRepository) -> List[LineChange]:
         """Process a single commit and return line changes"""
         changes = []
-        category = self.category_manager.get_category(commit.hexsha)
-
+        category = self.category_manager.get_category(commit_data['hash'])
+        
         try:
-            # Handle first commit specially
-            if not commit.parents:
-                # First commit - all lines are additions
-                for item in commit.diff(None):
-                    if item.b_path and self.file_filter.should_include_file(item.b_path):
-                        changes.extend(self._parse_initial_commit_file(
-                            item, commit, category))
+            # REFACTORED: Construct a raw `git diff-tree` command.
+            # -b ignores changes in whitespace amount, matching original script's behavior.
+            diff_command = ['diff-tree', '--patch', '--no-renames', '-b']
+            if not commit_data['parents']:
+                # This is a root commit (the first commit in the repo).
+                diff_command.extend(['--root', commit_data['hash']])
             else:
-                # Regular commit - compare with parent
-                parent = commit.parents[0]
-                diff = parent.diff(
-                    commit, create_patch=True, ignore_blank_lines=True, ignore_space_change=True)
+                # This is a regular commit, diff against its first parent.
+                diff_command.extend([commit_data['parents'][0], commit_data['hash']])
 
-                for item in diff:
-                    if item.a_path and not self.file_filter.should_include_file(item.a_path):
-                        continue
-                    if item.b_path and not self.file_filter.should_include_file(item.b_path):
-                        continue
-
-                    if item.diff:
-                        changes.extend(self._parse_diff_lines(
-                            item, commit, category))
+            # REFACTORED: Run the command using the GitRepository wrapper.
+            diff_output = repo.run_command(diff_command)
+            changes.extend(self._parse_diff_text(diff_output, commit_data, category))
 
         except Exception as e:
-            print(f"Warning: Error processing commit {commit.hexsha}: {e}")
+            print(f"Warning: Error processing commit {commit_data['hash']}: {e}")
             return []
 
         return changes
 
-    def _parse_initial_commit_file(self, diff_item, commit, category: str) -> List[LineChange]:
-        """Parse files in the initial commit"""
+    def _parse_diff_text(self, diff_text: str, commit_data: dict, category: str) -> List[LineChange]:
+        """
+        Parse the raw text output of a git diff command.
+        A single diff can contain changes for multiple files.
+        """
         changes = []
+        
+        # A new file diff in the output starts with 'diff --git a/...'.
+        # We split the full output by this delimiter to process one file at a time.
+        file_diffs = re.split(r'\ndiff --git ', diff_text)
 
-        try:
-            if diff_item.b_blob:
-                content = diff_item.b_blob.data_stream.read().decode('utf-8', errors='ignore')
-                for line_num, line in enumerate(content.split('\n'), 1):
-                    if line.strip():  # Skip empty lines
-                        changes.append(LineChange(
-                            commit, diff_item.b_path, line_num, line, category, 'added'))
+        for file_diff in file_diffs:
+            if not file_diff.strip():
+                continue
 
-        except Exception as e:
-            print(
-                f"Warning: Error parsing initial commit file {diff_item.b_path}: {e}")
+            try:
+                lines = file_diff.split('\n')
+                # Extract file path from a line like '--- a/path/to/file' or '+++ b/path/to/file'
+                file_path = None
+                for line in lines:
+                    if line.startswith('+++ b/'):
+                        file_path = line[6:]
+                        break
+                    elif line.startswith('--- a/'):
+                        file_path = line[6:]
+                
+                if not file_path or not self.file_filter.should_include_file(file_path):
+                    continue
+
+                changes.extend(self._parse_diff_lines(
+                    lines, commit_data, category, file_path))
+
+            except Exception as e:
+                print(f"Warning: Error parsing a file diff for commit {commit_data['hash']}: {e}")
 
         return changes
 
-    def _parse_diff_lines(self, diff_item, commit, category: str) -> List[LineChange]:
-        """Parse individual diff lines"""
+    # REFACTORED: This method now parses raw diff lines instead of a GitPython object.
+    # The core logic of parsing hunk headers and +/- lines remains the same.
+    def _parse_diff_lines(self, diff_lines: List[str], commit_data: dict, category: str, file_path: str) -> List[LineChange]:
+        """Parse individual diff lines from a file's diff text"""
         changes = []
+        current_line_a = 0
+        current_line_b = 0
 
-        try:
-            diff_text = diff_item.diff.decode('utf-8', errors='ignore')
-            file_path = diff_item.b_path or diff_item.a_path
-
-            current_line_a = 0
-            current_line_b = 0
-
-            for line in diff_text.split('\n'):
-                if line.startswith('@@'):
-                    # Parse hunk header to get line numbers
-                    hunk_match = re.match(
-                        r'@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@', line)
-                    if hunk_match:
-                        current_line_a = int(hunk_match.group(1))
-                        current_line_b = int(hunk_match.group(2))
-                elif line.startswith('+') and not line.startswith('+++'):
-                    # Added line
-                    content = line[1:].strip()
-                    if content:  # Skip empty lines
-                        changes.append(LineChange(
-                            commit, file_path, current_line_b, content, category, 'added'))
-
-                    current_line_b += 1
-                elif line.startswith('-') and not line.startswith('---'):
-                    # Deleted line
-                    content = line[1:].strip()
-                    if content:  # Skip empty lines
-                        changes.append(LineChange(
-                            commit, file_path, current_line_a, content, category, 'deleted'))
-
-                    current_line_a += 1
-                elif line.startswith(' '):
-                    # Context line
-                    current_line_a += 1
-                    current_line_b += 1
-
-        except Exception as e:
-            print(f"Warning: Error parsing diff for {file_path}: {e}")
-
+        for line in diff_lines:
+            if line.startswith('@@'):
+                # Parse hunk header (e.g., "@@ -1,5 +1,6 @@") to get line numbers.
+                hunk_match = re.match(
+                    r'@@ -(\d+)(?:,\d+)? \+(\d+)(?:,\d+)? @@', line)
+                if hunk_match:
+                    current_line_a = int(hunk_match.group(1))
+                    current_line_b = int(hunk_match.group(2))
+            elif line.startswith('+') and not line.startswith('+++'):
+                # This is an added line.
+                content = line[1:].strip()
+                if content:  # Skip empty lines
+                    changes.append(LineChange(
+                        commit_data, file_path, current_line_b, content, category, 'added'))
+                current_line_b += 1
+            elif line.startswith('-') and not line.startswith('---'):
+                # This is a deleted line.
+                content = line[1:].strip()
+                if content:  # Skip empty lines
+                    changes.append(LineChange(
+                        commit_data, file_path, current_line_a, content, category, 'deleted'))
+                current_line_a += 1
+            elif line.startswith(' '):
+                # This is a context line (unchanged).
+                current_line_a += 1
+                current_line_b += 1
+        
         return changes
 
 
@@ -400,7 +394,8 @@ class GitProductivityAnalyzer:
 
     def __init__(self, repo_path: str, churn_threshold_days: int = 7, max_lines_threshold: int = None, categories_csv: str = None):
         self.repo_path = repo_path
-        self.repo = git.Repo(repo_path)
+        # REFACTORED: Initialize our own GitRepository wrapper instead of GitPython's Repo.
+        self.repo = GitRepository(repo_path)
         self.file_filter = FileFilter()
         self.commit_filter = CommitFilter()
         self.category_manager = CommitCategoryManager(categories_csv)
@@ -420,14 +415,19 @@ class GitProductivityAnalyzer:
             # Use UTC as default
             return dt.replace(tzinfo=pytz.UTC)
 
+    # REFACTORED: This method now gets a sample commit from our own get_commit_info method.
     def _ensure_compatible_datetimes(self, start_date: datetime.datetime, end_date: datetime.datetime) -> Tuple[datetime.datetime, datetime.datetime]:
         """Ensure start and end dates are compatible with commit timestamps"""
-        # Get a sample commit to determine the timezone used in the repo
         try:
-            sample_commit = next(iter(self.repo.iter_commits(max_count=1)))
-            reference_tz = sample_commit.committed_datetime.tzinfo
-        except StopIteration:
-            reference_tz = pytz.UTC
+            # Get one commit to determine the timezone used in the repo.
+            sample_commits = self.repo.get_commit_info(include_merges=True)
+            if not sample_commits:
+                 # If no commits, just make the provided dates timezone-aware with UTC.
+                 return self._make_timezone_aware(start_date), self._make_timezone_aware(end_date)
+            
+            reference_tz = sample_commits[0]['date'].tzinfo
+        except Exception:
+            reference_tz = pytz.UTC # Fallback to UTC
 
         # Make both dates timezone-aware using the same timezone
         start_date = self._make_timezone_aware(start_date, reference_tz)
@@ -435,8 +435,19 @@ class GitProductivityAnalyzer:
 
         return start_date, end_date
 
+    def _process_commit_worker(self, commit_data: dict) -> List[LineChange]:
+        """Worker function for parallel processing of a single commit."""
+        if self.commit_filter.should_include_commit(commit_data):
+            changes = self.diff_processor.process_commit(commit_data, self.repo)
+            # Check if commit exceeds threshold
+            if self.max_lines_threshold and len(changes) > self.max_lines_threshold:
+                self._print_large_commit_details(commit_data, changes)
+                return [] # Return empty list for excluded commits
+            return changes
+        return []
+
     def analyze_repository(self, start_date: datetime.datetime = None, end_date: datetime.datetime = None,
-                           author: str = None, period_days: int = 7) -> List[ProductivityMetrics]:
+                           author: str = None, period_days: int = 7, max_workers: int = 4, main_branch_only: bool = False) -> List[ProductivityMetrics]:
         """Analyze repository and return productivity metrics"""
 
         if end_date is None:
@@ -445,96 +456,57 @@ class GitProductivityAnalyzer:
             start_date = end_date - \
                 datetime.timedelta(days=365)  # Default to 1 year
 
-        # Ensure datetime compatibility
-        start_date, end_date = self._ensure_compatible_datetimes(
-            start_date, end_date)
+        start_date, end_date = self._ensure_compatible_datetimes(start_date, end_date)
 
-        print(
-            f"Analyzing repository from {start_date.date()} to {end_date.date()}")
+        print(f"Analyzing repository from {start_date.date()} to {end_date.date()}")
         print(f"Repository: {self.repo_path}")
         if self.max_lines_threshold:
-            print(
-                f"Max lines threshold: {self.max_lines_threshold} (commits exceeding this will be excluded)")
+            print(f"Max lines threshold: {self.max_lines_threshold} (commits exceeding this will be excluded)")
+        
+        if main_branch_only:
+            print("Analyzing main branch only.")
 
-        # Process all commits
-        all_changes = []
-        commits_processed = 0
-        commits_excluded = 0
-        total_commits = sum(1 for _ in self.repo.iter_commits(
-            since=start_date, until=end_date))
+        all_commits = self.repo.get_commit_info(start_date=start_date, end_date=end_date, all_branches=not main_branch_only)
+        
+        # REFACTORED: Parallelize commit processing
+        print(f"Processing {len(all_commits)} commits in parallel...")
+        results = run_parallel(
+            self._process_commit_worker,
+            all_commits,
+            max_workers=max_workers,
+            description="Processing Commits"
+        )
 
-        print(f"Processing {total_commits} commits...")
+        # Flatten the list of lists into a single list of changes
+        all_changes = [change for change_list in results if change_list for change in change_list]
+        
+        commits_processed = len([res for res in results if res])
+        commits_excluded = len(all_commits) - commits_processed
 
-        for commit in self.repo.iter_commits(since=start_date, until=end_date):
-            if self.commit_filter.should_include_commit(commit):
-                changes = self.diff_processor.process_commit(commit, self.repo)
-
-                # Check if commit exceeds threshold
-                if self.max_lines_threshold and len(changes) > self.max_lines_threshold:
-                    self._print_large_commit_details(commit, changes)
-                    commits_excluded += 1
-                    continue
-
-                all_changes.extend(changes)
-                commits_processed += 1
-
-                if commits_processed % 100 == 0:
-                    print(f"Processed {commits_processed} commits...")
-
-        print(
-            f"Processed {commits_processed} commits, found {len(all_changes)} line changes")
+        print(f"Processed {commits_processed} commits, found {len(all_changes)} line changes")
         if commits_excluded > 0:
-            print(
-                f"Excluded {commits_excluded} commits for exceeding {self.max_lines_threshold} line threshold")
+            print(f"Excluded {commits_excluded} commits (filtered or exceeded size threshold)")
 
-        # Add changes to churn analyzer
         self.churn_analyzer.add_changes(all_changes)
 
-        # Generate metrics by time period
         metrics = []
         current_date = start_date
-
         while current_date < end_date:
-            period_end = min(
-                current_date + datetime.timedelta(days=period_days), end_date)
-            print("period end", period_end)
+            period_end = min(current_date + datetime.timedelta(days=period_days), end_date)
+            period_changes = [c for c in all_changes if current_date <= c.timestamp <= period_end]
 
-            # Get unique authors in this period
-            period_changes = [
-                c for c in all_changes if current_date <= c.timestamp <= period_end]
-            # period_changes = filter_period_changes(
-            #    all_changes, current_date, period_end)
+            authors_in_period = [author] if author else list(set(c.author for c in period_changes))
+            categories_in_period = set(c.category for c in period_changes)
 
-            if author:
-                authors = [author] if any(
-                    c.author == author for c in period_changes) else []
-            else:
-                authors = list(set(c.author for c in period_changes))
-
-            # Get all categories that appear in this period
-            period_categories = set(c.category for c in period_changes)
-
-            for author_name in authors:
-                for category in period_categories:
-                    # Get changes for this author and category
-                    author_category_changes = [c for c in period_changes
-                                               if c.author == author_name and c.category == category]
-
+            for author_name in authors_in_period:
+                for category in categories_in_period:
+                    author_category_changes = [c for c in period_changes if c.author == author_name and c.category == category]
                     if not author_category_changes:
                         continue
 
-                    # Calculate metrics for this author, category, and period
-                    churn_metrics = self.churn_analyzer.calculate_churn_metrics(
-                        current_date, period_end, author_name, category
-                    )
-
-                    # Count files touched
-                    files_touched = len(
-                        set(c.file_path for c in author_category_changes))
-
-                    # Count commits
-                    commits_in_period = len(
-                        set(c.commit_hash for c in author_category_changes))
+                    churn_metrics = self.churn_analyzer.calculate_churn_metrics(current_date, period_end, author_name, category)
+                    files_touched = len(set(c.file_path for c in author_category_changes))
+                    commits_in_period = len(set(c.commit_hash for c in author_category_changes))
 
                     metrics.append(ProductivityMetrics(
                         period_start=current_date,
@@ -547,12 +519,11 @@ class GitProductivityAnalyzer:
                         commits_analyzed=commits_in_period,
                         files_touched=files_touched
                     ))
-
             current_date = period_end
-
         return metrics
 
-    def _print_large_commit_details(self, commit, changes: List[LineChange]):
+    # REFACTORED: This method now accepts a commit_data dictionary.
+    def _print_large_commit_details(self, commit_data: dict, changes: List[LineChange]):
         """Print details about commits that exceed the threshold"""
         files_by_change_count = defaultdict(lambda: {'added': 0, 'deleted': 0})
 
@@ -564,12 +535,12 @@ class GitProductivityAnalyzer:
                               key=lambda x: x[1]['added'] + x[1]['deleted'],
                               reverse=True)
 
-        print(f"\n⚠️  LARGE COMMIT EXCLUDED: {commit.hexsha[:8]}")
-        print(f"   Author: {commit.author.email}")
+        print(f"\n⚠️  LARGE COMMIT EXCLUDED: {commit_data['hash'][:8]}")
+        print(f"   Author: {commit_data['email']}")
         print(
-            f"   Date: {commit.committed_datetime.strftime('%Y-%m-%d %H:%M:%S')}")
+            f"   Date: {commit_data['date'].strftime('%Y-%m-%d %H:%M:%S')}")
         print(
-            f"   Message: {commit.message.strip()[:100]}{'...' if len(commit.message.strip()) > 100 else ''}")
+            f"   Message: {commit_data['message'].strip()[:100]}{'...' if len(commit_data['message'].strip()) > 100 else ''}")
         print(f"   Total line changes: {len(changes)}")
         print(f"   Files affected ({len(sorted_files)} total):")
 
@@ -586,13 +557,23 @@ class GitProductivityAnalyzer:
 
     def export_to_csv(self, metrics: List[ProductivityMetrics], filename: str):
         """Export metrics to CSV file"""
-        data = []
+        if not metrics:
+            print("No metrics to export.")
+            return
+        
+        # REFACTORED: Use aie.io.csv for writing
+        headers = [
+            'period_start', 'period_end', 'author', 'category',
+            'lines_added', 'lines_deleted', 'lines_churned',
+            'lines_stable', 'churn_ratio', 'commits_analyzed', 'files_touched'
+        ]
+        data_to_write = []
         for m in metrics:
-            data.append({
+            data_to_write.append({
                 'period_start': m.period_start.isoformat(),
                 'period_end': m.period_end.isoformat(),
                 'author': m.author,
-                'category': m.category,  # NEW
+                'category': m.category,
                 'lines_added': m.lines_added,
                 'lines_deleted': m.lines_deleted,
                 'lines_churned': m.churn_metrics.lines_churned,
@@ -601,10 +582,10 @@ class GitProductivityAnalyzer:
                 'commits_analyzed': m.commits_analyzed,
                 'files_touched': m.files_touched
             })
+        
+        csv_utils.write_csv(filename, data_to_write, headers=headers)
+        print(f"Exported {len(data_to_write)} records to {filename}")
 
-        df = pd.DataFrame(data)
-        df.to_csv(filename, index=False)
-        print(f"Exported {len(data)} records to {filename}")
 
     def export_to_json(self, metrics: List[ProductivityMetrics], filename: str):
         """Export metrics to JSON file"""
@@ -630,8 +611,9 @@ class GitProductivityAnalyzer:
         } for m in metrics])
 
         print("\n=== PRODUCTIVITY SUMMARY ===")
-        print(
-            f"Analysis period: {metrics[0].period_start.date()} to {metrics[-1].period_end.date()}")
+        if metrics:
+            print(
+                f"Analysis period: {metrics[0].period_start.date()} to {metrics[-1].period_end.date()}")
         print(f"Total records: {len(metrics)}")
 
         # Get all categories
@@ -709,6 +691,10 @@ def main():
                         help='Days per analysis period')
     parser.add_argument('--max-lines', type=int,
                         help='Maximum lines changed per commit (commits exceeding this will be excluded)')
+    parser.add_argument('--max-workers', type=int, default=4,
+                        help='Maximum number of parallel workers for commit processing')
+    parser.add_argument('--main-branch-only', action='store_true',
+                        help='Only analyze the main branch (master/main)')
     parser.add_argument('--categories-csv', type=str,
                         help='CSV file with commit categories (commit_hash,category)')  # NEW
     parser.add_argument('--output-csv', type=str,
@@ -736,7 +722,9 @@ def main():
         start_date=start_date,
         end_date=end_date,
         author=args.author,
-        period_days=args.period_days
+        period_days=args.period_days,
+        max_workers=args.max_workers,
+        main_branch_only=args.main_branch_only
     )
 
     # Print summary

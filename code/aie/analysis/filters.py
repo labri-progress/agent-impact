@@ -121,20 +121,20 @@ class CommitFilter:
             r'^Auto-update\s+'
         ]
 
-    def should_include_commit(self, commit) -> bool:
+    def should_include_commit(self, commit_data: dict) -> bool:
         """Determine if a commit should be included in analysis"""
         # Skip merge commits
-        if len(commit.parents) > 1:
+        if len(commit_data['parents']) > 1:
             return False
 
         # Check author email patterns
-        author_email = commit.author.email.lower()
+        author_email = commit_data['email'].lower()
         for pattern in self.bot_patterns:
             if re.match(pattern, author_email, re.IGNORECASE):
                 return False
 
         # Check commit message patterns
-        message = commit.message.strip()
+        message = commit_data['message'].strip()
         for pattern in self.message_patterns:
             if re.match(pattern, message, re.IGNORECASE):
                 return False

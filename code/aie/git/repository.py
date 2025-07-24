@@ -1,9 +1,11 @@
 # code/aie/git/repository.py
 import os
-import re
 import subprocess
 from datetime import datetime
 from typing import List, Dict, Set, Optional
+
+from .commit_hash import is_valid
+
 
 class GitRepository:
     """A wrapper for a local Git repository."""
@@ -29,22 +31,26 @@ class GitRepository:
         except subprocess.CalledProcessError as e:
             # Don't print for verify commands, they are expected to fail sometimes
             if '--verify' not in command and check:
-                print(f"Error running git command {' '.join(command)} in {self.repo_path}: {e.stderr.strip()}")
+                print(
+                    f"Error running git command {' '.join(command)} in {self.repo_path}: {e.stderr.strip()}")
             return ""
 
     def get_main_branch_name(self) -> str:
         """Determines the main branch name (e.g., main, master)."""
-        remote_head = self.run_command(['symbolic-ref', 'refs/remotes/origin/HEAD'])
+        remote_head = self.run_command(
+            ['symbolic-ref', 'refs/remotes/origin/HEAD'])
         if remote_head:
             return remote_head.split('/')[-1].strip()
-        
+
         for branch in ['main', 'master', 'develop']:
             # Check for local branch
-            verify_local_cmd = ['show-ref', '--verify', '--quiet', f'refs/heads/{branch}']
+            verify_local_cmd = ['show-ref', '--verify',
+                                '--quiet', f'refs/heads/{branch}']
             if self.run_command(verify_local_cmd) != "":
                 return branch
             # Check for remote branch
-            verify_remote_cmd = ['show-ref', '--verify', '--quiet', f'refs/remotes/origin/{branch}']
+            verify_remote_cmd = ['show-ref', '--verify',
+                                 '--quiet', f'refs/remotes/origin/{branch}']
             if self.run_command(verify_remote_cmd) != "":
                 return branch
         return 'main'
@@ -58,15 +64,26 @@ class GitRepository:
                 return set(commits_output.strip().split('\n'))
         return set()
 
-    def get_commit_info(self, include_merges: bool = False) -> List[Dict]:
-        """Gets commit information from all branches."""
+    def get_commit_info(self, include_merges: bool = False, start_date: Optional[datetime] = None, end_date: Optional[datetime] = None, all_branches: bool = True) -> List[Dict]:
+        """
+        Gets commit information.
+        By default, it gets information from all branches.
+        If all_branches is False, it gets information from the current branch only.
+        """
         main_branch = self.get_main_branch_name()
         main_commits = self.get_branch_commits(main_branch)
 
-        log_command = ['log', '--all', '--pretty=format:%H|%an|%ae|%ad|%B', '--date=iso']
+        log_command = [
+            'log', '--pretty=format:%H|%P|%an|%ae|%ad|%B', '--date=iso']
+        if all_branches:
+            log_command.append('--all')
         if not include_merges:
             log_command.append('--no-merges')
-        
+        if start_date:
+            log_command.append(f'--since={start_date.isoformat()}')
+        if end_date:
+            log_command.append(f'--until={end_date.isoformat()}')
+
         log_output = self.run_command(log_command)
         if not log_output:
             return []
@@ -76,30 +93,34 @@ class GitRepository:
         seen_hashes: Set[str] = set()
 
         for line in log_output.split('\n'):
-            if '|' in line and len(line.split('|')) >= 4:
+            if '|' in line and len(line.split('|')) >= 5:
                 if current_commit and current_commit['hash'] not in seen_hashes:
                     commits.append(current_commit)
                     seen_hashes.add(current_commit['hash'])
 
-                parts = line.split('|', 4)
+                parts = line.split('|', 5)
                 commit_hash = parts[0].strip()
 
-                if not re.match(r'^[a-f0-9]{40}$', commit_hash) or commit_hash in seen_hashes:
+                if not is_valid(commit_hash) or commit_hash in seen_hashes:
                     current_commit = None
                     continue
 
+                parent_hashes = parts[1].strip().split()
+
                 try:
-                    date_obj = datetime.fromisoformat(parts[3].replace(' ', 'T', 1))
+                    date_obj = datetime.fromisoformat(
+                        parts[4].replace(' ', 'T', 1))
                 except ValueError:
                     current_commit = None
                     continue
 
                 current_commit = {
                     'hash': commit_hash,
-                    'author': parts[1],
-                    'email': parts[2],
+                    'parents': parent_hashes,
+                    'author': parts[2],
+                    'email': parts[3],
                     'date': date_obj,
-                    'message': parts[4] if len(parts) > 4 else '',
+                    'message': parts[5] if len(parts) > 5 else '',
                     'in_main_branch': commit_hash in main_commits
                 }
             elif current_commit:
@@ -107,7 +128,7 @@ class GitRepository:
 
         if current_commit and current_commit['hash'] not in seen_hashes:
             commits.append(current_commit)
-            
+
         return commits
 
     def get_github_url(self) -> str:
@@ -115,11 +136,12 @@ class GitRepository:
         remote_url = self.run_command(['remote', 'get-url', 'origin'])
         if not remote_url:
             return ""
-        
+
         if remote_url.startswith('git@github.com:'):
-            repo_part = remote_url.replace('git@github.com:', '').replace('.git', '')
+            repo_part = remote_url.replace(
+                'git@github.com:', '').replace('.git', '')
             return f"https://github.com/{repo_part}"
-        
+
         if 'github.com' in remote_url:
             url = remote_url.replace('.git', '')
             if '@github.com' in url:
@@ -143,7 +165,7 @@ class GitRepository:
         # We get the last line in case the file was deleted and re-added
         output = self.run_command(
             ['log', '--diff-filter=A', '--format=%ct', '--', file_path],
-            check=False # This can fail if the file is not in git history
+            check=False  # This can fail if the file is not in git history
         )
         if output:
             return int(output.splitlines()[-1])
@@ -154,7 +176,7 @@ class GitRepository:
         # We subtract 1 because the first commit is the addition
         output = self.run_command(
             ['log', '--format=%H', '--', file_path],
-            check=False # This can fail if the file is not in git history
+            check=False  # This can fail if the file is not in git history
         )
         if output:
             return max(0, len(output.splitlines()) - 1)
@@ -179,7 +201,8 @@ class GitRepository:
         # Initialize metrics for all requested files
         if file_paths:
             for path in file_paths:
-                all_file_metrics[path] = {'added_timestamp': None, 'modifications': 0}
+                all_file_metrics[path] = {
+                    'added_timestamp': None, 'modifications': 0}
 
         base_log_command = [
             'log', '--all', '--pretty=format:"%H %ct"', '--name-status', '--no-merges', '--no-renames'
@@ -196,10 +219,11 @@ class GitRepository:
                 if line.startswith('"') and line.endswith('"'):
                     parts = line.strip('"').split(' ')
                     if len(parts) == 2:
-                        current_commit_hash, current_commit_timestamp = parts[0], int(parts[1])
+                        current_commit_hash, current_commit_timestamp = parts[0], int(
+                            parts[1])
                     continue
                 if current_commit_hash and current_commit_timestamp:
-                    parts = line.split('	', 1)
+                    parts = line.split('\t', 1)
                     if len(parts) == 2:
                         status, file_path = parts[0], parts[1]
                         if file_path in metrics_dict:
@@ -228,7 +252,8 @@ class GitRepository:
         # Adjust modification count for all processed files
         for file_path, metrics in all_file_metrics.items():
             if metrics['added_timestamp'] is not None and metrics['modifications'] > 0:
-                all_file_metrics[file_path]['modifications'] = max(0, metrics['modifications'] - 1)
+                all_file_metrics[file_path]['modifications'] = max(
+                    0, metrics['modifications'] - 1)
 
         return all_file_metrics
 
