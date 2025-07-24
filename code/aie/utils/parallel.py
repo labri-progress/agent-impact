@@ -6,7 +6,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor, as_completed
 from tqdm import tqdm
 
-def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str = 'thread', description: str = "Processing tasks"):
+def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str = 'thread', description: str = "Processing tasks", timeout: int = None):
     """
     Runs a worker function over a list of tasks in parallel.
 
@@ -17,6 +17,7 @@ def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str 
         executor_type: The type of executor to use. Can be 'thread' (default) 
                        or 'process'. Use 'process' for CPU-bound tasks.
         description: A description to show in the progress bar.
+        timeout: An optional timeout in seconds for each individual task.
 
     Returns:
         A list of results from the worker function.
@@ -41,7 +42,7 @@ def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str 
         for future in progress_bar:
             task = future_to_task[future]
             try:
-                result = future.result()
+                result = future.result(timeout=timeout)
                 results.append(result)
                 # Optionally update progress bar description with task info
                 if 'url' in task:

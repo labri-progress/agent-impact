@@ -163,8 +163,9 @@ class GitRepository:
     def get_file_history_metrics(self, file_paths: Optional[List[str]] = None) -> Dict[str, Dict[str, int]]:
         """
         Gets add timestamp and modification count for files in the repository.
-        If file_paths is provided, metrics are returned only for those files.
-        Otherwise, it processes all files.
+        If file_paths is provided, metrics are returned only for those files,
+        processed in chunks to avoid "argument list too long" errors.
+        Otherwise, it processes all files in the repository.
 
         Args:
             file_paths: An optional list of file paths to restrict the search to.
@@ -173,77 +174,63 @@ class GitRepository:
             A dictionary where keys are file paths and values are dictionaries
             with 'added_timestamp' and 'modifications' keys.
         """
-        file_metrics: Dict[str, Dict[str, int]] = {}
-        
-        # Use --name-status to get file changes (A, M, D) and --no-renames for simplicity
-        # --no-merges to simplify history traversal
-        log_command = [
+        all_file_metrics: Dict[str, Dict[str, int]] = {}
+
+        # Initialize metrics for all requested files
+        if file_paths:
+            for path in file_paths:
+                all_file_metrics[path] = {'added_timestamp': None, 'modifications': 0}
+
+        base_log_command = [
             'log', '--all', '--pretty=format:"%H %ct"', '--name-status', '--no-merges', '--no-renames'
         ]
-        
-        # If specific file paths are provided, add them to the command
-        if file_paths:
-            log_command.append('--')
-            log_command.extend(file_paths)
 
-        log_output = self.run_command(log_command)
+        def process_log_output(log_output: str, metrics_dict: Dict):
+            lines = log_output.splitlines()
+            current_commit_hash = None
+            current_commit_timestamp = None
+            for line in lines:
+                line = line.strip()
+                if not line:
+                    continue
+                if line.startswith('"') and line.endswith('"'):
+                    parts = line.strip('"').split(' ')
+                    if len(parts) == 2:
+                        current_commit_hash, current_commit_timestamp = parts[0], int(parts[1])
+                    continue
+                if current_commit_hash and current_commit_timestamp:
+                    parts = line.split('	', 1)
+                    if len(parts) == 2:
+                        status, file_path = parts[0], parts[1]
+                        if file_path in metrics_dict:
+                            if status == 'A' and metrics_dict[file_path]['added_timestamp'] is None:
+                                metrics_dict[file_path]['added_timestamp'] = current_commit_timestamp
+                            metrics_dict[file_path]['modifications'] += 1
 
-        if not log_output:
-            # If we specified files and got no output, initialize metrics for them
-            if file_paths:
-                for file_path in file_paths:
-                    file_metrics[file_path] = {'added_timestamp': None, 'modifications': 0}
-            return file_metrics
+        if not file_paths:
+            # Process the entire repository
+            log_output = self.run_command(base_log_command)
+            if log_output:
+                # First pass to discover all files and initialize metrics
+                temp_metrics = {}
+                process_log_output(log_output, temp_metrics)
+                all_file_metrics = temp_metrics
+        else:
+            # Process in chunks to avoid arg length limits
+            CHUNK_SIZE = 500
+            for i in range(0, len(file_paths), CHUNK_SIZE):
+                chunk = file_paths[i:i + CHUNK_SIZE]
+                log_command = base_log_command + ['--'] + chunk
+                log_output = self.run_command(log_command)
+                if log_output:
+                    process_log_output(log_output, all_file_metrics)
 
-        lines = log_output.splitlines()
-        current_commit_hash = None
-        current_commit_timestamp = None
-
-        for line in lines:
-            line = line.strip()
-            if not line:
-                continue
-
-            # Check for commit header line (e.g., "commit_hash timestamp")
-            if line.startswith('"') and line.endswith('"'):
-                parts = line.strip('"').split(' ')
-                if len(parts) == 2:
-                    current_commit_hash = parts[0]
-                    current_commit_timestamp = int(parts[1])
-                continue
-
-            # Process file status lines (e.g., "A	file/path.txt", "M	file/path.txt")
-            if current_commit_hash and current_commit_timestamp:
-                parts = line.split('	', 1)
-                if len(parts) == 2:
-                    status = parts[0]
-                    file_path = parts[1]
-
-                    if file_path not in file_metrics:
-                        file_metrics[file_path] = {
-                            'added_timestamp': None,
-                            'modifications': 0
-                        }
-                    
-                    # If file was added, record its timestamp
-                    if status == 'A' and file_metrics[file_path]['added_timestamp'] is None:
-                        file_metrics[file_path]['added_timestamp'] = current_commit_timestamp
-                    
-                    # Increment modification count for any change (A, M, D)
-                    file_metrics[file_path]['modifications'] += 1
-        
-        # Adjust modification count: subtract 1 for the initial 'A'ddition if it was counted
-        for file_path, metrics in file_metrics.items():
+        # Adjust modification count for all processed files
+        for file_path, metrics in all_file_metrics.items():
             if metrics['added_timestamp'] is not None and metrics['modifications'] > 0:
-                # If the file was added and then modified, the 'A' counts as a modification.
-                # We want to count *subsequent* modifications.
-                # The current logic counts 'A' as 1 mod, then subsequent 'M's.
-                # So, if 'A' is the only change, mods = 1. If 'A' then 'M', mods = 2.
-                # We want 0 mods for just 'A', 1 mod for 'A' then 'M'.
-                # So, if mods > 0, subtract 1.
-                file_metrics[file_path]['modifications'] = max(0, metrics['modifications'] - 1)
+                all_file_metrics[file_path]['modifications'] = max(0, metrics['modifications'] - 1)
 
-        return file_metrics
+        return all_file_metrics
 
     def get_file_content_from_blob(self, file_path: str) -> Optional[str]:
         """Gets the content of a file directly from the Git index (blob)."""

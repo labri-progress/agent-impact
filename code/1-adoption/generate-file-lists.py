@@ -107,6 +107,11 @@ def get_file_list_worker(task: dict):
             result.update({"status": "Failed (Clone)",
                           "reason": "Fallback clone also failed"})
 
+    except TimeoutError:
+        print(f"❌ Timeout processing {owner}/{repo}", file=sys.stderr)
+        result.update({"status": "Failed (Timeout)",
+                      "reason": "Task timed out"})
+
     except Exception as e:
         # 3. Handle other errors
         print(
@@ -141,10 +146,12 @@ def main():
                         help="Name of the column with repo URLs.")
     parser.add_argument("-o", "--output_csv", default="file_list_results.csv",
                         help="Path to write the summary CSV file.")
-    parser.add_argument("-w", "--max_workers", type=int,
-                        default=10, help="Number of parallel threads.")
+    parser.add_argument("-w", "--max-workers", type=int,
+                        default=20, help="Number of parallel threads.")
     parser.add_argument("--force", action='store_true',
                         help="Force regeneration of file lists that already exist.")
+    parser.add_argument("--task-timeout", type=int, default=600,
+                        help="Timeout in seconds for a single repository task (default: 600).")
 
     args = parser.parse_args()
 
@@ -185,9 +192,9 @@ def main():
 
     # --- Execute in Parallel ---
     print(
-        f"Found {len(tasks)} repositories. Starting file list generation with {args.max_workers} workers...")
+        f"Found {len(tasks)} repositories. Starting file list generation with {args.max_workers} workers (timeout: {args.task_timeout}s per task)...")
     results = parallel.run_parallel(
-        get_file_list_worker, tasks, max_workers=args.max_workers)
+        get_file_list_worker, tasks, max_workers=args.max_workers, timeout=args.task_timeout)
 
     # --- Write Results & Final Status ---
     if results:

@@ -1,7 +1,7 @@
 import os
 import re
 from typing import List, Dict, Tuple, Optional
-import git_repo
+from aie.git.repository import GitRepository
 from common import CommitFilter
 import argparse
 import csv
@@ -88,8 +88,9 @@ def commit_matches_patterns(commit, compiled_pattern: re.Pattern, group_mapping:
 def analyze_repository(repo_path: str, ai_patterns: List[Tuple[str, str, str]], bot_patterns: List[Tuple[str, str, str]]) -> List[Tuple[str, str, str]]:
     """Analyze a single repository for commit statistics."""
     repo_name = os.path.basename(repo_path)
-    commits = git_repo.get_commit_info(repo_path)
-    github_url = git_repo.get_github_url(repo_path)
+    repo = GitRepository(repo_path)
+    commits = repo.get_commit_info()
+    github_url = repo.get_github_url()
     print(f"\n🔍 Processing commits for repo: {repo_name}")
     commit_filter = CommitFilter()
 

@@ -43,15 +43,24 @@ def get_repo_name_from_url(url: str) -> str:
         return None
 
 
+def encode_path(path: str) -> str:
+    """
+    Make a file-system-safe encoding of a relative path.
+    Example: "src/foo/bar.txt" -> "src_foo_bar.txt"
+    """
+    return re.sub(r'[^A-Za-z0-9._-]', '_', path)
+
+
 def parse_args():
     parser = argparse.ArgumentParser(
-        description="Extract Git metadata for files matching patterns from a list of repositories."
+        description="Extract Git metadata and content for files matching patterns from a list of repositories."
     )
-    parser.add_argument('input_csv', help='Input CSV from partial-clone-repos.py, with clone_path and file_path columns.')
+    parser.add_argument('input_csv', help='Input CSV from partial-clone-repos.py, with clone_path and matched_file_path columns.')
     parser.add_argument('patterns_csv', help='CSV with columns: tool_name, file_pattern.')
-    parser.add_argument('output_csv', help='Path for the output CSV with added metadata columns.')
+    parser.add_argument('output_csv', help='Path for the output CSV with added metadata and extraction columns.')
     
     parser.add_argument('--detailed-reports-dir', help='Optional: Directory to store detailed per-project, global, and per-tool reports.')
+    parser.add_argument('--extracted-files-dir', help='Optional: Directory to store the content of matched files.')
     
     parser.add_argument("-w", "--max-workers", type=int, default=os.cpu_count(), help="Number of parallel workers (default: number of CPU cores).")
     
@@ -91,26 +100,29 @@ def process_repository_task(task: dict):
     repo_path_str = task["repo_path"]
     matched_files_path_str = task["matched_files_path"]
     patterns = task["patterns"]
-    
+    tool_output_dirs = task.get("tool_output_dirs") # May not be present
+
     if not matched_files_path_str or not Path(matched_files_path_str).exists():
-        # This can happen if a repo had no matching files.
-        return {"url": url, "status": "Success", "metrics": []}
+        return {"url": url, "status": "Success", "metrics": [], "files_extracted": 0}
 
     try:
         repo = GitRepository(repo_path_str)
         repo.populate_index()
         
-        # Read the list of matched files.
+        repo_name = get_repo_name_from_url(url)
+        if not repo_name:
+            return {"url": url, "status": "Failed", "message": "Could not derive repo name from URL"}
+
         with open(matched_files_path_str, 'r', encoding='utf-8') as f:
             matched_files = [line.strip() for line in f if line.strip()]
 
         if not matched_files:
-            return {"url": url, "status": "Success", "metrics": []}
+            return {"url": url, "status": "Success", "metrics": [], "files_extracted": 0}
 
-        # Get history metrics only for the files that matched the patterns.
         all_file_history_metrics = repo.get_file_history_metrics(file_paths=matched_files)
 
         file_metrics = []
+        files_extracted_count = 0
         for rel_path in matched_files:
             matched_tools = []
             for tool, regex_list in patterns.items():
@@ -120,33 +132,38 @@ def process_repository_task(task: dict):
             if not matched_tools:
                 continue
 
-            # Get file content directly from blob for line counting
             file_content = repo.get_file_content_from_blob(rel_path)
             if file_content is None:
                 print(f"Warning: Could not get content for file from blob: {rel_path} in {url}", file=sys.stderr)
                 continue
+            
             n_lines = len(file_content.splitlines())
 
-            # Retrieve pre-computed metrics
+            # If requested, write the extracted file content
+            if tool_output_dirs:
+                for tool in matched_tools:
+                    encoded_name = f"{repo_name}__{encode_path(rel_path)}"
+                    dest_file = tool_output_dirs[tool] / encoded_name
+                    with open(dest_file, 'w', encoding='utf-8') as f_out:
+                        f_out.write(file_content)
+                files_extracted_count += 1
+
             file_history = all_file_history_metrics.get(rel_path)
             if file_history is None:
                 print(f"Warning: No history metrics found for file: {rel_path} in {url}", file=sys.stderr)
-                added_ts = None
-                n_mods = 0
+                added_ts, n_mods = None, 0
             else:
                 added_ts = file_history.get('added_timestamp')
                 n_mods = file_history.get('modifications', 0)
 
             for tool in matched_tools:
                 file_metrics.append({
-                    "tool_name": tool,
-                    "file_path": rel_path,
-                    "added_timestamp": added_ts,
-                    "lines": n_lines,
+                    "tool_name": tool, "file_path": rel_path,
+                    "added_timestamp": added_ts, "lines": n_lines,
                     "modifications": n_mods
                 })
         
-        return {"url": url, "status": "Success", "metrics": file_metrics}
+        return {"url": url, "status": "Success", "metrics": file_metrics, "files_extracted": files_extracted_count}
 
     except Exception as e:
         return {"url": url, "status": "Failed", "message": str(e)}
@@ -231,6 +248,17 @@ def main():
     
     tool_patterns = load_patterns(args.patterns_csv)
 
+    # --- Setup output directories for extracted files if requested ---
+    tool_output_dirs = None
+    if args.extracted_files_dir:
+        extracted_files_dir = Path(args.extracted_files_dir)
+        extracted_files_dir.mkdir(parents=True, exist_ok=True)
+        tool_output_dirs = {
+            tool: extracted_files_dir / tool for tool in tool_patterns.keys()
+        }
+        for tool_dir in tool_output_dirs.values():
+            tool_dir.mkdir(exist_ok=True)
+
     # --- Read Input and Prepare Tasks ---
     try:
         input_data = aie_csv.read_csv(args.input_csv)
@@ -246,20 +274,21 @@ def main():
         url = row.get(args.url_column)
 
         if clone_status == 'Success' and repo_path and url:
-            # matched_files_path can be empty if no files matched, which is fine.
             if Path(repo_path).exists():
-                tasks.append({
+                task = {
                     "url": url,
                     "repo_path": repo_path,
                     "matched_files_path": matched_files_path,
                     "patterns": tool_patterns
-                })
+                }
+                if tool_output_dirs:
+                    task["tool_output_dirs"] = tool_output_dirs
+                tasks.append(task)
             else:
                 print(f"Warning: For repo {url}, clone path not found, skipping. Path: '{repo_path}'", file=sys.stderr)
         
     if not tasks:
         print("No valid repositories found to process from the input CSV.")
-        # Still write the output file, but with no new information
         aie_csv.write_csv(args.output_csv, input_data)
         sys.exit(0)
 
@@ -277,7 +306,8 @@ def main():
     # Define new headers to add
     new_headers_to_add = [
         'metadata_status', 'metadata_message', 'earliest_adoption_ts',
-        'matched_files_count', 'matched_files_lines', 'matched_files_mods'
+        'matched_files_count', 'matched_files_lines', 'matched_files_mods',
+        'files_extracted'
     ]
     for tool in all_tools:
         new_headers_to_add.append(f'adoption_ts_{tool}')
@@ -293,7 +323,6 @@ def main():
         result = results_map.get(url)
 
         if not result:
-            # This repo was not processed (e.g., failed cloning)
             row['metadata_status'] = 'Skipped'
             row['metadata_message'] = 'Repository not processed in this step'
             output_data.append(row)
@@ -305,11 +334,12 @@ def main():
             output_data.append(row)
             continue
 
-        metrics = result["metrics"]
+        metrics = result.get("metrics", [])
         if not metrics:
             row['metadata_status'] = 'Success'
             row['metadata_message'] = 'No matching files found'
             row['matched_files_count'] = 0
+            row['files_extracted'] = 0
             output_data.append(row)
             continue
 
@@ -319,6 +349,7 @@ def main():
         row['matched_files_count'] = len(metrics)
         row['matched_files_lines'] = sum(m['lines'] for m in metrics)
         row['matched_files_mods'] = sum(m['modifications'] for m in metrics)
+        row['files_extracted'] = result.get('files_extracted', 0)
 
         valid_timestamps = [m['added_timestamp'] for m in metrics if m['added_timestamp'] is not None]
         earliest_ts = min(valid_timestamps) if valid_timestamps else None

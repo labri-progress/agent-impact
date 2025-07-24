@@ -30,15 +30,13 @@ The pipeline consists of the following automated steps:
 
 1.  **`generate-file-lists.py`**: Takes an initial CSV of repository URLs. It uses an "API-first, clone-as-fallback" strategy to produce a file list for each repository and outputs an enriched CSV (`1_file_lists.csv`) containing the status and path to these file lists.
 
-2.  **`find-tools.py`**: Consumes the CSV from the previous step and, based on a patterns file, identifies which repositories use specific tools. It enriches the CSV with boolean flags and match counts for each tool, producing `2_tools_found.csv`.
+2.  **`find-tools.py`**: Consumes the CSV from the previous step and, based on a patterns file, identifies which repositories use specific tools. It enriches the CSV with boolean flags and match counts for each tool. Crucially, it also generates a new, filtered file list for each repository containing only the paths of the files that matched the patterns. It adds the path to this new file in a `matched_file_path` column, producing `2_tools_found.csv`.
 
 3.  **`partial-clone-repos.py`**: Reads the enriched CSV and performs a partial clone (`--filter=blob:none`) of the repositories. It has an `--only-adopters` flag (used by default in the pipeline) to efficiently clone only those repos identified as using at least one tool. It outputs `3_cloned.csv` with the status and local path of each clone.
 
-4.  **`extract-pattern-metadata.py`**: Takes the data from the cloning step and extracts Git history metadata (e.g., creation date, modification count) for the files that match the tool patterns. It enriches the manifest further, producing `4_metadata_extracted.csv`. It can also generate a directory of detailed reports.
+4.  **`extract-pattern-metadata.py`**: This script now performs a dual function. It takes the data from the cloning step and uses the `matched_file_path` to efficiently extract both Git history metadata (e.g., creation date, modification count) and the full file *content* for the relevant files. It enriches the manifest further, producing the final data manifest `4_metadata_extracted.csv`. It can also generate a directory of detailed reports and save the extracted file contents.
 
-5.  **`extract-pattern-files.py`**: Uses the same input to extract the full *content* of files matching the patterns, saving them to a structured output directory for manual inspection or further analysis. It produces the final data manifest, `5_files_extracted.csv`.
-
-6.  **`generate-visualizations.py`**: The final step reads the data from the detailed reports directory (generated in step 4) to create a series of plots, including per-tool adoption timelines and a summary stacked-area chart.
+5.  **`generate-visualizations.py`**: The final step reads the data from the detailed reports directory (generated in step 4) to create a series of plots, including per-tool adoption timelines and a summary stacked-area chart.
 
 ## Common Conventions & Data Flow
 

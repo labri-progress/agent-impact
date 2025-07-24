@@ -101,20 +101,16 @@ python3 "$SCRIPT_DIR/partial-clone-repos.py" "$STEP2_OUTPUT_CSV" "$REPOS_DIR" "$
 echo "Step 3 complete."
 echo
 
-echo "===== STEP 4: Extracting Metadata for Matched Files ====="
+echo "===== STEP 4: Extracting Metadata and Content for Matched Files ====="
 python3 "$SCRIPT_DIR/extract-pattern-metadata.py" "$STEP3_OUTPUT_CSV" "$INPUT_PATTERNS_CSV" "$STEP4_OUTPUT_CSV" \
-    --detailed-reports-dir "$DETAILED_REPORTS_DIR"
+    --detailed-reports-dir "$DETAILED_REPORTS_DIR" \
+    --extracted-files-dir "$EXTRACTED_FILES_DIR"
 echo "Step 4 complete."
 echo
 
-echo "===== STEP 5: Extracting Matched Files Content ====="
-python3 "$SCRIPT_DIR/extract-pattern-files.py" "$STEP3_OUTPUT_CSV" "$INPUT_PATTERNS_CSV" "$EXTRACTED_FILES_DIR" "$STEP5_OUTPUT_CSV"
-echo "Step 5 complete."
-echo
-
-echo "===== STEP 6: Generating Visualizations ====="
+echo "===== STEP 5: Generating Visualizations ====="
 python3 "$SCRIPT_DIR/generate-visualizations.py" "$DETAILED_REPORTS_DIR" --output-dir "$VISUALIZATIONS_DIR"
-echo "Step 6 complete."
+echo "Step 5 complete."
 echo
 
 # --- Done ---
