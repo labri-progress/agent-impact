@@ -1,9 +1,48 @@
 # code/aie/api/github.py
+import os
+import configparser
 import requests
 import time
 import threading
 from collections import deque
 from typing import List, Dict, Optional
+from datetime import datetime
+
+def get_github_tokens() -> List[str]:
+    """
+    Retrieves GitHub tokens from an environment variable or a config file.
+    The primary source is the AIE_GITHUB_TOKENS environment variable, which
+    should contain a comma-separated list of tokens.
+    If the environment variable is not set, it falls back to 'config/tokens.ini'.
+    """
+    # 1. Try environment variable first
+    env_tokens = os.environ.get("AIE_GITHUB_TOKENS")
+    if env_tokens:
+        tokens = [token.strip() for token in env_tokens.split(',')]
+        if tokens:
+            print("Loaded GitHub tokens from AIE_GITHUB_TOKENS environment variable.")
+            return tokens
+
+    # 2. Fallback to config file
+    config_path = os.path.join(os.path.dirname(__file__), '..', '..', 'config', 'tokens.ini')
+    if not os.path.exists(config_path):
+        print("Warning: No AIE_GITHUB_TOKENS env var and config/tokens.ini not found.")
+        return []
+
+    config = configparser.ConfigParser()
+    try:
+        config.read(config_path)
+        tokens_str = config.get('github', 'tokens', fallback='')
+        if tokens_str:
+            tokens = [token.strip() for token in tokens_str.strip().split('\n') if token.strip()]
+            if tokens:
+                print(f"Loaded {len(tokens)} GitHub tokens from {config_path}.")
+                return tokens
+    except Exception as e:
+        print(f"Error reading tokens from {config_path}: {e}")
+
+    return []
+
 
 class RepositoryTooLargeError(Exception):
     """Custom exception for when a repository is too large for the API."""
@@ -11,14 +50,20 @@ class RepositoryTooLargeError(Exception):
 
 class TokenPool:
     """Manages a pool of GitHub tokens to distribute API requests and handle rate limits."""
-    def __init__(self, tokens: List[str]):
+    def __init__(self, tokens: Optional[List[str]] = None):
+        if tokens is None:
+            tokens = get_github_tokens()
+        
         self.tokens = deque(tokens)
         self.lock = threading.Lock()
         self.rate_limits = {token: {'remaining': 5000, 'reset_time': time.time() + 3600} for token in tokens}
 
-    def get_token(self) -> str:
+    def get_token(self) -> Optional[str]:
         """Gets the next available token with rate limiting awareness."""
         with self.lock:
+            if not self.tokens:
+                return None
+
             for _ in range(len(self.tokens)):
                 token = self.tokens.popleft()
                 self.tokens.append(token)
@@ -27,13 +72,11 @@ class TokenPool:
                 remaining = self.rate_limits[token].get('remaining', 1)
 
                 if time.time() > reset_time:
-                    # Rate limit has reset, this token is good to use
                     return token
                 
                 if remaining > 50:  # Keep a buffer
                     return token
             
-            # If all tokens are rate-limited, wait for the one that resets soonest
             best_token = min(self.rate_limits, key=lambda t: self.rate_limits[t]['reset_time'])
             wait_time = self.rate_limits[best_token]['reset_time'] - time.time()
             if wait_time > 0:
@@ -53,9 +96,7 @@ class TokenPool:
 class GitHubAPI:
     """A client for interacting with the GitHub API, with token pooling and rate limit handling."""
 
-    def __init__(self, tokens: List[str]):
-        if not tokens:
-            raise ValueError("At least one GitHub token is required.")
+    def __init__(self, tokens: Optional[List[str]] = None):
         self.base_url = "https://api.github.com"
         self.session = requests.Session()
         self.session.headers.update({
@@ -64,9 +105,29 @@ class GitHubAPI:
         })
         self.token_pool = TokenPool(tokens)
 
+    def print_rate_limit_status(self):
+        """Prints the current rate limit status for all tokens in the pool."""
+        print("\n📊 Rate Limit Status:")
+        if not self.token_pool.tokens:
+            print("  - No tokens loaded.")
+            return
+
+        for token in self.token_pool.tokens:
+            token_short = f"{token[:8]}...{token[-4:]}"
+            limits = self.token_pool.rate_limits.get(token, {})
+            remaining = limits.get('remaining', 'N/A')
+            reset_time_ts = limits.get('reset_time', 0)
+            reset_time_str = datetime.fromtimestamp(reset_time_ts).strftime('%H:%M:%S') if reset_time_ts else 'N/A'
+            
+            print(f"  - Token {token_short}: {remaining} requests remaining (resets at {reset_time_str})")
+        print("")
+
     def _make_request(self, method: str, url: str, **kwargs) -> requests.Response:
         """Makes an HTTP request, handling token selection and rate limiting."""
         token = self.token_pool.get_token()
+        if not token:
+            raise ValueError("No GitHub tokens available. Set AIE_GITHUB_TOKENS or create config/tokens.ini.")
+
         headers = kwargs.get('headers', {})
         headers['Authorization'] = f'token {token}'
         kwargs['headers'] = headers
@@ -75,9 +136,7 @@ class GitHubAPI:
         self.token_pool.update_rate_limit(token, response.headers)
 
         if response.status_code == 403 and 'rate limit' in response.text.lower():
-            # This will trigger the wait logic in get_token on the next call
             print("Rate limit hit. The token pool will handle waiting.")
-            # We can retry once immediately after waiting
             token = self.token_pool.get_token()
             headers['Authorization'] = f'token {token}'
             response = self.session.request(method, url, **kwargs)

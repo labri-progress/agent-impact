@@ -57,6 +57,6 @@ This is controlled via the `--churn-periods` command-line argument in `run_produ
 *   **Data Input**: The primary input for workflows is typically a single CSV file containing a list of GitHub repository URLs.
 *   **Data Flow**: Pipelines are often orchestrated by shell scripts (`run_pipeline.sh`). Each script in the pipeline takes a CSV file as input and produces a new, enriched CSV file as output for the next step.
 *   **Data Output**: The main output is a series of enriched CSV files. Pipelines may also generate directories for clones, reports, and visualizations.
-*   **Authentication**: Scripts that use the GitHub API rely on a list of hardcoded `GITHUB_TOKENS` which must be populated with valid Personal Access Tokens.
+*   **Authentication**: All scripts that interact with the GitHub API use a centralized token management system located in `aie.api.github`. It automatically loads tokens from the `AIE_GITHUB_TOKENS` environment variable or a `config/tokens.ini` file. This file should be created from the `config/tokens.ini.template` and is ignored by Git.
 *   **Parallelism**: Any script that processes a list of repositories is parallelized using `aie.utils.parallel.run_parallel`.
 *   **Legacy Code**: Outdated or deprecated scripts are moved into a `legacy` subdirectory within their original folder.

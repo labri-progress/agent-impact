@@ -8,6 +8,7 @@ import sys
 from typing import List
 from urllib.parse import urlparse
 from aie.git.repository import GitRepository
+from aie.api.github import get_github_tokens
 
 def _inject_pat(url: str, token: str) -> str:
     """Injects a personal access token into a GitHub URL."""
@@ -22,11 +23,11 @@ def _inject_pat(url: str, token: str) -> str:
 def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool = False, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5) -> bool:
     """
     Clones a repository with various strategies and robust retry logic.
+    If no token is provided, it will attempt to load one automatically.
 
     Args:
         repo_url: The URL of the repository to clone.
         dest_path: The local directory to clone into.
-        token: Optional GitHub personal access token.
         shallow: If True, performs a shallow clone (--depth 1).
         partial: If True, performs a partial clone (--filter=blob:none).
         no_checkout: If True, performs a clone with --no-checkout.
@@ -39,6 +40,14 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
     if os.path.exists(dest_path):
         print(f"⚠️  Skipping clone: {dest_path} already exists.")
         return True  # Consider existing as a success
+
+    # If no token is provided, try to get one from the central pool
+    if not token:
+        available_tokens = get_github_tokens()
+        if available_tokens:
+            token = available_tokens[0] # Use the first available token
+        else:
+            print("Warning: No GitHub token provided or found. Cloning public repos only.", file=sys.stderr)
 
     repo_url_with_auth = _inject_pat(repo_url, token)
     

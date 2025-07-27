@@ -19,16 +19,6 @@ from aie.api.github import GitHubAPI, RepositoryTooLargeError
 from aie.io import csv
 from aie.utils import cloning, parallel
 
-# --- CONFIGURATION ---
-# Add your GitHub Personal Access Tokens here. Using multiple tokens
-# helps to distribute the API load and avoid rate limiting.
-GITHUB_TOKENS = [
-    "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",
-    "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",
-    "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"
-    # Add more tokens if you have them
-]
-
 
 def parse_github_url(url: str):
     """Extracts owner and repo from a GitHub URL."""
@@ -96,7 +86,7 @@ def get_file_list_worker(task: dict):
     except RepositoryTooLargeError as e:
         # 2. If repo is too large, fall back to shallow clone
         print(f"⚠️  {e}. Falling back to shallow clone...")
-        clone_token = api_client.token_pool.tokens[0]
+        clone_token = api_client.token_pool.get_token() # Get a token from the pool
         file_list = cloning.get_file_list_by_clone(repo_url, token=clone_token)
 
         if file_list is not None:
@@ -121,18 +111,6 @@ def get_file_list_worker(task: dict):
     return result
 
 
-def print_rate_limit_status(api_client: GitHubAPI):
-    """Prints the current rate limit status for all tokens in the pool."""
-    print("\n📊 Rate Limit Status:")
-    for token, limits in api_client.token_pool.rate_limits.items():
-        token_short = f"{token[:8]}...{token[-4:]}"
-        remaining = limits.get('remaining', 'N/A')
-        reset_time = datetime.fromtimestamp(limits.get('reset_time', 0))
-        print(
-            f"  - Token {token_short}: {remaining} requests remaining (resets at {reset_time.strftime('%H:%M:%S')})")
-    print("")
-
-
 def main():
     parser = argparse.ArgumentParser(
         description="Generate file lists for GitHub repositories using an API-first, clone-fallback strategy.",
@@ -155,18 +133,16 @@ def main():
 
     args = parser.parse_args()
 
-    # --- Validate Tokens & Create Output Dir ---
-    if not GITHUB_TOKENS or all("ghp_" not in token for token in GITHUB_TOKENS):
-        print("Error: Please add your GitHub Personal Access Tokens to the GITHUB_TOKENS list in this script.", file=sys.stderr)
-        sys.exit(1)
-
     os.makedirs(args.output_dir, exist_ok=True)
-    print(
-        f"Using {len(GITHUB_TOKENS)} GitHub tokens. File lists will be saved in '{args.output_dir}'.")
 
     # --- Initialize API Client ---
-    api_client = GitHubAPI(tokens=GITHUB_TOKENS)
-    print_rate_limit_status(api_client)
+    try:
+        api_client = GitHubAPI()
+    except ValueError as e:
+        print(f"Error: {e}", file=sys.stderr)
+        sys.exit(1)
+    
+    api_client.print_rate_limit_status()
 
     # --- Read URLs ---
     try:
@@ -205,7 +181,7 @@ def main():
         csv.write_csv(args.output_csv, results, headers=headers)
         print("Done.")
 
-    print_rate_limit_status(api_client)
+    api_client.print_rate_limit_status()
 
 
 if __name__ == "__main__":

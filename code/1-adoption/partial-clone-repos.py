@@ -31,7 +31,6 @@ def clone_worker(task: dict):
     """Worker function for parallel cloning."""
     url = task.get("url")
     output_dir = task.get("output_dir")
-    token = task.get("token")
     
     repo_name = get_repo_name_from_url(url)
     if not repo_name:
@@ -43,7 +42,6 @@ def clone_worker(task: dict):
     success = cloning.clone_repo(
         url,
         clone_path,
-        token=token,
         partial=True,
         no_checkout=True
     )
@@ -70,17 +68,12 @@ def main():
     parser.add_argument('--only-adopters', action='store_true', help='Only clone repositories that use at least one identified tool.')
     
     parser.add_argument('--workers', '-j', type=int, default=10, help='Number of parallel workers (default: 10)')
-    parser.add_argument('--token', default=os.getenv("GITHUB_TOKEN"), help="GitHub PAT (or GITHUB_TOKEN env var).")
     parser.add_argument('--url_column', default="url", help="Name of the column with repo URLs (default: 'url').")
     parser.add_argument('--adopter_column', default="uses_any_tool", help="Name of the column indicating tool adoption (default: 'uses_any_tool').")
 
     args = parser.parse_args()
     
     # --- Pre-run Checks ---
-    if not args.token:
-        print("⚠️  Warning: No GitHub token provided via --token or GITHUB_TOKEN env var.", file=sys.stderr)
-        print("Cloning may fail for private repos or due to rate limiting.", file=sys.stderr)
-
     try:
         os.makedirs(args.output_dir, exist_ok=True)
     except Exception as e:
@@ -107,7 +100,7 @@ def main():
         print("Processing all repositories from input CSV.")
 
     tasks = [
-        {"url": row[args.url_column], "output_dir": args.output_dir, "token": args.token}
+        {"url": row[args.url_column], "output_dir": args.output_dir}
         for row in repos_to_clone if row.get(args.url_column) and row[args.url_column].startswith("http")
     ]
 

@@ -19,7 +19,7 @@ from aie.utils.cloning import clone_repo
 from aie.utils.parallel import run_parallel
 from aie.git.repository import GitRepository
 from aie.analysis.classification import classify_repository_commits
-from aie.analysis.productivity.analyzer import GitProductivityAnalyzer
+from aie.analysis.productivity.analyzer import GitProductivityAnalyzer, FileAttributionAnalyzer
 from aie.io import csv as csv_utils
 
 
@@ -47,7 +47,7 @@ def pipeline_worker(task: Dict):
     try:
         # --- Step 1: Clone Repository ---
         print(f"Step 1: Cloning {repo_name}...")
-        clone_successful = clone_repo(repo_url, task['clone_path'], token=task.get('github_token'))
+        clone_successful = clone_repo(repo_url, task['clone_path'])
         if not clone_successful:
             raise RuntimeError(f"Failed to clone {repo_url}")
         print(f"Step 1 complete: Repository cloned to {task['clone_path']}")
@@ -59,7 +59,7 @@ def pipeline_worker(task: Dict):
             ai_patterns_data=task['ai_patterns'],
             bot_patterns_data=task['bot_patterns'],
             main_branch_only=task['main_branch_only'],
-            max_workers=1 # Classification is already parallel, use 1 worker here
+            max_workers=task['max_workers']
         )
         if not classification_results:
             print(f"Step 2 skipped: No commits to classify for {repo_name}.")
@@ -72,26 +72,36 @@ def pipeline_worker(task: Dict):
         # --- Step 3: Analyze Productivity ---
         print(f"Step 3: Analyzing productivity for {repo_name}...")
         repo = GitRepository(task['clone_path'])
+        
+        # Parse dates, providing a default 10-year window if not specified
+        end_date = datetime.datetime.strptime(task['end_date'], "%Y-%m-%d").replace(tzinfo=pytz.UTC) if task.get('end_date') else datetime.datetime.now(pytz.UTC)
+        start_date = datetime.datetime.strptime(task['start_date'], "%Y-%m-%d").replace(tzinfo=pytz.UTC) if task.get('start_date') else end_date - datetime.timedelta(days=365*10)
+
         analyzer = GitProductivityAnalyzer(
             repo,
             categories_csv=task['classification_output_path'],
             churn_thresholds_days=task['churn_periods']
         )
-        
-        # Using a fixed 10-year window for analysis for now
-        end_date = datetime.datetime.now(pytz.UTC)
-        start_date = end_date - datetime.timedelta(days=365*10)
-
         metrics = analyzer.analyze_repository(start_date, end_date, task['main_branch_only'])
         
-        if not metrics:
+        if metrics:
+            metrics_data = [m.to_dict() for m in metrics]
+            csv_utils.write_csv(task['productivity_output_path'], metrics_data)
+            print(f"Step 3 complete: Productivity metrics saved to {task['productivity_output_path']}")
+        else:
             print(f"Step 3 skipped: No productivity metrics generated for {repo_name}.")
-            return
 
-        # Export metrics to CSV
-        metrics_data = [m.to_dict() for m in metrics]
-        csv_utils.write_csv(task['productivity_output_path'], metrics_data)
-        print(f"Step 3 complete: Productivity metrics saved to {task['productivity_output_path']}")
+        # --- Step 4: (Optional) File Attribution Analysis ---
+        if task.get('run_file_attribution'):
+            print(f"Step 4: Analyzing file attribution for {repo_name}...")
+            attribution_analyzer = FileAttributionAnalyzer(repo, categories_csv=task['classification_output_path'])
+            attribution_metrics = attribution_analyzer.analyze_repository_files(start_date, end_date, task['main_branch_only'])
+            
+            if attribution_metrics:
+                csv_utils.write_csv(task['attribution_output_path'], attribution_metrics)
+                print(f"Step 4 complete: File attribution metrics saved to {task['attribution_output_path']}")
+            else:
+                print(f"Step 4 skipped: No file attribution metrics generated for {repo_name}.")
 
         print(f"--- ✅ Successfully finished pipeline for {repo_name} ---")
 
@@ -105,10 +115,12 @@ def main():
     parser.add_argument("output_dir", help="The base directory where all results will be stored.")
     parser.add_argument("--ai-patterns", required=True, help="CSV file with AI patterns.")
     parser.add_argument("--bot-patterns", required=True, help="CSV file with Bot patterns.")
-    parser.add_argument("--github-token", help="Optional GitHub token for cloning.")
     parser.add_argument('--main-branch-only', action='store_true', help="Analyze only the main branch.")
     parser.add_argument('--max-workers', type=int, default=4, help="Number of repositories to process in parallel.")
     parser.add_argument('--churn-periods', type=int, nargs='+', default=[7, 14, 28], help="List of churn survival periods in days (e.g., 7 14 28).")
+    parser.add_argument('--file-attribution', action='store_true', help="Enable file-level attribution analysis.")
+    parser.add_argument('--start-date', help="Start date for analysis (YYYY-MM-DD).")
+    parser.add_argument('--end-date', help="End date for analysis (YYYY-MM-DD).")
     
     args = parser.parse_args()
 
@@ -116,9 +128,12 @@ def main():
     repos_dir = os.path.join(args.output_dir, "repos")
     classifications_dir = os.path.join(args.output_dir, "commit_classifications")
     metrics_dir = os.path.join(args.output_dir, "productivity_metrics")
+    attribution_dir = os.path.join(args.output_dir, "file_attribution")
     os.makedirs(repos_dir, exist_ok=True)
     os.makedirs(classifications_dir, exist_ok=True)
     os.makedirs(metrics_dir, exist_ok=True)
+    if args.file_attribution:
+        os.makedirs(attribution_dir, exist_ok=True)
 
     # --- Load Inputs ---
     repo_urls = csv_utils.read_csv_column_named(args.input_repos_csv, "github_url")
@@ -129,17 +144,23 @@ def main():
     tasks = []
     for url in repo_urls:
         repo_name = f"{url.split('/')[-2]}_{url.split('/')[-1]}"
-        tasks.append({
+        task = {
             'repo_url': url,
             'clone_path': os.path.join(repos_dir, repo_name),
             'classification_output_path': os.path.join(classifications_dir, f"{repo_name}_classifications.csv"),
             'productivity_output_path': os.path.join(metrics_dir, f"{repo_name}_productivity.csv"),
             'ai_patterns': ai_patterns,
             'bot_patterns': bot_patterns,
-            'github_token': args.github_token,
             'main_branch_only': args.main_branch_only,
             'churn_periods': args.churn_periods,
-        })
+            'run_file_attribution': args.file_attribution,
+            'start_date': args.start_date,
+            'end_date': args.end_date,
+            'max_workers': args.max_workers,
+        }
+        if args.file_attribution:
+            task['attribution_output_path'] = os.path.join(attribution_dir, f"{repo_name}_file_attribution.csv")
+        tasks.append(task)
 
     # --- Run Pipeline in Parallel ---
     print(f"Starting productivity pipeline for {len(tasks)} repositories with {args.max_workers} workers...")
