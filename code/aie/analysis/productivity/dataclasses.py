@@ -29,6 +29,8 @@ class ChurnMetrics:
         return asdict(self)
 
 
+from typing import Dict
+
 @dataclass
 class ProductivityMetrics:
     """Productivity metrics for a time period"""
@@ -36,9 +38,7 @@ class ProductivityMetrics:
     period_end: datetime.datetime
     author: str
     category: str
-    lines_added: int
-    lines_deleted: int
-    churn_metrics: ChurnMetrics
+    churn_metrics: Dict[int, ChurnMetrics]
     commits_analyzed: int
     files_touched: int
 
@@ -51,6 +51,9 @@ class ProductivityMetrics:
             'commits_analyzed': self.commits_analyzed,
             'files_touched': self.files_touched
         }
-        # Unpack the churn metrics into the main dictionary to create a flat structure
-        data.update(self.churn_metrics.to_dict())
+        # Unpack the churn metrics for each period with unique keys
+        for period, metrics in self.churn_metrics.items():
+            metrics_dict = metrics.to_dict()
+            for key, value in metrics_dict.items():
+                data[f"{key}_{period}d"] = value # e.g., lines_churned_7d
         return data

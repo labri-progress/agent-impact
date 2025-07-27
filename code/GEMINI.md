@@ -21,8 +21,11 @@ The `aie` package is the central, reusable library for this project. It contains
 *   **`aie.utils.parallel.py`**: A utility for parallel processing.
     *   **Key Method**: `run_parallel()` is the standard way to parallelize tasks that operate on a list of items (like repositories).
 *   **`aie.io.csv.py`**: Contains helpers for reading from and writing to CSV files.
+*   **`aie.analysis.productivity`**: A package for analyzing developer productivity, with a focus on code churn.
 
 ## Key Workflows & Scripts
+
+### 1-Adoption Workflow
 
 The scripts in `1-adoption` have been refactored into a sequential data processing pipeline orchestrated by the `run_pipeline.sh` script. This script manages the entire workflow, passing an enriched CSV file from one step to the next.
 
@@ -38,11 +41,22 @@ The pipeline consists of the following automated steps:
 
 5.  **`generate-visualizations.py`**: The final step reads the data from the detailed reports directory (generated in step 4) to create a series of plots, including per-tool adoption timelines and a summary stacked-area chart.
 
+### 2-Productivity Workflow
+
+The `2-productivity/run_productivity_pipeline.py` script orchestrates a productivity analysis. For each repository, it:
+1.  Clones the repository.
+2.  Classifies commits into categories (e.g., AI, bot, human).
+3.  Analyzes the commit history to calculate productivity metrics.
+
+A key feature of this pipeline is its **multi-period churn analysis**. The `aie.analysis.productivity.analyzer.ChurnAnalyzer` can calculate code churn across multiple time horizons simultaneously (e.g., 7, 14, and 28 days).
+
+This is controlled via the `--churn-periods` command-line argument in `run_productivity_pipeline.py`. The final output CSV will contain flattened churn metrics for each specified period (e.g., `lines_churned_7d`, `lines_stable_14d`, etc.), providing a rich, multi-dimensional view of code stability.
+
 ## Common Conventions & Data Flow
 
-*   **Data Input**: The primary input for the entire `1-adoption` workflow is a single CSV file (`repos.csv`) containing a list of GitHub repository URLs.
-*   **Data Flow**: The `run_pipeline.sh` script orchestrates the entire process. Each script takes a CSV file as input and produces a new, enriched CSV file as output for the next step. This creates a clear, traceable data flow.
-*   **Data Output**: The main output is a series of enriched CSV files that progressively add more data. The pipeline also generates directories for partial clones, extracted file contents, detailed metadata reports, and final visualizations.
-*   **Authentication**: Scripts that use the GitHub API rely on a list of hardcoded `GITHUB_TOKENS` defined at the top of the file. These must be populated with valid Personal Access Tokens to work correctly.
-*   **Parallelism**: Any script that processes a list of repositories is parallelized using `aie.utils.parallel.run_parallel`. The standard pattern is to define a `worker` function that processes a single item and a `main` function that prepares and dispatches the tasks.
-*   **Legacy Code**: Outdated or deprecated scripts are moved into a `legacy` subdirectory within their original folder to preserve them for historical context without cluttering the main workflow.
+*   **Data Input**: The primary input for workflows is typically a single CSV file containing a list of GitHub repository URLs.
+*   **Data Flow**: Pipelines are often orchestrated by shell scripts (`run_pipeline.sh`). Each script in the pipeline takes a CSV file as input and produces a new, enriched CSV file as output for the next step.
+*   **Data Output**: The main output is a series of enriched CSV files. Pipelines may also generate directories for clones, reports, and visualizations.
+*   **Authentication**: Scripts that use the GitHub API rely on a list of hardcoded `GITHUB_TOKENS` which must be populated with valid Personal Access Tokens.
+*   **Parallelism**: Any script that processes a list of repositories is parallelized using `aie.utils.parallel.run_parallel`.
+*   **Legacy Code**: Outdated or deprecated scripts are moved into a `legacy` subdirectory within their original folder.

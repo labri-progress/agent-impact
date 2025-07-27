@@ -72,7 +72,11 @@ def pipeline_worker(task: Dict):
         # --- Step 3: Analyze Productivity ---
         print(f"Step 3: Analyzing productivity for {repo_name}...")
         repo = GitRepository(task['clone_path'])
-        analyzer = GitProductivityAnalyzer(repo, categories_csv=task['classification_output_path'])
+        analyzer = GitProductivityAnalyzer(
+            repo,
+            categories_csv=task['classification_output_path'],
+            churn_thresholds_days=task['churn_periods']
+        )
         
         # Using a fixed 10-year window for analysis for now
         end_date = datetime.datetime.now(pytz.UTC)
@@ -104,6 +108,7 @@ def main():
     parser.add_argument("--github-token", help="Optional GitHub token for cloning.")
     parser.add_argument('--main-branch-only', action='store_true', help="Analyze only the main branch.")
     parser.add_argument('--max-workers', type=int, default=4, help="Number of repositories to process in parallel.")
+    parser.add_argument('--churn-periods', type=int, nargs='+', default=[7, 14, 28], help="List of churn survival periods in days (e.g., 7 14 28).")
     
     args = parser.parse_args()
 
@@ -133,6 +138,7 @@ def main():
             'bot_patterns': bot_patterns,
             'github_token': args.github_token,
             'main_branch_only': args.main_branch_only,
+            'churn_periods': args.churn_periods,
         })
 
     # --- Run Pipeline in Parallel ---
