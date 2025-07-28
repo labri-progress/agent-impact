@@ -19,7 +19,8 @@ from aie.utils.cloning import clone_repo
 from aie.utils.parallel import run_parallel
 from aie.git.repository import GitRepository
 from aie.analysis.classification import classify_repository_commits
-from aie.analysis.productivity.analyzer import GitProductivityAnalyzer, FileAttributionAnalyzer
+from aie.analysis.productivity.analyzer import GitProductivityAnalyzer
+from aie.analysis.attribution.analyzer import FileAttributionAnalyzer
 from aie.io import csv as csv_utils
 
 
