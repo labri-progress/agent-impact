@@ -3,75 +3,83 @@ import pytz
 from collections import defaultdict
 from typing import List, Dict
 
-from .dataclasses import ChurnMetrics
+from .dataclasses import ChurnMetrics, LineChange
 
 
 class ChurnAnalyzer:
-    """Analyzes code churn over time for multiple survival periods."""
+    """
+    Analyzes code churn over time for multiple survival periods.
+    This analyzer implements the "Closest Predecessor" matching algorithm to
+    accurately track the lifecycle of individual lines of code.
+    """
 
     def __init__(self, survival_thresholds_days: List[int]):
-        self.survival_thresholds = {days: datetime.timedelta(
-            days=days) for days in survival_thresholds_days}
-        self.line_history = defaultdict(list)
-        self.changes_by_author_category = defaultdict(
-            lambda: defaultdict(list))
+        self.survival_thresholds = {
+            days: datetime.timedelta(days=days) for days in survival_thresholds_days
+        }
 
-    def add_changes(self, changes: List):
-        for change in changes:
-            self.line_history[change.content_hash].append(change)
-            self.changes_by_author_category[change.author][change.category].append(
-                change)
+    def calculate_churn_metrics(self, changes: List[LineChange], start_date: datetime.datetime, end_date: datetime.datetime) -> Dict[int, ChurnMetrics]:
+        """
+        Calculates churn metrics for a given list of line changes.
+        This method is stateless and processes only the changes provided to it.
+        """
+        additions = [c for c in changes if c.change_type == 'added']
+        deletions = [c for c in changes if c.change_type == 'deleted']
 
-    def calculate_churn_metrics(self, start_date: datetime.datetime, end_date: datetime.datetime, author: str, category: str) -> Dict[int, ChurnMetrics]:
-        """Calculates churn metrics for all configured survival periods."""
+        # --- Match additions to deletions to determine survival time ---
+        survival_times = {} # Key: addition_id, Value: survival_timedelta
+        unmatched_deletions = list(deletions)
+
+        for addition in sorted(additions, key=lambda a: a.timestamp):
+            addition_id = (addition.commit_hash, addition.content_hash, addition.line_number)
+            best_match_deletion = None
+            
+            # Find the earliest deletion that matches this addition's content
+            for deletion in unmatched_deletions:
+                if deletion.content_hash == addition.content_hash and deletion.timestamp > addition.timestamp:
+                    if best_match_deletion is None or deletion.timestamp < best_match_deletion.timestamp:
+                        best_match_deletion = deletion
+            
+            if best_match_deletion:
+                survival_times[addition_id] = best_match_deletion.timestamp - addition.timestamp
+                unmatched_deletions.remove(best_match_deletion)
+
+        # --- Calculate metrics for each time window ---
         all_metrics: Dict[int, ChurnMetrics] = {}
-
-        candidate_changes = self.changes_by_author_category.get(
-            author, {}).get(category, [])
-        relevant_changes = [
-            c for c in candidate_changes if start_date <= c.timestamp <= end_date]
-
-        lines_added = sum(
-            1 for c in relevant_changes if c.change_type == 'added')
-        lines_deleted = sum(
-            1 for c in relevant_changes if c.change_type == 'deleted')
-        added_content_hashes = {
-            c.content_hash for c in relevant_changes if c.change_type == 'added'}
-
         for period_days, threshold_delta in self.survival_thresholds.items():
             lines_churned = 0
             lines_stable = 0
 
-            for content_hash in added_content_hashes:
-                all_changes_for_content = self.line_history[content_hash]
-                period_additions = [c for c in all_changes_for_content if c.change_type == 'added' and start_date <=
-                                    c.timestamp <= end_date and c.author == author and c.category == category]
-                if not period_additions:
-                    continue
-
-                first_addition = min(
-                    period_additions, key=lambda x: x.timestamp)
-                later_deletions = [c for c in all_changes_for_content if c.change_type ==
-                                   'deleted' and c.timestamp > first_addition.timestamp]
-
-                if later_deletions:
-                    earliest_deletion = min(
-                        later_deletions, key=lambda x: x.timestamp)
-                    time_survived = earliest_deletion.timestamp - first_addition.timestamp
-                    if time_survived <= threshold_delta:
+            for addition in additions:
+                addition_id = (addition.commit_hash, addition.content_hash, addition.line_number)
+                if addition_id in survival_times:
+                    # This line was deleted. It's churn if it survived <= threshold.
+                    if survival_times[addition_id] <= threshold_delta:
                         lines_churned += 1
                     else:
+                        # It survived > threshold, so it's stable for this window.
                         lines_stable += 1
                 else:
-                    now = datetime.datetime.now(
-                        tz=first_addition.timestamp.tzinfo or pytz.UTC)
-                    if now - first_addition.timestamp > threshold_delta:
+                    # This line was never deleted. It's stable if its age > threshold.
+                    age = end_date - addition.timestamp
+                    if age > threshold_delta:
                         lines_stable += 1
 
-            total_lines = lines_added + lines_deleted
-            churn_ratio = lines_churned / total_lines if total_lines > 0 else 0.0
+            lines_added_in_period = len([
+                c for c in additions if start_date <= c.timestamp <= end_date
+            ])
+            lines_deleted_in_period = len([
+                c for c in deletions if start_date <= c.timestamp <= end_date
+            ])
+            
+            churn_ratio = lines_churned / lines_added_in_period if lines_added_in_period > 0 else 0.0
 
             all_metrics[period_days] = ChurnMetrics(
-                lines_added, lines_deleted, lines_churned, lines_stable, churn_ratio)
+                lines_added=lines_added_in_period,
+                lines_deleted=lines_deleted_in_period,
+                lines_churned=lines_churned,
+                lines_stable=lines_stable,
+                churn_ratio=churn_ratio
+            )
 
         return all_metrics

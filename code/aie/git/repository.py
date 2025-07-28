@@ -38,7 +38,7 @@ class GitRepository:
     def get_main_branch_name(self) -> str:
         """Determines the main branch name (e.g., main, master)."""
         remote_head = self.run_command(
-            ['symbolic-ref', 'refs/remotes/origin/HEAD'])
+            ['symbolic-ref', 'refs/remotes/origin/HEAD'], check=False)
         if remote_head:
             return remote_head.split('/')[-1].strip()
 

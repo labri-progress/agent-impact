@@ -39,18 +39,20 @@ class GitProductivityAnalyzer:
 
             all_changes.extend(changes)
 
-        self.churn_analyzer.add_changes(all_changes)
-
         metrics = []
         authors_and_categories = set((c.author, c.category)
                                      for c in all_changes)
 
         for author, category in authors_and_categories:
-            churn_metrics_by_period = self.churn_analyzer.calculate_churn_metrics(
-                start_date, end_date, author, category)
-
             author_category_changes = [
                 c for c in all_changes if c.author == author and c.category == category]
+            
+            churn_metrics_by_period = self.churn_analyzer.calculate_churn_metrics(
+                changes=author_category_changes,
+                start_date=start_date,
+                end_date=end_date
+            )
+
             files_touched = len(
                 set(c.file_path for c in author_category_changes))
             commits_in_period = len(

@@ -101,6 +101,6 @@ class DiffProcessor:
             line_number=line_num,
             content_hash=hashlib.md5(content.strip().encode()).hexdigest(),
             change_type=change_type,
-            author=commit_data['email'],
+            author=commit_data['author'],
             category=category
         )
