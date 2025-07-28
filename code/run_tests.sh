@@ -34,4 +34,5 @@ echo "---"
 # --- Run Tests ---
 # Execute pytest, passing all script arguments ($@) to it.
 # We explicitly add the 'tests' directory to ensure conftest.py is found.
-python3 -m pytest tests "$@"
+# --cache-clear is added to prevent stale results from influencing test runs.
+python3 -m pytest --cache-clear tests "$@"
