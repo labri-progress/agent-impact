@@ -20,7 +20,14 @@ INPUT_REPOS_CSV="$1"
 INPUT_PATTERNS_CSV="$2"
 OUTPUT_DIR="$3"
 
-# --- Pre-flight Checks ---
+# This file contains richer repository metadata (e.g., stars, forks, etc.)
+# TODO: Replace this placeholder with the actual path to your metrics file.
+REPO_METRICS_CSV="/Users/rrobbes/Projects/agent-impact/project_lists/gh-repos-10ksample-10stars-100commits-5kloc-active2025.csv"
+
+# --- Setup and Pre-flight Checks ---
+echo "Setting up output directory in '$OUTPUT_DIR'..."
+mkdir -p "$OUTPUT_DIR"
+
 if [ ! -f "$INPUT_REPOS_CSV" ]; then
     echo "Error: Input repos file not found at '$INPUT_REPOS_CSV'"
     exit 1
@@ -29,6 +36,15 @@ fi
 if [ ! -f "$INPUT_PATTERNS_CSV" ]; then
     echo "Error: Input patterns file not found at '$INPUT_PATTERNS_CSV'"
     exit 1
+fi
+
+if [ ! -f "$REPO_METRICS_CSV" ]; then
+    echo "Warning: Repo metrics file not found at '$REPO_METRICS_CSV'. Distribution plots will have limited data."
+    # To make the script runnable without this file, we create a dummy file with just a header.
+    cat <<EOF > "$OUTPUT_DIR/dummy_metrics.csv"
+url
+EOF
+    REPO_METRICS_CSV="$OUTPUT_DIR/dummy_metrics.csv"
 fi
 
 # --- Derived Paths ---
@@ -47,11 +63,12 @@ STEP4_OUTPUT_CSV="$OUTPUT_DIR/4_metadata_extracted.csv"
 STEP5_OUTPUT_CSV="$OUTPUT_DIR/5_files_extracted.csv"
 
 # --- Setup ---
-echo "Setting up output directories in '$OUTPUT_DIR'..."
+echo "Setting up sub-directories in '$OUTPUT_DIR'..."
 mkdir -p "$FILE_LISTS_DIR" "$MATCHED_FILE_LISTS_DIR" "$REPOS_DIR" \
          "$EXTRACTED_FILES_DIR" "$DETAILED_REPORTS_DIR" "$VISUALIZATIONS_DIR"
 echo "Setup complete."
 echo
+
 
 # --- Pipeline Execution ---
 echo "===== STEP 1: Generating File Lists ====="
@@ -77,9 +94,18 @@ extract-pattern-metadata "$STEP3_OUTPUT_CSV" "$INPUT_PATTERNS_CSV" "$STEP4_OUTPU
   --extracted-files-dir "$EXTRACTED_FILES_DIR"
 echo
 
-echo "===== STEP 5: Generating Visualizations ====="
+echo "===== STEP 5: Generating Adoption Timeline Visualizations ====="
 generate-visualizations "$DETAILED_REPORTS_DIR" --output-dir "$VISUALIZATIONS_DIR"
 echo
+
+echo "===== STEP 6: Generating Comparison Report ====="
+create-comparison-report "$STEP4_OUTPUT_CSV" "uses_any_tool" \
+  --repo-metrics "$REPO_METRICS_CSV" \
+  --output-pdf "$VISUALIZATIONS_DIR/comparison_report.pdf" \
+  --output-csv "$VISUALIZATIONS_DIR/comparison_summary.csv"
+echo
+
+
 
 # --- Done ---
 echo "✅ Pipeline finished successfully!"

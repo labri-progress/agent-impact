@@ -12,3 +12,5 @@ Requires-Dist: GitPython
 Requires-Dist: requests
 Requires-Dist: tqdm
 Requires-Dist: pytz
+Requires-Dist: scipy
+Requires-Dist: statsmodels

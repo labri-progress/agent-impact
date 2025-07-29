@@ -12,6 +12,8 @@ dependencies = [
     "requests",
     "tqdm",
     "pytz",
+    "scipy",
+    "statsmodels",
 ]
 requires-python = ">=3.9"
 readme = "README.md"
@@ -23,6 +25,7 @@ find-tools = "adoption.find_tools:main"
 partial-clone-repos = "adoption.partial_clone_repos:main"
 extract-pattern-metadata = "adoption.extract_pattern_metadata:main"
 generate-visualizations = "adoption.generate_visualizations:main"
+create-comparison-report = "adoption.create_comparison_report:main"
 run-productivity-pipeline = "productivity.run_productivity_pipeline:main"
 
 [build-system]

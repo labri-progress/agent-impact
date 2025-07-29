@@ -5,3 +5,4 @@ generate-file-lists = adoption.generate_file_lists:main
 generate-visualizations = adoption.generate_visualizations:main
 partial-clone-repos = adoption.partial_clone_repos:main
 run-productivity-pipeline = productivity.run_productivity_pipeline:main
+violin-plot-distribs = adoption.violin_plot_distribs:main

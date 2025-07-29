@@ -4,3 +4,5 @@ GitPython
 requests
 tqdm
 pytz
+scipy
+statsmodels
