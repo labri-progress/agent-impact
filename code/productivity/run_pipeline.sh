@@ -39,7 +39,7 @@ PROJECT_ROOT=$( dirname -- "$SCRIPT_DIR" )
 CONFIG_DIR="$PROJECT_ROOT/config"
 
 # Add the project root to the PYTHONPATH. This allows the scripts to find the 'aie' module.
-export PYTHONPATH="$PROJECT_ROOT"
+
 
 # --- Pre-flight Checks ---
 if [ ! -f "$INPUT_REPOS_CSV" ]; then

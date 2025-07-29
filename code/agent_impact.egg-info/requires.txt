@@ -1,0 +1,6 @@
+pandas
+numpy
+GitPython
+requests
+tqdm
+pytz
