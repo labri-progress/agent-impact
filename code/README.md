@@ -17,15 +17,33 @@ The project is built around a central library package, `aie`, which provides sha
     ```
 
 2.  **Create and activate a virtual environment:**
+
+    You can use the standard `venv` module or a faster, modern alternative like `uv`.
+
+    **Option A: Using `venv` (Standard)**
     ```bash
     python3 -m venv venv
     source venv/bin/activate
     ```
 
+    **Option B: Using `uv` (Recommended)**
+    If you don't have `uv`, install it first (`pip install uv`).
+    ```bash
+    uv venv
+    source venv/bin/activate
+    ```
+
 3.  **Install dependencies:**
-    The project uses `setuptools` for packaging and dependency management. All dependencies and script entry points are defined in `pyproject.toml`. To install everything, run:
+    The project uses `setuptools` for packaging and dependency management. All dependencies and script entry points are defined in `pyproject.toml`.
+
+    **With `pip`:**
     ```bash
     pip install -e .
+    ```
+
+    **With `uv`:**
+    ```bash
+    uv pip install -e .
     ```
     The `-e` flag (editable mode) is recommended for development, as it allows you to modify the source code without needing to reinstall the package.
 
