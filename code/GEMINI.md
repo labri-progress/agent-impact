@@ -39,7 +39,9 @@ The pipeline consists of the following automated steps:
 
 4.  **`extract-pattern-metadata.py`**: This script now performs a dual function. It takes the data from the cloning step and uses the `matched_file_path` to efficiently extract both Git history metadata (e.g., creation date, modification count) and the full file *content* for the relevant files. It enriches the manifest further, producing the final data manifest `4_metadata_extracted.csv`. It can also generate a directory of detailed reports and save the extracted file contents.
 
-5.  **`generate-visualizations.py`**: The final step reads the data from the detailed reports directory (generated in step 4) to create a series of plots, including per-tool adoption timelines and a summary stacked-area chart.
+5.  **`generate-visualizations.py`**: Reads the data from the detailed reports directory (generated in step 4) to create a series of plots, including per-tool adoption timelines and a summary stacked-area chart.
+
+6.  **`create-comparison-report.py`**: The final step, which takes the enriched data from step 4 and a separate, richer CSV of repository metrics (e.g., stars, forks). It produces a detailed PDF report (`comparison_report.pdf`) that statistically compares projects that adopt the target tools vs. those that do not, analyzing differences in popularity, activity, and maturity. It also generates a summary CSV of all statistical results.
 
 ### 2-Productivity Workflow
 
