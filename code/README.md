@@ -12,7 +12,7 @@ The project is built around a central library package, `aie`, which provides sha
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/labri-progress/agent-impact
     cd agent-impact/code
     ```
 
@@ -115,3 +115,26 @@ You can also pass arguments to `pytest`, for example, to run a specific test fil
 ```bash
 ./run_tests.sh -v tests/test_churn_calculation.py
 ```
+
+## Core Toolkit (`aie`)
+
+The `aie` package is the shared, internal library that powers the analysis scripts. It is organized into several sub-packages:
+
+*   **`aie.api`**: Contains modules for interacting with external services.
+    *   `github.py`: A robust client for the GitHub API, featuring automatic token pooling and rate limit management.
+
+*   **`aie.git`**: Provides a high-level interface for Git operations.
+    *   `repository.py`: A wrapper class for local Git repositories that simplifies tasks like getting commit history, checking out files, and reading file metadata.
+
+*   **`aie.io`**: Includes helper modules for data input and output.
+    *   `csv.py`: A set of utility functions for reading from and writing to CSV files.
+
+*   **`aie.utils`**: A collection of common utilities used across the toolkit.
+    *   `cloning.py`: A centralized module for cloning Git repositories with features like retry logic, shallow, and partial clones.
+    *   `parallel.py`: A simple but powerful utility for running tasks in parallel using either threads or processes, with a progress bar.
+
+*   **`aie.analysis`**: Contains the core logic for the different types of analyses.
+    *   `filters.py`: Classes for filtering out irrelevant files (e.g., binaries, generated code) and commits (e.g., merge commits, auto-formatting) from the analysis.
+    *   `classification.py`: Logic for classifying commits into categories (e.g., human, bot, AI) based on author patterns.
+    *   `productivity/`: Modules for calculating code churn and other productivity metrics.
+    *   `attribution/`: Modules for analyzing code attribution at the file level to determine the origin of lines (e.g., human- vs. AI-authored).
