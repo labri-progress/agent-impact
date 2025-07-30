@@ -7,6 +7,7 @@ import threading
 from collections import deque
 from typing import List, Dict, Optional
 from datetime import datetime
+from urllib.parse import urlparse
 
 def get_github_tokens() -> List[str]:
     """
@@ -44,6 +45,30 @@ def get_github_tokens() -> List[str]:
     return []
 
 
+def parse_github_url(url: str):
+    """Extracts owner and repo from a GitHub URL."""
+    if not isinstance(url, str):
+        return None, None
+    parsed = urlparse(url)
+    if "github.com" not in parsed.netloc:
+        return None, None
+    path_parts = parsed.path.strip('/').split('/')
+    if len(path_parts) < 2:
+        return None, None
+    owner = path_parts[0]
+    repo = path_parts[1].replace('.git', '')
+    return owner, repo
+
+def get_repo_name_from_url(url: str) -> str:
+    """Extracts a unique, file-system-friendly name from a GitHub URL."""
+    try:
+        owner, repo = parse_github_url(url)
+        return f'{owner}-{repo}' if owner and repo else None
+    except Exception:
+        return None
+
+
+
 class RepositoryTooLargeError(Exception):
     """Custom exception for when a repository is too large for the API."""
     pass
@@ -56,42 +81,48 @@ class TokenPool:
         
         self.tokens = deque(tokens)
         self.lock = threading.Lock()
+        # This dictionary holds the most current state of all tokens.
         self.rate_limits = {token: {'remaining': 5000, 'reset_time': time.time() + 3600} for token in tokens}
+        # This dictionary ONLY stores data for tokens updated by the API in this process.
+        self.updated_in_this_process = {}
 
     def get_token(self) -> Optional[str]:
-        """Gets the next available token with rate limiting awareness."""
+        """Gets the next available token, rotating the pool to distribute load."""
         with self.lock:
             if not self.tokens:
                 return None
 
-            for _ in range(len(self.tokens)):
-                token = self.tokens.popleft()
-                self.tokens.append(token)
+            # Rotate the deque first to ensure we don't always pick the same token.
+            self.tokens.rotate(-1)
 
-                reset_time = self.rate_limits[token].get('reset_time', 0)
-                remaining = self.rate_limits[token].get('remaining', 1)
+            # Now, find the first available token starting from the new front.
+            for token in list(self.tokens):  # Iterate over a copy
+                reset_time = self.rate_limits.get(token, {}).get('reset_time', 0)
+                remaining = self.rate_limits.get(token, {}).get('remaining', 1)
 
-                if time.time() > reset_time:
-                    return token
-                
-                if remaining > 50:  # Keep a buffer
-                    return token
-            
+                if time.time() > reset_time or remaining > 50:  # Keep a buffer
+                    return token  # Found a usable token
+
+            # If we get here, all tokens are currently rate-limited.
+            # Find the one that will reset soonest and wait for it.
             best_token = min(self.rate_limits, key=lambda t: self.rate_limits[t]['reset_time'])
             wait_time = self.rate_limits[best_token]['reset_time'] - time.time()
             if wait_time > 0:
                 print(f"All tokens are rate-limited. Waiting for {wait_time:.1f}s...")
-                time.sleep(wait_time)
+                time.sleep(wait_time + 1)  # Add a small buffer
             return best_token
 
     def update_rate_limit(self, token: str, response_headers: dict):
         """Updates rate limit information for a token from response headers."""
         with self.lock:
             if 'X-RateLimit-Remaining' in response_headers:
-                self.rate_limits[token] = {
+                new_limit = {
                     'remaining': int(response_headers['X-RateLimit-Remaining']),
                     'reset_time': int(response_headers['X-RateLimit-Reset'])
                 }
+                # Update both the main state and the dict of changes for this process.
+                self.rate_limits[token] = new_limit
+                self.updated_in_this_process[token] = new_limit
 
 class GitHubAPI:
     """A client for interacting with the GitHub API, with token pooling and rate limit handling."""
@@ -104,6 +135,10 @@ class GitHubAPI:
             'User-Agent': 'AIE-Refactoring-Script'
         })
         self.token_pool = TokenPool(tokens)
+
+    def get_updated_rate_limits(self) -> Dict[str, Dict]:
+        """Returns only the rate limit information that has been updated by the API."""
+        return self.token_pool.updated_in_this_process
 
     def print_rate_limit_status(self):
         """Prints the current rate limit status for all tokens in the pool."""

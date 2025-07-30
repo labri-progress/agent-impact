@@ -8,7 +8,7 @@ import sys
 from typing import List
 from urllib.parse import urlparse
 from aie.git.repository import GitRepository
-from aie.api.github import get_github_tokens
+from aie.api.github import get_github_tokens, get_repo_name_from_url
 
 def _inject_pat(url: str, token: str) -> str:
     """Injects a personal access token into a GitHub URL."""
@@ -20,7 +20,7 @@ def _inject_pat(url: str, token: str) -> str:
         return f"https://{token}@{parsed.netloc}{parsed.path}"
     return url
 
-def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool = False, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5) -> bool:
+def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool = False, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5, timeout: int = 600) -> bool:
     """
     Clones a repository with various strategies and robust retry logic.
     If no token is provided, it will attempt to load one automatically.
@@ -33,6 +33,7 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
         no_checkout: If True, performs a clone with --no-checkout.
         max_retries: Number of times to retry on failure.
         retry_delay: Initial delay in seconds for retries.
+        timeout: Timeout in seconds for the git clone command.
 
     Returns:
         True if the clone was successful, False otherwise.
@@ -72,7 +73,7 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
                 clone_command,
                 capture_output=True,
                 text=True,
-                timeout=300,
+                timeout=timeout,
                 encoding='utf-8',
                 errors='ignore'
             )
@@ -110,7 +111,7 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
     
     return False
 
-def get_file_list_by_clone(repo_url: str, token: str = None) -> List[str]:
+def get_file_list_by_clone(repo_url: str, token: str = None, timeout: int = 600) -> List[str]:
     """
     Gets a repository's file list by performing a temporary shallow clone.
     This is intended as a fallback for when the GitHub API is not viable (e.g., for very large repositories).
@@ -118,11 +119,16 @@ def get_file_list_by_clone(repo_url: str, token: str = None) -> List[str]:
     Args:
         repo_url: The URL of the repository.
         token: Optional GitHub personal access token.
+        timeout: Timeout in seconds for the git clone command.
 
     Returns:
         A list of file paths, or None if the operation fails.
     """
-    repo_name = repo_url.rstrip("/").split("/")[-1].replace(".git", "")
+    repo_name = get_repo_name_from_url(repo_url)
+    if not repo_name:
+        # Fallback for non-standard URLs, though less ideal
+        repo_name = repo_url.rstrip("/").split("/")[-1].replace(".git", "")
+    
     temp_clone_dir = f"temp_clone_{repo_name}_{random.randint(1000, 9999)}"
     
     print(f"Attempting to get file list for '{repo_url}' via shallow clone...")
@@ -134,7 +140,8 @@ def get_file_list_by_clone(repo_url: str, token: str = None) -> List[str]:
             temp_clone_dir,
             token=token,
             shallow=True,
-            no_checkout=True
+            no_checkout=True,
+            timeout=timeout
         )
 
         if not clone_successful:

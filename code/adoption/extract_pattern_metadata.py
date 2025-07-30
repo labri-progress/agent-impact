@@ -28,19 +28,7 @@ from typing import Dict
 from aie.git.repository import GitRepository
 from aie.utils import parallel
 from aie.io import csv as aie_csv
-
-
-def get_repo_name_from_url(url: str) -> str:
-    """Extracts a unique, file-system-friendly name from a GitHub URL."""
-    try:
-        path_parts = urlparse(url).path.strip('/').split('/')
-        if len(path_parts) >= 2:
-            user_name = path_parts[0]
-            repo_name = path_parts[1].replace('.git', '')
-            return f'{user_name}-{repo_name}'
-        return None
-    except Exception:
-        return None
+from aie.api.github import get_repo_name_from_url
 
 
 def encode_path(path: str) -> str:
