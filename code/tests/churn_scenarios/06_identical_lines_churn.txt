@@ -1,0 +1,27 @@
+name: Identical Lines Churn
+description: When two identical lines exist, deleting one should not affect the other.
+---
+[COMMIT 1: feat: add func | days_offset: 3]
+--- file: edge_case_identical_lines.py ---
+def fn():
+    return 0
+
+[COMMIT 2: feat: add second func | days_offset: 4]
+--- file: edge_case_identical_lines.py ---
+def fn():
+    return 0
+
+def fn2():
+    return 0
+
+[COMMIT 3: refactor: remove first return | days_offset: 8]
+--- file: edge_case_identical_lines.py ---
+def fn():
+
+def fn2():
+    return 0
+---
+[EXPECTED]
+--- file: edge_case_identical_lines.py ---
+7: (1, 3)
+14: (1, 3)

@@ -1,0 +1,12 @@
+name: Simple Stability
+description: A line is added and remains for the entire analysis period.
+author: Bob <bob@example.com>
+---
+[COMMIT 1: feat: add stable line | days_offset: 1]
+--- file: case_simple_stability.txt ---
+very_stable_line
+---
+[EXPECTED]
+--- file: case_simple_stability.txt ---
+7: (0, 1)
+14: (0, 1)

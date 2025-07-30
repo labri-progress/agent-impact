@@ -1,6 +1,8 @@
 import subprocess
 import os
 from datetime import datetime
+from typing import List
+from tests.util.churn_types import FileChange
 
 class GitRepoBuilder:
     """A helper class to programmatically build a Git repository for testing."""
@@ -37,20 +39,34 @@ class GitRepoBuilder:
             capture_output=True # Suppress stdout/stderr from appearing in test logs
         )
 
-    def make_commit(self, file_name: str, content: str, author: str, date: datetime, message: str):
+    def make_commit(self, changes: List[FileChange], author: str, date: datetime, message: str):
         """
-        Creates a file (or overwrites it) and commits it with a specific
-        author and date, allowing for precise history creation.
+        Creates a commit with a specific author, date, and a set of file changes.
+        This can create, modify, or delete files.
         """
-        # Write the file content
-        with open(os.path.join(self.repo_path, file_name), 'w') as f:
-            f.write(content)
+        staged_files = []
+        for change in changes:
+            file_path = os.path.join(self.repo_path, change.file_name)
+            if change.content:
+                # Create/overwrite file
+                with open(file_path, 'w') as f:
+                    f.write(change.content)
+                staged_files.append(change.file_name)
+            elif os.path.exists(file_path):
+                # Delete file if content is empty and file exists
+                os.remove(file_path)
+                staged_files.append(change.file_name)
 
-        # Stage the file
-        self._run_git_command(['add', file_name])
+        if not staged_files:
+            # Handle commits that might not change files but should still be recorded (e.g., empty commit)
+            # For now, we assume a commit must have file changes.
+            # If empty commits are needed, the command would be `git commit --allow-empty -m "message"`
+            return
+
+        # Stage all changed files
+        self._run_git_command(['add'] + staged_files)
 
         # Set environment variables for author/committer to ensure determinism
-        # This is the key to controlling the commit's timestamp and author.
         author_name, author_email = author.split(' <')
         author_email = author_email[:-1]
 
@@ -64,22 +80,4 @@ class GitRepoBuilder:
         }
 
         # Create the commit with the specified message and overridden date/author
-        self._run_git_command(['commit', '-m', message], env=commit_env)
-
-    def delete_file_and_commit(self, file_name: str, author: str, date: datetime, message: str):
-        """Deletes a file and commits the deletion."""
-        os.remove(os.path.join(self.repo_path, file_name))
-        self._run_git_command(['add', file_name])
-
-        author_name, author_email = author.split(' <')
-        author_email = author_email[:-1]
-
-        commit_env = {
-            "GIT_AUTHOR_NAME": author_name,
-            "GIT_AUTHOR_EMAIL": author_email,
-            "GIT_AUTHOR_DATE": date.isoformat(),
-            "GIT_COMMITTER_NAME": author_name,
-            "GIT_COMMITTER_EMAIL": author_email,
-            "GIT_COMMITTER_DATE": date.isoformat(),
-        }
         self._run_git_command(['commit', '-m', message], env=commit_env)

@@ -27,21 +27,31 @@ class ChurnAnalyzer:
         deletions = [c for c in changes if c.change_type == 'deleted']
 
         # --- Match additions to deletions to determine survival time ---
-        survival_times = {} # Key: addition_id, Value: survival_timedelta
+        # This improved algorithm correctly handles the "closest predecessor" principle.
+        survival_times = {}  # Key: addition_id, Value: survival_timedelta
+        
+        # Create a mutable copy of deletions to track used ones
         unmatched_deletions = list(deletions)
 
+        # Process additions chronologically
         for addition in sorted(additions, key=lambda a: a.timestamp):
             addition_id = (addition.commit_hash, addition.content_hash, addition.line_number)
-            best_match_deletion = None
             
-            # Find the earliest deletion that matches this addition's content
+            best_match_deletion = None
+            min_distance = datetime.timedelta.max
+
+            # Find the deletion of the same content that is "closest" in time
             for deletion in unmatched_deletions:
                 if deletion.content_hash == addition.content_hash and deletion.timestamp > addition.timestamp:
-                    if best_match_deletion is None or deletion.timestamp < best_match_deletion.timestamp:
+                    time_distance = deletion.timestamp - addition.timestamp
+                    # This logic prefers the nearest-in-time deletion, which is key
+                    if time_distance < min_distance:
+                        min_distance = time_distance
                         best_match_deletion = deletion
             
             if best_match_deletion:
-                survival_times[addition_id] = best_match_deletion.timestamp - addition.timestamp
+                survival_times[addition_id] = min_distance
+                # A deletion can only be matched once
                 unmatched_deletions.remove(best_match_deletion)
 
         # --- Calculate metrics for each time window ---

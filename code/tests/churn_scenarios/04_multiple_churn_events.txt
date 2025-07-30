@@ -1,0 +1,22 @@
+name: Multiple Churn Events
+description: Three lines are added, two are deleted at different times.
+---
+[COMMIT 1: feat: add 3 lines | days_offset: 1]
+--- file: case_multiple_churn_events.txt ---
+line_a
+line_b
+line_c
+
+[COMMIT 2: refactor: remove line_a | days_offset: 5]
+--- file: case_multiple_churn_events.txt ---
+line_b
+line_c
+
+[COMMIT 3: refactor: remove line_c | days_offset: 9]
+--- file: case_multiple_churn_events.txt ---
+line_b
+---
+[EXPECTED]
+--- file: case_multiple_churn_events.txt ---
+7: (1, 2)
+14: (2, 1)

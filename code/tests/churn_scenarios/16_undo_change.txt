@@ -1,0 +1,19 @@
+name: Undo a Change
+description: "v1 -> v2 -> v1. The first v1 and v2 are churn. The final v1 is stable."
+---
+[COMMIT 1: feat: add v1 | days_offset: 1]
+--- file: case_undo_change.txt ---
+v1
+
+[COMMIT 2: feat: modify to v2 | days_offset: 5]
+--- file: case_undo_change.txt ---
+v2
+
+[COMMIT 3: feat: revert to v1 | days_offset: 10]
+--- file: case_undo_change.txt ---
+v1
+---
+[EXPECTED]
+--- file: case_undo_change.txt ---
+7: (2, 1)
+14: (2, 1)

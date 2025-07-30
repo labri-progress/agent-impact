@@ -1,0 +1,25 @@
+name: Edge Case Multi-Author Churn
+description: A line is added and deleted multiple times by different authors.
+---
+[COMMIT 1: feat: add line | author: "Alice <human@example.com>" | category: "human" | days_offset: 2]
+--- file: edge_case_multi_author_churn.txt ---
+shared_line
+
+[COMMIT 2: refactor: delete line | author: "Bob <human@example.com>" | category: "human" | days_offset: 6]
+--- file: edge_case_multi_author_churn.txt ---
+(empty)
+
+[COMMIT 3: feat: add line again | author: "AI-Agent <ai@example.com>" | category: "ai" | days_offset: 10]
+--- file: edge_case_multi_author_churn.txt ---
+shared_line
+
+[COMMIT 4: refactor: delete line again | author: "Carol <human@example.com>" | category: "human" | days_offset: 12]
+--- file: edge_case_multi_author_churn.txt ---
+(empty)
+---
+[EXPECTED]
+--- window: 14 ---
+author: "Alice <human@example.com>", category: "human", lines_churned: 1, lines_deleted: 0, lines_stable: 0
+author: "Bob <human@example.com>", category: "human", lines_churned: 0, lines_deleted: 1, lines_stable: 0
+author: "AI-Agent <ai@example.com>", category: "ai", lines_churned: 1, lines_deleted: 0, lines_stable: 0
+author: "Carol <human@example.com>", category: "human", lines_churned: 0, lines_deleted: 1, lines_stable: 0

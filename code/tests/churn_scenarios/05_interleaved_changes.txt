@@ -1,0 +1,20 @@
+name: Interleaved Changes
+description: A line is added, then another, then the first is removed.
+---
+[COMMIT 1: feat: add one | days_offset: 2]
+--- file: case_interleaved_changes.py ---
+print("one")
+
+[COMMIT 2: feat: add two | days_offset: 4]
+--- file: case_interleaved_changes.py ---
+print("one")
+print("two")
+
+[COMMIT 3: fix: remove one | days_offset: 7]
+--- file: case_interleaved_changes.py ---
+print("two")
+---
+[EXPECTED]
+--- file: case_interleaved_changes.py ---
+7: (1, 1)
+14: (1, 1)

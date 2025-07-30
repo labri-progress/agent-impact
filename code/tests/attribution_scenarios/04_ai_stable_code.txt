@@ -1,0 +1,14 @@
+name: AI Stable Code
+description: Code added by an AI agent remains stable over the churn window.
+---
+[COMMIT 1: feat: add stable code | author: "AI-Agent <ai@example.com>" | category: "ai" | days_offset: 1]
+--- file: case_ai_stable_code.txt ---
+stable_ai_code
+
+[COMMIT 2: feat: unrelated change | author: "Alice <human@example.com>" | category: "human" | days_offset: 30]
+--- file: unrelated_file.txt ---
+foo
+---
+[EXPECTED]
+--- window: 14 ---
+author: "AI-Agent <ai@example.com>", category: "ai", lines_churned: 0, lines_stable: 1

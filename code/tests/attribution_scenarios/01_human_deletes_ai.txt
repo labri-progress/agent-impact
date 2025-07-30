@@ -1,0 +1,15 @@
+name: Human Deletes AI Code
+description: A human deletes a file created by an AI agent. Churn should be attributed to the AI.
+---
+[COMMIT 1: feat: add ai code | author: "AI-Agent <ai@example.com>" | category: "ai" | days_offset: 2]
+--- file: case_human_deletes_ai.txt ---
+ai_feature_code
+
+[COMMIT 2: refactor: delete ai file | author: "Alice <human@example.com>" | category: "human" | days_offset: 7]
+--- file: case_human_deletes_ai.txt ---
+(empty)
+---
+[EXPECTED]
+--- window: 14 ---
+author: "AI-Agent <ai@example.com>", category: "ai", lines_churned: 1, lines_stable: 0
+author: "Alice <human@example.com>", category: "human", lines_churned: 0, lines_deleted: 1, lines_stable: 0

@@ -1,0 +1,16 @@
+name: Mixed Authorship Stability
+description: A file with lines from both AI and a human remains stable.
+---
+[COMMIT 1: feat: add ai line | author: "AI-Agent <ai@example.com>" | category: "ai" | days_offset: 5]
+--- file: case_mixed_authorship_stability.txt ---
+stable_line_from_ai
+
+[COMMIT 2: feat: add human line | author: "Alice <human@example.com>" | category: "human" | days_offset: 6]
+--- file: case_mixed_authorship_stability.txt ---
+stable_line_from_ai
+stable_line_from_human
+---
+[EXPECTED]
+--- window: 14 ---
+author: "AI-Agent <ai@example.com>", category: "ai", lines_churned: 0, lines_stable: 1
+author: "Alice <human@example.com>", category: "human", lines_churned: 0, lines_stable: 1

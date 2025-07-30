@@ -1,0 +1,21 @@
+name: Delete First, Add Last
+description: Deleting a line from the top and adding an identical one to the bottom.
+---
+[COMMIT 1: feat: add two lines | days_offset: 3]
+--- file: case_delete_first_add_last.txt ---
+line
+line
+
+[COMMIT 2: fix: remove first line | days_offset: 7]
+--- file: case_delete_first_add_last.txt ---
+line
+
+[COMMIT 3: feat: add line at the end | days_offset: 11]
+--- file: case_delete_first_add_last.txt ---
+line
+line
+---
+[EXPECTED]
+--- file: case_delete_first_add_last.txt ---
+7: (1, 2)
+14: (1, 2)

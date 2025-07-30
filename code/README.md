@@ -4,7 +4,8 @@ This repository contains a suite of command-line tools for conducting data analy
 
 The toolkit is organized into two main analysis modules:
 1.  **Adoption (`adoption/`)**: Analyzes the adoption of specific development tools and practices across thousands of repositories.
-2.  **Productivity (`productivity/`)**: Measures developer productivity, with a focus on code churn and commit classification.
+2. **Productivity (`productivity/`)**: Measures developer productivity, with a focus on code churn and commit classification.
+2. **Get COmmits (`get_commits/`)**: Find repositories' usage of AI agents based on commit metadata of their HEAD branch.
 
 The project is built around a central library package, `aie`, which provides shared utilities for interacting with the GitHub API, managing Git repositories, and running parallel data processing tasks.
 

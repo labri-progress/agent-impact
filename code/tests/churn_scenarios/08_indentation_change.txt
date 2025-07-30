@@ -1,0 +1,20 @@
+name: Indentation Change
+description: A change in indentation should be treated as a deletion and an addition.
+---
+[COMMIT 1: feat: add indented | days_offset: 0]
+--- file: edge_case_indentation.py ---
+  indented_line
+
+[COMMIT 2: feat: add more indented | days_offset: 2]
+--- file: edge_case_indentation.py ---
+  indented_line
+    indented_line
+
+[COMMIT 3: fix: remove less indented | days_offset: 7]
+--- file: edge_case_indentation.py ---
+    indented_line
+---
+[EXPECTED]
+--- file: edge_case_indentation.py ---
+7: (1, 1)
+14: (1, 1)

@@ -1,0 +1,15 @@
+name: Boundary Churn
+description: A line is deleted on day 14, making it churn for the 14-day window.
+---
+[COMMIT 1: feat: add boundary line | days_offset: 0]
+--- file: case_boundary_churn.txt ---
+churn_at_boundary
+
+[COMMIT 2: fix: remove boundary line | days_offset: 14]
+--- file: case_boundary_churn.txt ---
+(empty)
+---
+[EXPECTED]
+--- file: case_boundary_churn.txt ---
+7: (0, 1)
+14: (1, 0)
