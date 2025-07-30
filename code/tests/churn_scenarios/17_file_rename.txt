@@ -1,0 +1,20 @@
+name: File Rename
+description: Renaming a file should count the line in the old file as churned and the new one as stable.
+---
+[COMMIT 1: feat: add line to be renamed | days_offset: 2]
+--- file: old_name.txt ---
+line in old file
+
+[COMMIT 2: refactor: rename file | days_offset: 10]
+--- file: old_name.txt ---
+(empty)
+--- file: new_name.txt ---
+line in old file
+---
+[EXPECTED]
+--- file: old_name.txt ---
+7: (0, 1)
+14: (1, 0)
+--- file: new_name.txt ---
+7: (0, 1)
+14: (0, 1)

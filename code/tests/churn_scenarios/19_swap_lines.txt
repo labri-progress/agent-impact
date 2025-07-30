@@ -1,0 +1,17 @@
+name: Swap Distinct Lines
+description: Swapping line_A and line_B is two deletions and two additions.
+---
+[COMMIT 1: feat: add A and B | days_offset: 2]
+--- file: case_swap_lines.txt ---
+line_A
+line_B
+
+[COMMIT 2: refactor: swap A and B | days_offset: 6]
+--- file: case_swap_lines.txt ---
+line_B
+line_A
+---
+[EXPECTED]
+--- file: case_swap_lines.txt ---
+7: (2, 2)
+14: (2, 2)

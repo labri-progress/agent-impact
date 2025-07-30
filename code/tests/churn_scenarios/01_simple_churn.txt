@@ -1,0 +1,15 @@
+name: Simple Churn
+description: A line is added and deleted within the 7-day window.
+---
+[COMMIT 1: feat: add line | days_offset: 1]
+--- file: case_simple_churn.txt ---
+short_lived_line
+
+[COMMIT 2: fix: remove line | days_offset: 5]
+--- file: case_simple_churn.txt ---
+(empty)
+---
+[EXPECTED]
+--- file: case_simple_churn.txt ---
+7: (1, 0)
+14: (1, 0)

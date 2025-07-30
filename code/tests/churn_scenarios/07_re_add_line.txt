@@ -1,0 +1,19 @@
+name: Re-adding a Line
+description: A line is added, deleted (churn), and then added again (stable).
+---
+[COMMIT 1: feat: add line | days_offset: 1]
+--- file: edge_case_re_add.txt ---
+recycled_line
+
+[COMMIT 2: fix: remove line | days_offset: 4]
+--- file: edge_case_re_add.txt ---
+(empty)
+
+[COMMIT 3: feat: add line back | days_offset: 19]
+--- file: edge_case_re_add.txt ---
+recycled_line
+---
+[EXPECTED]
+--- file: edge_case_re_add.txt ---
+7: (1, 1)
+14: (1, 1)

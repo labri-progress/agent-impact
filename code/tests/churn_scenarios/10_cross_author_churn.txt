@@ -1,0 +1,15 @@
+name: Cross-Author Churn
+description: Alice adds a line, and Bob deletes it. It should count as churn.
+---
+[COMMIT 1: feat(alice): add line | author: Alice <alice@example.com> | days_offset: 0]
+--- file: case_cross_author_churn.txt ---
+line_added_by_alice
+
+[COMMIT 2: fix(bob): remove alice's line | author: Bob <bob@example.com> | days_offset: 5]
+--- file: case_cross_author_churn.txt ---
+(empty)
+---
+[EXPECTED]
+--- file: case_cross_author_churn.txt ---
+7: (1, 0)
+14: (1, 0)

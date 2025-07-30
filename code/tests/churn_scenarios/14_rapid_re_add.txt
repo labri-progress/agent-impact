@@ -1,0 +1,23 @@
+name: Rapid Re-add Churn
+description: A line is added and removed twice, resulting in two churned lines.
+---
+[COMMIT 1: feat: add a | days_offset: 1]
+--- file: case_churn_and_re_add.txt ---
+a
+
+[COMMIT 2: fix: remove a | days_offset: 2]
+--- file: case_churn_and_re_add.txt ---
+(empty)
+
+[COMMIT 3: feat: add a back | days_offset: 3]
+--- file: case_churn_and_re_add.txt ---
+a
+
+[COMMIT 4: fix: remove a again | days_offset: 4]
+--- file: case_churn_and_re_add.txt ---
+(empty)
+---
+[EXPECTED]
+--- file: case_churn_and_re_add.txt ---
+7: (2, 0)
+14: (2, 0)
