@@ -1,291 +1,383 @@
 import pytest
-import os
 import shutil
-from datetime import datetime, timedelta
-import pytz
-from collections import namedtuple, defaultdict
+import tempfile
+from typing import List, Dict, Tuple
 
-from tests.util.git_builder import GitRepoBuilder
-from aie.analysis.productivity.analyzer import GitProductivityAnalyzer
-from aie.git.repository import GitRepository
-from aie.analysis.productivity.churn import ChurnAnalyzer
+from tests.util.churn_types import (
+    ChurnScenario,
+    Commit,
+    FileChange,
+    ALICE,
+    BOB,
+)
+from tests.util.churn_harness import run_churn_test_scenario
 
-# Define authors for consistency
-ALICE = "Alice <alice@example.com>"
-BOB = "Bob <bob@example.com>"
-START_DATE = datetime(2025, 1, 1, tzinfo=pytz.UTC)
-END_DATE = datetime(2025, 2, 28, tzinfo=pytz.UTC)
-
-# A simple structure to hold the expected outcome of a test case
-ExpectedMetrics = namedtuple('ExpectedMetrics', ['churned', 'stable'])
-
-# This dictionary maps each test case file to its expected metrics for both
-# 7-day and 14-day churn windows.
-EXPECTED_RESULTS = {
-    "case_simple_churn.txt": {7: ExpectedMetrics(1, 0), 14: ExpectedMetrics(1, 0)},
-    "case_simple_stability.txt": {7: ExpectedMetrics(0, 1), 14: ExpectedMetrics(0, 1)},
-    "case_boundary_churn.txt": {7: ExpectedMetrics(0, 1), 14: ExpectedMetrics(1, 0)},
-    "case_multiple_churn_events.txt": {7: ExpectedMetrics(1, 2), 14: ExpectedMetrics(2, 1)},
-    "case_interleaved_changes.py": {7: ExpectedMetrics(1, 1), 14: ExpectedMetrics(1, 1)},
-    "edge_case_identical_lines.py": {7: ExpectedMetrics(1, 3), 14: ExpectedMetrics(1, 3)},
-    "edge_case_re_add.txt": {7: ExpectedMetrics(1, 1), 14: ExpectedMetrics(1, 1)},
-    "edge_case_indentation.py": {7: ExpectedMetrics(1, 1), 14: ExpectedMetrics(1, 1)},
-    "edge_case_modification.txt": {7: ExpectedMetrics(1, 1), 14: ExpectedMetrics(1, 1)},
-    "case_cross_author_churn.txt": {7: ExpectedMetrics(1, 0), 14: ExpectedMetrics(1, 0)},
-    "edge_case_no_changes.txt": {7: ExpectedMetrics(0, 1), 14: ExpectedMetrics(0, 1)},
-    "edge_case_empty_and_whitespace.txt": {7: ExpectedMetrics(0, 0), 14: ExpectedMetrics(0, 0)},
-    # --- New Test Cases from super-churn-tests.md ---
-    "case_boundary_stability.txt": {7: ExpectedMetrics(0, 1), 14: ExpectedMetrics(0, 1)},
-    "case_churn_and_re_add.txt": {7: ExpectedMetrics(2, 0), 14: ExpectedMetrics(2, 0)},
-    "case_modification_rapid.txt": {7: ExpectedMetrics(2, 1), 14: ExpectedMetrics(2, 1)},
-    "case_undo_change.txt": {7: ExpectedMetrics(2, 1), 14: ExpectedMetrics(2, 1)},
-    "old_name.txt": {7: ExpectedMetrics(0, 1), 14: ExpectedMetrics(1, 0)},
-    "new_name.txt": {7: ExpectedMetrics(0, 1), 14: ExpectedMetrics(0, 1)},
-    # --- New Test Cases from positional-churn-tests.md ---
-    "case_delete_middle_identical.txt": {7: ExpectedMetrics(1, 2), 14: ExpectedMetrics(1, 2)},
-    "case_swap_lines.txt": {7: ExpectedMetrics(2, 2), 14: ExpectedMetrics(2, 2)},
-    "case_delete_first_add_last.txt": {7: ExpectedMetrics(1, 2), 14: ExpectedMetrics(1, 2)},
-}
+# A concise way to define a commit's action on a single file
+# (content, commit_message, days_offset)
+SimpleCommitAction = Tuple[str, str, int]
 
 
-@pytest.fixture(scope="session")
-def churn_sandbox_repo(request) -> str:
-    base_path = request.config.getoption("--test-repo-path")
-    repo_path = os.path.abspath(
-        os.path.join(base_path, "churn_sandbox_repo")
-    ) if base_path else os.path.abspath("tests/churn_sandbox_repo")
-
-    if os.path.exists(repo_path):
-        shutil.rmtree(repo_path)
-
-    builder = GitRepoBuilder(repo_path)
-
-    # --- Build Repo History (Existing Cases) ---
-    builder.make_commit("case_simple_churn.txt", "short_lived_line",
-                        ALICE, START_DATE, "feat: add initial line")
-    builder.delete_file_and_commit(
-        "case_simple_churn.txt", ALICE, START_DATE + timedelta(days=4), "fix: remove line")
-
-    builder.make_commit("case_simple_stability.txt",
-                        "very_stable_line", BOB, START_DATE, "feat: add stable line")
-
-    builder.make_commit("case_boundary_churn.txt", "churn_at_boundary",
-                        ALICE, START_DATE, "feat: add boundary line")
-    builder.delete_file_and_commit("case_boundary_churn.txt", ALICE,
-                                   START_DATE + timedelta(days=14), "fix: remove boundary line")
-
-    builder.make_commit("case_multiple_churn_events.txt", "line_a\nline_b\nline_c",
-                        ALICE, START_DATE + timedelta(days=1), "feat: add 3 lines")
-    builder.make_commit("case_multiple_churn_events.txt", "line_b\nline_c",
-                        ALICE, START_DATE + timedelta(days=5), "refactor: remove line_a")
-    builder.make_commit("case_multiple_churn_events.txt", "line_b",
-                        ALICE, START_DATE + timedelta(days=9), "refactor: remove line_c")
-
-    builder.make_commit("case_interleaved_changes.py", 'print("one")',
-                        ALICE, START_DATE + timedelta(days=2), "feat: add one")
-    builder.make_commit("case_interleaved_changes.py", 'print("one")\nprint("two")',
-                        ALICE, START_DATE + timedelta(days=4), "feat: add two")
-    builder.make_commit("case_interleaved_changes.py", 'print("two")',
-                        ALICE, START_DATE + timedelta(days=7), "fix: remove one")
-
-    builder.make_commit("edge_case_identical_lines.py", "def fn():\n    return 0",
-                        ALICE, START_DATE + timedelta(days=3), "feat: add func")
-    builder.make_commit("edge_case_identical_lines.py", "def fn():\n    return 0\n\ndef fn2():\n    return 0",
-                        ALICE, START_DATE + timedelta(days=4), "feat: add second func")
-    builder.make_commit("edge_case_identical_lines.py", "def fn():\n\ndef fn2():\n    return 0",
-                        ALICE, START_DATE + timedelta(days=8), "refactor: remove first return")
-
-    builder.make_commit("edge_case_re_add.txt", "recycled_line",
-                        ALICE, START_DATE + timedelta(days=1), "feat: add line")
-    builder.delete_file_and_commit(
-        "edge_case_re_add.txt", ALICE, START_DATE + timedelta(days=4), "fix: remove line")
-    builder.make_commit("edge_case_re_add.txt", "recycled_line",
-                        ALICE, START_DATE + timedelta(days=19), "feat: add line back")
-
-    builder.make_commit("edge_case_indentation.py",
-                        "  indented_line", ALICE, START_DATE, "feat: add indented")
-    builder.make_commit("edge_case_indentation.py", "  indented_line\n    indented_line",
-                        ALICE, START_DATE + timedelta(days=2), "feat: add more indented")
-    builder.make_commit("edge_case_indentation.py", "    indented_line",
-                        ALICE, START_DATE + timedelta(days=7), "fix: remove less indented")
-
-    builder.make_commit("edge_case_modification.txt",
-                        "original_line", ALICE, START_DATE, "feat: add original")
-    builder.make_commit("edge_case_modification.txt", "modified_line",
-                        ALICE, START_DATE + timedelta(days=3), "fix: modify line")
-
-    builder.make_commit("case_cross_author_churn.txt",
-                        "line_added_by_alice", ALICE, START_DATE, "feat(alice): add line")
-    builder.delete_file_and_commit("case_cross_author_churn.txt", BOB,
-                                   START_DATE + timedelta(days=5), "fix(bob): remove alice's line")
-
-    builder.make_commit("edge_case_no_changes.txt", "content",
-                        ALICE, START_DATE, "feat: add content")
-    builder.make_commit("another_file.txt", "other stuff", BOB,
-                        START_DATE + timedelta(days=4), "feat: unrelated change")
-
-    builder.make_commit("edge_case_empty_and_whitespace.txt",
-                        "\n\n    \t\n", ALICE, START_DATE, "feat: add empty lines")
-
-    # --- Build Repo History (New Cases from super-churn-tests.md) ---
-
-    # TC-04: Boundary Stability
-    builder.make_commit("case_boundary_stability.txt", "stable_at_boundary",
-                        ALICE, START_DATE, "feat: add boundary stable line")
-    builder.delete_file_and_commit("case_boundary_stability.txt", ALICE,
-                                   START_DATE + timedelta(days=15), "fix: remove boundary stable line")
-
-    # TC-07: Rapid Re-add and Churn
-    builder.make_commit("case_churn_and_re_add.txt", "a",
-                        ALICE, START_DATE + timedelta(days=1), "feat: add a")
-    builder.delete_file_and_commit(
-        "case_churn_and_re_add.txt", ALICE, START_DATE + timedelta(days=2), "fix: remove a")
-    builder.make_commit("case_churn_and_re_add.txt", "a",
-                        ALICE, START_DATE + timedelta(days=3), "feat: add a back")
-    builder.delete_file_and_commit(
-        "case_churn_and_re_add.txt", ALICE, START_DATE + timedelta(days=4), "fix: remove a again")
-
-    # TC-09: Rapid Modification Chain
-    builder.make_commit("case_modification_rapid.txt", "v1",
-                        ALICE, START_DATE, "feat: add v1")
-    builder.make_commit("case_modification_rapid.txt", "v2",
-                        ALICE, START_DATE + timedelta(days=2), "fix: modify to v2")
-    builder.make_commit("case_modification_rapid.txt", "v3",
-                        ALICE, START_DATE + timedelta(days=4), "fix: modify to v3")
-
-    # TC-10: Undo a Change
-    builder.make_commit("case_undo_change.txt", "v1",
-                        ALICE, START_DATE + timedelta(days=1), "feat: add v1")
-    builder.make_commit("case_undo_change.txt", "v2",
-                        ALICE, START_DATE + timedelta(days=5), "feat: modify to v2")
-    builder.make_commit("case_undo_change.txt", "v1",
-                        ALICE, START_DATE + timedelta(days=10), "feat: revert to v1")
-
-    # TC-16: File Rename
-    builder.make_commit("old_name.txt", "line in old file",
-                        ALICE, START_DATE + timedelta(days=2), "feat: add line to be renamed")
-    # A rename is a deletion of the old path and an addition to the new path
-    builder.delete_file_and_commit(
-        "old_name.txt", ALICE, START_DATE + timedelta(days=10), "refactor: remove old file")
-    builder.make_commit("new_name.txt", "line in old file",
-                        ALICE, START_DATE + timedelta(days=10), "refactor: add new file")
-
-    # --- Build Repo History (New Cases from positional-churn-tests.md) ---
-
-    # TC-18: Delete Middle Identical
-    builder.make_commit("case_delete_middle_identical.txt", "line\nline\nline",
-                        ALICE, START_DATE + timedelta(days=1), "feat: add three identical lines")
-    builder.make_commit("case_delete_middle_identical.txt", "line\nline",
-                        ALICE, START_DATE + timedelta(days=5), "fix: remove middle line")
-
-    # TC-19: Swap Distinct Lines
-    builder.make_commit("case_swap_lines.txt", "line_A\nline_B",
-                        ALICE, START_DATE + timedelta(days=2), "feat: add A and B")
-    builder.make_commit("case_swap_lines.txt", "line_B\nline_A",
-                        ALICE, START_DATE + timedelta(days=6), "refactor: swap A and B")
-
-    # TC-20: Delete First, Add Last
-    builder.make_commit("case_delete_first_add_last.txt", "line\nline",
-                        ALICE, START_DATE + timedelta(days=3), "feat: add two lines")
-    builder.make_commit("case_delete_first_add_last.txt", "line",
-                        ALICE, START_DATE + timedelta(days=7), "fix: remove first line")
-    builder.make_commit("case_delete_first_add_last.txt", "line\nline",
-                        ALICE, START_DATE + timedelta(days=11), "feat: add line at the end")
-
-    yield repo_path
-
-    if not request.config.getoption("--keep-test-repo"):
-        shutil.rmtree(repo_path)
-
-
-@pytest.fixture(scope="session")
-def all_line_changes(churn_sandbox_repo: str):
-    """Fixture to process the repo and provide all line changes, grouped by file."""
-    repo = GitRepository(churn_sandbox_repo)
-    # We create a temporary analyzer just to use its diff_processor
-    analyzer = GitProductivityAnalyzer(
-        repo, categories_csv=None, churn_thresholds_days=[7, 14])
-
-    all_commits = repo.get_commit_info(
-        all_branches=True, include_merges=False, start_date=START_DATE, end_date=END_DATE
-    )
-
-    changes_by_file = defaultdict(list)
-    for commit in all_commits:
-        changes = analyzer.diff_processor.process_commit(
-            commit, repo, 'default')
-        for change in changes:
-            changes_by_file[change.file_path].append(change)
-    return changes_by_file
-
-
-#  comprehensive approach with detailed reporting
-def test_churn_calculation(all_line_changes):
-    """
-    Testing: detailed version with structured failure reporting.
-    """
-    churn_analyzer = ChurnAnalyzer(survival_thresholds_days=[7, 14])
-
-    results = {}
-    total_checks = 0
-    failed_checks = 0
-
-    for file_path, expected in EXPECTED_RESULTS.items():
-        file_specific_changes = all_line_changes.get(file_path, [])
-        churn_metrics = churn_analyzer.calculate_churn_metrics(
-            changes=file_specific_changes,
-            start_date=START_DATE,
-            end_date=END_DATE
+def create_single_file_scenario(
+    name: str,
+    description: str,
+    file_name: str,
+    actions: List[SimpleCommitAction],
+    expected_metrics: Dict[int, Tuple[int, int]],
+    author: str = ALICE,
+) -> ChurnScenario:
+    """Builds a full ChurnScenario for the common case of evolving one file."""
+    history = []
+    for content, message, days_offset in actions:
+        commit = Commit(
+            message=message,
+            days_offset=days_offset,
+            changes=[FileChange(file_name, content)],
+            author=author,
         )
+        history.append(commit)
+    # Wrap the metrics in the per-file structure
+    return ChurnScenario(name, description, history, {file_name: expected_metrics})
 
-        results[file_path] = {}
 
-        for window, metrics in expected.items():
-            actual_churned = churn_metrics[window].lines_churned
-            actual_stable = churn_metrics[window].lines_stable
+@pytest.fixture
+def temp_repo_path():
+    """Creates a temporary directory for a test repo and cleans it up afterward."""
+    path = tempfile.mkdtemp()
+    yield path
+    shutil.rmtree(path)
 
-            churn_passed = actual_churned == metrics.churned
-            stable_passed = actual_stable == metrics.stable
 
-            results[file_path][window] = {
-                'churn_passed': churn_passed,
-                'stable_passed': stable_passed,
-                'expected_churned': metrics.churned,
-                'actual_churned': actual_churned,
-                'expected_stable': metrics.stable,
-                'actual_stable': actual_stable
-            }
+def test_simple_churn(temp_repo_path):
+    """A line added and quickly deleted is counted as churn."""
+    scenario = create_single_file_scenario(
+        name="Simple Churn",
+        description="A line is added and deleted within the 7-day window.",
+        file_name="case_simple_churn.txt",
+        actions=[
+            ("short_lived_line", "feat: add line", 1),
+            ("", "fix: remove line", 5),
+        ],
+        expected_metrics={7: (1, 0), 14: (1, 0)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
 
-            total_checks += 2  # churn + stable
-            if not churn_passed:
-                failed_checks += 1
-            if not stable_passed:
-                failed_checks += 1
 
-            if churn_passed and stable_passed:
-                print(f"✓ {file_path} [{window}d] all checks passed")
+def test_simple_stability(temp_repo_path):
+    """A line that is never deleted is counted as stable."""
+    scenario = create_single_file_scenario(
+        name="Simple Stability",
+        description="A line is added and remains for the entire analysis period.",
+        file_name="case_simple_stability.txt",
+        actions=[("very_stable_line", "feat: add stable line", 1)],
+        expected_metrics={7: (0, 1), 14: (0, 1)},
+        author=BOB,
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
 
-    # Generate detailed failure report
-    if failed_checks > 0:
-        failure_report = [
-            f"\nTest Summary: {failed_checks}/{total_checks} checks failed\n"]
 
-        for file_path, file_results in results.items():
-            file_failures = []
-            for window, window_results in file_results.items():
-                if not window_results['churn_passed']:
-                    file_failures.append(
-                        f"    [{window}d] Churn: expected {window_results['expected_churned']}, "
-                        f"got {window_results['actual_churned']}"
-                    )
-                if not window_results['stable_passed']:
-                    file_failures.append(
-                        f"    [{window}d] Stable: expected {window_results['expected_stable']}, "
-                        f"got {window_results['actual_stable']}"
-                    )
+def test_boundary_churn(temp_repo_path):
+    """A line deleted at the exact boundary of a window is churn."""
+    scenario = create_single_file_scenario(
+        name="Boundary Churn",
+        description="A line is deleted on day 14, making it churn for the 14-day window.",
+        file_name="case_boundary_churn.txt",
+        actions=[
+            ("churn_at_boundary", "feat: add boundary line", 0),
+            ("", "fix: remove boundary line", 14),
+        ],
+        expected_metrics={7: (0, 1), 14: (1, 0)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
 
-            if file_failures:
-                failure_report.append(f"  {file_path}:")
-                failure_report.extend(file_failures)
 
-        pytest.fail("\n".join(failure_report))
+def test_multiple_churn_events(temp_repo_path):
+    """Tests a file with multiple lines that churn at different times."""
+    scenario = create_single_file_scenario(
+        name="Multiple Churn Events",
+        description="Three lines are added, two are deleted at different times.",
+        file_name="case_multiple_churn_events.txt",
+        actions=[
+            ("line_a\nline_b\nline_c", "feat: add 3 lines", 1),
+            ("line_b\nline_c", "refactor: remove line_a", 5), # line_a churns in 7d window
+            ("line_b", "refactor: remove line_c", 9),      # line_c churns in 14d window
+        ],
+        expected_metrics={7: (1, 2), 14: (2, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_interleaved_changes(temp_repo_path):
+    """Tests churn when new lines are added between existing ones."""
+    scenario = create_single_file_scenario(
+        name="Interleaved Changes",
+        description="A line is added, then another, then the first is removed.",
+        file_name="case_interleaved_changes.py",
+        actions=[
+            ('print("one")', "feat: add one", 2),
+            ('print("one")\nprint("two")', "feat: add two", 4),
+            ('print("two")', "fix: remove one", 7),
+        ],
+        expected_metrics={7: (1, 1), 14: (1, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_identical_lines_churn(temp_repo_path):
+    """Tests that the correct identical line is marked as churned."""
+    scenario = create_single_file_scenario(
+        name="Identical Lines Churn",
+        description="When two identical lines exist, deleting one should not affect the other.",
+        file_name="edge_case_identical_lines.py",
+        actions=[
+            ("def fn():\n    return 0", "feat: add func", 3),
+            ("def fn():\n    return 0\n\ndef fn2():\n    return 0", "feat: add second func", 4),
+            ("def fn():\n\ndef fn2():\n    return 0", "refactor: remove first return", 8),
+        ],
+        expected_metrics={7: (1, 3), 14: (1, 3)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_re_add_line(temp_repo_path):
+    """Tests that a re-added line is treated as a new line."""
+    scenario = create_single_file_scenario(
+        name="Re-adding a Line",
+        description="A line is added, deleted (churn), and then added again (stable).",
+        file_name="edge_case_re_add.txt",
+        actions=[
+            ("recycled_line", "feat: add line", 1),
+            ("", "fix: remove line", 4),
+            ("recycled_line", "feat: add line back", 19),
+        ],
+        expected_metrics={7: (1, 1), 14: (1, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_indentation_change_is_new_line(temp_repo_path):
+    """Tests that changing a line's indentation marks it as a new line."""
+    scenario = create_single_file_scenario(
+        name="Indentation Change",
+        description="A change in indentation should be treated as a deletion and an addition.",
+        file_name="edge_case_indentation.py",
+        actions=[
+            ("  indented_line", "feat: add indented", 0),
+            ("  indented_line\n    indented_line", "feat: add more indented", 2),
+            ("    indented_line", "fix: remove less indented", 7),
+        ],
+        expected_metrics={7: (1, 1), 14: (1, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_modification_is_churn_and_stable(temp_repo_path):
+    """Tests that modifying a line counts as churn for the old line and stable for the new."""
+    scenario = create_single_file_scenario(
+        name="Line Modification",
+        description="A line modification is a deletion and an addition.",
+        file_name="edge_case_modification.txt",
+        actions=[
+            ("original_line", "feat: add original", 0),
+            ("modified_line", "fix: modify line", 3),
+        ],
+        expected_metrics={7: (1, 1), 14: (1, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_cross_author_churn(temp_repo_path):
+    """Tests that churn is detected regardless of author."""
+    scenario = ChurnScenario(
+        name="Cross-Author Churn",
+        description="Alice adds a line, and Bob deletes it. It should count as churn.",
+        history=[
+            Commit(
+                message="feat(alice): add line",
+                days_offset=0,
+                author=ALICE,
+                changes=[FileChange("case_cross_author_churn.txt", "line_added_by_alice")],
+            ),
+            Commit(
+                message="fix(bob): remove alice's line",
+                days_offset=5,
+                author=BOB,
+                changes=[FileChange("case_cross_author_churn.txt", "")],
+            ),
+        ],
+        expected_metrics={"case_cross_author_churn.txt": {7: (1, 0), 14: (1, 0)}},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_no_changes_in_commit(temp_repo_path):
+    """Tests that a file is not affected by commits that don't touch it."""
+    scenario = ChurnScenario(
+        name="No Changes to File",
+        description="A file should remain stable if a commit does not modify it.",
+        history=[
+            Commit(
+                message="feat: add content",
+                days_offset=0,
+                author=ALICE,
+                changes=[FileChange("edge_case_no_changes.txt", "content")],
+            ),
+            Commit(
+                message="feat: unrelated change",
+                days_offset=4,
+                author=BOB,
+                changes=[FileChange("another_file.txt", "other stuff")],
+            ),
+        ],
+        expected_metrics={"edge_case_no_changes.txt": {7: (0, 1), 14: (0, 1)}},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_empty_and_whitespace_file(temp_repo_path):
+    """Tests that a file with only whitespace produces no churn metrics."""
+    scenario = create_single_file_scenario(
+        name="Empty and Whitespace File",
+        description="Files with no countable lines should result in zero metrics.",
+        file_name="edge_case_empty_and_whitespace.txt",
+        actions=[("\n\n    \t\n", "feat: add empty lines", 0)],
+        expected_metrics={7: (0, 0), 14: (0, 0)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_boundary_stability(temp_repo_path):
+    """A line deleted just after a boundary is stable for that boundary."""
+    scenario = create_single_file_scenario(
+        name="Boundary Stability",
+        description="A line deleted on day 15 is stable for the 14-day window.",
+        file_name="case_boundary_stability.txt",
+        actions=[
+            ("stable_at_boundary", "feat: add boundary stable line", 0),
+            ("", "fix: remove boundary stable line", 15),
+        ],
+        expected_metrics={7: (0, 1), 14: (0, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_rapid_re_add_is_churn(temp_repo_path):
+    """Tests that re-adding a line twice in rapid succession counts as two churn events."""
+    scenario = create_single_file_scenario(
+        name="Rapid Re-add Churn",
+        description="A line is added and removed twice, resulting in two churned lines.",
+        file_name="case_churn_and_re_add.txt",
+        actions=[
+            ("a", "feat: add a", 1),
+            ("", "fix: remove a", 2),
+            ("a", "feat: add a back", 3),
+            ("", "fix: remove a again", 4),
+        ],
+        expected_metrics={7: (2, 0), 14: (2, 0)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_rapid_modification_chain(temp_repo_path):
+    """Tests a quick series of modifications to the same line."""
+    scenario = create_single_file_scenario(
+        name="Rapid Modification Chain",
+        description="v1 -> v2 -> v3. v1 and v2 are churned, v3 is stable.",
+        file_name="case_modification_rapid.txt",
+        actions=[
+            ("v1", "feat: add v1", 0),
+            ("v2", "fix: modify to v2", 2),
+            ("v3", "fix: modify to v3", 4),
+        ],
+        expected_metrics={7: (2, 1), 14: (2, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_undo_a_change(temp_repo_path):
+    """Tests undoing a change by reverting to a previous version of a line."""
+    scenario = create_single_file_scenario(
+        name="Undo a Change",
+        description="v1 -> v2 -> v1. The first v1 and v2 are churn. The final v1 is stable.",
+        file_name="case_undo_change.txt",
+        actions=[
+            ("v1", "feat: add v1", 1),
+            ("v2", "feat: modify to v2", 5),
+            ("v1", "feat: revert to v1", 10),
+        ],
+        expected_metrics={7: (2, 1), 14: (2, 1)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_file_rename(temp_repo_path):
+    """Tests file rename, which is a deletion and an addition."""
+    scenario = ChurnScenario(
+        name="File Rename",
+        description="Renaming a file should count the line in the old file as churned and the new one as stable.",
+        history=[
+            Commit(
+                message="feat: add line to be renamed",
+                days_offset=2,
+                changes=[FileChange("old_name.txt", "line in old file")],
+            ),
+            Commit(
+                message="refactor: rename file",
+                days_offset=10,
+                changes=[
+                    FileChange("old_name.txt", ""),
+                    FileChange("new_name.txt", "line in old file"),
+                ],
+            ),
+        ],
+        expected_metrics={
+            "old_name.txt": {7: (0, 1), 14: (1, 0)},
+            "new_name.txt": {7: (0, 1), 14: (0, 1)},
+        },
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_delete_middle_identical_line(temp_repo_path):
+    """Tests deleting one of three identical lines."""
+    scenario = create_single_file_scenario(
+        name="Delete Middle Identical Line",
+        description="Deleting the middle of 3 identical lines should count 1 churn, 2 stable.",
+        file_name="case_delete_middle_identical.txt",
+        actions=[
+            ("line\nline\nline", "feat: add three identical lines", 1),
+            ("line\nline", "fix: remove middle line", 5),
+        ],
+        expected_metrics={7: (1, 2), 14: (1, 2)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_swap_distinct_lines(temp_repo_path):
+    """Tests that swapping two lines counts as two churned and two new stable lines."""
+    scenario = create_single_file_scenario(
+        name="Swap Distinct Lines",
+        description="Swapping line_A and line_B is two deletions and two additions.",
+        file_name="case_swap_lines.txt",
+        actions=[
+            ("line_A\nline_B", "feat: add A and B", 2),
+            ("line_B\nline_A", "refactor: swap A and B", 6),
+        ],
+        expected_metrics={7: (2, 2), 14: (2, 2)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
+
+
+def test_delete_first_add_last(temp_repo_path):
+    """Tests positional changes with identical lines."""
+    scenario = create_single_file_scenario(
+        name="Delete First, Add Last",
+        description="Deleting a line from the top and adding an identical one to the bottom.",
+        file_name="case_delete_first_add_last.txt",
+        actions=[
+            ("line\nline", "feat: add two lines", 3),
+            ("line", "fix: remove first line", 7),
+            ("line\nline", "feat: add line at the end", 11),
+        ],
+        expected_metrics={7: (1, 2), 14: (1, 2)},
+    )
+    run_churn_test_scenario(scenario, temp_repo_path)
