@@ -57,6 +57,7 @@ def parse_args():
     parser.add_argument('--clone-path-column', default='clone_path', help="Name of the column with the path to the cloned repo.")
     parser.add_argument('--matched-file-path-column', default='matched_file_path', help="Name of the column with the path to the repo's matched file list.")
     parser.add_argument('--clone-status-column', default='clone_status', help="Name of the column with the clone status.")
+    parser.add_argument('--no-summaries', action='store_true', help="Only generate per-project metric files, skip global summaries.")
 
     return parser.parse_args()
 
@@ -157,19 +158,15 @@ def process_repository_task(task: dict):
         return {"url": url, "status": "Failed", "message": str(e)}
 
 
-def write_detailed_reports(output_dir: Path, results: list, tool_patterns: dict):
+def write_detailed_reports(output_dir: Path, results: list, tool_patterns: dict, skip_summaries: bool = False):
     """
     Writes the detailed, original-style reports to the specified directory.
     """
     print("Writing detailed reports...")
     projects_dir = output_dir / "projects"
-    tools_dir = output_dir / "tools"
     projects_dir.mkdir(parents=True, exist_ok=True)
-    tools_dir.mkdir(parents=True, exist_ok=True)
 
-    global_summary_rows = []
-    tool_adoption_map = {tool: {} for tool in tool_patterns.keys()}
-
+    # This part always runs, as it generates the per-project files needed for aggregation.
     for result in results:
         if result.get("status") != "Success" or not result.get("metrics"):
             continue
@@ -193,6 +190,28 @@ def write_detailed_reports(output_dir: Path, results: list, tool_patterns: dict)
                     m['lines'], m['modifications']
                 ])
 
+    if skip_summaries:
+        print("Skipping global summary generation as requested.")
+        return
+
+    # --- The following summary generation is skipped if --no-summaries is used ---
+    print("Generating global summaries...")
+    tools_dir = output_dir / "tools"
+    tools_dir.mkdir(parents=True, exist_ok=True)
+
+    global_summary_rows = []
+    tool_adoption_map = {tool: {} for tool in tool_patterns.keys()}
+
+    for result in results:
+        if result.get("status") != "Success" or not result.get("metrics"):
+            continue
+        
+        url = result["url"]
+        repo_name = get_repo_name_from_url(url)
+        if not repo_name:
+            continue # Already warned above
+
+        metrics = result["metrics"]
         # Aggregates for global and tool summaries
         repo_total_lines = sum(m['lines'] for m in metrics)
         repo_total_mods = sum(m['modifications'] for m in metrics)
@@ -208,6 +227,7 @@ def write_detailed_reports(output_dir: Path, results: list, tool_patterns: dict)
             tool_timestamps = [m['added_timestamp'] for m in metrics if m['tool_name'] == tool and m['added_timestamp'] is not None]
             if tool_timestamps:
                 tool_adoption_map[tool][repo_name] = min(tool_timestamps)
+
 
     # Write global summary CSV
     global_csv_path = output_dir / "global_summary.csv"
@@ -356,7 +376,12 @@ def main():
 
     # --- Write Optional Detailed Reports ---
     if args.detailed_reports_dir:
-        write_detailed_reports(Path(args.detailed_reports_dir), results, tool_patterns)
+        write_detailed_reports(
+            Path(args.detailed_reports_dir), 
+            results, 
+            tool_patterns, 
+            skip_summaries=args.no_summaries
+        )
 
     print("\nMetadata extraction complete!")
 

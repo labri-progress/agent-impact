@@ -143,31 +143,6 @@ def write_tool_details(output_dir: str, tool_name: str, detailed_results: Dict[s
             writer.writerow(row)
 
 
-def write_adoption_statistics(output_dir: str, tool_summary: Dict[str, Dict[str, int]], all_tools: List[str], total_repos: int, repos_with_tools: set):
-    output_file = Path(output_dir) / 'adoption_statistics.csv'
-    with open(output_file, 'w', newline='', encoding='utf-8') as f:
-        writer = csv.writer(f)
-        writer.writerow(['metric', 'value', 'percentage'])
-
-        repos_using_any_tool = len(repos_with_tools)
-        any_tool_pct = (repos_using_any_tool / total_repos *
-                        100) if total_repos else 0
-
-        writer.writerow(['total_repositories_analyzed', total_repos, '100.0%'])
-        writer.writerow(
-            ['repos_using_any_tool', repos_using_any_tool, f'{any_tool_pct:.1f}%'])
-        writer.writerow(['repos_using_no_tools', total_repos -
-                        repos_using_any_tool, f'{100 - any_tool_pct:.1f}%'])
-        writer.writerow([])
-
-        for tool_name in all_tools:
-            # Count how many of the repos that had *any* tool, had *this specific* tool.
-            count = sum(1 for repo_name in repos_with_tools if tool_name in tool_summary.get(
-                repo_name, {}))
-            pct = (count / total_repos * 100) if total_repos else 0
-            writer.writerow([f'{tool_name}_adoption', count, f'{pct:.1f}%'])
-
-
 def main():
     parser = argparse.ArgumentParser(
         description='Analyze repository file lists for tool usage, enriching an input manifest CSV.')
@@ -309,15 +284,6 @@ def main():
             for tool_name, patterns in tool_patterns.items():
                 write_tool_details(str(report_dir), tool_name,
                                    detailed_results_reports, patterns)
-
-            # Pass the correct total and the set of adopters to the stats function
-            write_adoption_statistics(
-                str(report_dir),
-                tool_summary_reports,
-                all_tools,
-                total_processed_repos,
-                repos_with_tools_found
-            )
         else:
             print("No tools detected, skipping detailed reports.")
 

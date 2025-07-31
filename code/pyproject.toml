@@ -26,6 +26,7 @@ partial-clone-repos = "adoption.partial_clone_repos:main"
 extract-pattern-metadata = "adoption.extract_pattern_metadata:main"
 generate-visualizations = "adoption.generate_visualizations:main"
 create-comparison-report = "adoption.create_comparison_report:main"
+generate-summary-reports = "adoption.generate_summary_reports:main"
 run-productivity-pipeline = "productivity.run_productivity_pipeline:main"
 
 [build-system]
