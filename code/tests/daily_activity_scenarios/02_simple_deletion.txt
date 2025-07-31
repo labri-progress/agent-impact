@@ -1,0 +1,30 @@
+# SCENARIO: A single author deletes a file.
+# EXPECTATIONS:
+# - One output row for the author on the correct date.
+# - lines_added should be 0.
+# - lines_removed should be the number of lines in the deleted file.
+
+# --- Git History ---
+# author: John Doe <john.doe@example.com>
+# date: 2024-03-15
+# message: feat: Add initial file
+
+FILE: main.py
++print("hello world")
++print("more code")
+
+# author: John Doe <john.doe@example.com>
+# date: 2024-03-16
+# message: refactor: Remove obsolete file
+
+FILE: main.py
+
+# --- Analysis Parameters ---
+start_date: 2024-01-01
+end_date: 2024-12-31
+main_branch_only: true
+
+# --- Expected Output (CSV) ---
+date,author_email,author_type,lines_added,lines_removed
+2024-03-15,john.doe@example.com,human,2,0
+2024-03-16,john.doe@example.com,human,0,2

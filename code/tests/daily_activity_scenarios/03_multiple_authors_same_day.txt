@@ -1,0 +1,40 @@
+# SCENARIO: Two authors make separate commits on the same day.
+# EXPECTATIONS:
+# - Two output rows, one for each author, for the same date.
+# - Each row should correctly sum the activity for that author on that day.
+
+# --- Git History ---
+# author: Alice <alice@example.com>
+# date: 2024-05-20
+# message: feat: Add feature A
+
+FILE: feature_a.py
++def feature_a():
++    return "A"
+
+# author: Bob <bob@example.com>
+# date: 2024-05-20
+# message: feat: Add feature B
+
+FILE: feature_b.py
++def feature_b():
++    return "B"
+
+# author: Alice <alice@example.com>
+# date: 2024-05-20
+# message: fix: Correct feature A
+
+FILE: feature_a.py
++def feature_a():
++    # A correction
++    return "A_fixed"
+
+# --- Analysis Parameters ---
+start_date: 2024-01-01
+end_date: 2024-12-31
+main_branch_only: true
+
+# --- Expected Output (CSV) ---
+date,author_email,author_type,lines_added,lines_removed
+2024-05-20,alice@example.com,human,3,1
+2024-05-20,bob@example.com,human,2,0

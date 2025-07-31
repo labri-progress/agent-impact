@@ -1,0 +1,30 @@
+# SCENARIO: A commit is made outside the analysis date range.
+# EXPECTATIONS:
+# - The commit from 2023 should be ignored.
+# - Only the commit from 2024 should appear in the output.
+
+# --- Git History ---
+# author: Dave <dave@example.com>
+# date: 2023-12-25
+# message: feat: Add old feature
+
+FILE: old_feature.py
++def old():
++    pass
+
+# author: Dave <dave@example.com>
+# date: 2024-01-05
+# message: feat: Add new feature
+
+FILE: new_feature.py
++def new():
++    pass
+
+# --- Analysis Parameters ---
+start_date: 2024-01-01
+end_date: 2024-12-31
+main_branch_only: true
+
+# --- Expected Output (CSV) ---
+date,author_email,author_type,lines_added,lines_removed
+2024-01-05,dave@example.com,human,2,0

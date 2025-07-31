@@ -131,6 +131,73 @@ class GitRepository:
 
         return commits
 
+    def get_commit_stats(self, include_merges: bool = False, start_date: Optional[datetime] = None, end_date: Optional[datetime] = None, all_branches: bool = True) -> List[Dict]:
+        """
+        Gets commit statistics, including lines added and removed.
+        """
+        log_command = [
+            'log', '--pretty=format:%H|%P|%an|%ae|%ad', '--shortstat', '--date=iso']
+        if all_branches:
+            log_command.append('--all')
+        if not include_merges:
+            log_command.append('--no-merges')
+        if start_date:
+            log_command.append(f'--since={start_date.isoformat()}')
+        if end_date:
+            log_command.append(f'--until={end_date.isoformat()}')
+
+        log_output = self.run_command(log_command)
+        if not log_output:
+            return []
+
+        commits = []
+        current_commit = None
+
+        for line in log_output.split('\n'):
+            if '|' in line and len(line.split('|')) >= 4:
+                if current_commit:
+                    commits.append(current_commit)
+
+                parts = line.split('|', 4)
+                commit_hash = parts[0].strip()
+
+                if not is_valid(commit_hash):
+                    current_commit = None
+                    continue
+
+                parent_hashes = parts[1].strip().split()
+
+                try:
+                    date_obj = datetime.fromisoformat(
+                        parts[4].replace(' ', 'T', 1))
+                except ValueError:
+                    current_commit = None
+                    continue
+
+                current_commit = {
+                    'hash': commit_hash,
+                    'parents': parent_hashes,
+                    'author': parts[2],
+                    'email': parts[3],
+                    'date': date_obj,
+                    'added_lines': 0,
+                    'deleted_lines': 0,
+                }
+            elif current_commit and 'insertion' in line:
+                parts = line.strip().split(',')
+                for part in parts:
+                    part = part.strip()
+                    if 'insertion' in part:
+                        current_commit['added_lines'] = int(part.split(' ')[0])
+                    elif 'deletion' in part:
+                        current_commit['deleted_lines'] = int(
+                            part.split(' ')[0])
+
+        if current_commit:
+            commits.append(current_commit)
+
+        return commits
+
     def get_github_url(self) -> str:
         """Gets the GitHub URL of the repository."""
         remote_url = self.run_command(['remote', 'get-url', 'origin'])

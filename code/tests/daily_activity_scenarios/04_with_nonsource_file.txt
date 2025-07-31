@@ -1,0 +1,23 @@
+# SCENARIO: An author commits a source file and a non-source file (image).
+# EXPECTATIONS:
+# - The analysis should only count the lines from the source file.
+
+# --- Git History ---
+# author: Carol <carol@example.com>
+# date: 2024-06-10
+# message: feat: Add script and an image asset
+
+FILE: script.js
++console.log("hello");
+
+FILE: logo.png
++...binary content...
+
+# --- Analysis Parameters ---
+start_date: 2024-01-01
+end_date: 2024-12-31
+main_branch_only: true
+
+# --- Expected Output (CSV) ---
+date,author_email,author_type,lines_added,lines_removed
+2024-06-10,carol@example.com,human,1,0

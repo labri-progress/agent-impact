@@ -1,0 +1,23 @@
+# SCENARIO: A single author adds a new file with content.
+# EXPECTATIONS:
+# - One output row for the author on the correct date.
+# - lines_added should be the number of lines in the file.
+# - lines_removed should be 0.
+
+# --- Git History ---
+# author: John Doe <john.doe@example.com>
+# date: 2024-03-15
+# message: feat: Add initial file
+
+FILE: main.py
++print("hello world")
++print("more code")
+
+# --- Analysis Parameters ---
+start_date: 2024-01-01
+end_date: 2024-12-31
+main_branch_only: true
+
+# --- Expected Output (CSV) ---
+date,author_email,author_type,lines_added,lines_removed
+2024-03-15,john.doe@example.com,human,2,0

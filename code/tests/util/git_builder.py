@@ -31,13 +31,15 @@ class GitRepoBuilder:
         if env:
             base_env.update(env)
         
-        subprocess.run(
+        result = subprocess.run(
             ['git'] + command, 
             cwd=self.repo_path, 
             check=True, 
             env=base_env,
-            capture_output=True # Suppress stdout/stderr from appearing in test logs
+            capture_output=True, # Suppress stdout/stderr from appearing in test logs
+            text=True
         )
+        return result.stdout.strip()
 
     def make_commit(self, changes: List[FileChange], author: str, date: datetime, message: str):
         """
@@ -47,21 +49,19 @@ class GitRepoBuilder:
         staged_files = []
         for change in changes:
             file_path = os.path.join(self.repo_path, change.file_name)
-            if change.content:
+            if change.content is not None:
                 # Create/overwrite file
+                os.makedirs(os.path.dirname(file_path), exist_ok=True)
                 with open(file_path, 'w') as f:
                     f.write(change.content)
                 staged_files.append(change.file_name)
             elif os.path.exists(file_path):
-                # Delete file if content is empty and file exists
+                # Delete file if content is None and file exists
                 os.remove(file_path)
                 staged_files.append(change.file_name)
 
         if not staged_files:
-            # Handle commits that might not change files but should still be recorded (e.g., empty commit)
-            # For now, we assume a commit must have file changes.
-            # If empty commits are needed, the command would be `git commit --allow-empty -m "message"`
-            return
+            return None
 
         # Stage all changed files
         self._run_git_command(['add'] + staged_files)
@@ -81,3 +81,4 @@ class GitRepoBuilder:
 
         # Create the commit with the specified message and overridden date/author
         self._run_git_command(['commit', '-m', message], env=commit_env)
+        return self._run_git_command(['rev-parse', 'HEAD'])
