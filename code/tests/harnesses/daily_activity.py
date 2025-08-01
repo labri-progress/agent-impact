@@ -2,7 +2,7 @@
 import os
 import csv
 import pytest
-from datetime import datetime
+from datetime import datetime, date
 import pytz
 from typing import Any, Dict, List, NamedTuple
 from aie.git.repository import GitRepository
@@ -13,7 +13,7 @@ from aie.io import csv as csv_utils
 
 
 class DailyActivityExpectedRow(NamedTuple):
-    date: str
+    date: date
     author_email: str
     author_type: str
     lines_added: int
@@ -46,14 +46,16 @@ class DailyActivityHarness(ScenarioHarness):
                 "Daily activity scenario must contain an expectation of type 'daily_activity'.")
 
         params = daily_activity_expectation.data.get('parameters', {})
-        print(f"DEBUG: params = {params}") # Added debug print
-        
+        # print(f"DEBUG: params = {params}") # Added debug print
+
         start_date_str = params.get('start_date')
         end_date_str = params.get('end_date')
-        print(f"DEBUG: start_date_str = {start_date_str}, end_date_str = {end_date_str}") # Added debug print
+        # print(f"DEBUG: start_date_str = {start_date_str}, end_date_str = {end_date_str}") # Added debug print
 
-        start_date = datetime.combine(start_date_str, datetime.min.time()).replace(tzinfo=pytz.UTC) if start_date_str else START_DATE
-        end_date = datetime.combine(end_date_str, datetime.min.time()).replace(tzinfo=pytz.UTC) if end_date_str else END_DATE
+        start_date = datetime.combine(start_date_str, datetime.min.time()).replace(
+            tzinfo=pytz.UTC) if start_date_str else START_DATE
+        end_date = datetime.combine(end_date_str, datetime.min.time()).replace(
+            tzinfo=pytz.UTC) if end_date_str else END_DATE
         # Default to True if not specified
         main_branch_only = params.get('main_branch_only', True)
 
@@ -94,8 +96,11 @@ class DailyActivityHarness(ScenarioHarness):
         # Convert actual_sorted to DailyActivityExpectedRow for direct comparison
         actual_converted = []
         for row in actual_sorted:
+            # The analyzer returns date as a string 'YYYY-MM-DD', convert it to a date object
+            activity_date = datetime.strptime(
+                row['date'], '%Y-%m-%d').date() if isinstance(row['date'], str) else row['date']
             actual_converted.append(DailyActivityExpectedRow(
-                date=row['date'],
+                date=activity_date,
                 author_email=row['author_email'],
                 author_type=row['author_type'],
                 lines_added=int(row['lines_added']),
@@ -108,4 +113,3 @@ class DailyActivityHarness(ScenarioHarness):
                 f"Expected: {expected_sorted}\n"
                 f"Actual: {actual_converted}"
             )
-

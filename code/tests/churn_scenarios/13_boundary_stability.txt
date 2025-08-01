@@ -10,7 +10,7 @@ days_offset: 0
 stable_at_boundary
 
 # --- COMMIT 2 ---
-message: fix: remove boundary stable line
+message: 'fix: remove boundary stable line'
 author: Alice <alice@example.com>
 days_offset: 15
 --- file: case_boundary_stability.txt ---

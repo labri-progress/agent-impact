@@ -20,7 +20,7 @@ line_b
 line_c
 
 # --- COMMIT 3 ---
-message: refactor: remove line_c
+message: 'refactor: remove line_c'
 author: Alice <alice@example.com>
 days_offset: 9
 --- file: case_multiple_churn_events.txt ---

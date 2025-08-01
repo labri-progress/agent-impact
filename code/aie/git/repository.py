@@ -80,9 +80,11 @@ class GitRepository:
         if not include_merges:
             log_command.append('--no-merges')
         if start_date:
-            log_command.append(f'--since={start_date.isoformat()}')
+            log_command.append(
+                f"--since={start_date.strftime('%Y-%m-%d %H:%M:%S')}")
         if end_date:
-            log_command.append(f'--until={end_date.isoformat()}')
+            log_command.append(
+                f"--until={end_date.strftime('%Y-%m-%d %H:%M:%S')}")
 
         log_output = self.run_command(log_command)
         if not log_output:

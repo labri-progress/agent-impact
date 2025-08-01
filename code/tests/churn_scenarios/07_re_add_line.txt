@@ -3,7 +3,7 @@ name: Re-adding a Line
 description: A line is added, deleted (churn), and then added again (stable).
 
 # --- COMMIT 1 ---
-message: feat: add line
+message: 'feat: add line'
 author: Alice <alice@example.com>
 days_offset: 1
 --- file: edge_case_re_add.txt ---
@@ -17,7 +17,7 @@ days_offset: 4
 (empty)
 
 # --- COMMIT 3 ---
-message: feat: add line back
+message: 'feat: add line back'
 author: Alice <alice@example.com>
 days_offset: 19
 --- file: edge_case_re_add.txt ---

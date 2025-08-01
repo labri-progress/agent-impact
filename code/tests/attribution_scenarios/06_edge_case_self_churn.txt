@@ -12,7 +12,7 @@ metadata:
 mistake
 
 # --- COMMIT 2 ---
-message: fix: delete mistake
+message: 'fix: delete mistake'
 author: "Alice <human@example.com>"
 days_offset: 3
 metadata:

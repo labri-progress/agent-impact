@@ -18,7 +18,7 @@ days_offset: 6
 metadata:
   category: human
 --- file: edge_case_multi_author_churn.txt ---
-(deleted)
+'(deleted)'
 
 # --- COMMIT 3 ---
 message: feat: add line again
@@ -36,7 +36,7 @@ days_offset: 12
 metadata:
   category: human
 --- file: edge_case_multi_author_churn.txt ---
-(deleted)
+'(deleted)'
 
 # --- EXPECTATIONS ---
 - type: attribution

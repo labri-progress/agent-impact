@@ -10,7 +10,7 @@ days_offset: 0
 content
 
 # --- COMMIT 2 ---
-message: feat: unrelated change
+message: 'feat: unrelated change'
 author: Bob <bob@example.com>
 days_offset: 4
 --- file: another_file.txt ---

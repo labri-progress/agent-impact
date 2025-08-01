@@ -4,6 +4,7 @@ from datetime import datetime
 from typing import List
 from tests.util.scenario_types import FileState
 
+
 class GitRepoBuilder:
     """A helper class to programmatically build a Git repository for testing."""
 
@@ -12,7 +13,7 @@ class GitRepoBuilder:
         self.repo_path = repo_path
         if not os.path.exists(self.repo_path):
             os.makedirs(self.repo_path)
-        
+
         # Initialize a new git repository
         self._run_git_command(['init'])
         # Create and checkout the 'main' branch immediately
@@ -24,7 +25,7 @@ class GitRepoBuilder:
     def _run_git_command(self, command: list, env: dict = None, check: bool = True):
         """
         Runs a Git command in the repository's directory.
-        
+
         Args:
             command: The Git command to run as a list of strings.
             env: Optional dictionary of environment variables for the command.
@@ -32,23 +33,24 @@ class GitRepoBuilder:
         base_env = os.environ.copy()
         if env:
             base_env.update(env)
-        
+
         result = subprocess.run(
-            ['git'] + command, 
-            cwd=self.repo_path, 
-            capture_output=True, 
+            ['git'] + command,
+            cwd=self.repo_path,
+            capture_output=True,
             text=True,
-            check=check, 
+            check=check,
             env=base_env,
             encoding='utf-8',
             errors='ignore'
         )
-        print(f"DEBUG GIT COMMAND: {' '.join(['git'] + command)}")
-        print(f"DEBUG GIT STDOUT: {result.stdout.strip()}")
-        print(f"DEBUG GIT STDERR: {result.stderr.strip()}")
-        print(f"DEBUG GIT EXIT CODE: {result.returncode}")
+        # print(f"DEBUG GIT COMMAND: {' '.join(['git'] + command)}")
+        # print(f"DEBUG GIT STDOUT: {result.stdout.strip()}")
+        # print(f"DEBUG GIT STDERR: {result.stderr.strip()}")
+        # print(f"DEBUG GIT EXIT CODE: {result.returncode}")
         if check and result.returncode != 0:
-            raise subprocess.CalledProcessError(result.returncode, ['git'] + command, output=result.stdout, stderr=result.stderr)
+            raise subprocess.CalledProcessError(
+                result.returncode, ['git'] + command, output=result.stdout, stderr=result.stderr)
         return result.stdout.strip()
 
     def make_commit(self, changes: List[FileState], author: str, date: datetime, message: str):
@@ -92,5 +94,5 @@ class GitRepoBuilder:
         # Create the commit with the specified message and overridden date/author
         self._run_git_command(['commit', '-m', message], env=commit_env)
         commit_hash = self._run_git_command(['rev-parse', 'HEAD'])
-        
+
         return commit_hash

@@ -18,7 +18,7 @@ print("one")
 print("two")
 
 # --- COMMIT 3 ---
-message: fix: remove one
+message: 'fix: remove one'
 author: Alice <alice@example.com>
 days_offset: 7
 --- file: case_interleaved_changes.py ---

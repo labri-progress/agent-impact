@@ -18,7 +18,7 @@ days_offset: 7
 line
 
 # --- COMMIT 3 ---
-message: feat: add line at the end
+message: 'feat: add line at the end'
 author: Alice <alice@example.com>
 days_offset: 11
 --- file: case_delete_first_add_last.txt ---

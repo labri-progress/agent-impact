@@ -11,7 +11,7 @@ line_A
 line_B
 
 # --- COMMIT 2 ---
-message: refactor: swap A and B
+message: 'refactor: swap A and B'
 author: Alice <alice@example.com>
 days_offset: 6
 --- file: case_swap_lines.txt ---

@@ -1,7 +1,8 @@
 # tests/util/harness.py
 import pytest
 from typing import Any
-from datetime import timedelta
+from datetime import timedelta, datetime, date
+import pytz
 
 from tests.util.scenario_types import TestScenario, START_DATE
 from tests.util.git_builder import GitRepoBuilder
@@ -20,10 +21,25 @@ class ScenarioHarness:
         self.builder = GitRepoBuilder(repo_path)
         self.failures = []
 
+    def get_analysis_start_date(self) -> datetime:
+        """
+        Extracts the start_date from the first relevant expectation in the scenario.
+        This allows commit dates to be relative to the analysis window.
+        """
+        for exp in self.scenario.expectations:
+            params = exp.data.get('parameters', {})
+            if 'start_date' in params:
+                start_date_obj = params['start_date']
+                if isinstance(start_date_obj, date):
+                    return datetime.combine(start_date_obj, datetime.min.time()).replace(tzinfo=pytz.UTC)
+        # Fallback to the global START_DATE if no specific date is found
+        return START_DATE
+
     def setup_repo(self):
         """Builds the Git repository history from the scenario."""
+        scenario_start_date = self.get_analysis_start_date()
         for commit_spec in self.scenario.history:
-            commit_date = START_DATE + timedelta(days=commit_spec.days_offset)
+            commit_date = scenario_start_date + timedelta(days=commit_spec.days_offset)
             self.builder.make_commit(
                 changes=commit_spec.changes,
                 message=commit_spec.message,

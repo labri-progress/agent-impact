@@ -17,7 +17,7 @@ days_offset: 5
 v2
 
 # --- COMMIT 3 ---
-message: feat: revert to v1
+message: 'feat: revert to v1'
 author: Alice <alice@example.com>
 days_offset: 10
 --- file: case_undo_change.txt ---

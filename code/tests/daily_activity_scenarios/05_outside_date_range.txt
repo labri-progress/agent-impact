@@ -3,7 +3,7 @@ name: Outside Date Range
 description: A commit is made outside the analysis date range.
 
 # --- COMMIT 1 ---
-message: feat: Add old feature
+message: "feat: Add old feature"
 author: Dave <dave@example.com>
 days_offset: -372 # 2023-12-25 is 372 days before 2025-01-01 (START_DATE)
 changes:
@@ -13,7 +13,7 @@ changes:
           pass
 
 # --- COMMIT 2 ---
-message: feat: Add new feature
+message: "feat: Add new feature"
 author: Dave <dave@example.com>
 days_offset: 4 # 2024-01-05 is 4 days after 2025-01-01 (START_DATE)
 changes:

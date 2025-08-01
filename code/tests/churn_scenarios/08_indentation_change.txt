@@ -18,7 +18,7 @@ days_offset: 2
     indented_line
 
 # --- COMMIT 3 ---
-message: fix: remove less indented
+message: 'fix: remove less indented'
 author: Alice <alice@example.com>
 days_offset: 7
 --- file: edge_case_indentation.py ---

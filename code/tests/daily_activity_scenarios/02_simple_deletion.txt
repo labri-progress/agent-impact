@@ -3,7 +3,7 @@ name: Simple Deletion
 description: A single author deletes a file.
 
 # --- COMMIT 1 ---
-message: feat: Add initial file
+message: "feat: Add initial file"
 author: John Doe <john.doe@example.com>
 days_offset: 0
 changes:
@@ -13,7 +13,7 @@ changes:
       print("more code")
 
 # --- COMMIT 2 ---
-message: refactor: Remove obsolete file
+message: "refactor: Remove obsolete file"
 author: John Doe <john.doe@example.com>
 days_offset: 1 # One day after the first commit
 changes:
@@ -27,12 +27,12 @@ changes:
     end_date: 2024-12-31
     main_branch_only: true
   expected_output:
-    - date: 2024-03-15
+    - date: 2024-01-01
       author_email: john.doe@example.com
       author_type: human
       lines_added: 2
       lines_removed: 0
-    - date: 2024-03-16
+    - date: 2024-01-02
       author_email: john.doe@example.com
       author_type: human
       lines_added: 0

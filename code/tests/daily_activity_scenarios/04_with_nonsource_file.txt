@@ -3,7 +3,7 @@ name: With Non-Source File
 description: An author commits a source file and a non-source file (image).
 
 # --- COMMIT 1 ---
-message: feat: Add script and an image asset
+message: "feat: Add script and an image asset"
 author: Carol <carol@example.com>
 days_offset: 0
 changes:
@@ -20,7 +20,7 @@ changes:
     end_date: 2024-12-31
     main_branch_only: true
   expected_output:
-    - date: 2024-06-10
+    - date: 2024-01-01
       author_email: carol@example.com
       author_type: human
       lines_added: 1

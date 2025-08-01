@@ -22,7 +22,7 @@ def fn2():
     return 0
 
 # --- COMMIT 3 ---
-message: refactor: remove first return
+message: 'refactor: remove first return'
 author: Alice <alice@example.com>
 days_offset: 8
 --- file: edge_case_identical_lines.py ---

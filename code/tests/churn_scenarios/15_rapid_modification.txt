@@ -17,7 +17,7 @@ days_offset: 2
 v2
 
 # --- COMMIT 3 ---
-message: fix: modify to v3
+message: 'fix: modify to v3'
 author: Alice <alice@example.com>
 days_offset: 4
 --- file: case_modification_rapid.txt ---

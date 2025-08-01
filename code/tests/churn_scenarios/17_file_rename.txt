@@ -10,7 +10,7 @@ days_offset: 2
 line in old file
 
 # --- COMMIT 2 ---
-message: refactor: rename file
+message: 'refactor: rename file'
 author: Alice <alice@example.com>
 days_offset: 10
 --- file: old_name.txt ---

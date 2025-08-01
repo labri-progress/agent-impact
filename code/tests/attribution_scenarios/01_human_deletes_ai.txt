@@ -12,7 +12,7 @@ metadata:
 ai_feature_code
 
 # --- COMMIT 2 ---
-message: refactor: delete ai file
+message: 'refactor: delete ai file'
 author: "Alice <human@example.com>"
 days_offset: 7
 metadata:

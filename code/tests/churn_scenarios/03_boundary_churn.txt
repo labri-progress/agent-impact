@@ -10,7 +10,7 @@ days_offset: 0
 churn_at_boundary
 
 # --- COMMIT 2 ---
-message: fix: remove boundary line
+message: 'fix: remove boundary line'
 author: Alice <alice@example.com>
 days_offset: 14
 --- file: case_boundary_churn.txt ---

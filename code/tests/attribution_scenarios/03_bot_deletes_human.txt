@@ -12,7 +12,7 @@ metadata:
 code_to_be_linted
 
 # --- COMMIT 2 ---
-message: style: delete file
+message: 'style: delete file'
 author: "LintBot <bot@example.com>"
 days_offset: 5
 metadata:

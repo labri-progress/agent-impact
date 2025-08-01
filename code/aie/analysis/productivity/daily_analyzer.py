@@ -33,10 +33,13 @@ class DailyActivityAnalyzer:
         """Loads commit classifications from the given CSV file."""
         categories = {}
         try:
-            classifications = csv_utils.read_csv(categories_csv)
+            classifications = csv_utils.read_csv(categories_csv, expect_headers=True)
             for row in classifications:
-                if len(row) >= 2:
-                    categories[row[0]] = row[1]
+                # Assuming the CSV has 'commit' and 'type' columns
+                commit_hash = row.get('commit')
+                category_type = row.get('type')
+                if commit_hash and category_type:
+                    categories[commit_hash] = category_type
         except FileNotFoundError:
             print(f"Warning: Categories file not found at {categories_csv}, all authors will be 'human'.")
         except Exception as e:

@@ -3,7 +3,7 @@ name: Simple Stability
 description: A line is added and remains for the entire analysis period.
 
 # --- COMMIT 1 ---
-message: feat: add stable line
+message: 'feat: add stable line'
 author: Bob <bob@example.com>
 days_offset: 1
 --- file: case_simple_stability.txt ---

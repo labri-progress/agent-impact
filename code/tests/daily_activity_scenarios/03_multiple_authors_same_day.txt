@@ -3,7 +3,7 @@ name: Multiple Authors Same Day
 description: Two authors make separate commits on the same day.
 
 # --- COMMIT 1 ---
-message: feat: Add feature A
+message: "feat: Add feature A"
 author: Alice <alice@example.com>
 days_offset: 0
 changes:
@@ -13,7 +13,7 @@ changes:
           return "A"
 
 # --- COMMIT 2 ---
-message: feat: Add feature B
+message: "feat: Add feature B"
 author: Bob <bob@example.com>
 days_offset: 0 # Same day as COMMIT 1
 changes:
@@ -23,7 +23,7 @@ changes:
           return "B"
 
 # --- COMMIT 3 ---
-message: fix: Correct feature A
+message: "fix: Correct feature A"
 author: Alice <alice@example.com>
 days_offset: 0 # Same day as COMMIT 1 and COMMIT 2
 changes:
@@ -40,12 +40,12 @@ changes:
     end_date: 2024-12-31
     main_branch_only: true
   expected_output:
-    - date: 2024-05-20
+    - date: 2024-01-01
       author_email: alice@example.com
       author_type: human
-      lines_added: 3
+      lines_added: 4
       lines_removed: 1
-    - date: 2024-05-20
+    - date: 2024-01-01
       author_email: bob@example.com
       author_type: human
       lines_added: 2

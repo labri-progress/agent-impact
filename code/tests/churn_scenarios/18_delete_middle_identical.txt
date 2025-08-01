@@ -12,7 +12,7 @@ line
 line
 
 # --- COMMIT 2 ---
-message: fix: remove middle line
+message: 'fix: remove middle line'
 author: Alice <alice@example.com>
 days_offset: 5
 --- file: case_delete_middle_identical.txt ---

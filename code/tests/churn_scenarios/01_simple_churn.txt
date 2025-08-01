@@ -3,14 +3,14 @@ name: Simple Churn
 description: A line is added and deleted within the 7-day window.
 
 # --- COMMIT 1 ---
-message: feat: add line
+message: 'feat: add line'
 author: Alice <alice@example.com>
 days_offset: 1
 --- file: case_simple_churn.txt ---
 short_lived_line
 
 # --- COMMIT 2 ---
-message: fix: remove line
+message: 'fix: remove line'
 author: Alice <alice@example.com>
 days_offset: 5
 --- file: case_simple_churn.txt ---

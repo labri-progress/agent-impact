@@ -12,7 +12,7 @@ metadata:
 stable_line_from_ai
 
 # --- COMMIT 2 ---
-message: feat: add human line
+message: 'feat: add human line'
 author: "Alice <human@example.com>"
 days_offset: 6
 metadata:

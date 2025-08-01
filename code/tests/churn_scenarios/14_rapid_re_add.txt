@@ -17,14 +17,14 @@ days_offset: 2
 (empty)
 
 # --- COMMIT 3 ---
-message: feat: add a back
+message: 'feat: add a back'
 author: Alice <alice@example.com>
 days_offset: 3
 --- file: case_churn_and_re_add.txt ---
 a
 
 # --- COMMIT 4 ---
-message: fix: remove a again
+message: 'fix: remove a again'
 author: Alice <alice@example.com>
 days_offset: 4
 --- file: case_churn_and_re_add.txt ---
