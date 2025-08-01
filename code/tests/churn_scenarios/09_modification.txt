@@ -1,15 +1,29 @@
+# --- HEADER ---
 name: Line Modification
 description: A line modification is a deletion and an addition.
----
-[COMMIT 1: feat: add original | days_offset: 0]
+
+# --- COMMIT 1 ---
+message: feat: add original
+author: Alice <alice@example.com>
+days_offset: 0
 --- file: edge_case_modification.txt ---
 original_line
 
-[COMMIT 2: fix: modify line | days_offset: 3]
+# --- COMMIT 2 ---
+message: fix: modify line
+author: Alice <alice@example.com>
+days_offset: 3
 --- file: edge_case_modification.txt ---
 modified_line
----
-[EXPECTED]
---- file: edge_case_modification.txt ---
-7: (1, 1)
-14: (1, 1)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: edge_case_modification.txt
+  window: 7
+  churned: 1
+  stable: 1
+- type: churn
+  file: edge_case_modification.txt
+  window: 14
+  churned: 1
+  stable: 1

@@ -6,3 +6,4 @@ tqdm
 pytz
 scipy
 statsmodels
+PyYAML

@@ -1,22 +1,39 @@
+# --- HEADER ---
 name: Multiple Churn Events
 description: Three lines are added, two are deleted at different times.
----
-[COMMIT 1: feat: add 3 lines | days_offset: 1]
+
+# --- COMMIT 1 ---
+message: feat: add 3 lines
+author: Alice <alice@example.com>
+days_offset: 1
 --- file: case_multiple_churn_events.txt ---
 line_a
 line_b
 line_c
 
-[COMMIT 2: refactor: remove line_a | days_offset: 5]
+# --- COMMIT 2 ---
+message: refactor: remove line_a
+author: Alice <alice@example.com>
+days_offset: 5
 --- file: case_multiple_churn_events.txt ---
 line_b
 line_c
 
-[COMMIT 3: refactor: remove line_c | days_offset: 9]
+# --- COMMIT 3 ---
+message: refactor: remove line_c
+author: Alice <alice@example.com>
+days_offset: 9
 --- file: case_multiple_churn_events.txt ---
 line_b
----
-[EXPECTED]
---- file: case_multiple_churn_events.txt ---
-7: (1, 2)
-14: (2, 1)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: case_multiple_churn_events.txt
+  window: 7
+  churned: 1
+  stable: 2
+- type: churn
+  file: case_multiple_churn_events.txt
+  window: 14
+  churned: 2
+  stable: 1

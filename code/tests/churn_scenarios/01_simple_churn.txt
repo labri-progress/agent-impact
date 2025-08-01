@@ -1,15 +1,29 @@
+# --- HEADER ---
 name: Simple Churn
 description: A line is added and deleted within the 7-day window.
----
-[COMMIT 1: feat: add line | days_offset: 1]
+
+# --- COMMIT 1 ---
+message: feat: add line
+author: Alice <alice@example.com>
+days_offset: 1
 --- file: case_simple_churn.txt ---
 short_lived_line
 
-[COMMIT 2: fix: remove line | days_offset: 5]
+# --- COMMIT 2 ---
+message: fix: remove line
+author: Alice <alice@example.com>
+days_offset: 5
 --- file: case_simple_churn.txt ---
 (empty)
----
-[EXPECTED]
---- file: case_simple_churn.txt ---
-7: (1, 0)
-14: (1, 0)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: case_simple_churn.txt
+  window: 7
+  churned: 1
+  stable: 0
+- type: churn
+  file: case_simple_churn.txt
+  window: 14
+  churned: 1
+  stable: 0

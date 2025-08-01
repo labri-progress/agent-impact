@@ -1,38 +1,37 @@
+# tests/test_daily_activity.py
 import pytest
 import os
 import shutil
 import tempfile
+
 from tests.util.scenario_parser import ScenarioParser
-from tests.util.daily_activity_harness import run_daily_activity_test_scenario
+from tests.harnesses.daily_activity import DailyActivityHarness
+from tests.util.scenario_types import TestScenario
 
-# --- Test Setup ---
-
-# Define the path to the scenario files, relative to this test file.
+# --- Constants ---
 SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "daily_activity_scenarios")
+TEST_REPO_BASE_DIR = os.path.abspath("tests/generated_repos/daily_activity")
 
-# Create a parser instance and load all scenarios.
-# This is done once when pytest collects the tests.
+# --- Test Setup: Load Scenarios ---
 parser = ScenarioParser()
-all_scenarios = parser.load_daily_activity_scenarios(SCENARIO_DIR)
+scenarios, scenario_ids = parser.load_scenarios(SCENARIO_DIR)
 
-@pytest.fixture
-def temp_repo_path():
-    """Creates a temporary directory for a test repo and cleans it up afterward."""
-    path = tempfile.mkdtemp()
-    yield path
-    shutil.rmtree(path)
+# --- Fixtures ---
+@pytest.fixture(scope="function")
+def test_repo_path(request):
+    repo_path = os.path.join(TEST_REPO_BASE_DIR, request.node.name)
+    if os.path.exists(repo_path):
+        shutil.rmtree(repo_path)
+    os.makedirs(repo_path, exist_ok=True)
+    yield repo_path
+    if not request.config.getoption("--keep-test-repo", default=False):
+        shutil.rmtree(repo_path)
 
-# --- Dynamic Test Generation ---
-
-@pytest.mark.parametrize(
-    "scenario",
-    all_scenarios,
-    ids=[s.name for s in all_scenarios]  # Use scenario names from files for clear test IDs
-)
-def test_daily_activity_from_file(scenario, temp_repo_path):
+# --- Test Cases ---
+@pytest.mark.parametrize("scenario", scenarios, ids=scenario_ids)
+def test_daily_activity_scenarios(scenario: TestScenario, test_repo_path: str):
     """
-    This single test function is parameterized by every scenario file found
-    in the daily_activity_scenarios directory. It calls the test harness to execute
-    the test defined in the loaded scenario.
+    Runs a single daily activity test scenario using the new harness.
     """
-    run_daily_activity_test_scenario(scenario, temp_repo_path)
+    harness = DailyActivityHarness(scenario, test_repo_path)
+    harness.run_test()

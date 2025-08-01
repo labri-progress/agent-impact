@@ -1,23 +1,27 @@
-# SCENARIO: An author commits a source file and a non-source file (image).
-# EXPECTATIONS:
-# - The analysis should only count the lines from the source file.
+# --- HEADER ---
+name: With Non-Source File
+description: An author commits a source file and a non-source file (image).
 
-# --- Git History ---
-# author: Carol <carol@example.com>
-# date: 2024-06-10
-# message: feat: Add script and an image asset
+# --- COMMIT 1 ---
+message: feat: Add script and an image asset
+author: Carol <carol@example.com>
+days_offset: 0
+changes:
+  - file_name: script.js
+    content: |
+      console.log("hello");
+  - file_name: logo.png
+    content: (binary) # Representing binary content
 
-FILE: script.js
-+console.log("hello");
-
-FILE: logo.png
-+...binary content...
-
-# --- Analysis Parameters ---
-start_date: 2024-01-01
-end_date: 2024-12-31
-main_branch_only: true
-
-# --- Expected Output (CSV) ---
-date,author_email,author_type,lines_added,lines_removed
-2024-06-10,carol@example.com,human,1,0
+# --- EXPECTATIONS ---
+- type: daily_activity
+  parameters:
+    start_date: 2024-01-01
+    end_date: 2024-12-31
+    main_branch_only: true
+  expected_output:
+    - date: 2024-06-10
+      author_email: carol@example.com
+      author_type: human
+      lines_added: 1
+      lines_removed: 0

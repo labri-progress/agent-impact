@@ -1,19 +1,16 @@
+# tests/test_churn_calculation.py
 import pytest
 import os
 import shutil
 import tempfile
+
 from tests.util.scenario_parser import ScenarioParser
-from tests.util.churn_harness import run_churn_test_scenario
+from tests.harnesses.churn import ChurnHarness
 
 # --- Test Setup ---
-
-# Define the path to the scenario files, relative to this test file.
 SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "churn_scenarios")
-
-# Create a parser instance and load all scenarios.
-# This is done once when pytest collects the tests.
 parser = ScenarioParser()
-all_scenarios = parser.load_scenarios(SCENARIO_DIR)
+all_scenarios, scenario_ids = parser.load_scenarios(SCENARIO_DIR)
 
 @pytest.fixture
 def temp_repo_path():
@@ -23,18 +20,16 @@ def temp_repo_path():
     shutil.rmtree(path)
 
 # --- Dynamic Test Generation ---
-
 @pytest.mark.parametrize(
     "scenario",
     all_scenarios,
-    ids=[s.name for s in all_scenarios]  # Use scenario names from files for clear test IDs
+    ids=scenario_ids
 )
 def test_churn_from_file(scenario, temp_repo_path):
     """
     This single test function is parameterized by every scenario file found
-    in the churn_scenarios directory. It calls the test harness to execute
+    in the churn_scenarios directory. It uses the ChurnHarness to execute
     the test defined in the loaded scenario.
     """
-    # The harness already handles collecting all failures within a scenario
-    # and reporting them together, satisfying the "don't fail early" requirement.
-    run_churn_test_scenario(scenario, temp_repo_path)
+    harness = ChurnHarness(scenario, temp_repo_path)
+    harness.run_test()

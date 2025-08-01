@@ -1,15 +1,29 @@
+# --- HEADER ---
 name: No Changes to File
 description: A file should remain stable if a commit does not modify it.
----
-[COMMIT 1: feat: add content | author: Alice <alice@example.com> | days_offset: 0]
+
+# --- COMMIT 1 ---
+message: feat: add content
+author: Alice <alice@example.com>
+days_offset: 0
 --- file: edge_case_no_changes.txt ---
 content
 
-[COMMIT 2: feat: unrelated change | author: Bob <bob@example.com> | days_offset: 4]
+# --- COMMIT 2 ---
+message: feat: unrelated change
+author: Bob <bob@example.com>
+days_offset: 4
 --- file: another_file.txt ---
 other stuff
----
-[EXPECTED]
---- file: edge_case_no_changes.txt ---
-7: (0, 1)
-14: (0, 1)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: edge_case_no_changes.txt
+  window: 7
+  churned: 0
+  stable: 1
+- type: churn
+  file: edge_case_no_changes.txt
+  window: 14
+  churned: 0
+  stable: 1

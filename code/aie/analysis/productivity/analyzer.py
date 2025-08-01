@@ -1,9 +1,10 @@
 # code/aie/analysis/productivity/analyzer.py
 import datetime
 from typing import List
+from collections import defaultdict
 
 from aie.analysis.filters import FileFilter, CommitFilter
-from .dataclasses import ProductivityMetrics
+from .dataclasses import ProductivityMetrics, ChurnMetrics
 from .processor import DiffProcessor
 from .category import CommitCategoryManager
 from .churn import ChurnAnalyzer
@@ -39,32 +40,72 @@ class GitProductivityAnalyzer:
 
             all_changes.extend(changes)
 
-        metrics = []
-        authors_and_categories = set((c.author, c.category)
-                                     for c in all_changes)
+        # Separate additions and deletions for attribution logic
+        additions = [c for c in all_changes if c.change_type == 'added']
+        deletions = [c for c in all_changes if c.change_type == 'deleted']
 
-        for author, category in authors_and_categories:
-            author_category_changes = [
-                c for c in all_changes if c.author == author and c.category == category]
+        # Group additions by author
+        additions_by_author = defaultdict(list)
+        for c in additions:
+            author_key = f"{c.author} <{c.author_email}>"
+            additions_by_author[author_key].append(c)
+
+        # --- Correctly handle attribution ---
+        # For each author, their churn is calculated based on THEIR additions
+        # and ALL deletions that occurred in the repository.
+        metrics = []
+        for author, author_additions in additions_by_author.items():
+            # The churn analyzer needs all deletions to correctly attribute churn
+            changes_for_author = author_additions + deletions
             
             churn_metrics_by_period = self.churn_analyzer.calculate_churn_metrics(
-                changes=author_category_changes,
+                changes=changes_for_author,
                 start_date=start_date,
                 end_date=end_date
             )
-
-            files_touched = len(
-                set(c.file_path for c in author_category_changes))
-            commits_in_period = len(
-                set(c.commit_hash for c in author_category_changes))
+            
+            # Aggregate other stats for this author
+            author_commits = {c.commit_hash for c in author_additions}
+            author_files = {c.file_path for c in author_additions}
+            # All additions from an author should have the same category
+            author_category = author_additions[0].category if author_additions else "default"
 
             metrics.append(ProductivityMetrics(
                 period_start=start_date,
                 period_end=end_date,
                 author=author,
-                category=category,
+                category=author_category,
                 churn_metrics=churn_metrics_by_period,
-                commits_analyzed=commits_in_period,
-                files_touched=files_touched
+                commits_analyzed=len(author_commits),
+                files_touched=len(author_files)
             ))
+            
+        # Also create metrics for authors who only deleted code
+        authors_with_additions = set(additions_by_author.keys())
+        authors_of_deletions = {f"{c.author} <{c.author_email}>" for c in deletions}
+        
+        authors_only_deleted = authors_of_deletions - authors_with_additions
+        
+        for author in authors_only_deleted:
+            author_deletions = [c for c in deletions if f"{c.author} <{c.author_email}>" == author]
+            author_commits = {c.commit_hash for c in author_deletions}
+            author_files = {c.file_path for c in author_deletions}
+            author_category = author_deletions[0].category if author_deletions else "default"
+            
+            # This author has no additions, so their churn/stable is 0, but we record their deletions
+            empty_churn_metrics = {
+                p: ChurnMetrics(lines_added=0, lines_deleted=len(author_deletions), lines_churned=0, lines_stable=0, churn_ratio=0.0)
+                for p in self.churn_analyzer.survival_thresholds.keys()
+            }
+
+            metrics.append(ProductivityMetrics(
+                period_start=start_date,
+                period_end=end_date,
+                author=author,
+                category=author_category,
+                churn_metrics=empty_churn_metrics,
+                commits_analyzed=len(author_commits),
+                files_touched=len(author_files)
+            ))
+
         return metrics

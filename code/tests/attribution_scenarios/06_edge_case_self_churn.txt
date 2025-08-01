@@ -1,14 +1,30 @@
+# --- HEADER ---
 name: Edge Case Self Churn
 description: A human deletes their own file shortly after creating it.
----
-[COMMIT 1: feat: add mistake | author: "Alice <human@example.com>" | category: "human" | days_offset: 1]
+
+# --- COMMIT 1 ---
+message: feat: add mistake
+author: "Alice <human@example.com>"
+days_offset: 1
+metadata:
+  category: human
 --- file: edge_case_self_churn.txt ---
 mistake
 
-[COMMIT 2: fix: delete mistake | author: "Alice <human@example.com>" | category: "human" | days_offset: 3]
+# --- COMMIT 2 ---
+message: fix: delete mistake
+author: "Alice <human@example.com>"
+days_offset: 3
+metadata:
+  category: human
 --- file: edge_case_self_churn.txt ---
-(empty)
----
-[EXPECTED]
---- window: 14 ---
-author: "Alice <human@example.com>", category: "human", lines_churned: 1, lines_deleted: 1, lines_stable: 0
+(deleted)
+
+# --- EXPECTATIONS ---
+- type: attribution
+  window: 14
+  author: "Alice <human@example.com>"
+  category: human
+  lines_churned: 1
+  lines_stable: 0
+  lines_deleted: 1

@@ -29,6 +29,7 @@ aie/analysis/productivity/__init__.py
 aie/analysis/productivity/analyzer.py
 aie/analysis/productivity/category.py
 aie/analysis/productivity/churn.py
+aie/analysis/productivity/daily_analyzer.py
 aie/analysis/productivity/dataclasses.py
 aie/analysis/productivity/processor.py
 aie/api/__init__.py
@@ -43,6 +44,7 @@ aie/utils/cloning.py
 aie/utils/parallel.py
 aie/utils/plotting.py
 productivity/__init__.py
+productivity/run_daily_activity_analysis.py
 productivity/run_productivity_pipeline.py
 quality/__init__.py
 quality/branch_analysis.py

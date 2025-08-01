@@ -2,7 +2,7 @@ import subprocess
 import os
 from datetime import datetime
 from typing import List
-from tests.util.churn_types import FileChange
+from tests.util.scenario_types import FileState
 
 class GitRepoBuilder:
     """A helper class to programmatically build a Git repository for testing."""
@@ -15,11 +15,13 @@ class GitRepoBuilder:
         
         # Initialize a new git repository
         self._run_git_command(['init'])
+        # Create and checkout the 'main' branch immediately
+        self._run_git_command(['checkout', '-b', 'main'])
         # Set a default user, can be overridden by make_commit
         self._run_git_command(['config', 'user.name', 'Test Runner'])
         self._run_git_command(['config', 'user.email', 'runner@example.com'])
 
-    def _run_git_command(self, command: list, env: dict = None):
+    def _run_git_command(self, command: list, env: dict = None, check: bool = True):
         """
         Runs a Git command in the repository's directory.
         
@@ -34,14 +36,22 @@ class GitRepoBuilder:
         result = subprocess.run(
             ['git'] + command, 
             cwd=self.repo_path, 
-            check=True, 
+            capture_output=True, 
+            text=True,
+            check=check, 
             env=base_env,
-            capture_output=True, # Suppress stdout/stderr from appearing in test logs
-            text=True
+            encoding='utf-8',
+            errors='ignore'
         )
+        print(f"DEBUG GIT COMMAND: {' '.join(['git'] + command)}")
+        print(f"DEBUG GIT STDOUT: {result.stdout.strip()}")
+        print(f"DEBUG GIT STDERR: {result.stderr.strip()}")
+        print(f"DEBUG GIT EXIT CODE: {result.returncode}")
+        if check and result.returncode != 0:
+            raise subprocess.CalledProcessError(result.returncode, ['git'] + command, output=result.stdout, stderr=result.stderr)
         return result.stdout.strip()
 
-    def make_commit(self, changes: List[FileChange], author: str, date: datetime, message: str):
+    def make_commit(self, changes: List[FileState], author: str, date: datetime, message: str):
         """
         Creates a commit with a specific author, date, and a set of file changes.
         This can create, modify, or delete files.
@@ -81,4 +91,6 @@ class GitRepoBuilder:
 
         # Create the commit with the specified message and overridden date/author
         self._run_git_command(['commit', '-m', message], env=commit_env)
-        return self._run_git_command(['rev-parse', 'HEAD'])
+        commit_hash = self._run_git_command(['rev-parse', 'HEAD'])
+        
+        return commit_hash

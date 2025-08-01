@@ -1,15 +1,29 @@
+# --- HEADER ---
 name: Boundary Stability
 description: A line deleted on day 15 is stable for the 14-day window.
----
-[COMMIT 1: feat: add boundary stable line | days_offset: 0]
+
+# --- COMMIT 1 ---
+message: feat: add boundary stable line
+author: Alice <alice@example.com>
+days_offset: 0
 --- file: case_boundary_stability.txt ---
 stable_at_boundary
 
-[COMMIT 2: fix: remove boundary stable line | days_offset: 15]
+# --- COMMIT 2 ---
+message: fix: remove boundary stable line
+author: Alice <alice@example.com>
+days_offset: 15
 --- file: case_boundary_stability.txt ---
 (empty)
----
-[EXPECTED]
---- file: case_boundary_stability.txt ---
-7: (0, 1)
-14: (0, 1)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: case_boundary_stability.txt
+  window: 7
+  churned: 0
+  stable: 1
+- type: churn
+  file: case_boundary_stability.txt
+  window: 14
+  churned: 0
+  stable: 1

@@ -1,14 +1,30 @@
+# --- HEADER ---
 name: AI Stable Code
 description: Code added by an AI agent remains stable over the churn window.
----
-[COMMIT 1: feat: add stable code | author: "AI-Agent <ai@example.com>" | category: "ai" | days_offset: 1]
+
+# --- COMMIT 1 ---
+message: feat: add stable code
+author: "AI-Agent <ai@example.com>"
+days_offset: 1
+metadata:
+  category: ai
 --- file: case_ai_stable_code.txt ---
 stable_ai_code
 
-[COMMIT 2: feat: unrelated change | author: "Alice <human@example.com>" | category: "human" | days_offset: 30]
+# --- COMMIT 2 ---
+message: feat: unrelated change
+author: "Alice <human@example.com>"
+days_offset: 30
+metadata:
+  category: human
 --- file: unrelated_file.txt ---
 foo
----
-[EXPECTED]
---- window: 14 ---
-author: "AI-Agent <ai@example.com>", category: "ai", lines_churned: 0, lines_stable: 1
+
+# --- EXPECTATIONS ---
+- type: attribution
+  window: 14
+  author: "AI-Agent <ai@example.com>"
+  category: ai
+  lines_churned: 0
+  lines_stable: 1
+  lines_deleted: 0

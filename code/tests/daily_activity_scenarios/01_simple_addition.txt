@@ -1,23 +1,26 @@
-# SCENARIO: A single author adds a new file with content.
-# EXPECTATIONS:
-# - One output row for the author on the correct date.
-# - lines_added should be the number of lines in the file.
-# - lines_removed should be 0.
+# --- HEADER ---
+name: Simple Addition
+description: A single author adds a new file with content.
 
-# --- Git History ---
-# author: John Doe <john.doe@example.com>
-# date: 2024-03-15
-# message: feat: Add initial file
+# --- COMMIT 1 ---
+message: feat: Add initial file
+author: John Doe <john.doe@example.com>
+days_offset: 0 # This will be relative to START_DATE (2025-01-01) in scenario_types.py
+changes:
+  - file_name: main.py
+    content: |
+      print("hello world")
+      print("more code")
 
-FILE: main.py
-+print("hello world")
-+print("more code")
-
-# --- Analysis Parameters ---
-start_date: 2024-01-01
-end_date: 2024-12-31
-main_branch_only: true
-
-# --- Expected Output (CSV) ---
-date,author_email,author_type,lines_added,lines_removed
-2024-03-15,john.doe@example.com,human,2,0
+# --- EXPECTATIONS ---
+- type: daily_activity
+  parameters:
+    start_date: 2024-01-01
+    end_date: 2024-12-31
+    main_branch_only: true
+  expected_output:
+    - date: 2024-03-15
+      author_email: john.doe@example.com
+      author_type: human
+      lines_added: 2
+      lines_removed: 0

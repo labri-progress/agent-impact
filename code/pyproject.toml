@@ -14,6 +14,7 @@ dependencies = [
     "pytz",
     "scipy",
     "statsmodels",
+    "PyYAML",
 ]
 requires-python = ">=3.9"
 readme = "README.md"

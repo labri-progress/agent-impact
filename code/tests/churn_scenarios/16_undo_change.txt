@@ -1,19 +1,36 @@
+# --- HEADER ---
 name: Undo a Change
 description: "v1 -> v2 -> v1. The first v1 and v2 are churn. The final v1 is stable."
----
-[COMMIT 1: feat: add v1 | days_offset: 1]
+
+# --- COMMIT 1 ---
+message: feat: add v1
+author: Alice <alice@example.com>
+days_offset: 1
 --- file: case_undo_change.txt ---
 v1
 
-[COMMIT 2: feat: modify to v2 | days_offset: 5]
+# --- COMMIT 2 ---
+message: feat: modify to v2
+author: Alice <alice@example.com>
+days_offset: 5
 --- file: case_undo_change.txt ---
 v2
 
-[COMMIT 3: feat: revert to v1 | days_offset: 10]
+# --- COMMIT 3 ---
+message: feat: revert to v1
+author: Alice <alice@example.com>
+days_offset: 10
 --- file: case_undo_change.txt ---
 v1
----
-[EXPECTED]
---- file: case_undo_change.txt ---
-7: (2, 1)
-14: (2, 1)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: case_undo_change.txt
+  window: 7
+  churned: 2
+  stable: 1
+- type: churn
+  file: case_undo_change.txt
+  window: 14
+  churned: 2
+  stable: 1

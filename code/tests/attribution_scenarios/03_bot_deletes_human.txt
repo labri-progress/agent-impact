@@ -1,15 +1,37 @@
+# --- HEADER ---
 name: Bot Deletes Human Code
 description: A bot deletes a file created by a human. Churn should be attributed to the human.
----
-[COMMIT 1: feat: add code to be linted | author: "Alice <human@example.com>" | category: "human" | days_offset: 4]
+
+# --- COMMIT 1 ---
+message: feat: add code to be linted
+author: "Alice <human@example.com>"
+days_offset: 4
+metadata:
+  category: human
 --- file: case_bot_deletes_human.txt ---
 code_to_be_linted
 
-[COMMIT 2: style: delete file | author: "LintBot <bot@example.com>" | category: "bot" | days_offset: 5]
+# --- COMMIT 2 ---
+message: style: delete file
+author: "LintBot <bot@example.com>"
+days_offset: 5
+metadata:
+  category: bot
 --- file: case_bot_deletes_human.txt ---
-(empty)
----
-[EXPECTED]
---- window: 14 ---
-author: "Alice <human@example.com>", category: "human", lines_churned: 1, lines_stable: 0
-author: "LintBot <bot@example.com>", category: "bot", lines_churned: 0, lines_deleted: 1, lines_stable: 0
+(deleted)
+
+# --- EXPECTATIONS ---
+- type: attribution
+  window: 14
+  author: "Alice <human@example.com>"
+  category: human
+  lines_churned: 1
+  lines_stable: 0
+  lines_deleted: 0
+- type: attribution
+  window: 14
+  author: "LintBot <bot@example.com>"
+  category: bot
+  lines_churned: 0
+  lines_stable: 0
+  lines_deleted: 1

@@ -1,20 +1,37 @@
+# --- HEADER ---
 name: Interleaved Changes
 description: A line is added, then another, then the first is removed.
----
-[COMMIT 1: feat: add one | days_offset: 2]
+
+# --- COMMIT 1 ---
+message: feat: add one
+author: Alice <alice@example.com>
+days_offset: 2
 --- file: case_interleaved_changes.py ---
 print("one")
 
-[COMMIT 2: feat: add two | days_offset: 4]
+# --- COMMIT 2 ---
+message: feat: add two
+author: Alice <alice@example.com>
+days_offset: 4
 --- file: case_interleaved_changes.py ---
 print("one")
 print("two")
 
-[COMMIT 3: fix: remove one | days_offset: 7]
+# --- COMMIT 3 ---
+message: fix: remove one
+author: Alice <alice@example.com>
+days_offset: 7
 --- file: case_interleaved_changes.py ---
 print("two")
----
-[EXPECTED]
---- file: case_interleaved_changes.py ---
-7: (1, 1)
-14: (1, 1)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: case_interleaved_changes.py
+  window: 7
+  churned: 1
+  stable: 1
+- type: churn
+  file: case_interleaved_changes.py
+  window: 14
+  churned: 1
+  stable: 1

@@ -1,19 +1,36 @@
+# --- HEADER ---
 name: Rapid Modification Chain
 description: "v1 -> v2 -> v3. v1 and v2 are churned, v3 is stable."
----
-[COMMIT 1: feat: add v1 | days_offset: 0]
+
+# --- COMMIT 1 ---
+message: feat: add v1
+author: Alice <alice@example.com>
+days_offset: 0
 --- file: case_modification_rapid.txt ---
 v1
 
-[COMMIT 2: fix: modify to v2 | days_offset: 2]
+# --- COMMIT 2 ---
+message: fix: modify to v2
+author: Alice <alice@example.com>
+days_offset: 2
 --- file: case_modification_rapid.txt ---
 v2
 
-[COMMIT 3: fix: modify to v3 | days_offset: 4]
+# --- COMMIT 3 ---
+message: fix: modify to v3
+author: Alice <alice@example.com>
+days_offset: 4
 --- file: case_modification_rapid.txt ---
 v3
----
-[EXPECTED]
---- file: case_modification_rapid.txt ---
-7: (2, 1)
-14: (2, 1)
+
+# --- EXPECTATIONS ---
+- type: churn
+  file: case_modification_rapid.txt
+  window: 7
+  churned: 2
+  stable: 1
+- type: churn
+  file: case_modification_rapid.txt
+  window: 14
+  churned: 2
+  stable: 1
