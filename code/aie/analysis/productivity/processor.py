@@ -37,32 +37,66 @@ class DiffProcessor:
     def _parse_diff_text(self, diff_text: str, commit_data: dict, category: str) -> List[LineChange]:
         """Parse the raw text output of a git diff command."""
         changes = []
-        # A new file diff in the output starts with 'diff --git a/...'.
-        file_diffs = re.split(r'\ndiff --git ', diff_text)
+        if not diff_text:
+            return []
+
+        # The first part of the split will be empty if diff_text starts with 'diff --git'
+        file_diffs = diff_text.split('diff --git ')
+        
+        print(f"DEBUG: Processing commit {commit_data['hash']}. Found {len(file_diffs) -1} file diffs.")
 
         for file_diff in file_diffs:
             if not file_diff.strip():
                 continue
-
-            try:
-                lines = file_diff.split('\n')
-                file_path = None
-                for line in lines:
-                    if line.startswith('+++ b/'):
-                        file_path = line[6:]
-                        break
-                    elif line.startswith('--- a/'):
-                        file_path = line[6:]
-                
-                if not file_path or not self.file_filter.should_include_file(file_path):
-                    continue
-
-                changes.extend(self._parse_diff_lines(lines, commit_data, category, file_path))
-
-            except Exception as e:
-                print(f"Warning: Error parsing a file diff for commit {commit_data['hash']}: {e}")
+            
+            # Prepend 'diff --git ' back to the chunk for the parser
+            full_file_diff_lines = ('diff --git ' + file_diff).split('\n')
+            
+            file_changes = self._parse_single_file_diff(full_file_diff_lines, commit_data, category)
+            changes.extend(file_changes)
 
         return changes
+
+    def _parse_single_file_diff(self, lines: List[str], commit_data: dict, category: str) -> List[LineChange]:
+        """Parses the diff lines for a single file."""
+        try:
+            file_path = None
+            a_path, b_path = None, None
+            is_binary = False
+
+            for line in lines[:5]:
+                if line.startswith('--- a/'):
+                    a_path = line[6:]
+                elif line.startswith('+++ b/'):
+                    b_path = line[6:]
+                elif line.startswith('Binary files'):
+                    is_binary = True
+
+            if a_path == '/dev/null': # File addition
+                file_path = b_path
+            elif b_path == '/dev/null': # File deletion
+                file_path = a_path
+            else: # File modification or rename
+                file_path = b_path if b_path else a_path
+            
+            print(f"DEBUG:  -> Found file: {file_path} (a_path: {a_path}, b_path: {b_path})")
+
+            if not file_path or not self.file_filter.should_include_file(file_path):
+                print(f"DEBUG:  -> SKIPPING file {file_path} due to filter.")
+                return []
+            
+            if is_binary:
+                change_type = 'deleted' if b_path == '/dev/null' else 'added'
+                print(f"DEBUG:  -> Counted 1 line change for binary file.")
+                return [self._create_line_change(commit_data, file_path, 1, "binary_file", category, change_type)]
+
+            file_changes = self._parse_diff_lines(lines, commit_data, category, file_path)
+            print(f"DEBUG:  -> Found {len(file_changes)} line changes.")
+            return file_changes
+
+        except Exception as e:
+            print(f"Warning: Error parsing a file diff for commit {commit_data['hash']}: {e}")
+            return []
 
     def _parse_diff_lines(self, diff_lines: List[str], commit_data: dict, category: str, file_path: str) -> List[LineChange]:
         """Parse individual diff lines from a file's diff text."""
@@ -102,5 +136,6 @@ class DiffProcessor:
             content_hash=hashlib.md5(content.strip().encode()).hexdigest(),
             change_type=change_type,
             author=commit_data['author'],
+            author_email=commit_data['email'],
             category=category
         )

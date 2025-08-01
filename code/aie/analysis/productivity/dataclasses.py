@@ -13,6 +13,7 @@ class LineChange:
     content_hash: str
     change_type: str  # 'added' or 'deleted'
     author: str
+    author_email: str
     category: str
 
 

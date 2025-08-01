@@ -183,7 +183,7 @@ class GitRepository:
                     'added_lines': 0,
                     'deleted_lines': 0,
                 }
-            elif current_commit and 'insertion' in line:
+            elif current_commit and ('insertion' in line or 'deletion' in line):
                 parts = line.strip().split(',')
                 for part in parts:
                     part = part.strip()

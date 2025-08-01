@@ -1,11 +1,12 @@
 # aie/analysis/productivity/daily_analyzer.py
 import datetime
-from typing import List, Dict, Optional
+from typing import List, Dict
 from collections import defaultdict
 import pytz
 
 from aie.git.repository import GitRepository
 from aie.analysis.filters import FileFilter, CommitFilter
+from aie.analysis.productivity.processor import DiffProcessor
 from aie.io import csv as csv_utils
 
 
@@ -25,6 +26,7 @@ class DailyActivityAnalyzer:
         self.repo = repo
         self.file_filter = FileFilter()
         self.commit_filter = CommitFilter()
+        self.diff_processor = DiffProcessor(self.file_filter)
         self.author_categories = self._load_author_categories(categories_csv)
 
     def _load_author_categories(self, categories_csv: str) -> Dict[str, str]:
@@ -33,7 +35,6 @@ class DailyActivityAnalyzer:
         try:
             classifications = csv_utils.read_csv(categories_csv)
             for row in classifications:
-                # Assuming CSV format: commit_hash,type,details
                 if len(row) >= 2:
                     categories[row[0]] = row[1]
         except FileNotFoundError:
@@ -51,38 +52,32 @@ class DailyActivityAnalyzer:
         """
         Analyzes the repository commits within a date range and calculates daily
         lines added and removed per author, filtering for source code files.
-
-        Args:
-            start_date: The start date for the analysis.
-            end_date: The end date for the analysis.
-            main_branch_only: Whether to analyze only the main branch.
-
-        Returns:
-            A list of dictionaries, where each dictionary represents a day of
-            activity for an author.
         """
-        commit_stats = self.repo.get_commit_stats(
+        commits = self.repo.get_commit_info(
             start_date=start_date,
             end_date=end_date,
             all_branches=not main_branch_only,
+            include_merges=False
         )
 
         daily_stats = defaultdict(lambda: {'added': 0, 'removed': 0})
 
-        for commit in commit_stats:
-            # The commit filter needs the message, which is not in get_commit_stats
-            # We can either add it, or accept that we can't filter by message here.
-            # For now, we proceed without message-based filtering.
-            if len(commit['parents']) > 1:  # Skip merge commits
+        for commit in commits:
+            if not self.commit_filter.should_include_commit(commit):
                 continue
 
             author_type = self.author_categories.get(commit['hash'], 'human')
-            date_str = commit['date'].strftime('%Y-%m-%d')
-            author_email = commit['email']
+            
+            line_changes = self.diff_processor.process_commit(commit, self.repo, author_type)
 
-            daily_stats[(date_str, author_email, author_type)]['added'] += commit['added_lines']
-            daily_stats[(date_str, author_email, author_type)]['removed'] += commit['deleted_lines']
-
+            for change in line_changes:
+                date_str = change.timestamp.strftime('%Y-%m-%d')
+                author_email = change.author_email
+                
+                if change.change_type == 'added':
+                    daily_stats[(date_str, author_email, author_type)]['added'] += 1
+                elif change.change_type == 'deleted':
+                    daily_stats[(date_str, author_email, author_type)]['removed'] += 1
 
         output_data = []
         for (date_str, author_email, author_type), stats in daily_stats.items():
