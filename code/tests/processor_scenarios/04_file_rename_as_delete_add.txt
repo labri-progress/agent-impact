@@ -1,0 +1,39 @@
+# --- HEADER ---
+name: Processor File Rename (as Delete-Add)
+description: A file rename is treated as a deletion and an addition.
+
+# --- COMMIT 1 ---
+message: "feat: Add original file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: original_name.txt
+    content: |
+      content
+
+# --- COMMIT 2 ---
+message: "refactor: Rename file"
+author: John Doe <john.doe@example.com>
+days_offset: 1
+changes:
+  - file_name: original_name.txt
+    content: (deleted)
+  - file_name: new_name.txt
+    content: |
+      content
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: original_name.txt
+      added_lines: 0
+      removed_lines: 1
+      is_new_file: False
+      is_deleted_file: True
+      is_renamed_file: False
+    - file_path: new_name.txt
+      added_lines: 1
+      removed_lines: 0
+      is_new_file: True
+      is_deleted_file: False
+      is_renamed_file: False

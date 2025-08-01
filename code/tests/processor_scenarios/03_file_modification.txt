@@ -1,0 +1,35 @@
+# --- HEADER ---
+name: Processor File Modification
+description: An author modifies a file, adding and removing lines.
+
+# --- COMMIT 1 ---
+message: "feat: Add initial file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: main.py
+    content: |
+      line_one
+      line_two
+      line_three
+
+# --- COMMIT 2 ---
+message: "refactor: Modify file"
+author: John Doe <john.doe@example.com>
+days_offset: 1
+changes:
+  - file_name: main.py
+    content: |
+      line_one
+      line_two_modified
+      line_four
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: main.py
+      added_lines: 2
+      removed_lines: 2
+      is_new_file: False
+      is_deleted_file: False
+      is_renamed_file: False

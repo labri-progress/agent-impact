@@ -1,0 +1,42 @@
+# --- HEADER ---
+name: Processor Multiple File Changes
+description: A single commit modifies one file and deletes another.
+
+# --- COMMIT 1 ---
+message: "feat: Add initial files"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: file_a.py
+    content: |
+      print("a")
+  - file_name: file_b.py
+    content: |
+      print("b")
+
+# --- COMMIT 2 ---
+message: "refactor: Modify a and delete b"
+author: John Doe <john.doe@example.com>
+days_offset: 1
+changes:
+  - file_name: file_a.py
+    content: |
+      print("a modified")
+  - file_name: file_b.py
+    content: (deleted)
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: file_a.py
+      added_lines: 1
+      removed_lines: 1
+      is_new_file: False
+      is_deleted_file: False
+      is_renamed_file: False
+    - file_path: file_b.py
+      added_lines: 0
+      removed_lines: 1
+      is_new_file: False
+      is_deleted_file: True
+      is_renamed_file: False

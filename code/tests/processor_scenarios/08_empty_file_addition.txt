@@ -1,0 +1,21 @@
+# --- HEADER ---
+name: Processor Empty File Addition
+description: An author adds an empty file.
+
+# --- COMMIT 1 ---
+message: "feat: Add empty file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: empty.txt
+    content: ""
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: empty.txt
+      added_lines: 0
+      removed_lines: 0
+      is_new_file: True
+      is_deleted_file: False
+      is_renamed_file: False

@@ -1,0 +1,23 @@
+# --- HEADER ---
+name: Processor Simple Addition
+description: A single author adds a new file with content.
+
+# --- COMMIT 1 ---
+message: "feat: Add initial file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: main.py
+    content: |
+      print("hello world")
+      print("more code")
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: main.py
+      added_lines: 2
+      removed_lines: 0
+      is_new_file: true
+      is_deleted_file: false
+      is_renamed_file: false

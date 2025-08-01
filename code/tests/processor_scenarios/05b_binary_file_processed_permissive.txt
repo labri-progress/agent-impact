@@ -1,0 +1,23 @@
+# --- HEADER ---
+name: Processor Binary File Processed (Permissive)
+description: A binary file is correctly processed when using a permissive filter.
+
+# --- COMMIT 1 ---
+message: "feat: Add binary file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: logo.png
+    content: (binary)
+
+# --- EXPECTATIONS ---
+- type: processor
+  parameters:
+    file_filter: permissive
+  expected_output:
+    - file_path: logo.png
+      added_lines: 1
+      removed_lines: 0
+      is_new_file: True
+      is_deleted_file: False
+      is_renamed_file: False

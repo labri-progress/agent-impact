@@ -1,0 +1,15 @@
+# --- HEADER ---
+name: Processor Binary File Ignored (Default)
+description: A binary file is correctly ignored by the default filter.
+
+# --- COMMIT 1 ---
+message: "feat: Add binary file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: logo.png
+    content: (binary)
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output: []

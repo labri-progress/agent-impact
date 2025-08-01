@@ -1,0 +1,22 @@
+# --- HEADER ---
+name: Processor Change in Subdirectory
+description: A file is added in a subdirectory.
+
+# --- COMMIT 1 ---
+message: "feat: Add component"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: src/component.js
+    content: |
+      console.log("hello from component");
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: src/component.js
+      added_lines: 1
+      removed_lines: 0
+      is_new_file: True
+      is_deleted_file: False
+      is_renamed_file: False
