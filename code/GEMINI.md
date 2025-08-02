@@ -18,10 +18,33 @@ The `aie` package is the central, reusable library for this project. It contains
     *   **Key Methods**: `clone_repo()` which handles shallow and partial clones with robust retry logic, and `get_file_list_by_clone()` which is used as a fallback mechanism.
 *   **`aie.api.github.py`**: A client for the GitHub API.
     *   **Key Features**: Manages a pool of GitHub tokens (`TokenPool`) to distribute API load and handle rate limiting effectively. It should be used for all GitHub API interactions.
+*   **`aie.analysis.productivity.processor.py`**: The `DiffProcessor` class is a fundamental component for analyzing code changes.
+    *   **Key Function**: Parses raw `git diff-tree` output to provide detailed, line-by-line change information for a single commit.
+    *   **Key Output**: Returns a list of `FileDiffResult` objects, each detailing the status (added, modified, deleted, renamed) and specific line changes for a file.
+    *   **Features**: Includes an optional `detect_renames` parameter to toggle Git's rename detection (`-M`).
 *   **`aie.utils.parallel.py`**: A utility for parallel processing.
     *   **Key Method**: `run_parallel()` is the standard way to parallelize tasks that operate on a list of items (like repositories).
 *   **`aie.io.csv.py`**: Contains helpers for reading from and writing to CSV files.
 *   **`aie.analysis.productivity`**: A package for analyzing developer productivity, with a focus on code churn.
+
+## Testing Strategy: Scenario-Based Harnesses
+
+The project uses a robust, scenario-based testing strategy to ensure the accuracy of its analysis tools. This approach isolates test cases and makes them easy to create, understand, and debug.
+
+### Core Components
+
+*   **Scenario Files (`.txt`)**: Located in `tests/*_scenarios/`, these files define a complete test case in a human-readable format. Each file specifies a Git history (commits, authors, dates, file changes) and a set of expectations for the analysis output.
+*   **Test Harnesses (`tests/harnesses/*.py`)**: These are Python classes responsible for orchestrating the execution of a test scenario. Each harness corresponds to a specific type of analysis (e.g., `ProcessorHarness`, `ChurnHarness`, `AttributionHarness`).
+*   **`GitRepoBuilder` (`tests/util/git_builder.py`)**: A utility class used by the harnesses to programmatically build a temporary Git repository based on the history defined in a scenario file.
+*   **`ScenarioParser` (`tests/util/scenario_parser.py`)**: This class reads and parses the `.txt` scenario files into structured `TestScenario` objects that the harnesses can use.
+
+### Workflow
+
+1.  A `pytest` test function (e.g., in `tests/test_processor.py`) is parameterized to run against all scenarios found in its corresponding scenario directory.
+2.  For each scenario, the appropriate **Test Harness** is instantiated.
+3.  The harness uses the **`GitRepoBuilder`** to create a temporary, clean Git repository that precisely matches the history defined in the scenario file.
+4.  The harness then runs the specific analysis tool it is designed to test (e.g., the `DiffProcessor`).
+5.  Finally, the harness compares the actual results from the analysis against the `expectations` block from the scenario file and provides a detailed report of any mismatches.
 
 ## Key Workflows & Scripts
 
