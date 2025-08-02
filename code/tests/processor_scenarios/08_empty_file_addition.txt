@@ -16,6 +16,8 @@ changes:
     - file_path: empty.txt
       added_lines: 0
       removed_lines: 0
-      is_new_file: True
-      is_deleted_file: False
-      is_renamed_file: False
+      is_new_file: true
+      is_deleted_file: false
+      is_renamed_file: false
+      added_line_numbers: []
+      removed_line_numbers: []

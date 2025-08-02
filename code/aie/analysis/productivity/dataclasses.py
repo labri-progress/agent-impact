@@ -1,6 +1,16 @@
 # code/aie/analysis/productivity/dataclasses.py
 import datetime
 from dataclasses import dataclass, asdict
+from enum import Enum
+from typing import List, Optional
+
+
+class FileChangeStatus(Enum):
+    """Represents the status of a file in a diff."""
+    ADDED = "added"
+    DELETED = "deleted"
+    MODIFIED = "modified"
+    RENAMED = "renamed"
 
 
 @dataclass
@@ -15,6 +25,15 @@ class LineChange:
     author: str
     author_email: str
     category: str
+
+
+@dataclass
+class FileDiffResult:
+    """Represents the full diff result for a single file."""
+    file_path: str
+    status: FileChangeStatus
+    line_changes: List[LineChange]
+    old_path: Optional[str] = None
 
 
 @dataclass

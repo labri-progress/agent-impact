@@ -40,9 +40,13 @@ changes:
       is_new_file: false
       is_deleted_file: true
       is_renamed_file: false
+      added_line_numbers: []
+      removed_line_numbers: [1, 2, 3, 4, 5]
     - file_path: new_directory/target_file.py
       added_lines: 6
       removed_lines: 0
       is_new_file: true
       is_deleted_file: false
       is_renamed_file: false
+      added_line_numbers: [1, 2, 3, 4, 5, 6]
+      removed_line_numbers: []

@@ -71,16 +71,17 @@ class DailyActivityAnalyzer:
 
             author_type = self.author_categories.get(commit['hash'], 'human')
             
-            line_changes = self.diff_processor.process_commit(commit, self.repo, author_type)
-
-            for change in line_changes:
-                date_str = change.timestamp.strftime('%Y-%m-%d')
-                author_email = change.author_email
-                
-                if change.change_type == 'added':
-                    daily_stats[(date_str, author_email, author_type)]['added'] += 1
-                elif change.change_type == 'deleted':
-                    daily_stats[(date_str, author_email, author_type)]['removed'] += 1
+            diff_results = self.diff_processor.process_commit(commit, self.repo, author_type)
+            
+            for result in diff_results:
+                for change in result.line_changes:
+                    date_str = change.timestamp.strftime('%Y-%m-%d')
+                    author_email = change.author_email
+                    
+                    if change.change_type == 'added':
+                        daily_stats[(date_str, author_email, author_type)]['added'] += 1
+                    elif change.change_type == 'deleted':
+                        daily_stats[(date_str, author_email, author_type)]['removed'] += 1
 
         output_data = []
         for (date_str, author_email, author_type), stats in daily_stats.items():

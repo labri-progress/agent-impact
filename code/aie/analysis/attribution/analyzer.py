@@ -64,12 +64,14 @@ class FileAttributionAnalyzer:
             )
 
             category = self.category_manager.get_category(commit['hash'])
-            changes = self.diff_processor.process_commit(commit, self.repo, category)
+            diff_results = self.diff_processor.process_commit(commit, self.repo, category)
+            
+            commit_line_changes = [lc for result in diff_results for lc in result.line_changes]
 
-            if self.max_lines_threshold and len(changes) > self.max_lines_threshold:
+            if self.max_lines_threshold and len(commit_line_changes) > self.max_lines_threshold:
                 continue
 
-            for change in changes:
+            for change in commit_line_changes:
                 self._process_line_change(change, should_aggregate_metrics)
 
         return self._finalize_metrics()

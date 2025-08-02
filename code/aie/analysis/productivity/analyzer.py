@@ -32,13 +32,16 @@ class GitProductivityAnalyzer:
                 continue
 
             category = self.category_manager.get_category(commit['hash'])
-            changes = self.diff_processor.process_commit(
+            diff_results = self.diff_processor.process_commit(
                 commit, self.repo, category)
 
-            if self.max_lines_threshold and len(changes) > self.max_lines_threshold:
+            # Extract LineChange objects from the new structure
+            commit_line_changes = [lc for result in diff_results for lc in result.line_changes]
+
+            if self.max_lines_threshold and len(commit_line_changes) > self.max_lines_threshold:
                 continue
 
-            all_changes.extend(changes)
+            all_changes.extend(commit_line_changes)
 
         # Separate additions and deletions for attribution logic
         additions = [c for c in all_changes if c.change_type == 'added']

@@ -25,10 +25,10 @@ class ChurnHarness(ScenarioHarness):
         )
         changes_by_file = defaultdict(list)
         for commit in all_commits:
-            changes = analyzer.diff_processor.process_commit(
+            diff_results = analyzer.diff_processor.process_commit(
                 commit, repo, 'default')
-            for change in changes:
-                changes_by_file[change.file_path].append(change)
+            for result in diff_results:
+                changes_by_file[result.file_path].extend(result.line_changes)
 
         churn_analyzer = ChurnAnalyzer(
             survival_thresholds_days=list(all_windows))
@@ -54,6 +54,8 @@ class ChurnHarness(ScenarioHarness):
             expected_stable = data['stable']
 
             if file_path not in actual_results:
+                if expected_churn == 0 and expected_stable == 0:
+                    continue
                 self.failures.append(
                     f"  - File '{file_path}' not found in churn results."
                 )

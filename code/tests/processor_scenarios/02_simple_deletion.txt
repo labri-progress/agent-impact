@@ -29,3 +29,5 @@ changes:
       is_new_file: false
       is_deleted_file: true
       is_renamed_file: false
+      added_line_numbers: []
+      removed_line_numbers: [1, 2]

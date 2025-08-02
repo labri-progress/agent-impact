@@ -68,8 +68,10 @@ changes:
 - type: processor
   expected_output:
     - file_path: LongFile.java
-      added_lines: 7 # "modified a1", "new a2", "modified b2", "// new line in b", "removed c2", "new c5", "modified c3"
-      removed_lines: 5 # "initial a1", "initial a2", "initial b2", "initial c2", "initial c3"
+      added_lines: 7
+      removed_lines: 5
       is_new_file: false
       is_deleted_file: false
       is_renamed_file: false
+      added_line_numbers: [4, 5, 11, 12, 19, 20, 22]
+      removed_line_numbers: [4, 5, 11, 18, 19]
