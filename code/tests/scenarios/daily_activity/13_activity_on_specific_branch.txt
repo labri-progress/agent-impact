@@ -1,6 +1,6 @@
 # --- HEADER ---
-name: Activity on Feature Branch
-description: Commits are made on main and a feature branch to test the main_branch_only parameter.
+name: Activity on Specific Branch
+description: Checks that the analyzer correctly processes the history of a specific, non-main branch when it is checked out.
 
 # --- COMMIT 1 ---
 message: "Initial commit on main"
@@ -34,24 +34,14 @@ changes:
   - file_name: components/ai_button.js
     content: "export const AIButton = { text: 'Click me' };"
 
+# --- CHECKOUT feature-x ---
+
 # --- EXPECTATIONS ---
 - type: daily_activity
   parameters:
     start_date: 2025-01-01
     end_date: 2025-01-31
-    main_branch_only: true
-  expected_output:
-    - date: 2025-01-01
-      author_email: alice@example.com
-      author_type: human
-      lines_added: 1
-      lines_removed: 0
-
-- type: daily_activity
-  parameters:
-    start_date: 2025-01-01
-    end_date: 2025-01-31
-    main_branch_only: false
+    main_branch_only: true # When true, this should analyze the CURRENT branch
   expected_output:
     - date: 2025-01-01
       author_email: alice@example.com

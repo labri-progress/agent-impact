@@ -7,6 +7,7 @@ import yaml
 from tests.util.scenario_types import (
     TestScenario,
     CommitSpec,
+    BranchSpec,
     FileState,
     Expectation,
     ALICE
@@ -36,7 +37,7 @@ class ScenarioParser:
                     with open(file_path, 'r') as f:
                         content = f.read()
                         if content.strip().startswith("# --- HEADER ---"):
-                            scenario = self._parse_scenario_file(content, file_path)
+                            scenario = self._parse_scenario_file(content)
                             scenarios.append(scenario)
                             # Sanitize the scenario name to create a valid pytest ID
                             sanitized_id = re.sub(r'[^a-zA-Z0-9_-]', '_', scenario.name.lower())
@@ -108,12 +109,12 @@ class ScenarioParser:
         
         return yaml_str
 
-    def _parse_scenario_file(self, content: str, file_path: str) -> TestScenario:
+    def _parse_scenario_file(self, content: str) -> TestScenario:
         """Parses a single scenario file's content."""
         # Split the file into major sections based on the # --- SEPARATOR ---
-        sections = re.split(r'# --- (HEADER|COMMIT \d+|EXPECTATIONS) ---', content)
+        pattern = r'# --- (HEADER|COMMIT \d+|BRANCH .*|CHECKOUT .*|EXPECTATIONS) ---'
+        sections = re.split(pattern, content)
         
-        # The first element is empty, so we start from index 1
         header_content = sections[2]
         header_data = yaml.safe_load(header_content)
         name = header_data.get("name", "Unnamed Scenario")
@@ -121,14 +122,21 @@ class ScenarioParser:
 
         history = []
         i = 3
-        while i < len(sections) and sections[i].strip().startswith('COMMIT'):
-            commit_content = sections[i+1].strip()
+        while i < len(sections) and not sections[i].strip().startswith('EXPECTATIONS'):
+            section_type = sections[i].strip()
+            section_content = sections[i+1].strip()
+
+            if section_type.startswith('COMMIT'):
+                if '--- file:' in section_content:
+                    section_content = self._transform_legacy_to_yaml(section_content)
+                history.append(self._parse_commit_section(section_content))
+            elif section_type.startswith('BRANCH'):
+                branch_name = section_type.replace('BRANCH', '').strip()
+                history.append(BranchSpec(type='create', name=branch_name))
+            elif section_type.startswith('CHECKOUT'):
+                branch_name = section_type.replace('CHECKOUT', '').strip()
+                history.append(BranchSpec(type='checkout', name=branch_name))
             
-            # Transform legacy format to YAML if necessary before parsing
-            if '--- file:' in commit_content:
-                commit_content = self._transform_legacy_to_yaml(commit_content)
-            
-            history.append(self._parse_commit_section(commit_content))
             i += 2
 
         # The last section is the expectations
@@ -141,7 +149,7 @@ class ScenarioParser:
                 expectations.append(Expectation(type=exp_type, data=raw_exp))
         
         if not history:
-            raise ValueError("Scenario file must contain at least one commit.")
+            raise ValueError("Scenario file must contain at least one commit or branch operation.")
         if not expectations:
             raise ValueError("Scenario file must contain at least one expectation.")
 

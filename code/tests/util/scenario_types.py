@@ -1,6 +1,6 @@
 # tests/util/scenario_types.py
 from datetime import datetime
-from typing import List, Dict, Any, NamedTuple
+from typing import List, Dict, Any, NamedTuple, Union
 import pytz
 
 # --- Constants for test consistency ---
@@ -27,6 +27,12 @@ class CommitSpec(NamedTuple):
     metadata: Dict[str, Any]
 
 
+class BranchSpec(NamedTuple):
+    """Represents a branching operation in a scenario's history."""
+    type: str  # 'create' or 'checkout'
+    name: str
+
+
 class Expectation(NamedTuple):
     """A generic container for an expected outcome of a test scenario."""
     type: str
@@ -37,5 +43,5 @@ class TestScenario(NamedTuple):
     """The top-level container for a test case, unifying all scenario types."""
     name: str
     description: str
-    history: List[CommitSpec]
+    history: List[Union[CommitSpec, BranchSpec]]
     expectations: List[Expectation]

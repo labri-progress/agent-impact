@@ -8,7 +8,7 @@ from tests.harnesses.processor import ProcessorHarness
 from tests.util.scenario_types import TestScenario
 
 # --- Constants ---
-SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "processor_scenarios")
+SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "scenarios/processor")
 TEST_REPO_BASE_DIR = os.path.abspath("tests/generated_repos/processor")
 
 # --- Test Setup: Load Scenarios ---

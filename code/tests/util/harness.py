@@ -4,7 +4,7 @@ from typing import Any
 from datetime import timedelta, datetime, date
 import pytz
 
-from tests.util.scenario_types import TestScenario, START_DATE
+from tests.util.scenario_types import TestScenario, START_DATE, CommitSpec, BranchSpec
 from tests.util.git_builder import GitRepoBuilder
 
 
@@ -38,14 +38,20 @@ class ScenarioHarness:
     def setup_repo(self):
         """Builds the Git repository history from the scenario."""
         scenario_start_date = self.get_analysis_start_date()
-        for commit_spec in self.scenario.history:
-            commit_date = scenario_start_date + timedelta(days=commit_spec.days_offset)
-            self.builder.make_commit(
-                changes=commit_spec.changes,
-                message=commit_spec.message,
-                author=commit_spec.author,
-                date=commit_date
-            )
+        for item in self.scenario.history:
+            if isinstance(item, CommitSpec):
+                commit_date = scenario_start_date + timedelta(days=item.days_offset)
+                self.builder.make_commit(
+                    changes=item.changes,
+                    message=item.message,
+                    author=item.author,
+                    date=commit_date
+                )
+            elif isinstance(item, BranchSpec):
+                if item.type == 'create':
+                    self.builder.create_branch(item.name)
+                elif item.type == 'checkout':
+                    self.builder.checkout_branch(item.name)
 
     def run_analysis(self) -> Any:
         """

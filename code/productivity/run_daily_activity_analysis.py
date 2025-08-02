@@ -58,7 +58,8 @@ def pipeline_worker(task: Dict):
             repo_path=task['clone_path'],
             ai_patterns_data=task['ai_patterns'],
             bot_patterns_data=task['bot_patterns'],
-            main_branch_only=task['main_branch_only']
+            main_branch_only=task['main_branch_only'],
+            max_workers=task['max_workers']
         )
         if not classification_results:
             print(f"Step 2 skipped: No commits to classify for {repo_name}.")
@@ -108,7 +109,7 @@ def main():
     parser.add_argument("--ai-patterns", required=True, help="CSV file with AI patterns.")
     parser.add_argument("--bot-patterns", required=True, help="CSV file with Bot patterns.")
     parser.add_argument('--main-branch-only', action='store_true', help="Analyze only the main branch.")
-    parser.add_argument('--max-workers', type=int, default=4, help="Number of repositories to process in parallel.")
+    parser.add_argument('--max-workers', type=int, default=os.cpu_count(), help="Number of repositories to process in parallel. Defaults to all available CPUs.")
     parser.add_argument('--start-date', default="2024-01-01", help="Start date for analysis (YYYY-MM-DD).")
     parser.add_argument('--end-date', default="2025-12-31", help="End date for analysis (YYYY-MM-DD).")
     parser.add_argument('--comparison-date', help="A specific date (YYYY-MM-DD) to compare activity before and after.")
@@ -147,6 +148,7 @@ def main():
             'start_date': start_date,
             'end_date': end_date,
             'comparison_date': comparison_date,
+            'max_workers': args.max_workers,
         }
         tasks.append(task)
 

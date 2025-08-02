@@ -9,7 +9,7 @@ from tests.harnesses.daily_activity import DailyActivityHarness
 from tests.util.scenario_types import TestScenario
 
 # --- Constants ---
-SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "daily_activity_scenarios")
+SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "scenarios/daily_activity")
 TEST_REPO_BASE_DIR = os.path.abspath("tests/generated_repos/daily_activity")
 
 # --- Test Setup: Load Scenarios ---

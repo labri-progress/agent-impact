@@ -8,7 +8,7 @@ from tests.util.scenario_parser import ScenarioParser
 from tests.harnesses.churn import ChurnHarness
 
 # --- Test Setup ---
-SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "churn_scenarios")
+SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "scenarios/churn")
 parser = ScenarioParser()
 all_scenarios, scenario_ids = parser.load_scenarios(SCENARIO_DIR)
 

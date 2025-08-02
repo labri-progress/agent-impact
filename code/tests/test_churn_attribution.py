@@ -8,7 +8,7 @@ from tests.harnesses.attribution import AttributionHarness
 from tests.util.scenario_types import TestScenario
 
 # --- Constants ---
-SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "attribution_scenarios")
+SCENARIO_DIR = os.path.join(os.path.dirname(__file__), "scenarios/attribution")
 TEST_REPO_BASE_DIR = os.path.abspath("tests/generated_repos/attribution")
 
 # --- Test Setup: Load Scenarios ---

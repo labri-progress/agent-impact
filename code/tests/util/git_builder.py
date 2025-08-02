@@ -16,11 +16,13 @@ class GitRepoBuilder:
 
         # Initialize a new git repository
         self._run_git_command(['init'])
-        # Create and checkout the 'main' branch immediately
-        self._run_git_command(['checkout', '-b', 'main'])
         # Set a default user, can be overridden by make_commit
         self._run_git_command(['config', 'user.name', 'Test Runner'])
         self._run_git_command(['config', 'user.email', 'runner@example.com'])
+        # Set the default branch name to 'main'
+        self._run_git_command(['config', 'init.defaultBranch', 'main'])
+        self._run_git_command(['checkout', '-b', 'main'])
+
 
     def _run_git_command(self, command: list, env: dict = None, check: bool = True):
         """
@@ -44,10 +46,6 @@ class GitRepoBuilder:
             encoding='utf-8',
             errors='ignore'
         )
-        # print(f"DEBUG GIT COMMAND: {' '.join(['git'] + command)}")
-        # print(f"DEBUG GIT STDOUT: {result.stdout.strip()}")
-        # print(f"DEBUG GIT STDERR: {result.stderr.strip()}")
-        # print(f"DEBUG GIT EXIT CODE: {result.returncode}")
         if check and result.returncode != 0:
             raise subprocess.CalledProcessError(
                 result.returncode, ['git'] + command, output=result.stdout, stderr=result.stderr)
@@ -73,7 +71,10 @@ class GitRepoBuilder:
                 staged_files.append(change.file_name)
 
         if not staged_files:
-            return None
+             # Allow empty commits for branching
+            self._run_git_command(['commit', '--allow-empty', '-m', message])
+            return self._run_git_command(['rev-parse', 'HEAD'])
+
 
         # Stage all changed files
         self._run_git_command(['add'] + staged_files)
@@ -96,3 +97,11 @@ class GitRepoBuilder:
         commit_hash = self._run_git_command(['rev-parse', 'HEAD'])
 
         return commit_hash
+
+    def create_branch(self, branch_name: str):
+        """Creates and checks out a new branch."""
+        self._run_git_command(['checkout', '-b', branch_name])
+
+    def checkout_branch(self, branch_name: str):
+        """Checks out an existing branch."""
+        self._run_git_command(['checkout', branch_name])
