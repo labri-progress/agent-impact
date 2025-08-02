@@ -1,0 +1,37 @@
+# --- HEADER ---
+name: Processor File Rename with Detection
+description: A file rename is correctly identified as a single rename event.
+
+# --- COMMIT 1 ---
+message: "feat: Add original file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: original_name.txt
+    content: |
+      content
+
+# --- COMMIT 2 ---
+message: "refactor: Rename file"
+author: John Doe <john.doe@example.com>
+days_offset: 1
+changes:
+  - file_name: original_name.txt
+    content: (deleted)
+  - file_name: new_name.txt
+    content: |
+      content
+
+# --- EXPECTATIONS ---
+- type: processor
+  parameters:
+    detect_renames: true
+  expected_output:
+    - file_path: new_name.txt
+      added_lines: 0
+      removed_lines: 0
+      is_new_file: false
+      is_deleted_file: false
+      is_renamed_file: true
+      added_line_numbers: []
+      removed_line_numbers: []

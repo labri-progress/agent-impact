@@ -14,10 +14,15 @@ class DiffProcessor:
     def __init__(self, file_filter: FileFilter):
         self.file_filter = file_filter
 
-    def process_commit(self, commit_data: dict, repo: GitRepository, category: str) -> List[FileDiffResult]:
+    def process_commit(self, commit_data: dict, repo: GitRepository, category: str, detect_renames: bool = False) -> List[FileDiffResult]:
         """Process a single commit and return a list of file diff results."""
         try:
-            diff_command = ['diff-tree', '--patch', '--no-renames', '-b']
+            diff_command = ['diff-tree', '--patch', '-b']
+            if detect_renames:
+                diff_command.append('-M')
+            else:
+                diff_command.append('--no-renames')
+
             if not commit_data['parents']:
                 diff_command.extend(['--root', commit_data['hash']])
             else:
@@ -38,16 +43,12 @@ class DiffProcessor:
         if not diff_text:
             return []
 
-        # Find the start of the diff content, skipping commit metadata
         diff_start_index = diff_text.find('diff --git')
         if diff_start_index == -1:
             return []
 
         diff_content = diff_text[diff_start_index:]
         file_diffs = diff_content.split('diff --git ')
-
-        print(
-            f"DEBUG: Processing commit {commit_data['hash']}. Found {len(file_diffs) - 1} file diffs.")
 
         for file_diff in file_diffs:
             if not file_diff.strip():
@@ -65,10 +66,10 @@ class DiffProcessor:
     def _parse_single_file_diff(self, lines: List[str], commit_data: dict, category: str) -> Optional[FileDiffResult]:
         """Parses the diff lines for a single file and returns a structured result."""
         try:
-            a_path, b_path = None, None
-            is_binary, is_new, is_deleted = False, False, False
+            a_path, b_path, old_path = None, None, None
+            is_binary, is_new, is_deleted, is_renamed = False, False, False, False
 
-            for line in lines[:5]:
+            for line in lines[:10]:  # Check more lines for rename info
                 if line.startswith('--- a/'):
                     a_path = line[6:]
                 elif line.startswith('+++ b/'):
@@ -79,8 +80,16 @@ class DiffProcessor:
                     is_new = True
                 elif line.startswith('deleted file mode'):
                     is_deleted = True
+                elif line.startswith('rename from'):
+                    is_renamed = True
+                    old_path = line[12:]
+                elif line.startswith('rename to'):
+                    b_path = line[10:]
 
-            if is_new:
+            if is_renamed:
+                status = FileChangeStatus.RENAMED
+                file_path = b_path
+            elif is_new:
                 status = FileChangeStatus.ADDED
                 file_path = b_path
             elif is_deleted:
@@ -90,11 +99,7 @@ class DiffProcessor:
                 status = FileChangeStatus.MODIFIED
                 file_path = b_path if b_path else a_path
 
-            print(
-                f"DEBUG:  -> Found file: {file_path} (a_path: {a_path}, b_path: {b_path}, status: {status.value})")
-
             if not file_path or not self.file_filter.should_include_file(file_path):
-                print(f"DEBUG:  -> SKIPPING file {file_path} due to filter.")
                 return None
 
             line_changes = []
@@ -106,15 +111,11 @@ class DiffProcessor:
                 line_changes = self._parse_hunk_lines(
                     lines, commit_data, category, file_path)
 
-            if not line_changes and status in [FileChangeStatus.ADDED, FileChangeStatus.DELETED]:
-                # Ensure empty files that are added/deleted are still captured
-                pass
-
             return FileDiffResult(
                 file_path=file_path,
                 status=status,
                 line_changes=line_changes,
-                old_path=a_path if status == FileChangeStatus.RENAMED else None
+                old_path=old_path
             )
 
         except Exception as e:

@@ -27,11 +27,11 @@ class ProcessorHarness(ScenarioHarness):
     def run_analysis(self) -> List[Dict[str, Any]]:
         repo = GitRepository(self.repo_path)
         
-        # Default to the strict filter
-        file_filter_type = 'default'
         processor_expectation = next((exp for exp in self.scenario.expectations if exp.type == 'processor'), None)
-        if processor_expectation and 'parameters' in processor_expectation.data:
-            file_filter_type = processor_expectation.data['parameters'].get('file_filter', 'default')
+        
+        params = processor_expectation.data.get('parameters', {})
+        file_filter_type = params.get('file_filter', 'default')
+        detect_renames = params.get('detect_renames', False)
 
         if file_filter_type == 'permissive':
             file_filter = PermissiveFileFilter()
@@ -40,16 +40,14 @@ class ProcessorHarness(ScenarioHarness):
             
         processor = DiffProcessor(file_filter)
         
-        # Get all commits, sorted newest first, and only process the most recent one.
         all_commits = repo.get_commit_info(all_branches=True, include_merges=False)
         if not all_commits:
             return []
             
         latest_commit = all_commits[0]
         
-        diff_results = processor.process_commit(latest_commit, repo, 'default')
+        diff_results = processor.process_commit(latest_commit, repo, 'default', detect_renames=detect_renames)
         
-        # Aggregate FileDiffResult objects into file-level summaries
         aggregated_results = []
         for result in diff_results:
             added_lines = [lc for lc in result.line_changes if lc.change_type == 'added']
@@ -85,8 +83,8 @@ class ProcessorHarness(ScenarioHarness):
             is_new_file=row['is_new_file'],
             is_deleted_file=row['is_deleted_file'],
             is_renamed_file=row['is_renamed_file'],
-            added_line_numbers=row.get('added_line_numbers'), # Can be None
-            removed_line_numbers=row.get('removed_line_numbers') # Can be None
+            added_line_numbers=row.get('added_line_numbers'),
+            removed_line_numbers=row.get('removed_line_numbers')
         ) for row in expected_raw_results]
 
         actual_converted = []
@@ -102,11 +100,9 @@ class ProcessorHarness(ScenarioHarness):
                 removed_line_numbers=row.get('removed_line_numbers'),
             ))
 
-        # Sort for consistent comparison
         actual_sorted = sorted(actual_converted, key=lambda x: x.file_path)
         expected_sorted = sorted(expected_results, key=lambda x: x.file_path)
 
-        # Perform detailed comparison
         if len(actual_sorted) != len(expected_sorted):
             self.failures.append(
                 f"Mismatch in number of files processed.\n"
@@ -119,6 +115,8 @@ class ProcessorHarness(ScenarioHarness):
 
         for actual, expected in zip(actual_sorted, expected_sorted):
             mismatches = []
+            if actual.file_path != expected.file_path:
+                 mismatches.append(f"file_path (E:{expected.file_path}, A:{actual.file_path})")
             if actual.added_lines != expected.added_lines:
                 mismatches.append(f"added_lines (E:{expected.added_lines}, A:{actual.added_lines})")
             if actual.removed_lines != expected.removed_lines:
@@ -127,8 +125,9 @@ class ProcessorHarness(ScenarioHarness):
                 mismatches.append(f"is_new_file (E:{expected.is_new_file}, A:{actual.is_new_file})")
             if actual.is_deleted_file != expected.is_deleted_file:
                 mismatches.append(f"is_deleted_file (E:{expected.is_deleted_file}, A:{actual.is_deleted_file})")
+            if actual.is_renamed_file != expected.is_renamed_file:
+                mismatches.append(f"is_renamed_file (E:{expected.is_renamed_file}, A:{actual.is_renamed_file})")
             
-            # Compare line numbers if the expectation is provided
             if expected.added_line_numbers is not None and actual.added_line_numbers != expected.added_line_numbers:
                 mismatches.append(f"added_line_numbers (E:{expected.added_line_numbers}, A:{actual.added_line_numbers})")
             if expected.removed_line_numbers is not None and actual.removed_line_numbers != expected.removed_line_numbers:
