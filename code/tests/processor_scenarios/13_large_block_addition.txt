@@ -1,0 +1,54 @@
+# --- HEADER ---
+name: Processor Large Block Addition
+description: A commit adds a large contiguous block of new code.
+
+# --- COMMIT 1 ---
+message: "feat: Add initial file"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: large_file.txt
+    content: |
+      Line 1
+      Line 2
+      Line 3
+      Line 4
+      Line 5
+
+# --- COMMIT 2 ---
+message: "feat: Add large block"
+author: John Doe <john.doe@example.com>
+days_offset: 1
+changes:
+  - file_name: large_file.txt
+    content: |
+      Line 1
+      Line 2
+      Line 3
+      Line 4
+      Line 5
+      Added Line 6
+      Added Line 7
+      Added Line 8
+      Added Line 9
+      Added Line 10
+      Added Line 11
+      Added Line 12
+      Added Line 13
+      Added Line 14
+      Added Line 15
+      Added Line 16
+      Added Line 17
+      Added Line 18
+      Added Line 19
+      Added Line 20
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: large_file.txt
+      added_lines: 15
+      removed_lines: 0
+      is_new_file: false
+      is_deleted_file: false
+      is_renamed_file: false

@@ -1,0 +1,33 @@
+# --- HEADER ---
+name: Processor Whitespace Only Modification
+description: A commit changes only the indentation or adds/removes only whitespace characters within existing lines.
+
+# --- COMMIT 1 ---
+message: "feat: Add initial file with content"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: code.py
+    content: |
+      def func_one():
+          print("hello")
+      
+      def func_two():
+          pass
+
+# --- COMMIT 2 ---
+message: "refactor: Adjust indentation and add spaces"
+author: John Doe <john.doe@example.com>
+days_offset: 1
+changes:
+  - file_name: code.py
+    content: |
+      def func_one():
+          print("hello")   
+      
+      def func_two():
+          pass
+          
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output: []

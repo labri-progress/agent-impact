@@ -1,0 +1,43 @@
+# --- HEADER ---
+name: Processor Root Commit Multiple Files
+description: The very first commit in a repository adds multiple distinct files.
+
+# --- COMMIT 1 ---
+message: "feat: Initial commit with multiple files"
+author: John Doe <john.doe@example.com>
+days_offset: 0
+changes:
+  - file_name: file_a.py
+    content: |
+      print("This is file A")
+      line_a_2
+  - file_name: file_b.txt
+    content: |
+      This is file B
+      line_b_2
+      line_b_3
+  - file_name: src/file_c.js
+    content: |
+      console.log("File C");
+
+# --- EXPECTATIONS ---
+- type: processor
+  expected_output:
+    - file_path: file_a.py
+      added_lines: 2
+      removed_lines: 0
+      is_new_file: true
+      is_deleted_file: false
+      is_renamed_file: false
+    - file_path: file_b.txt
+      added_lines: 3
+      removed_lines: 0
+      is_new_file: true
+      is_deleted_file: false
+      is_renamed_file: false
+    - file_path: src/file_c.js
+      added_lines: 1
+      removed_lines: 0
+      is_new_file: true
+      is_deleted_file: false
+      is_renamed_file: false
