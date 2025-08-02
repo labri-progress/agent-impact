@@ -1,0 +1,27 @@
+# --- HEADER ---
+name: AI Author
+description: A single commit is made by an AI author.
+
+# --- COMMIT 1 ---
+message: "feat: Add AI-generated component"
+author: AI Assistant <ai@example.com>
+days_offset: 1
+metadata:
+  author_type: ai
+changes:
+  - file_name: src/components/ai_widget.js
+    content: |
+      // AI-generated code
+      export const aiWidget = () => "I am an AI widget";
+
+# --- EXPECTATIONS ---
+- type: daily_activity
+  parameters:
+    start_date: 2025-01-01
+    end_date: 2025-01-31
+  expected_output:
+    - date: 2025-01-02
+      author_email: ai@example.com
+      author_type: ai
+      lines_added: 2
+      lines_removed: 0

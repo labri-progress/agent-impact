@@ -1,0 +1,45 @@
+# --- HEADER ---
+name: AI Modifies Human Code
+description: An AI agent modifies code previously created by a human developer.
+
+# --- COMMIT 1 ---
+message: "feat: Add initial logic"
+author: Alice <alice@example.com>
+days_offset: 1
+metadata:
+  author_type: human
+changes:
+  - file_name: src/logic.py
+    content: |
+      def calculate():
+          return 1 + 1
+
+# --- COMMIT 2 ---
+message: "refactor: Optimize calculation"
+author: AI Assistant <ai@example.com>
+days_offset: 2
+metadata:
+  author_type: ai
+changes:
+  - file_name: src/logic.py
+    content: |
+      def calculate():
+          # Let's make this faster
+          return 2
+
+# --- EXPECTATIONS ---
+- type: daily_activity
+  parameters:
+    start_date: 2025-01-01
+    end_date: 2025-01-31
+  expected_output:
+    - date: 2025-01-02
+      author_email: alice@example.com
+      author_type: human
+      lines_added: 2
+      lines_removed: 0
+    - date: 2025-01-03
+      author_email: ai@example.com
+      author_type: ai
+      lines_added: 2
+      lines_removed: 1

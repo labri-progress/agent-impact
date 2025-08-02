@@ -1,0 +1,77 @@
+# --- HEADER ---
+name: Mixed Authors Same Day
+description: Three separate commits are made on the same day by a human, an AI, and a bot.
+
+# --- COMMIT 1 ---
+message: "feat: Add human feature"
+author: Alice <alice@example.com>
+days_offset: 5
+metadata:
+  author_type: human
+changes:
+  - file_name: features/human_feature.py
+    content: |
+      def human_feature():
+          # 6 lines (including this comment!)
+          pass
+          pass
+          pass
+          pass
+
+# --- COMMIT 2 ---
+message: "feat: Add AI feature"
+author: AI Assistant <ai@example.com>
+days_offset: 5
+metadata:
+  author_type: ai
+changes:
+  - file_name: features/ai_feature.py
+    content: |
+      # 10 lines of AI code
+      # ...
+      # ...
+      # ...
+      # ...
+      # ...
+      # ...
+      # ...
+      # ...
+      # ...
+
+# --- COMMIT 3 ---
+message: "fix: Correct typo"
+author: TypoBot <bot@example.com>
+days_offset: 5
+metadata:
+  author_type: bot
+changes:
+  - file_name: features/human_feature.py
+    content: |
+      def human_feature():
+          # 6 lines, 2 changed (including this one)
+          pass
+          pass
+          pass
+          pass # corrected
+
+# --- EXPECTATIONS ---
+- type: daily_activity
+  parameters:
+    start_date: 2025-01-01
+    end_date: 2025-01-31
+  expected_output:
+    - date: 2025-01-06
+      author_email: alice@example.com
+      author_type: human
+      lines_added: 6
+      lines_removed: 0
+    - date: 2025-01-06
+      author_email: ai@example.com
+      author_type: ai
+      lines_added: 10
+      lines_removed: 0
+    - date: 2025-01-06
+      author_email: bot@example.com
+      author_type: bot
+      lines_added: 2
+      lines_removed: 2
