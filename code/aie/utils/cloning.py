@@ -20,7 +20,7 @@ def _inject_pat(url: str, token: str) -> str:
         return f"https://{token}@{parsed.netloc}{parsed.path}"
     return url
 
-def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool = False, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5, timeout: int = 600) -> bool:
+def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool = False, shallow_since: str = None, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5, timeout: int = 600) -> bool:
     """
     Clones a repository with various strategies and robust retry logic.
     If no token is provided, it will attempt to load one automatically.
@@ -29,6 +29,8 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
         repo_url: The URL of the repository to clone.
         dest_path: The local directory to clone into.
         shallow: If True, performs a shallow clone (--depth 1).
+        shallow_since: If set to a date (e.g., "YYYY-MM-DD"), performs a shallow
+                       clone of commits since that date. This takes precedence over `shallow`.
         partial: If True, performs a partial clone (--filter=blob:none).
         no_checkout: If True, performs a clone with --no-checkout.
         max_retries: Number of times to retry on failure.
@@ -53,8 +55,11 @@ def clone_repo(repo_url: str, dest_path: str, token: str = None, shallow: bool =
     repo_url_with_auth = _inject_pat(repo_url, token)
     
     clone_command = ['git', 'clone']
-    if shallow:
+    if shallow_since:
+        clone_command.extend(['--shallow-since', shallow_since])
+    elif shallow:
         clone_command.extend(['--depth', '1'])
+    
     if partial:
         clone_command.append('--filter=blob:none')
     if no_checkout:

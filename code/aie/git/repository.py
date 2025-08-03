@@ -352,3 +352,18 @@ class GitRepository:
         if not branch_name:
             branch_name = self.get_main_branch_name()
         self.run_command(['pull', remote_name, branch_name])
+
+    def deepen_shallow_history(self):
+        """
+        If the repository is a shallow clone, this fetches the immediate parent
+        for all commits that currently have no parents, effectively "deepening"
+        the history by one level. This is crucial for fixing diffs on the
+        earliest commits in a shallow clone.
+        """
+        shallow_file = os.path.join(self.repo_path, '.git', 'shallow')
+        if os.path.exists(shallow_file):
+            print(f"Deepening shallow repository at {self.repo_path}...")
+            self.run_command(['fetch', '--deepen=1'])
+            print("Deepening complete.")
+        else:
+            print(f"Skipping deepening: {self.repo_path} is not a shallow repository.")
