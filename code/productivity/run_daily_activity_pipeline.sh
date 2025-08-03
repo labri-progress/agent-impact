@@ -11,6 +11,7 @@
 # Options:
 #   --skip-cloning      Assume repositories are already in <input_source> directory.
 #   --update-repos      Update existing repositories to their latest version before analysis.
+#   --no-analysis       Only run the cloning/updating step, skip the analysis.
 #   --help              Show this help message.
 
 set -e
@@ -24,6 +25,7 @@ COMPARISON_DATE="2025-06-01"
 MAX_WORKERS=8
 SKIP_CLONING=false
 UPDATE_REPOS=false
+NO_ANALYSIS=false
 
 # --- Helper Functions ---
 show_help() {
@@ -41,6 +43,7 @@ show_help() {
     echo "                    of already cloned repositories."
     echo "  --update-repos    Update existing repositories to their latest version before analysis."
     echo "                    Works with or without --skip-cloning."
+    echo "  --no-analysis     Only run the cloning/updating step, skip the analysis."
     echo "  --help            Display this help message and exit."
 }
 
@@ -53,6 +56,10 @@ while [[ $# -gt 0 ]]; do
             ;;
         --update-repos)
             UPDATE_REPOS=true
+            shift
+            ;;
+        --no-analysis)
+            NO_ANALYSIS=true
             shift
             ;;
         --help)
@@ -109,7 +116,8 @@ if [ "$SKIP_CLONING" = true ]; then
 
     if [ "$UPDATE_REPOS" = true ]; then
         echo "Updating repositories in '$REPOS_DIR'..."
-        for repo in "$REPOS_DIR"/*; do
+        for repo in "$REPOS_DIR"/*;
+        do
             if [ -d "$repo/.git" ]; then
                 echo "Pulling latest changes for $repo"
                 (cd "$repo" && git pull)
@@ -131,26 +139,32 @@ else
         CLONE_OPTIONS="--update"
     fi
 
+    # python3 "$CLONE_SCRIPT" "$INPUT_SOURCE" "$REPOS_DIR" --max-workers "$MAX_WORKERS" --deepen-for-analysis $CLONE_OPTIONS
     python3 "$CLONE_SCRIPT" "$INPUT_SOURCE" "$REPOS_DIR" --max-workers "$MAX_WORKERS" --shallow-since "$START_DATE" --deepen-for-analysis $CLONE_OPTIONS
     echo "Step 1 complete."
 fi
 
 # --- Step 2: Run Analysis ---
-echo "-------------------------------------------"
-echo "Step 2: Running daily activity analysis..."
-ANALYSIS_SCRIPT="productivity/run_daily_activity_analysis.py"
+if [ "$NO_ANALYSIS" = false ]; then
+    echo "-------------------------------------------"
+    echo "Step 2: Running daily activity analysis..."
+    ANALYSIS_SCRIPT="productivity/run_daily_activity_analysis.py"
 
-python3 "$ANALYSIS_SCRIPT" \
-    "$REPOS_DIR" \
-    "$OUTPUT_DIR" \
-    --ai-patterns "$AI_PATTERNS" \
-    --bot-patterns "$BOT_PATTERNS" \
-    --start-date "$START_DATE" \
-    --end-date "$END_DATE" \
-    --comparison-date "$COMPARISON_DATE" \
-    --max-workers "$MAX_WORKERS" \
-    --main-branch-only
+    python3 "$ANALYSIS_SCRIPT" \
+        "$REPOS_DIR" \
+        "$OUTPUT_DIR" \
+        --ai-patterns "$AI_PATTERNS" \
+        --bot-patterns "$BOT_PATTERNS" \
+        --start-date "$START_DATE" \
+        --end-date "$END_DATE" \
+        --comparison-date "$COMPARISON_DATE" \
+        --max-workers "$MAX_WORKERS" \
+        --main-branch-only
 
-echo "-------------------------------------------"
-echo "✅ Daily Activity Analysis Pipeline finished successfully."
-echo "Results are in '$OUTPUT_DIR'."
+    echo "-------------------------------------------"
+    echo "✅ Daily Activity Analysis Pipeline finished successfully."
+    echo "Results are in '$OUTPUT_DIR'."
+else
+    echo "-------------------------------------------"
+    echo "✅ Cloning step finished. Skipping analysis as requested."
+fi

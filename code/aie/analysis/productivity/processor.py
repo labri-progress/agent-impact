@@ -17,19 +17,15 @@ class DiffProcessor:
     def process_commit(self, commit_data: dict, repo: GitRepository, category: str, detect_renames: bool = False) -> List[FileDiffResult]:
         """Process a single commit and return a list of file diff results."""
         try:
-            diff_command = ['diff-tree', '--patch', '-b']
-            if detect_renames:
-                diff_command.append('-M')
-            else:
-                diff_command.append('--no-renames')
-
-            if not commit_data['parents']:
-                diff_command.extend(['--root', commit_data['hash']])
-            else:
-                diff_command.extend(
-                    [commit_data['parents'][0], commit_data['hash']])
-
-            diff_output = repo.run_command(diff_command)
+            # For non-merge commits, use the first parent.
+            # For root commits, parent_hash will be None.
+            parent_hash = commit_data['parents'][0] if commit_data['parents'] else None
+            
+            # The get_raw_diff_tree method now centralizes the diff command logic.
+            # Note: The 'detect_renames' flag is not currently supported by get_raw_diff_tree.
+            # This would require an enhancement to GitRepository if needed.
+            diff_output = repo.get_raw_diff_tree(commit_data['hash'], parent_hash)
+            
             return self._parse_diff_text(diff_output, commit_data, category)
 
         except Exception as e:

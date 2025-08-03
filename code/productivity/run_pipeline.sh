@@ -4,14 +4,14 @@
 # Productivity Analysis Pipeline
 #
 # This script executes the full data analysis pipeline for the 2-productivity
-# study. It clones a list of repositories and runs a productivity analysis
-# on each one in parallel.
+# study. It selects projects from a manifest, clones them, and runs a
+# productivity analysis on each one in parallel.
 #
 # Usage:
-#   ./run_pipeline.sh <input_repos.csv> <output_directory>
+#   ./run_pipeline.sh <input_manifest.csv> <output_directory>
 #
 # Arguments:
-#   - <input_repos.csv>: Path to the CSV file containing a 'github_url' column.
+#   - <input_manifest.csv>: Path to the main manifest CSV file containing a 'url' column.
 #   - <output_directory>: The base directory where all results will be stored.
 # ==============================================================================
 
@@ -20,12 +20,12 @@ set -o pipefail
 
 # --- Argument Validation ---
 if [ "$#" -lt 2 ]; then
-    echo "Usage: $0 <input_repos.csv> <output_directory> [optional arguments...]"
+    echo "Usage: $0 <input_manifest.csv> <output_directory> [optional arguments...]"
     exit 1
 fi
 
 # --- Configuration from Arguments ---
-INPUT_REPOS_CSV="$1"
+INPUT_MANIFEST_CSV="$1"
 OUTPUT_DIR="$2"
 shift 2 # Removes the first two arguments, leaving only optional ones in $@
 
@@ -42,8 +42,8 @@ CONFIG_DIR="$PROJECT_ROOT/config"
 
 
 # --- Pre-flight Checks ---
-if [ ! -f "$INPUT_REPOS_CSV" ]; then
-    echo "Error: Input repos file not found at '$INPUT_REPOS_CSV'"
+if [ ! -f "$INPUT_MANIFEST_CSV" ]; then
+    echo "Error: Input manifest file not found at '$INPUT_MANIFEST_CSV'"
     exit 1
 fi
 
@@ -60,9 +60,22 @@ if [ ! -f "$BOT_PATTERNS_CSV" ]; then
     exit 1
 fi
 
+# --- Pipeline Configuration ---
+SELECTED_PROJECTS_DIR="$OUTPUT_DIR/selected_projects"
+SELECTED_REPOS_CSV="$SELECTED_PROJECTS_DIR/selected_repos.csv"
+
 # --- Pipeline Execution ---
-echo "===== Starting Productivity Analysis Pipeline ====="
-python3 "$SCRIPT_DIR/run_productivity_pipeline.py" "$INPUT_REPOS_CSV" "$OUTPUT_DIR" \
+echo "===== Starting Productivity Analysis Pipeline ===="
+
+# --- Step 1: Select Projects ---
+echo "--- Step 1: Selecting projects from manifest ---"
+python3 "$SCRIPT_DIR/select_projects.py" "$INPUT_MANIFEST_CSV" "$SELECTED_REPOS_CSV"
+echo "--- Step 1 complete. Selected repos list at $SELECTED_REPOS_CSV ---"
+
+
+# --- Step 2: Run Productivity Analysis ---
+echo "--- Step 2: Running main productivity analysis ---"
+python3 "$SCRIPT_DIR/run_productivity_pipeline.py" "$SELECTED_REPOS_CSV" "$OUTPUT_DIR" \
     --ai-patterns "$AI_PATTERNS_CSV" \
     --bot-patterns "$BOT_PATTERNS_CSV" \
     "$@" # Pass through any additional arguments like --main-branch-only

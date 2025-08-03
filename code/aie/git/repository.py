@@ -353,17 +353,60 @@ class GitRepository:
             branch_name = self.get_main_branch_name()
         self.run_command(['pull', remote_name, branch_name])
 
-    def deepen_shallow_history(self):
+    def get_raw_diff_tree(self, commit_hash: str, parent_hash: Optional[str] = None) -> str:
+        """
+        Gets the raw diff-tree output for a commit.
+
+        Args:
+            commit_hash: The hash of the commit to diff.
+            parent_hash: The parent to diff against. If None, it's a root commit.
+
+        Returns:
+            The raw string output of the git diff-tree command.
+        """
+        command = ['diff-tree', '--patch', '--no-commit-id', '-r']
+        if parent_hash:
+            command.extend([parent_hash, commit_hash])
+        else:
+            # This is a root commit
+            command.extend(['--root', commit_hash])
+        
+        return self.run_command(command)
+
+    def deepen_shallow_history(self) -> str:
         """
         If the repository is a shallow clone, this fetches the immediate parent
         for all commits that currently have no parents, effectively "deepening"
         the history by one level. This is crucial for fixing diffs on the
         earliest commits in a shallow clone.
+
+        Returns:
+            A string indicating the result: 'DEEPENED', 'NOT_SHALLOW', or 'DEEPEN_FAILED'.
         """
         shallow_file = os.path.join(self.repo_path, '.git', 'shallow')
         if os.path.exists(shallow_file):
             print(f"Deepening shallow repository at {self.repo_path}...")
-            self.run_command(['fetch', '--deepen=1'])
-            print("Deepening complete.")
+            try:
+                # Using subprocess directly to ensure we can catch errors robustly
+                result = subprocess.run(
+                    ['git', 'fetch', '--deepen=1'],
+                    cwd=self.repo_path,
+                    capture_output=True,
+                    text=True,
+                    check=True,
+                    encoding='utf-8',
+                    errors='ignore'
+                )
+                # Check stderr for "unshallowing" message from Git
+                if 'unshallowing' in result.stderr.lower():
+                    print("Deepening complete.")
+                    return 'DEEPENED'
+                else:
+                    # This can happen if the repo is shallow but already has full history
+                    print("Skipping deepening: Repository is shallow but no new commits were fetched.")
+                    return 'NOT_SHALLOW'
+            except subprocess.CalledProcessError as e:
+                print(f"Error deepening repository at {self.repo_path}: {e.stderr.strip()}")
+                return 'DEEPEN_FAILED'
         else:
-            print(f"Skipping deepening: {self.repo_path} is not a shallow repository.")
+            return 'NOT_SHALLOW'
