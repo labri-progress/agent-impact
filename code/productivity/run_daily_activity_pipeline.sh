@@ -23,7 +23,7 @@ AI_PATTERNS="config/ai_authors.csv"
 BOT_PATTERNS="config/bots.csv"
 START_DATE="2025-05-01"
 END_DATE="2025-07-01"
-MAX_WORKERS=8
+MAX_WORKERS=10
 SAMPLE_SIZE=""
 TOOLS="Claude Code" # Default tool
 UPDATE_REPOS=false
@@ -107,7 +107,7 @@ fi
 # --- Pipeline Configuration ---
 SELECTED_PROJECTS_DIR="$OUTPUT_DIR/selected_projects"
 SELECTED_REPOS_CSV="$SELECTED_PROJECTS_DIR/selected_repos.csv"
-REPOS_DIR="$OUTPUT_DIR/repos" # The clone script will create category subdirs here
+CLONED_REPOS_CSV="$SELECTED_PROJECTS_DIR/cloned_repos.csv" # New manifest for successful clones
 
 # --- Pipeline Execution ---
 echo "Starting Daily Activity Analysis Pipeline..."
@@ -118,7 +118,7 @@ if [ "$ANALYSIS_ONLY" = false ]; then
     # --- Step 1: Select Projects ---
     echo "Step 1: Selecting projects from manifest..."
     SELECT_SCRIPT="productivity/select_projects.py"
-    
+
     # Convert comma-separated string to space-separated for the python script
     IFS=',' read -r -a tool_array <<< "$TOOLS"
     SELECT_OPTIONS="--tools ${tool_array[@]}"
@@ -132,7 +132,7 @@ if [ "$ANALYSIS_ONLY" = false ]; then
 
     # --- Step 2: Clone Repositories ---
     echo "-------------------------------------------"
-    echo "Step 2: Cloning repositories into categorized directories..."
+    echo "Step 2: Cloning repositories and generating clean manifest..."
     CLONE_SCRIPT="productivity/clone_repos.py"
     CLONE_OPTIONS=""
     if [ "$UPDATE_REPOS" = true ]; then
@@ -140,27 +140,28 @@ if [ "$ANALYSIS_ONLY" = false ]; then
     fi
 
     # Calculate the shallow clone date (1 month before START_DATE)
-    # This command works on both GNU and BSD (macOS) date command
     SHALLOW_CLONE_DATE=$(date -v-1m -jf "%Y-%m-%d" "$START_DATE" "+%Y-%m-%d" 2>/dev/null || date -d "$START_DATE -1 month" "+%Y-%m-%d")
     echo "Analysis start date: $START_DATE. Cloning with history since: $SHALLOW_CLONE_DATE"
 
     python3 "$CLONE_SCRIPT" "$SELECTED_REPOS_CSV" "$OUTPUT_DIR" \
+        --output-manifest "$CLONED_REPOS_CSV" \
         --max-workers "$MAX_WORKERS" \
         --shallow-since "$SHALLOW_CLONE_DATE" \
         --deepen-for-analysis \
         $CLONE_OPTIONS
-    echo "Step 2 complete. Repositories are in $OUTPUT_DIR/repos"
+    echo "Step 2 complete. Clean manifest is at: $CLONED_REPOS_CSV"
 fi
 
 
 # --- Step 3: Run Analysis ---
 if [ "$NO_ANALYSIS" = false ]; then
     echo "-------------------------------------------"
-    echo "Step 3: Running daily activity analysis..."
+    echo "Step 3: Running daily activity analysis on successful clones..."
     ANALYSIS_SCRIPT="productivity/run_daily_activity_analysis.py"
 
+    # The analysis script now uses the manifest of successfully cloned repos
     python3 "$ANALYSIS_SCRIPT" \
-        "$SELECTED_REPOS_CSV" \
+        "$CLONED_REPOS_CSV" \
         "$OUTPUT_DIR" \
         --ai-patterns "$AI_PATTERNS" \
         --bot-patterns "$BOT_PATTERNS" \
