@@ -10,6 +10,7 @@
 #
 # Options:
 #   -n, --sample-size <N>  Select N adopters and N non-adopters for the analysis.
+#   --tools <names>        Comma-separated list of tool names to analyze (e.g., "Claude Code,Copilot").
 #   --update-repos         Update existing repositories to their latest version.
 #   --no-analysis          Only run the project selection and cloning steps.
 #   --analysis-only        Only run the analysis step, skipping selection and cloning.
@@ -24,6 +25,7 @@ START_DATE="2025-05-01"
 END_DATE="2025-07-01"
 MAX_WORKERS=8
 SAMPLE_SIZE=""
+TOOLS="Claude Code" # Default tool
 UPDATE_REPOS=false
 NO_ANALYSIS=false
 ANALYSIS_ONLY=false
@@ -40,6 +42,7 @@ show_help() {
     echo ""
     echo "Options:"
     echo "  -n, --sample-size <N>  Select N adopters and N non-adopters."
+    echo "  --tools <names>        Comma-separated list of tool names to analyze."
     echo "  --update-repos         Update existing repositories to their latest version."
     echo "  --no-analysis          Only run the selection and cloning steps."
     echo "  --analysis-only        Only run the analysis step, skipping selection and cloning."
@@ -51,6 +54,10 @@ while [[ $# -gt 0 ]]; do
     case "$1" in
         -n|--sample-size)
             SAMPLE_SIZE="$2"
+            shift 2
+            ;;
+        --tools)
+            TOOLS="$2"
             shift 2
             ;;
         --update-repos)
@@ -111,9 +118,13 @@ if [ "$ANALYSIS_ONLY" = false ]; then
     # --- Step 1: Select Projects ---
     echo "Step 1: Selecting projects from manifest..."
     SELECT_SCRIPT="productivity/select_projects.py"
-    SELECT_OPTIONS=""
+    
+    # Convert comma-separated string to space-separated for the python script
+    IFS=',' read -r -a tool_array <<< "$TOOLS"
+    SELECT_OPTIONS="--tools ${tool_array[@]}"
+
     if [ -n "$SAMPLE_SIZE" ]; then
-        SELECT_OPTIONS="--sample-size $SAMPLE_SIZE"
+        SELECT_OPTIONS="$SELECT_OPTIONS --sample-size $SAMPLE_SIZE"
     fi
 
     python3 "$SELECT_SCRIPT" "$INPUT_MANIFEST" "$SELECTED_REPOS_CSV" $SELECT_OPTIONS

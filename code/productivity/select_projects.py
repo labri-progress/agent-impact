@@ -1,25 +1,38 @@
 #!/usr/bin/env python3
 """
-Selects projects from a larger manifest file and prepares a simple CSV for the productivity pipeline.
-This script can perform sampling to select a balanced number of projects that adopt a specific tool
-versus those that adopt no tools.
+Selects projects from a larger manifest file for the productivity pipeline.
+
+This script filters projects based on their usage of specific tools. It can
+select projects that exclusively use one of a given list of tools, as well
+as projects that use none of the tracked tools (non-adopters).
 """
 import os
 import argparse
 import random
+import re
 from typing import List, Dict
+from collections import defaultdict
 
 from aie.io import csv as csv_utils
 
+def slugify(text: str) -> str:
+    """Converts a string into a URL-friendly slug."""
+    text = text.lower()
+    text = re.sub(r'[\s_]+', '-', text)
+    text = re.sub(r'[^a-z0-9-]', '', text)
+    return text
+
 def main():
     parser = argparse.ArgumentParser(
-        description="Selects and samples project URLs from a manifest CSV.")
+        description="Selects and samples project URLs from a manifest CSV based on tool usage.")
     parser.add_argument("input_manifest_csv",
-                        help="Path to the main manifest CSV file with a 'url' column.")
+                        help="Path to the main manifest CSV file with 'url' and 'uses_*' columns.")
     parser.add_argument("output_repos_csv",
                         help="Path to the output CSV file to be created with project category and adoption date.")
+    parser.add_argument("--tools", nargs='+', required=True,
+                        help="A list of tool names to check for (e.g., 'Claude Code' 'Copilot').")
     parser.add_argument("-n", "--sample-size", type=int,
-                        help="Number of projects to sample from adopters and non-adopters.")
+                        help="Number of projects to sample from each tool's adopters and from non-adopters.")
     
     args = parser.parse_args()
 
@@ -39,14 +52,27 @@ def main():
         exit(0)
 
     # --- Filtering Logic ---
-    tool_columns = [key for key in projects_data[0].keys() if key.startswith('uses_') and key != 'uses_any_tool']
+    print(f"Filtering for projects that exclusively use one of: {', '.join(args.tools)}")
     
-    claude_only_adopters = []
+    # Find all 'uses_*' columns in the manifest
+    all_tool_columns = [key for key in projects_data[0].keys() if key.startswith('uses_') and key != 'uses_any_tool']
+    
+    # Normalize the input tool names for matching
+    target_tools_lower = [tool.lower() for tool in args.tools]
+
+    exclusive_adopters = defaultdict(list)
     non_adopters = []
 
     for p in projects_data:
-        # Check for non-adopters first
-        if p.get('uses_any_tool') in ['0', 'False', 'false']:
+        # Find which tools this project uses
+        used_tools = []
+        for col in all_tool_columns:
+            if p.get(col) in ['1', 'True', 'true']:
+                # Extract tool name from column name 'uses_Tool Name'
+                used_tools.append(col[5:])
+        
+        # --- Categorize the project ---
+        if not used_tools:
             non_adopters.append({
                 'github_url': p['url'],
                 'category': 'non_adopter',
@@ -54,55 +80,53 @@ def main():
             })
             continue
 
-        # Check for pure "Claude Code" adopters
-        is_claude_adopter = p.get('uses_Claude Code') in ['1', 'True', 'true']
-        if is_claude_adopter:
-            other_tools_used = False
-            for tool_col in tool_columns:
-                if tool_col != 'uses_Claude Code' and p.get(tool_col) in ['1', 'True', 'true']:
-                    other_tools_used = True
-                    break
+        # Check if the project uses exactly one of the target tools and no others
+        matched_target_tools = []
+        for used_tool in used_tools:
+            for target_tool in target_tools_lower:
+                if target_tool in used_tool.lower():
+                    matched_target_tools.append(used_tool)
+                    break # Move to the next used_tool
+        
+        if len(used_tools) == 1 and len(matched_target_tools) == 1:
+            tool_name = matched_target_tools[0]
+            category_slug = slugify(tool_name)
             
-            if not other_tools_used:
-                claude_only_adopters.append({
-                    'github_url': p['url'],
-                    'category': 'claude_adopter',
-                    'adoption_date': p.get('adoption_ts_Claude Code', '')
-                })
+            exclusive_adopters[tool_name].append({
+                'github_url': p['url'],
+                'category': category_slug,
+                'adoption_date': p.get(f'adoption_ts_{tool_name}', '')
+            })
 
-    print(f"Found {len(claude_only_adopters)} projects using ONLY 'Claude Code'.")
+    # --- Report Findings ---
+    for tool_name, projects in exclusive_adopters.items():
+        print(f"Found {len(projects)} projects using ONLY '{tool_name}'.")
     print(f"Found {len(non_adopters)} projects using NO tools.")
 
-    # --- Sampling Logic ---
+    # --- Sampling and Final Selection ---
     selected_projects = []
-    if args.sample_size:
-        print(f"Performing sampling with a target size of {args.sample_size} for each group...")
-        
-        # Sample from adopters
-        if len(claude_only_adopters) > args.sample_size:
-            adopter_sample = random.sample(claude_only_adopters, args.sample_size)
-        else:
-            adopter_sample = claude_only_adopters
-        
-        # Sample from non-adopters to match the number of selected adopters
-        if len(non_adopters) > len(adopter_sample):
-            non_adopter_sample = random.sample(non_adopters, len(adopter_sample))
-        else:
-            non_adopter_sample = non_adopters
-
-        print(f"Selected {len(adopter_sample)} adopters and {len(non_adopter_sample)} non-adopters.")
-        selected_projects = adopter_sample + non_adopter_sample
-        random.shuffle(selected_projects) # Shuffle to mix the groups
+    
+    # Handle non-adopters first
+    if args.sample_size and len(non_adopters) > args.sample_size:
+        print(f"Sampling {args.sample_size} non-adopters...")
+        selected_projects.extend(random.sample(non_adopters, args.sample_size))
     else:
-        # If no sampling, take all qualifying projects
-        print("No sampling requested. Selecting all qualifying projects.")
-        selected_projects = claude_only_adopters + non_adopters
+        selected_projects.extend(non_adopters)
+
+    # Handle each tool's adopters
+    for tool_name, projects in exclusive_adopters.items():
+        if args.sample_size and len(projects) > args.sample_size:
+            print(f"Sampling {args.sample_size} adopters for '{tool_name}'...")
+            selected_projects.extend(random.sample(projects, args.sample_size))
+        else:
+            selected_projects.extend(projects)
 
     if not selected_projects:
         print("No repository URLs were selected based on the criteria.")
         exit(0)
-
-    print(f"Total repositories selected: {len(selected_projects)}. Writing to {args.output_repos_csv}...")
+        
+    random.shuffle(selected_projects)
+    print(f"\nTotal repositories selected: {len(selected_projects)}. Writing to {args.output_repos_csv}...")
 
     # --- Write Output ---
     header = ["github_url", "category", "adoption_date"]

@@ -80,23 +80,26 @@ class GitRepository:
         # print(f"    - all_branches: {all_branches}")
         # print(f"    - filter_orphan_commits: {filter_orphan_commits}")
 
-        # main_branch = self.get_main_branch_name()
+        main_branch = self.get_main_branch_name()
+        main_commits_output = self.run_command(['rev-list', f'origin/{main_branch}', '--'])
+        main_commits = set(main_commits_output.strip().split('\n')) if main_commits_output else set()
+
         log_command = [
             'log', '--pretty=format:%H|%P|%an|%ae|%ad|%B', '--date=iso'
         ]
-        # Get all commits from the main branch first
-        main_log_output = self.run_command(log_command)
-
-        main_commits = {line.split('|')[0]
-                        for line in main_log_output.split('\n') if line}
-        # print("############# main commits: ", len(main_commits))
-        # Then, if needed, get all other commits
         if all_branches:
-            log_command.insert(1, '--all')
+            log_command.append('--all')
+        
+        if not include_merges:
+            log_command.append('--no-merges')
+        
+        if start_date:
+            log_command.append(f'--since={start_date.isoformat()}')
+        if end_date:
+            log_command.append(f'--until={end_date.isoformat()}')
 
         log_output = self.run_command(log_command)
         if not log_output:
-            # print("!!!!!!!!!!! no other output, exiting!!!!!!")
             return []
 
         commits = []
