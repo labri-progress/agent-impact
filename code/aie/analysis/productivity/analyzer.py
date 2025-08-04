@@ -24,7 +24,12 @@ class GitProductivityAnalyzer:
 
     def analyze_repository(self, start_date: datetime.datetime, end_date: datetime.datetime, main_branch_only: bool) -> List[ProductivityMetrics]:
         all_commits = self.repo.get_commit_info(
-            all_branches=not main_branch_only, include_merges=False, start_date=start_date, end_date=end_date)
+            all_branches=not main_branch_only, 
+            include_merges=False, 
+            start_date=start_date, 
+            end_date=end_date,
+            filter_orphan_commits=True
+        )
 
         all_changes = []
         for commit in all_commits:

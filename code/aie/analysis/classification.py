@@ -1,6 +1,7 @@
 # code/aie/analysis/classification.py
 import re
 from typing import List, Dict, Tuple, Optional
+import os
 
 from aie.git.repository import GitRepository
 from aie.analysis.filters import CommitFilter
@@ -70,15 +71,17 @@ def commit_matches_patterns(commit: Dict, compiled_pattern: re.Pattern, group_ma
 def classify_commit_worker(commit: Dict) -> Tuple[str, str, str]:
     """Worker function to classify a single commit."""
     # Check AI patterns first
-    ai_match = commit_matches_patterns(commit, compiled_ai_patterns, ai_group_mapping)
+    ai_match = commit_matches_patterns(
+        commit, compiled_ai_patterns, ai_group_mapping)
     if ai_match:
         return (commit["hash"], ai_match[0], ai_match[1])
-    
+
     # Then check bot patterns
-    bot_match = commit_matches_patterns(commit, compiled_bot_patterns, bot_group_mapping)
+    bot_match = commit_matches_patterns(
+        commit, compiled_bot_patterns, bot_group_mapping)
     if bot_match:
         return (commit["hash"], bot_match[0], bot_match[1])
-    
+
     # Default if no patterns match
     return (commit["hash"], "human", "")
 
@@ -90,14 +93,35 @@ def classify_repository_commits(repo_path: str, ai_patterns_data: list, bot_patt
     repo = GitRepository(repo_path)
     commit_filter = CommitFilter()
 
+    # --- DEBUG ---
+    repo_name = os.path.basename(repo_path)
+    print(f"  [DEBUG] Classifying commits for {repo_name}")
+    print(f"    - Main Branch Only: {main_branch_only}")
+    # --- END DEBUG ---
+
     # Set globals for worker processes. This is safe with fork-based parallelism.
     global compiled_ai_patterns, ai_group_mapping, compiled_bot_patterns, bot_group_mapping
-    compiled_ai_patterns, ai_group_mapping = compile_patterns_with_names(ai_patterns_data)
-    compiled_bot_patterns, bot_group_mapping = compile_patterns_with_names(bot_patterns_data)
+    compiled_ai_patterns, ai_group_mapping = compile_patterns_with_names(
+        ai_patterns_data)
+    compiled_bot_patterns, bot_group_mapping = compile_patterns_with_names(
+        bot_patterns_data)
 
-    all_commits = repo.get_commit_info(all_branches=not main_branch_only, include_merges=False)
-    filtered_commits = [c for c in all_commits if commit_filter.should_include_commit(c)]
-    
+    all_commits = repo.get_commit_info(
+        all_branches=not main_branch_only, include_merges=False)
+
+    # --- DEBUG ---
+    print(
+        f"    - Step 1: `get_commit_info` returned {len(all_commits)} commits.")
+    # --- END DEBUG ---
+
+    filtered_commits = [
+        c for c in all_commits if commit_filter.should_include_commit(c)]
+
+    # --- DEBUG ---
+    print(
+        f"    - Step 2: After `commit_filter`, {len(filtered_commits)} commits remain.")
+    # --- END DEBUG ---
+
     if not filtered_commits:
         return []
 
@@ -105,10 +129,20 @@ def classify_repository_commits(repo_path: str, ai_patterns_data: list, bot_patt
         classify_commit_worker,
         filtered_commits,
         max_workers=max_workers,
-        description=f"Classifying {len(filtered_commits)} commits"
+        description=f"Classifying {len(filtered_commits)} commits for {repo_name}"
     )
-    
-    return [
+
+    # --- DEBUG ---
+    print(f"    - Step 3: `run_parallel` returned {len(results)} results.")
+    # --- END DEBUG ---
+
+    final_results = [
         {'commit': commit_hash, 'type': commit_type, 'details': subtype}
         for commit_hash, commit_type, subtype in results if commit_hash
     ]
+
+    # --- DEBUG ---
+    print(f"    - Step 4: Final classification count is {len(final_results)}.")
+    # --- END DEBUG ---
+
+    return final_results

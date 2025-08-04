@@ -60,7 +60,8 @@ class DailyActivityAnalyzer:
             start_date=start_date,
             end_date=end_date,
             all_branches=not main_branch_only,
-            include_merges=False
+            include_merges=False,
+            filter_orphan_commits=True
         )
 
         daily_stats = defaultdict(lambda: {'added': 0, 'removed': 0})

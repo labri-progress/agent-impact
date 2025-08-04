@@ -2,11 +2,8 @@
 """
 Daily Developer Activity Analysis Pipeline
 
-Orchestrates an analysis of daily lines added and removed for a list of Git repositories.
-For each repository, the pipeline performs the following steps:
-1. Classifies all relevant commits as 'ai', 'bot', or 'human' based on author patterns.
-2. Analyzes the commit history to compute daily lines added and removed per author.
-3. Saves the activity metrics to a CSV file.
+Orchestrates an analysis of daily lines added and removed for a list of Git repositories
+from an enriched CSV file. It places all outputs in category-specific directories.
 """
 import os
 import argparse
@@ -40,7 +37,25 @@ def pipeline_worker(task: Dict):
     """
     repo_path = task['repo_path']
     repo_name = os.path.basename(repo_path)
-    print(f"--- Starting daily analysis for {repo_name} ---")
+    category = task['category']
+    
+    # --- DEBUG ---
+    print(f"\n--- [DEBUG] Processing task for {repo_name} ---")
+    print(f"  - Repo Path: {task['repo_path']}")
+    print(f"  - Category: {task['category']}")
+    print(f"  - Main Branch Only: {task['main_branch_only']}")
+    print(f"  - Start Date: {task['start_date']}")
+    print(f"  - End Date: {task['end_date']}")
+    print(f"  - Comparison Date: {task['comparison_date']}")
+    print(f"  - AI Patterns Loaded: {len(task['ai_patterns'])}")
+    print(f"  - Bot Patterns Loaded: {len(task['bot_patterns'])}")
+    # --- END DEBUG ---
+
+    if not os.path.isdir(repo_path):
+        print(f"--- ❌ Skipping analysis for {repo_name}: Cloned repository not found at {repo_path} ---")
+        return
+
+    print(f"--- Starting daily analysis for {repo_name} in category '{category}' ---")
 
     try:
         # --- Step 1: Classify Commits ---
@@ -50,7 +65,7 @@ def pipeline_worker(task: Dict):
             ai_patterns_data=task['ai_patterns'],
             bot_patterns_data=task['bot_patterns'],
             main_branch_only=task['main_branch_only'],
-            max_workers=task['max_workers']
+            max_workers=1 # Already parallelized at the repo level
         )
         if not classification_results:
             print(f"Step 1 skipped: No commits to classify for {repo_name}.")
@@ -75,7 +90,7 @@ def pipeline_worker(task: Dict):
         )
         
         if metrics:
-            # Handle comparison date logic
+            # Handle comparison date logic, which is now per-repo
             comparison_date = task.get('comparison_date')
             if comparison_date:
                 for metric in metrics:
@@ -94,40 +109,59 @@ def pipeline_worker(task: Dict):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Run the daily activity analysis pipeline on a directory of cloned repositories.")
-    parser.add_argument("repos_dir", help="Directory containing the cloned Git repositories.")
-    parser.add_argument("output_dir", help="The base directory where all results will be stored.")
+    parser = argparse.ArgumentParser(description="Run the daily activity analysis pipeline using an enriched CSV of repositories.")
+    parser.add_argument("input_selected_repos_csv", help="Path to the enriched CSV file from the selection step.")
+    parser.add_argument("output_dir", help="The base directory where all categorized results will be stored.")
     parser.add_argument("--ai-patterns", required=True, help="CSV file with AI patterns.")
     parser.add_argument("--bot-patterns", required=True, help="CSV file with Bot patterns.")
     parser.add_argument('--main-branch-only', action='store_true', help="Analyze only the main branch.")
-    parser.add_argument('--max-workers', type=int, default=os.cpu_count(), help="Number of repositories to process in parallel. Defaults to all available CPUs.")
+    parser.add_argument('--max-workers', type=int, default=os.cpu_count(), help="Number of repositories to process in parallel.")
     parser.add_argument('--start-date', default="2024-01-01", help="Start date for analysis (YYYY-MM-DD).")
     parser.add_argument('--end-date', default="2025-12-31", help="End date for analysis (YYYY-MM-DD).")
-    parser.add_argument('--comparison-date', help="A specific date (YYYY-MM-DD) to compare activity before and after.")
     
     args = parser.parse_args()
 
-    # --- Setup Output Directories ---
-    classifications_dir = os.path.join(args.output_dir, "commit_classifications")
-    activity_dir = os.path.join(args.output_dir, "daily_activity")
-    os.makedirs(classifications_dir, exist_ok=True)
-    os.makedirs(activity_dir, exist_ok=True)
-
     # --- Load Inputs & Prepare Dates ---
-    repo_paths = [os.path.join(args.repos_dir, d) for d in os.listdir(args.repos_dir) if os.path.isdir(os.path.join(args.repos_dir, d))]
+    try:
+        projects = csv_utils.read_csv(args.input_selected_repos_csv, expect_headers=True)
+    except FileNotFoundError:
+        print(f"Error: Input CSV not found at {args.input_selected_repos_csv}")
+        exit(1)
+
     ai_patterns = read_patterns_from_csv(args.ai_patterns)
     bot_patterns = read_patterns_from_csv(args.bot_patterns)
     
     start_date = datetime.datetime.strptime(args.start_date, "%Y-%m-%d").replace(tzinfo=pytz.UTC)
     end_date = datetime.datetime.strptime(args.end_date, "%Y-%m-%d").replace(tzinfo=pytz.UTC)
-    comparison_date = datetime.datetime.strptime(args.comparison_date, "%Y-%m-%d").replace(tzinfo=pytz.UTC) if args.comparison_date else None
 
     # --- Prepare Tasks for Parallel Execution ---
     tasks = []
-    for path in repo_paths:
-        repo_name = os.path.basename(path)
+    for project in projects:
+        repo_url = project.get('github_url')
+        category = project.get('category', 'uncategorized')
+        if not repo_url:
+            continue
+        
+        repo_name = f"{repo_url.split('/')[-2]}_{repo_url.split('/')[-1]}"
+        
+        # Define categorized output paths
+        repo_clone_path = os.path.join(args.output_dir, 'repos', category, repo_name)
+        classifications_dir = os.path.join(args.output_dir, 'commit_classifications', category)
+        activity_dir = os.path.join(args.output_dir, 'daily_activity', category)
+        
+        # Ensure output directories exist for this specific project's category
+        os.makedirs(classifications_dir, exist_ok=True)
+        os.makedirs(activity_dir, exist_ok=True)
+
+        # Determine the comparison date from the adoption timestamp
+        comparison_date = None
+        adoption_ts = project.get('adoption_date')
+        if adoption_ts and adoption_ts.isdigit():
+            comparison_date = datetime.datetime.fromtimestamp(int(adoption_ts), tz=pytz.UTC)
+
         task = {
-            'repo_path': path,
+            'repo_path': repo_clone_path,
+            'category': category,
             'classification_output_path': os.path.join(classifications_dir, f"{repo_name}_classifications.csv"),
             'activity_output_path': os.path.join(activity_dir, f"{repo_name}_daily_activity.csv"),
             'ai_patterns': ai_patterns,
@@ -135,8 +169,7 @@ def main():
             'main_branch_only': args.main_branch_only,
             'start_date': start_date,
             'end_date': end_date,
-            'comparison_date': comparison_date,
-            'max_workers': args.max_workers,
+            'comparison_date': comparison_date, # This is now dynamic per-project
         }
         tasks.append(task)
 

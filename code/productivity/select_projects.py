@@ -29,7 +29,7 @@ def main():
 
     print(f"Reading project data from {args.input_manifest_csv}...")
     try:
-        projects_data = csv_utils.read_csv_to_dicts(args.input_manifest_csv)
+        projects_data = csv_utils.read_csv(args.input_manifest_csv, expect_headers=True)
     except Exception as e:
         print(f"Error reading manifest file {args.input_manifest_csv}: {e}")
         exit(1)
@@ -107,7 +107,7 @@ def main():
     # --- Write Output ---
     header = ["github_url", "category", "adoption_date"]
     try:
-        csv_utils.write_dicts_to_csv(args.output_repos_csv, selected_projects, headers=header)
+        csv_utils.write_csv(args.output_repos_csv, selected_projects, headers=header)
         print("Successfully created the repository list for the pipeline.")
     except Exception as e:
         print(f"Error writing to {args.output_repos_csv}: {e}")

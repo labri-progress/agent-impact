@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Clones or updates Git repositories from a list of URLs in a CSV file.
+Clones or updates Git repositories from an enriched CSV file into category-specific directories.
 """
 import os
 import argparse
@@ -16,30 +16,30 @@ from aie.api.github import get_github_tokens
 
 def clone_or_update_worker(task: Dict) -> Dict:
     """
-    Worker function to clone a new repository or update an existing one.
+    Worker function to clone a new repository or update an existing one into a categorized path.
     Returns a dictionary with the result of the deepening operation.
     """
     repo_url = task['repo_url']
     clone_path = task['clone_path']
-    update = task['update']
-    token = task.get('token')
-    shallow_since = task.get('shallow_since')
-    deepen = task.get('deepen')
-    repo_name = repo_url.split('/')[-1]
+    repo_name = os.path.basename(clone_path)
     result = {'repo_url': repo_url, 'deepen_status': 'NOT_APPLICABLE'}
 
     try:
+        # Ensure the category-specific directory exists before cloning
+        os.makedirs(os.path.dirname(clone_path), exist_ok=True)
+
         if os.path.exists(clone_path):
-            if update:
-                print(f"--- Updating {repo_name} ---")
-                update_repo(clone_path, repo_url, token=token)
+            if task['update']:
+                print(f"--- Updating {repo_name} in {task['category']} ---")
+                update_repo(clone_path, repo_url, token=task.get('token'))
             else:
-                print(f"--- Skipping {repo_name}, already exists. ---")
+                print(f"--- Skipping {repo_name}, already exists in {task['category']}. ---")
         else:
-            print(f"--- Cloning {repo_name} ---")
+            print(f"--- Cloning {repo_name} into {task['category']} ---")
             clone_successful = clone_repo(
-                repo_url, clone_path, token=token, shallow_since=shallow_since)
-            if clone_successful and shallow_since and deepen:
+                repo_url, clone_path, token=task.get('token'), shallow_since=task.get('shallow_since'))
+            
+            if clone_successful and task.get('shallow_since') and task.get('deepen'):
                 repo = GitRepository(clone_path)
                 status = repo.deepen_shallow_history()
                 result['deepen_status'] = status
@@ -55,11 +55,11 @@ def clone_or_update_worker(task: Dict) -> Dict:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Clone or update Git repositories from a CSV file.")
+        description="Clone or update Git repositories from an enriched CSV into categorized directories.")
     parser.add_argument("input_repos_csv",
-                        help="Path to a CSV file with a 'github_url' column.")
+                        help="Path to an enriched CSV file with 'github_url' and 'category' columns.")
     parser.add_argument(
-        "output_dir", help="The directory where repositories will be cloned/updated.")
+        "output_dir", help="The base directory where categorized repositories will be cloned.")
     parser.add_argument('--update', action='store_true',
                         help="Update existing repositories to the latest commit.")
     parser.add_argument(
@@ -70,21 +70,35 @@ def main():
                         help="Number of repositories to process in parallel.")
     args = parser.parse_args()
 
-    os.makedirs(args.output_dir, exist_ok=True)
+    # This script creates a 'repos' subdirectory for the clones
+    repos_base_dir = os.path.join(args.output_dir, "repos")
+    os.makedirs(repos_base_dir, exist_ok=True)
 
     # Get a token for potential private repos or rate limiting
     tokens = get_github_tokens()
     token = tokens[0] if tokens else None
 
-    repo_urls = csv_utils.read_csv_column_named(
-        args.input_repos_csv, "github_url")
+    try:
+        projects = csv_utils.read_csv(args.input_repos_csv, expect_headers=True)
+    except FileNotFoundError:
+        print(f"Error: Input CSV not found at {args.input_repos_csv}")
+        exit(1)
+    except Exception as e:
+        print(f"Error reading CSV file: {e}")
+        exit(1)
 
     tasks = []
-    for url in repo_urls:
+    for project in projects:
+        url = project.get('github_url')
+        category = project.get('category', 'uncategorized')
+        if not url:
+            continue
+        
         repo_name = f"{url.split('/')[-2]}_{url.split('/')[-1]}"
         task = {
             'repo_url': url,
-            'clone_path': os.path.join(args.output_dir, repo_name),
+            'clone_path': os.path.join(repos_base_dir, category, repo_name),
+            'category': category,
             'update': args.update,
             'token': token,
             'shallow_since': args.shallow_since,

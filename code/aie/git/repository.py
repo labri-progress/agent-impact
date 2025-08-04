@@ -17,6 +17,7 @@ class GitRepository:
 
     def run_command(self, command: List[str], check: bool = True) -> str:
         """Runs a Git command and returns its stdout."""
+        # print(f"DEBUG: git {' '.join(command)}")
         try:
             result = subprocess.run(
                 ['git'] + command,
@@ -64,30 +65,38 @@ class GitRepository:
                 return set(commits_output.strip().split('\n'))
         return set()
 
-    def get_commit_info(self, include_merges: bool = False, start_date: Optional[datetime] = None, end_date: Optional[datetime] = None, all_branches: bool = True) -> List[Dict]:
+    def get_commit_info(self, include_merges: bool = False, start_date: Optional[datetime] = None, end_date: Optional[datetime] = None, all_branches: bool = True, filter_orphan_commits: bool = False) -> List[Dict]:
         """
         Gets commit information.
         By default, it gets information from all branches.
         If all_branches is False, it gets information from the current branch only.
         """
-        main_branch = self.get_main_branch_name()
-        main_commits = self.get_branch_commits(main_branch)
+        repo_name = os.path.basename(self.repo_path)
+        # print(f"  [DEBUG][{repo_name}] get_commit_info called with:")
+        # print(f"  [DEBUG] path:{self.repo_path}]")
+        # print(f"    - include_merges: {include_merges}")
+        # print(f"    - start_date: {start_date}")
+        # print(f"    - end_date: {end_date}")
+        # print(f"    - all_branches: {all_branches}")
+        # print(f"    - filter_orphan_commits: {filter_orphan_commits}")
 
+        # main_branch = self.get_main_branch_name()
         log_command = [
-            'log', '--pretty=format:%H|%P|%an|%ae|%ad|%B', '--date=iso']
+            'log', '--pretty=format:%H|%P|%an|%ae|%ad|%B', '--date=iso'
+        ]
+        # Get all commits from the main branch first
+        main_log_output = self.run_command(log_command)
+
+        main_commits = {line.split('|')[0]
+                        for line in main_log_output.split('\n') if line}
+        # print("############# main commits: ", len(main_commits))
+        # Then, if needed, get all other commits
         if all_branches:
-            log_command.append('--all')
-        if not include_merges:
-            log_command.append('--no-merges')
-        if start_date:
-            log_command.append(
-                f"--since={start_date.strftime('%Y-%m-%d %H:%M:%S')}")
-        if end_date:
-            log_command.append(
-                f"--until={end_date.strftime('%Y-%m-%d %H:%M:%S')}")
+            log_command.insert(1, '--all')
 
         log_output = self.run_command(log_command)
         if not log_output:
+            # print("!!!!!!!!!!! no other output, exiting!!!!!!")
             return []
 
         commits = []
@@ -98,6 +107,7 @@ class GitRepository:
             if '|' in line and len(line.split('|')) >= 5:
                 if current_commit and current_commit['hash'] not in seen_hashes:
                     commits.append(current_commit)
+                    # print("adding a new commit")
                     seen_hashes.add(current_commit['hash'])
 
                 parts = line.split('|', 5)
@@ -105,14 +115,16 @@ class GitRepository:
 
                 if not is_valid(commit_hash) or commit_hash in seen_hashes:
                     current_commit = None
+                    # print("commit hash not valid")
                     continue
 
                 parent_hashes = parts[1].strip().split()
 
                 try:
-                    date_obj = datetime.fromisoformat(
-                        parts[4].replace(' ', 'T', 1))
+                    date_obj = datetime.strptime(
+                        parts[4].strip(), '%Y-%m-%d %H:%M:%S %z')
                 except ValueError:
+                    # print(f"VALUE ERROR!! on date: {parts[4]}")
                     current_commit = None
                     continue
 
@@ -131,14 +143,17 @@ class GitRepository:
         if current_commit and current_commit['hash'] not in seen_hashes:
             commits.append(current_commit)
 
+        if filter_orphan_commits:
+            commits = self._filter_orphan_commits(commits)
+        # print("!!!!!!!!! final commit length: ", len(commits))
         return commits
 
-    def get_commit_stats(self, include_merges: bool = False, start_date: Optional[datetime] = None, end_date: Optional[datetime] = None, all_branches: bool = True) -> List[Dict]:
+    def get_commit_stats(self, include_merges: bool = False, start_date: Optional[datetime] = None, end_date: Optional[datetime] = None, all_branches: bool = True, filter_orphan_commits: bool = False) -> List[Dict]:
         """
         Gets commit statistics, including lines added and removed.
         """
         log_command = [
-            'log', '--pretty=format:%H|%P|%an|%ae|%ad', '--shortstat', '--date=iso']
+            'log', '--pretty=format:"%H|%P|%an|%ae|%ad"', '--shortstat', '--date=iso']
         if all_branches:
             log_command.append('--all')
         if not include_merges:
@@ -170,8 +185,8 @@ class GitRepository:
                 parent_hashes = parts[1].strip().split()
 
                 try:
-                    date_obj = datetime.fromisoformat(
-                        parts[4].replace(' ', 'T', 1))
+                    date_obj = datetime.strptime(
+                        parts[4].strip(), '%Y-%m-%d %H:%M:%S %z')
                 except ValueError:
                     current_commit = None
                     continue
@@ -197,6 +212,9 @@ class GitRepository:
 
         if current_commit:
             commits.append(current_commit)
+
+        if filter_orphan_commits:
+            commits = self._filter_orphan_commits(commits)
 
         return commits
 
@@ -370,7 +388,7 @@ class GitRepository:
         else:
             # This is a root commit
             command.extend(['--root', commit_hash])
-        
+
         return self.run_command(command)
 
     def deepen_shallow_history(self) -> str:
@@ -403,10 +421,24 @@ class GitRepository:
                     return 'DEEPENED'
                 else:
                     # This can happen if the repo is shallow but already has full history
-                    print("Skipping deepening: Repository is shallow but no new commits were fetched.")
+                    print(
+                        "Skipping deepening: Repository is shallow but no new commits were fetched.")
                     return 'NOT_SHALLOW'
             except subprocess.CalledProcessError as e:
-                print(f"Error deepening repository at {self.repo_path}: {e.stderr.strip()}")
+                print(
+                    f"Error deepening repository at {self.repo_path}: {e.stderr.strip()}")
                 return 'DEEPEN_FAILED'
         else:
             return 'NOT_SHALLOW'
+
+    def _filter_orphan_commits(self, commits: List[Dict]) -> List[Dict]:
+        """
+        Filters out commits that have no parents.
+        This is useful for ignoring the initial commit or the first commit in a shallow clone.
+        """
+        print("!!!!filter before:", len(commits))
+        filtered_commits = [c for c in commits if c.get('parents')]
+        if len(filtered_commits) < len(commits):
+            print(
+                f"Filtered out {len(commits) - len(filtered_commits)} orphan commits in {self.repo_path}.")
+        return filtered_commits
