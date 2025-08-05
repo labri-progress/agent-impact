@@ -16,6 +16,7 @@
 #   --analysis-only          Only run the analysis step, skipping selection and cloning.
 #   --no-visualizations      Run the full pipeline but skip the final visualization step.
 #   --only-visualizations    Only run the final visualization step.
+#   --vis-min-days <N>       Minimum active days for an author to be in visualizations (default: 5).
 #   --help                   Show this help message.
 
 set -e
@@ -33,6 +34,7 @@ NO_ANALYSIS=false
 ANALYSIS_ONLY=false
 NO_VISUALIZATIONS=false
 ONLY_VISUALIZATIONS=false
+VIS_MIN_DAYS=5
 
 # --- Helper Functions ---
 show_help() {
@@ -52,6 +54,7 @@ show_help() {
     echo "  --analysis-only          Only run the analysis step, skipping selection and cloning."
     echo "  --no-visualizations      Run the full pipeline but skip the final visualization step."
     echo "  --only-visualizations    Only run the final visualization step."
+    echo "  --vis-min-days <N>       Minimum active days for an author to be in visualizations (default: 5)."
     echo "  --help                   Display this help message and exit."
 }
 
@@ -60,7 +63,7 @@ run_visualizations() {
     echo "Step 4: Generating daily activity visualizations..."
     VISUALIZATION_SCRIPT="productivity/generate_daily_activity_visualizations.py"
 
-    python3 "$VISUALIZATION_SCRIPT" "$OUTPUT_DIR"
+    python3 "$VISUALIZATION_SCRIPT" "$OUTPUT_DIR" --min-days "$VIS_MIN_DAYS"
     echo "Step 4 complete. Visualizations are in '$OUTPUT_DIR/daily_activity'."
 }
 
@@ -95,6 +98,10 @@ while [[ $# -gt 0 ]]; do
         --only-visualizations)
             ONLY_VISUALIZATIONS=true
             shift
+            ;;
+        --vis-min-days)
+            VIS_MIN_DAYS="$2"
+            shift 2
             ;;
         --help)
             show_help
@@ -156,7 +163,7 @@ echo "-------------------------------------------"
 if [ "$ANALYSIS_ONLY" = false ]; then
     # --- Step 1: Select Projects ---
     echo "Step 1: Selecting projects from manifest..."
- SELECT_SCRIPT="productivity/select_projects.py"
+    SELECT_SCRIPT="productivity/select_projects.py"
 
     # Convert comma-separated string to space-separated for the python script
     IFS=',' read -r -a tool_array <<< "$TOOLS"
@@ -172,7 +179,7 @@ if [ "$ANALYSIS_ONLY" = false ]; then
     # --- Step 2: Clone Repositories ---
     echo "-------------------------------------------"
     echo "Step 2: Cloning repositories and generating clean manifest..."
- CLONE_SCRIPT="productivity/clone_repos.py"
+    CLONE_SCRIPT="productivity/clone_repos.py"
     CLONE_OPTIONS=""
     if [ "$UPDATE_REPOS" = true ]; then
         CLONE_OPTIONS="--update"
@@ -196,7 +203,7 @@ fi
 if [ "$NO_ANALYSIS" = false ]; then
     echo "-------------------------------------------"
     echo "Step 3: Running daily activity analysis on successful clones..."
- ANALYSIS_SCRIPT="productivity/run_daily_activity_analysis.py"
+    ANALYSIS_SCRIPT="productivity/run_daily_activity_analysis.py"
 
     # The analysis script now uses the manifest of successfully cloned repos
     python3 "$ANALYSIS_SCRIPT" \
