@@ -1,0 +1,92 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+trendweight/trendweight,307,open,False,renovate/npm-dependencies,dependencies,2025-08-01T09:38:03Z,1,6db4fa73ff1f3c0a423eae46f9aa79921f1346c8
+trendweight/trendweight,306,open,False,release-please--branches--main,autorelease: pending,2025-08-01T05:29:06Z,1,bc5b06bee6a4ee50be9bf376079a4cd4f908409e
+trendweight/trendweight,305,closed,True,release-please--branches--main,autorelease: tagged,2025-08-01T05:19:47Z,1,b338e4784a351bd70ffee5f3cfa392ac88d10ba8
+trendweight/trendweight,304,closed,True,renovate/npm-dependencies,dependencies,2025-07-30T20:34:09Z,1,9306bb249f00282815d4582f834eef864ce585fe
+trendweight/trendweight,303,closed,True,release-please--branches--main,autorelease: tagged,2025-07-30T12:46:37Z,1,d972bdb7d5374f5af724b07e12fc62b826dd11a1
+trendweight/trendweight,302,closed,True,renovate/github-actions-updates,dependencies,2025-07-30T11:45:56Z,1,5ecccca1567d97ca89dba42a5f4fc451e5495eef
+trendweight/trendweight,301,closed,True,release-please--branches--main,autorelease: tagged,2025-07-29T23:23:53Z,1,77cc5ddb16edf2df494b3a10774cf0e1ddc04197
+trendweight/trendweight,300,closed,True,release-please--branches--main,autorelease: tagged,2025-07-29T21:01:28Z,1,6bfe070b502f2037cd4ebe67074d40aadc14014b
+trendweight/trendweight,299,closed,True,release-please--branches--main,autorelease: tagged,2025-07-29T18:20:46Z,1,801ee0b645e5c58a6f53b51c583a8ab50ec0c6ef
+trendweight/trendweight,297,closed,True,renovate/npm-dependencies,dependencies,2025-07-29T10:00:08Z,1,637305635709932ade239c69632a89e9c1cf3fe4
+trendweight/trendweight,296,closed,True,release-please--branches--main,autorelease: tagged,2025-07-29T05:51:48Z,1,e805fbf3c148b1d47064f05d6eeb1ce9744d82ae
+trendweight/trendweight,295,closed,True,release-please--branches--main,autorelease: tagged,2025-07-29T05:35:14Z,1,b9f8cca2860d9088250e2f4dfefefb5a5d0dfe9c
+trendweight/trendweight,294,closed,True,release-please--branches--main,autorelease: tagged,2025-07-29T03:59:20Z,1,dfb5f19c48e24fac813c5df6b2d7ee8eab5f8222
+trendweight/trendweight,293,closed,True,release-please--branches--main,autorelease: tagged,2025-07-29T03:20:15Z,1,ec16bba33fe0714b567975dd49aa3f0a5196cac7
+trendweight/trendweight,291,closed,True,clerk-auth,,2025-07-28T03:43:12Z,13,c1f1b9969e2d731b4ba8ad3494b348c157bd85a1;ab162b0c6bed0e5373006d5f11a76808f6b743cc;ac09d1a99c2baa82f5e20a0befd22eb5751d8c08;0adca6a3da0db3a44a79c65fc651dd44faf227f8;0936e3e73d838aa3ad2456ab5b4ad30439a3c3ce;c13c2b4fa893c15a8d5193daad675c04e04a25f0;1db256e484abaf282f38cb362cf39c03744b433b;4137f80deebb734be642efacfd40759d97902541;44820701ab722a40a6817c1261779ecd0ea4e7c7;e3dd3d12ef6a2a3b01664f7a098b417e83c67697;ebd1eb89229ebdd32ee33ce215416185bd8ea837;bdf5bd4079316800f43b87fac51857a29f4eb095;a3519bb4733486b0ec6f55ff5989bb316da930eb
+trendweight/trendweight,290,closed,True,legacy-data-provider,,2025-07-27T14:19:41Z,13,59d75af25d0e6561bf66e4098533b2808637f53c;23fd24e26ee5ac96f7019361a510e2e3895b18af;363758b99cbd323036ac2139bf3dd9357950de41;115ad8c69a04e96434f46a67ba4deda96610bd1f;89b09cedf74ed4f976408cf9bb3ba6e2c2c7cfcd;b64909820ca8046893dc65d8b4ee3df38d71c0d7;50b7f2459ff75988c15ed24fb3c1eed806e0487f;91695dc2627089121325ffb3d5293655fe5989ca;ef99ed0b6a5dee93d3152c4352afe29aa6902102;4f7786ca2f1c46271b54b040cf1c6b0ef2590b4b;1e9081ad6739cbf8a2839a43f05dbe4306cf1832;f3feaea4bae6ab4315128e8545db58de6197802d;4ee9ad0846a8350af99923d15cdbe44b3583f312
+trendweight/trendweight,289,closed,True,renovate/npm-dependencies,dependencies,2025-07-26T20:31:38Z,1,dca92f595711bc5a876259e3f2d9d8181ce103ca
+trendweight/trendweight,288,closed,True,release-please--branches--main,autorelease: tagged,2025-07-26T16:59:46Z,1,d08240dd8348efd94f7a086c10e9c69ee039199b
+trendweight/trendweight,287,closed,False,release-please--branches--main,autorelease: pending,2025-07-26T15:35:25Z,1,7a40ed34435801eed2787343bddeccf52a09a3b9
+trendweight/trendweight,286,closed,True,start-date-settings,,2025-07-26T15:23:00Z,5,db339a5c465cf99ecca2006f31d6cd0dba598aee;9698cb7cfc9a2eb980f385ed471222f6fbb39e08;f35eccc19f1ce33defbcf7eba815124e37f5e9c9;7158dd43ba28c60cdc3ea2934faefd4549098677;0b51c3975ade7ad332cc0312d55a060a638f7531
+trendweight/trendweight,285,closed,True,renovate/nuget-dependencies,dependencies,2025-07-25T23:02:19Z,1,4d9aa5b8d5599ef85538c38ca88f7330429cbc7a
+trendweight/trendweight,283,closed,True,release-please--branches--main,autorelease: tagged,2025-07-25T17:51:53Z,1,2293c0e1823542da99b4b9e76145002c5ba6068a
+trendweight/trendweight,282,closed,True,release-please--branches--main,autorelease: tagged,2025-07-25T15:09:47Z,1,77a47d917401e85e50cf7a375e1f71184bd83ccc
+trendweight/trendweight,281,closed,True,renovate/npm-dependencies,dependencies,2025-07-25T14:45:51Z,1,1ac8fc8c0bf455d606313861f16af388176fafe1
+trendweight/trendweight,280,closed,False,contributors-readme-action-w_loobKbGV,,2025-07-25T04:30:10Z,1,013d0ac07197231dd77cd1ded61e660fba9cd840
+trendweight/trendweight,279,closed,False,contributors-readme-action-rUnU4_cDY_,,2025-07-25T04:17:05Z,1,8b98c8a93d70d69b3c92f39e7031ce50fb8e486e
+trendweight/trendweight,278,closed,True,fix/stats-zero-rendering,,2025-07-25T03:36:45Z,1,117b8342739daef543c02b187a534be5187f19d9
+trendweight/trendweight,277,closed,True,release-please--branches--main,autorelease: tagged,2025-07-25T02:40:28Z,1,20022c4f6c2c914c1ddd9e1f892e8b3e597a91fd
+trendweight/trendweight,276,closed,True,release-please--branches--main,autorelease: tagged,2025-07-25T02:13:47Z,1,c43fd62ebcc98948c5d31d73d24024217538f25c
+trendweight/trendweight,275,closed,True,otp-login,,2025-07-25T01:44:15Z,8,c3ad12fdba3b87679ab5c0dd309ce0e5a46e9a3f;066d9f4462eb342413cb03cca96fae12ad4c942a;f3387a185cd798ba00f6a740f0532f285c038ea9;3737ae3299166aca8a9f6a13dfed30e192fc9b1d;faabb77590626a5e8c95c1a3b31bddde002d569f;dfa6101d82b45da1cc644660a9166ecb6686ec91;baf0cac81d368365dc543b5bd1852c03469883a8;86fe78d61a55e92acdf0b171028cd386d749c0e1
+trendweight/trendweight,274,closed,True,release-please--branches--main,autorelease: tagged,2025-07-24T11:53:34Z,1,f9878f6b2b3bdc6d59585eacc8872bc352edab77
+trendweight/trendweight,273,closed,False,release-please--branches--main,autorelease: pending,2025-07-24T11:35:45Z,1,3bbe54c6f9bc2c3c29cdbbe2ff9ab51cd121c67d
+trendweight/trendweight,271,closed,True,mitja/fix-architecture-link,,2025-07-24T08:28:36Z,1,d2d4f99a0930274210f1adc11076d6ec388f17a6
+trendweight/trendweight,270,closed,True,renovate/npm-dependencies,dependencies,2025-07-24T02:48:06Z,1,17392230cf44bb5be308cdb03d8b9395a856860e
+trendweight/trendweight,269,closed,True,release-please--branches--main,autorelease: tagged,2025-07-23T22:36:43Z,1,d3857b9239ee000eec02ab7e45e946c7ba139b31
+trendweight/trendweight,268,closed,True,release-please--branches--main,autorelease: tagged,2025-07-23T21:46:21Z,1,a9c0bb675e0110fb9167f240ab5362f0b09d8613
+trendweight/trendweight,267,closed,True,renovate/npm-dependencies,dependencies,2025-07-23T19:51:21Z,1,af32f4db799b1da786646027b1a95b9a5ee40b1a
+trendweight/trendweight,266,closed,True,release-please--branches--main,autorelease: tagged,2025-07-23T16:13:07Z,1,d5a17e0aeb17f50c2072bb30a802302f6fe43765
+trendweight/trendweight,265,closed,True,renovate/npm-dependencies,dependencies,2025-07-23T13:51:52Z,1,178fa5748486de4d0a5fd32ed85254f27412fffe
+trendweight/trendweight,264,closed,True,release-please--branches--main,autorelease: tagged,2025-07-23T13:51:01Z,1,bf220fa15a95d99ab4b6fe55767b0c67083a3229
+trendweight/trendweight,263,closed,True,release-please--branches--main,autorelease: tagged,2025-07-23T05:53:03Z,1,60d7e7cd7948a2f4a637dd8c5af73cd89f51a423
+trendweight/trendweight,262,closed,True,release-please--branches--main,autorelease: tagged,2025-07-23T05:25:16Z,1,46764c567d2878473355f601f3be1a0561169964
+trendweight/trendweight,261,closed,True,release-please--branches--main,autorelease: tagged,2025-07-22T12:08:00Z,1,a05c1d7abbecc32ab30974242a32509889b5ef44
+trendweight/trendweight,260,closed,True,renovate/npm-dependencies,dependencies,2025-07-21T22:16:15Z,1,f2dcda5d9e0af2eb91dfbbefa75f8f08792a623c
+trendweight/trendweight,259,closed,False,release-please--branches--main,autorelease: pending,2025-07-21T19:00:39Z,1,9b605d25c9315158c59c1e7b4553b6a922262590
+trendweight/trendweight,258,closed,True,renovate/npm-dependencies,dependencies,2025-07-21T18:54:56Z,1,c890f8066ba6f4f58a3bc9ff64f596bd7c10baa6
+trendweight/trendweight,257,closed,True,renovate/major-xunit-dotnet-monorepo,dependencies,2025-07-20T04:20:12Z,1,28413e751663da2efbb3a0d11bb447983923883c
+trendweight/trendweight,256,closed,True,renovate/fluentassertions-8.x,dependencies,2025-07-20T04:03:39Z,2,501ac1d77ec3f7c993745cab5c9ce2798663c0c5;35c2f6dee7269110a33e1fa46816cc1fdf432b02
+trendweight/trendweight,255,closed,True,renovate/nuget-dependencies,dependencies,2025-07-20T04:03:33Z,1,b519461b458cd8a95a8dc08511a91cfa1ae199b4
+trendweight/trendweight,254,closed,True,release-please--branches--main,autorelease: tagged,2025-07-20T00:38:23Z,1,6f7fd21ebb95ff5d9397626ca03d489876b6cf3a
+trendweight/trendweight,253,closed,True,renovate/npm-dependencies,dependencies,2025-07-15T23:00:49Z,1,8258a78af6dd123c606e8d589ea587d9eb230b6f
+trendweight/trendweight,252,closed,True,release-please--branches--main,autorelease: tagged,2025-07-15T22:59:47Z,1,0b6c76594ce54ce23c167a65321fbcfe413021cb
+trendweight/trendweight,251,closed,True,renovate/npm-dependencies,dependencies,2025-07-15T04:27:25Z,1,e6015461c5b750c5f047f31f9d845ad9ee28b214
+trendweight/trendweight,250,closed,True,release-please--branches--main,autorelease: tagged,2025-07-15T04:26:39Z,1,cc1bf9dd9b65e39c1ea436320fe78482933e0732
+trendweight/trendweight,249,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-14T20:40:08Z,1,07a1130249c9d7d0764089b53d94596450f5caec
+trendweight/trendweight,248,closed,True,release-please--branches--main,autorelease: tagged,2025-07-14T06:56:00Z,1,26858f47a3060b6ab512bc34537f147c4b2df8ee
+trendweight/trendweight,247,closed,True,release-please--branches--main,autorelease: tagged,2025-07-14T06:33:38Z,1,b4114f365cf79097f480ac739330089ea8335604
+trendweight/trendweight,246,closed,True,release-please--branches--main,autorelease: tagged,2025-07-14T06:06:01Z,1,4c54130d7ae70748dcf0de2e5ace1b353edaafb6
+trendweight/trendweight,245,closed,False,release-please--branches--main,autorelease: pending,2025-07-14T05:48:31Z,1,5c01cf7dbf7cb1af0770fc61751e8c394fb80131
+trendweight/trendweight,244,closed,False,release-please--branches--main--components--trendweight,autorelease: pending,2025-07-14T05:27:49Z,1,d5db199122b09d99e9f6e168aa29cc9832e3595d
+trendweight/trendweight,243,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-13T16:58:25Z,1,3aa720d4d5803578ac6b0ee02d7a55f74117e1ff
+trendweight/trendweight,242,closed,True,renovate/npm-minor-dependencies,dependencies,2025-07-13T04:24:46Z,1,b36ebcdaf8beed9bc6a533adaf5d37982e35fcf8
+trendweight/trendweight,241,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-12T21:32:08Z,1,08cb362d2606af7473e8c3434be10c729bcaa441
+trendweight/trendweight,240,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-12T10:25:27Z,1,dec02511ea253875b1728e98c0c82ba347cf8874
+trendweight/trendweight,239,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-10T12:39:36Z,1,d8d6ec8444a5a869f0cac624d845cb9a96246e74
+trendweight/trendweight,238,closed,True,renovate/nuget-patch-dependencies,dependencies,2025-07-10T12:39:14Z,1,5f103a5f16b2761d16c42dd543e8b84d6628930b
+trendweight/trendweight,237,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-09T22:15:42Z,1,38daa22b31a1bcccfe69023da9acec5e596840ad
+trendweight/trendweight,236,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-09T08:58:44Z,1,9e2546a864518910966bd17c9b8c575ad07fad57
+trendweight/trendweight,235,closed,True,renovate/pin-dependencies,dependencies,2025-07-09T03:31:53Z,1,3f9d83bc6e89431aa6863b1197dcbe417bd1fd93
+trendweight/trendweight,234,closed,True,renovate/pin-dependencies,dependencies,2025-07-09T02:22:36Z,1,b196d07b4d6c086a1c4619dafcc50698ea372c81
+trendweight/trendweight,233,closed,True,renovate/react-monorepo,dependencies,2025-07-07T06:25:48Z,1,b525cd7824f213c252fd11221f02e9e9601d7bf0
+trendweight/trendweight,232,closed,True,renovate/pin-dependencies,dependencies,2025-07-07T06:25:39Z,1,ce6e714e68fb0ba30555cbc3c09c23066d9c03db
+trendweight/trendweight,231,closed,True,renovate/vite-7.x,dependencies,2025-07-06T21:46:43Z,1,ecbaf0c4f24c3bd903cdf258e31089053f9fd994
+trendweight/trendweight,230,closed,True,renovate/node-22.x,dependencies,2025-07-06T21:46:30Z,1,083e9922fc840e0ed09f9c80be763a10fac4b572
+trendweight/trendweight,229,closed,True,renovate/docker-build-push-action-6.x,dependencies,2025-07-06T21:46:17Z,1,3879202c116353997d54614961ddc8aa0fcb63c5
+trendweight/trendweight,228,closed,True,renovate/npm-minor-dependencies,dependencies,2025-07-06T21:46:12Z,1,9be123a61ec9f0fc340160c99c987d630901aba5
+trendweight/trendweight,227,closed,True,renovate/npm-patch-dependencies,dependencies,2025-07-06T21:45:41Z,1,6ed5bd8c7f1766f19916d8f23f9a8aa36a1311e0
+trendweight/trendweight,225,closed,False,renovate/concurrently-9.x,dependencies,2025-07-06T21:28:45Z,1,6287a7d84ef2c3605a99f88a03be6d9fdefa9dba
+trendweight/trendweight,224,closed,True,renovate/pin-dependencies,dependencies,2025-07-06T21:28:37Z,1,cfebd9efe8855a98b736d2e636e7130e49a46915
+trendweight/trendweight,223,closed,True,experiment/supabase-integration,,2025-07-06T19:19:00Z,52,ecb760b0a4b6722ee3d6f664d0f0364ecba588a5;26b8131c1eef4bed311e66791ff7de6dbe4f96ee;17226e3e121c35fc4c7a03c33b317330af2475f2;e1a40c87dcbee2454855fe8869c140a046426339;92f1030b90708450b0a0f14bcbddce615e03966b;9e4be475e48a49c614a590b48226e52cd0a58797;af72561fc080a682e039dc5b287359556e8d0180;effab0e994180bd53947472df4414c7a37afcffb;984dbff00ca49eef9e748ace3367b386bfce4bba;d1b197a3a5c92c40b3af301063cec55ae7456bab;a4ee4d2645ba587a74343edb8374ae119d9ff437;238783a6c27dd2ad89789853fadcbf92f1e4b2c3;b33059a3a0987b67d57282282393399497cf1299;a53419b300eb747ace984606c53c4e091d1e9029;c1839b25fdb3a1635bd3dab866e612476785a216;a0a6cb9a7769cd986c5db649d9159bffd5d8b1dd;aa5197b60abaa77ea5ccc64905c7ee02c59cffb3;fb12d6cd9cc53e79bedcb08fb9de687cde7b6f0d;aaad046f3b4c7c87c004da3ca73ecdfbf6eda6e4;f639ba6d10be1598d33f8b907182e8c1ebceb49b;08e55192c62232976130e3a65cfe4ecce9b34318;47619761a298187e168dcaf8824199bb02457a2e;73e74408b1b9712dcdda9febf989f4e0c8ea784e;acdb299225e2ef5d85d9417131e68e2ee3e11c3c;e3df41073341d07a778708b68fdf45cbcd1999f0;527c2e38d5a24f2ec868f2c5ff3bcd911d765b8b;4222759f945dfed2810c7517b784b3ecd72d1e3b;c854ba6d474d0c5c1a3a1525dacb78614f014ddb;852f1130330f660fa48479d58620b832bb92311c;cb5b5c554964aad7d372634339dce8a7716c25ad;d15dbc0e5bbdc594cdd6cd7f564901ff6aafa6bc;15b4c6a575958dd7bbafe0ec2528e6e17dc8c5cb;94577bc4b1f5b1b4568b0c60b523e6002d6ee0a1;0c569f776f0282cf7c27a3c8bf29780b44e94cee;1b5fbf630c0be958e70ff93dc534f27143a31cbb;65f88c912de6b48e354245ecf48dd5d4a3c8aad0;7cdfffd03f79139c811e096a6c6eb1e08a553813;3f0e3fe2beef41cae6e3281b1e12b0a897bfafaf;09baf9b63cd4109dbbbd76ec98b3d5816837414d;3614504ac80297a81853e2f67d8c467c62f6319b;baff8d1334e02aa2f3bc90ce69e3ae2db0bafc56;68fd1bc8bf37d4a493baf12b529e794b697b55d8;a3b47f9f3fbed3acefeb70d32a9bfe3ce9c6c695;4edf9324bb182df04f0baee8170bafbfc4acdd6e;dc9a8c91dac00c55e0a698fe6050ba9cd1b7f79c;04a7ffe6770e0c253702a1dea4c0d71ceda65704;125a724929fca881ce8845af0e21aa2c5fa88ae9;e920b4ff558c4684141b8df8360bb7cf78135a0c;ab919f84101cd08a2b51ee603fb1f5e0b736afa2;85e6fadc07072d6b3d48ca8c28e75e7a8ec21bbd;070ffb7abc1a36a82326c8ce2ea1e7cedf6c9e4d;c35c37b028eaad9b140a89b65414c2b8c1f28da4
+trendweight/trendweight,222,closed,False,renovate/major-turbo-monorepo,dependencies,2024-08-31T05:11:45Z,1,fb3e4e27a2668a6385a9357d9e18778dec8cf9a2
+trendweight/trendweight,221,closed,False,renovate/turbo-2.x,dependencies,2024-08-17T08:07:28Z,1,23a90a3f7eaa9e985ead9ae768c0a033fdbef939
+trendweight/trendweight,220,closed,False,renovate/major-turbo-monorepo,dependencies,2024-06-08T07:48:06Z,1,2a6d898c9becc8b2824e9e2a66643977f0de8642
+trendweight/trendweight,219,closed,False,renovate/major-eslint-monorepo,dependencies,2024-05-11T08:29:03Z,1,c00de1eeef4002515ac7f19400c32a6b11f47477
+trendweight/trendweight,218,closed,False,renovate/npm-next-vulnerability,dependencies,2024-05-10T01:25:20Z,1,996bcd596c3036aa0c1d0df5afba8611af6d9ec6
+trendweight/trendweight,217,closed,False,renovate/eslint-9.x,dependencies,2024-04-06T07:55:14Z,1,750f60f7f58be699d5eb82724c13243e649672da
+trendweight/trendweight,216,closed,False,renovate/npm-run-all-replacement,dependencies,2024-02-03T07:58:00Z,1,b1c6161d5ca0c259eaa1e30782dc2e7ba68e7178
+trendweight/trendweight,215,closed,False,renovate/framer-motion-11.x,dependencies,2024-01-27T07:30:33Z,1,1c38fce257eee0912a1e7ae6ac3c5c120157bd02
+trendweight/trendweight,214,closed,False,renovate/husky-9.x,dependencies,2024-01-27T07:30:21Z,1,c297e09884e1ca6e05a37dc3c332aec17b36bf41
+trendweight/trendweight,213,closed,False,renovate/pretty-quick-4.x,dependencies,2024-01-20T06:25:42Z,1,7cc53a0636fad2501bee90dbb2653f8952d7304e
+trendweight/trendweight,212,closed,False,renovate/react-icons-5.x,dependencies,2024-01-13T07:20:52Z,1,72d6f56d91509f58ed7781cf543be431186c47f3

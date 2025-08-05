@@ -1,0 +1,7 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+nanameru/Open_SuperAgent,45,closed,True,cursor/start-the-process-21d1,,2025-07-12T08:24:39Z,1,f17e30ea05b209ec1eb6814e73c0972492ed8756
+nanameru/Open_SuperAgent,44,closed,True,test-claude,,2025-06-14T19:09:00Z,4,32a18026a6a6d5b2cbeaa19d696cbb08fd0eeab0;0a19017511fcba83a5e7d0c2420f80a67911c113;4a41f3e826e2ca35a19c63d1df2f239f58c19793;360623df1e4020c65b0065c398435266335e782a
+nanameru/Open_SuperAgent,41,closed,True,claude/issue-39-20250613_061236,,2025-06-13T07:07:48Z,1,a35b278afdeb3eaeb7b88b1e9cbf2a632f852318
+nanameru/Open_SuperAgent,7,closed,True,taiyo-0605,,2025-06-05T12:57:09Z,1,64947c88a4eaf6ef6e3964f56a6a8c02e609a1d9
+nanameru/Open_SuperAgent,5,closed,True,claude/issue-4-20250605_063653,,2025-06-05T07:23:07Z,1,6d89121127a1080a7900259a1ecf6346f8190913
+nanameru/Open_SuperAgent,1,closed,True,add-claude-github-actions-1749097442808,,2025-06-05T04:24:21Z,1,369b690bb4d098010172f0f89bf64d6d23cf8fcb

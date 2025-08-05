@@ -1,0 +1,9 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+GSManagerXZ/GameServerManager,18,closed,True,main,,2025-07-23T09:53:13Z,1,c2cf254a282b5841e3f7b302a8225cffd7d09a8d
+GSManagerXZ/GameServerManager,17,closed,True,main,,2025-07-23T09:20:30Z,2,73d1aadd43bb6414bfd55dbf21f3586f9a5c6a6e;9cdad570880c7b99b4f41d42c2b51490674b392d
+GSManagerXZ/GameServerManager,12,closed,False,doc_readme_add_20_languages,,2025-07-03T00:27:54Z,1,693c130f6b371f88b22a1f6ab058f49e6d5a7830
+GSManagerXZ/GameServerManager,11,closed,True,WebUI,,2025-06-25T16:09:00Z,2,9f58701bf18ce13fcb5604106630f73879aeff2e;cc149ff8c73e73b1c1f005b390c88e5520ecaf73
+GSManagerXZ/GameServerManager,4,closed,True,WebUI,,2025-06-14T12:36:55Z,1,46af7a1ddf6885386e4fdbff8ddc36e74589ccf4
+GSManagerXZ/GameServerManager,3,closed,False,WebUI,,2025-06-14T12:33:41Z,7,0a3c419113a170068fed1ebbc5794a7d44eec256;b5c194fcc2199b7acc41cd027ed31f236acf0fbb;f13d039292f602d8d8add2163ab13bd32351e4e8;db32df01189d155ac4656a3cd327fb178af75240;a5047e8f101cf7ec0223032ec62e61b45478d8d6;f9081739fcb0c0eb1467750be89e54f1166df5a9;9002b05b621e92d451997831807954bf251f0d8f
+GSManagerXZ/GameServerManager,2,closed,True,WebUI,,2025-06-14T12:30:54Z,1,6827cf4b50ae4fa8fe4878cd67a8e2a801e69eac
+GSManagerXZ/GameServerManager,1,closed,True,WebUI,,2025-05-31T09:06:41Z,1,8112a94af0841bc86e37dfe787fe6670a97bc82d

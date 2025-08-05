@@ -1,0 +1,13 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+bagofwords1/bagofwords,14,closed,True,base-url-k8s,,2025-07-07T20:15:59Z,1,8c2b5b042539d9e75a4a649a11f56040cee5de4c
+bagofwords1/bagofwords,13,closed,True,main,,2025-07-03T10:33:39Z,1,fd141829fb107434f926200a2ef473e1100d9204
+bagofwords1/bagofwords,12,closed,True,main,,2025-07-03T10:00:57Z,1,c8b81b7b0ef49e708901e76312b7637c791d0b50
+bagofwords1/bagofwords,11,closed,True,main,,2025-06-17T10:13:58Z,1,96c0f966a1a28dd66cbdb0247ecfec7db193e4c1
+bagofwords1/bagofwords,10,closed,True,main,,2025-06-12T12:17:15Z,1,ee7108510c61e6493fd4475bece1236df6a6dd11
+bagofwords1/bagofwords,9,closed,True,main,,2025-05-12T09:33:18Z,1,7316d97e4be10069726d510f10aba583d622add7
+bagofwords1/bagofwords,8,closed,True,main,,2025-05-12T08:46:16Z,1,55758a3325db745262598d0126c03ec8a206aec0
+bagofwords1/bagofwords,7,closed,True,main,,2025-05-05T13:14:44Z,2,2df2b5c658e81fda9895e6039a28b880fb7347d3;85e0ccd89f14eb68791ac76ca9ebc4333fb43d98
+bagofwords1/bagofwords,6,closed,False,add-support-for-using-exteranl-secrets,,2025-05-05T12:59:38Z,1,2df2b5c658e81fda9895e6039a28b880fb7347d3
+bagofwords1/bagofwords,5,closed,True,main,,2025-04-16T12:09:24Z,1,4ee19483caee60754bc58f482bd28726aad7bd6b
+bagofwords1/bagofwords,4,open,False,dependabot/npm_and_yarn/frontend/nuxtjs/mdc-0.13.3,dependencies;javascript,2025-03-17T08:52:29Z,1,b4ef550807efb9c06709ebe4bb5137bbf788bf7f
+bagofwords1/bagofwords,3,open,False,dependabot/npm_and_yarn/frontend/koa-2.16.0,dependencies;javascript,2025-03-17T08:51:21Z,1,bad410a2e374ee2f9eefffc6892eebfdddd348cf

@@ -1,0 +1,11 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+Vocab-Apps/anki-hyper-tts,287,closed,False,copilot/fix-b208a467-5117-45db-a8ab-aeb9be1cdaac,,2025-06-28T01:41:21Z,2,11e2ea9a201e00a951fd254da82d29d38cc2c139;70a18d76e4d37e92f80c6e3cc5a448a13d89989f
+Vocab-Apps/anki-hyper-tts,281,open,False,feat/support-resemble-ai,,2025-06-08T09:06:30Z,1,86d75ed7b5abc8f7f5a9a31dd76efcfa687ed240
+Vocab-Apps/anki-hyper-tts,279,open,False,main,,2025-06-06T09:22:38Z,1,1d3aa061a9d4be9acad1fe9a810c3647f8a731a5
+Vocab-Apps/anki-hyper-tts,268,closed,True,main,,2025-05-01T15:33:45Z,1,218ca6b31f70f0641c1d88940861c2d8ef107278
+Vocab-Apps/anki-hyper-tts,265,closed,False,support-for-all-openai-tts-models,,2025-04-26T11:34:36Z,1,0bf497d75e6c944abf990e4611f39d45bb3e048f
+Vocab-Apps/anki-hyper-tts,230,closed,False,main,,2025-01-24T14:24:06Z,1,16480372a19b753990b1ba8efe71984ff7b48fc4
+Vocab-Apps/anki-hyper-tts,197,closed,True,fix_forvo_corporate,,2024-08-13T07:28:47Z,2,6660c3b5dce90877d09bbbbdaaa747e7da282574;075aa210724da9ad5985bdedc612f033a36eabac
+Vocab-Apps/anki-hyper-tts,187,open,False,main,,2024-07-09T18:10:44Z,1,4f0a43f7f62c4e15e7824faedbc581e553d07cfa
+Vocab-Apps/anki-hyper-tts,179,closed,True,macos-say-regex-enhance,,2024-05-26T20:21:03Z,1,843b70e67007e8223827260f8009b700b12a1feb
+Vocab-Apps/anki-hyper-tts,178,closed,True,macos-say-support,,2024-05-24T03:51:05Z,2,15ce7f66f388f688cc8e4197b6e3bb3c1c2aeaf3;0e2723f20a86f4a176b7654a85116e79ab5cd329

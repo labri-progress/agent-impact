@@ -1,0 +1,11 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+wenerme/wener,40,open,False,dependabot/npm_and_yarn/site/dompurify-3.1.6,dependencies;javascript,2024-09-16T20:54:45Z,1,f3ccb82943ede7883cfb3b1decfcd33d5f3977bb
+wenerme/wener,39,open,False,dependabot/npm_and_yarn/site/micromatch-4.0.8,dependencies;javascript,2024-09-04T07:11:43Z,1,401bc85535374e13a259a8dc60dcef88d9e76ae2
+wenerme/wener,38,open,False,dependabot/npm_and_yarn/site/webpack-5.94.0,dependencies;javascript,2024-08-31T02:06:17Z,1,dae2c4bd577ae0e4e8b909e757cb308ec6751f01
+wenerme/wener,37,open,False,dependabot/npm_and_yarn/site/braces-3.0.3,dependencies;javascript,2024-07-18T14:05:49Z,1,38a4139fe8e4bc421659c505aa3785958fdf87d5
+wenerme/wener,36,open,False,dependabot/npm_and_yarn/site/ws-7.5.10,dependencies;javascript,2024-06-18T22:45:04Z,1,359a378a70f873f38d4b83759fb550d41c599370
+wenerme/wener,33,closed,False,dependabot/npm_and_yarn/site/express-4.19.2,dependencies;javascript,2024-03-29T04:57:57Z,1,c7dc8228b41591f0a108ed8eff6451bca7b8ecf5
+wenerme/wener,32,closed,False,dependabot/npm_and_yarn/site/katex-0.16.10,dependencies;javascript,2024-03-25T20:20:29Z,1,3a3082c13ec70dfa11566c4643833a168598b4ca
+wenerme/wener,31,closed,False,dependabot/npm_and_yarn/site/webpack-dev-middleware-5.3.4,dependencies;javascript,2024-03-23T18:22:49Z,1,cc91d860aabef102e0db9e6d50ec966eea821763
+wenerme/wener,30,closed,False,dependabot/npm_and_yarn/site/follow-redirects-1.15.6,dependencies;javascript,2024-03-17T00:19:32Z,1,a231fc129d43e9ebfe61e019c7a2cd6076b6b52f
+wenerme/wener,29,closed,False,dependabot/npm_and_yarn/site/follow-redirects-1.15.4,dependencies;javascript,2024-01-11T02:33:58Z,1,220cf352cb03f1dccd72dbac0e3ac57eaa90151d

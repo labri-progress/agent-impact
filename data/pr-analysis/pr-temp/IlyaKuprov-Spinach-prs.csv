@@ -1,0 +1,9 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+IlyaKuprov/Spinach,29,closed,True,codex/refactor-reprows.m-and-repcols.m-for-matrix-block-handling,codex,2025-07-28T08:54:16Z,1,017a7bdf7ff5eff199a268fe0189216daffd05ce
+IlyaKuprov/Spinach,28,closed,True,codex/create-reprows.m-to-replicate-matrix-rows,codex,2025-07-28T08:26:32Z,1,5249ffbbc082fd3dd7efbe2709693c6079b6e307
+IlyaKuprov/Spinach,27,closed,True,codex/refactor-repcols.m-using-house-style,codex,2025-07-28T08:03:53Z,1,72fcd9ae552d6c90e5d0ecc520b3fd04261ad057
+IlyaKuprov/Spinach,24,closed,False,codex/refactor-outdated-matlab-syntax,codex,2025-05-17T16:46:41Z,1,d11a9714c72b9ba1dacbb38d09ad0461be808b70
+IlyaKuprov/Spinach,23,closed,True,codex/add-grumble-validation-block-to-r1n-dnp-m,codex,2025-05-17T10:14:51Z,1,f092fab4115ba9768670b9171291f64a861e035a
+IlyaKuprov/Spinach,19,closed,False,main,,2024-05-14T14:42:56Z,1,8d6cd18dec65e575cfce28b00b1c9de9047a8204
+IlyaKuprov/Spinach,18,closed,True,linear-scaling-dipolar-network-analysis,,2024-05-14T06:48:25Z,4,a44ded4fa94a04164eadea7801a07725beef59f3;f6d29af791a3d58544fbc2ab7da94fafce68abfc;21fd971cc7291c3337bc26ee12c39e7c1ab2ad37;3d4eb4ef3fee4bc2181e3e6848ae20c844837b98
+IlyaKuprov/Spinach,17,closed,False,linear-scaling-dipolar-network-analysis,,2024-05-09T23:43:40Z,3,a44ded4fa94a04164eadea7801a07725beef59f3;f6d29af791a3d58544fbc2ab7da94fafce68abfc;21fd971cc7291c3337bc26ee12c39e7c1ab2ad37

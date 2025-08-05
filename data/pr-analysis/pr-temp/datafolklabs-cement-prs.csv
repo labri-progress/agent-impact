@@ -1,0 +1,23 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+datafolklabs/cement,761,open,False,dep/update-pdm-lock,automated pr,2025-06-23T03:37:30Z,1,62e0c9270e1a5a92c31a557cf361ed4813337381
+datafolklabs/cement,760,open,False,feat/support-template-dirs-meta-override,,2025-06-10T07:26:40Z,1,0cf3873cd17a7dd79702f5bda3c9dc276070bb30
+datafolklabs/cement,759,closed,True,feat/devbox,,2025-06-10T06:48:10Z,1,8b038170d82be7dbd283d72b9c5db3cceec7163b
+datafolklabs/cement,758,closed,False,dep/update-pdm-lock,automated pr,2025-05-12T03:28:38Z,1,c1de38d781bdc6e80bac3fbb19038ef90d89d9de
+datafolklabs/cement,757,closed,True,feat/github-actions,,2025-05-06T17:25:17Z,3,b46ce15833b166a9df29b4fadbe999debe5bd6d6;80da0029ed7fb7036d5279283851b8a4b967c80e;bd0d5eb87806fd2648f1a924c4788aabf7b78f14
+datafolklabs/cement,756,closed,True,fix-all-exports,,2025-05-06T08:08:15Z,1,2bc559a30d1b8034bf98075b224328650adebcf5
+datafolklabs/cement,753,closed,True,small-grammar-changes,,2025-04-14T16:53:39Z,1,ac887016c434b3fc2fd229b33deea9269d3276b5
+datafolklabs/cement,752,closed,False,dep/update-pdm-lock,automated pr,2025-04-14T03:25:48Z,1,d2d9c04b4bf8ceb4f0e687ee0630ecf731d7102b
+datafolklabs/cement,750,closed,True,add-py-typed,,2025-03-27T11:50:26Z,1,5314d21a5f9e654019b22f728e9fb77f56717015
+datafolklabs/cement,742,closed,False,patch-esmtp-mimehandling,,2025-02-02T20:19:57Z,1,51c5e6c6958797718d3fa3a3ecf9bc4ac27d2a28
+datafolklabs/cement,740,closed,False,dep/update-pdm-lock,automated pr,2024-11-11T03:13:11Z,1,fc416b3299f28b012c8d233d970c06515f40cc27
+datafolklabs/cement,739,closed,True,re-enable-313,,2024-10-07T18:56:20Z,1,f9dd4941fc440a681c986e5bf49d93d79410fc48
+datafolklabs/cement,736,closed,False,dep/update-pdm-lock,automated pr,2024-07-22T03:11:08Z,1,dc21ec81c158506f0d2c003762025ae5f5bdbc96
+datafolklabs/cement,734,closed,True,ruff-f-strings,,2024-07-10T19:23:31Z,1,5d2db8b8391642bde85bd173e72b7367e1e4cb23
+datafolklabs/cement,685,closed,True,issue-683,,2024-06-13T19:12:40Z,2,fe164a0d3de998de412a1aefcd4dbb1a1d6d409f;f5575d88962c328fbd8beab5a03d47ea08548790
+datafolklabs/cement,684,closed,True,issue-679,,2024-06-13T18:42:08Z,3,92cf147a6479bbbf9639f59c4a8915e24ca5873d;1701c498594ba00bef666b3f3421667db9baa912;df93f386dffa2ecfceaafb788f56c6c921c8af02
+datafolklabs/cement,681,closed,True,pyproject-680,,2024-03-11T12:19:55Z,8,a682491da88c06ae75deb3f1ecd7ed9027d10593;64d98fe4c7948bf33c0e1a1bd51249fbf3320126;59aff0c6405491d6a145fa314ccc782405610557;28a5d1aa9a91dd9f2e8ef78cb27e50c80518b004;e7e7fc35a12bfe5378f0034e4d3719c67cbc0bf3;be23bae844ab7ae490d0d7575f2431a160ad2a26;60152bb78e9c94e56fb2bd2cadf7bb0e0c3a7552;0866e525af8a4f681e27d5211435822c600c36ef
+datafolklabs/cement,675,closed,True,pr-669,,2024-02-27T05:57:39Z,11,e39bb5a42bd3c74b2269d87be14d5121e0034aa2;43854405b17f8ee83dad389af520cef317a2579d;e8e91c6d78e3c66b154037994bcf201b0bb1af1a;a854801f16c81f29321d69e6522072721058cb78;04f20cc93d7c5902f2a46483cf9eb1768ba3fac8;7fdc13edaa8ce9e085f6189901cbabb69d15ea04;eb410aca1c937973f447dd062371b26a7ef4bf50;1232b8f31794520213fb59d371e3d3a45a5058a9;739c5cdcfcc4ceeb74a1b4d35512dadb5df93d91;90753820f0082bdac96dfab38ecbdb2dcbec35ac;0b8d39e34c9c4de11827d8486c2b0613110bf603
+datafolklabs/cement,673,closed,True,Fix210xBranchForPython312,,2024-02-08T07:19:50Z,1,ff2b04a9435f1d68ba5a58b5371b5536dfb3209a
+datafolklabs/cement,669,closed,True,TomFreudenberg-ext-smtp-patch,,2024-01-18T04:17:11Z,7,e39bb5a42bd3c74b2269d87be14d5121e0034aa2;43854405b17f8ee83dad389af520cef317a2579d;e8e91c6d78e3c66b154037994bcf201b0bb1af1a;a854801f16c81f29321d69e6522072721058cb78;04f20cc93d7c5902f2a46483cf9eb1768ba3fac8;7fdc13edaa8ce9e085f6189901cbabb69d15ea04;eb410aca1c937973f447dd062371b26a7ef4bf50
+datafolklabs/cement,664,closed,True,pyupgrade,,2024-01-02T12:51:58Z,1,ef3b0a086bffd410e58fa2abec0708d478cc690e
+datafolklabs/cement,663,closed,True,fix-661,,2024-01-02T08:34:52Z,2,71f1e32c45bcbc6cd4ee7840b0af67ad6781f3f0;8b0ab88620cab31fe874b39d2643932271c4b630

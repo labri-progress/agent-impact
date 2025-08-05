@@ -1,0 +1,216 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+jackfirth/resyntax,549,open,False,mutability-analyzer,,2025-07-30T23:27:58Z,4,002eb8cccca69961c4925ac1d16160bc96bd608a;e861cd661d13274b2a10280a7c5c5a432ccd02f5;a2d3c11dd5b32ef22693be616d808c344c054877;af7cbd06b67c9add9afa29a8ffcae348c38ea1f5
+jackfirth/resyntax,548,closed,True,fix-546,,2025-07-30T08:05:05Z,1,f0e1684a775c49604f7b44895fef6d9b0ac1bedb
+jackfirth/resyntax,547,closed,False,copilot/fix-546,,2025-07-30T06:54:05Z,2,bb6e7fd86ed3c2b1318224ea54e5fa806a0a2558;4f77148e492163107ed8ada94a2ebd7905a9bfc6
+jackfirth/resyntax,545,closed,True,lint-485,new lint,2025-07-30T06:46:17Z,1,a5e06ca5ef237aeb4a69c083789ae8a3539bd184
+jackfirth/resyntax,544,closed,True,ignored-values-analyzer,enhancement,2025-07-30T05:52:17Z,1,c063abec4de75e23a47e50a6f1e28f5026d1fd47
+jackfirth/resyntax,543,closed,True,jackfirth-patch-1,,2025-07-30T04:47:44Z,1,f06b79688e6e30c975777971c950169b09884c28
+jackfirth/resyntax,542,closed,True,analyzer,,2025-07-30T03:51:01Z,1,45c87a52c161d4a10bcd15123577def752efbeab
+jackfirth/resyntax,539,closed,True,jackfirth-patch-1,,2025-07-29T05:17:10Z,1,89efc59726cca399262b650ddaf6dd23c79d09bd
+jackfirth/resyntax,538,closed,False,fmt-test,,2025-07-29T02:05:38Z,1,bbad9a4793df68a66799d6f1bbad8dd691902bf6
+jackfirth/resyntax,537,closed,True,pure-function,,2025-07-28T06:36:45Z,1,e8b0a4e511265fe6415768b6e84435f5cafe079a
+jackfirth/resyntax,536,closed,False,copilot/fix-944409a1-d13d-4a1a-8f61-6e4c1dec9322,,2025-07-28T06:13:50Z,2,56b2075509b6e435f8d8b78ec0d07f5e4399c543;577021486d7eaefbecaf93f234eb967754c9797e
+jackfirth/resyntax,535,open,False,copilot/fix-530,,2025-07-27T10:09:06Z,3,f2a5d528757c298dcc0399ea4ce7675e9359876f;34f2dfd0d551df2639d3893d727cbd780f136314;70b809e6348a1551f4b3259c0549d21aeda8d352
+jackfirth/resyntax,534,closed,True,instructions,,2025-07-27T09:41:59Z,1,791d4754a723bc69f1a9aa4c67af50e6347155ed
+jackfirth/resyntax,533,closed,True,skip-racket,bug,2025-07-27T08:46:12Z,1,640a58bbe4ddfb1e3bcd8e6f8260c7121617e1a4
+jackfirth/resyntax,532,closed,True,copilot/fix-e70ba399-4a67-4cf7-9cf6-a3b29731ac46,,2025-07-27T08:11:03Z,3,894226d6da0f175e5746208ce75220e9a95490bc;88080f4330b57a2ef10a0692f7853b1db25c9e01;0ec42fed010f3d26d5d039d64360956ce4e513bd
+jackfirth/resyntax,531,closed,True,prop-bundle,,2025-07-27T07:48:35Z,1,3f6a3e23140169b562f7d151354ac03b00880b64
+jackfirth/resyntax,529,closed,True,copilot/fix-ad198f4d-a258-4c86-9ce9-10b412d4ff34,,2025-07-27T06:17:58Z,2,54f1b87e00b92f32f930a58889f5e25edffcedba;a158d541270c7b690ca4be11aa151ccea080dca4
+jackfirth/resyntax,528,closed,False,copilot/fix-bf5f5014-c005-48f8-8c7b-d6780211598c,,2025-07-26T10:44:26Z,3,99b3c9cda89d4addbdd9f46838d465a93589f879;0becd1077eb7eee59f4f0473f9b5c4901d7537f2;6fe3ddbe00859dc81d3185470a1a3e3905461be9
+jackfirth/resyntax,527,closed,True,copilot/fix-526,,2025-07-26T10:24:53Z,4,4678398be605d7d1dcc725b2b038ce5fe01bf61f;10712272b8a1c84009cfa60fff84307004d2ccc9;245d8a3ccb540e91be81ee0f17fe6a1d18938f2f;bf3eb8845b9f3bfb18a86267237c78cae257b677
+jackfirth/resyntax,525,closed,True,copilot/fix-524,,2025-07-26T09:59:33Z,2,a03260642225e270ceff382c6e0c3b1de09d479e;6a0135b801c3d94f361edbfface1ec91d4f6f1d9
+jackfirth/resyntax,523,closed,False,copilot/fix-60b420b9-4760-4bb8-b2b1-bde49cfa2a4e,,2025-07-26T09:13:34Z,2,5dbff1566684fb4057b2a2d663919a24fd485e67;c0c01f73095fcb35b52c232b705dac389e2468bb
+jackfirth/resyntax,522,closed,True,copilot/fix-456,,2025-07-26T07:35:27Z,3,89322ddd7a5a514cba78c6a56ab8b7dc7cbbb9c1;a50fe103c9f2fd0efba804ade326573881d21d0b;1134561105d61f5f13f36a705ead40f06d2cc92d
+jackfirth/resyntax,521,closed,True,test-lang-separator,,2025-07-26T06:31:07Z,4,60d39d92c8447bdd7ec01e670593caeecbcf285e;b780eefd8b615bc11c067329775c810a685fcd3a;6c7b494cca18523dd233fa90450b8a97bb9fa28b;1d3ddda7b62ee46950b2d9a2ddcd3568f3faf475
+jackfirth/resyntax,520,closed,True,copilot-instructions,documentation,2025-07-26T03:31:40Z,1,573b336966911fc9c7f530a6b177ffb5a7ecb2ab
+jackfirth/resyntax,519,closed,False,copilot/fix-518,,2025-07-26T03:00:38Z,4,6b02c2cd1dedefb37d1e970e0bd62c9d7e6169f0;c0699fa1ba0337e6b18d70028e594813db3caeeb;d9d418c25a357142e6e6cdbe09ab920a9469573d;9ccb3d87fef07cc42c26507e74331c8c3b1dcd7f
+jackfirth/resyntax,517,closed,True,issue-template,,2025-07-26T02:42:41Z,1,66e4febb0f15227effc510e2d5bf135372355ade
+jackfirth/resyntax,516,closed,True,copilot/fix-515,,2025-07-26T01:19:14Z,4,a5302a3dfede16ef8e37b6864df7fee4581d59db;71bc0b87e68aa63b09aace110a5fe3a3f3cfbb1c;a3e9fd8f0af5b6baa01751447d38c792580df0bb;396b0635ab0e8cb0e0cb18ab9b3b2bd119c6de6c
+jackfirth/resyntax,514,closed,False,analysis-props,,2025-07-25T09:13:16Z,1,375f6408d49541972a41ca88fcd831f16e54d00e
+jackfirth/resyntax,513,closed,True,analysis-props,,2025-07-25T07:56:00Z,1,9ecbb0c47a3f38274f74140566de4cce7127e6be
+jackfirth/resyntax,512,closed,True,rule-condition-logging,,2025-07-25T03:01:19Z,1,2c3b6ec1271749375d7ac619ef9696ff14190174
+jackfirth/resyntax,511,closed,True,copilot/fix-447,,2025-07-24T05:36:14Z,7,5aa1df112abcaea7c5c8936246cf41d9b92e58e6;9674e9a6ebaa8617c688777dab94275624255ee8;91ad45534f6025ec4443adc383bd7faf46688325;8643163c91080b6f690299fb3330ed997f2f042c;610c370d19b7cbb4315e723a2637c259d30ab33e;c0f2214893e03edfeabc56b411d7dd52f9312adc;9a2d2b2f9f3afca9dacd98e76e2d53565cf711bc
+jackfirth/resyntax,510,closed,True,copilot/fix-389,,2025-07-24T05:36:13Z,4,5aa1df112abcaea7c5c8936246cf41d9b92e58e6;509988ee05506a863d2caf2b2a7e14bd30687672;2c5bc47bbf38aba37f44ad296f3c4383335ae24f;70faec2c8a3e63eccda4a54fc13b8a3455e54ced
+jackfirth/resyntax,509,closed,True,copilot/fix-433,,2025-07-24T05:36:13Z,3,5aa1df112abcaea7c5c8936246cf41d9b92e58e6;fdf7b8f2aac6238102382257620908744535e594;2d84b807b736e5f25db5e8297f0612005be78bfe
+jackfirth/resyntax,508,closed,True,copilot/fix-388,,2025-07-24T05:36:12Z,7,b97dd9b2e305af7b31d6785f9409d1b32c189cba;329310e7a4de249f71f94ad69a304120ab6c3903;41251e474026379ec9a4533e47392031fb41e81c;3ef51480a9d8623f9eac876daa45c3c7b8c2c4ea;e91acb54b5456f9c92a5972eaf51383988548dca;338cf0ed1b7a24c0e0a599d9b085019f2a359883;7ae33dc2d6fa9533e6dc85e518a1b48c21ad9d3f
+jackfirth/resyntax,507,closed,True,copilot/fix-368,,2025-07-24T05:36:12Z,5,80f064b4b1e105e3c971555d67839883db0183d3;1b2b059bb5a4ea48ce2de31310b76df65d18fdcb;7dc151a38f36c0c8960bbe4b55ec292f57d2fed4;c5101bd3470a19e8b10d0ff5c77edf22ad88a5aa;3fa0b35b175c9b64d0a8d703358747e9c2290fee
+jackfirth/resyntax,506,closed,True,copilot/fix-102,,2025-07-24T05:36:12Z,6,bdbcf83bbbc789440f35232609485ae6b94cbe82;a001c21e1114ca007b7239725a0989436bb1f528;a0280bb81f2ef6f455605329c011fa36581889b0;33f1070a78c26dab0ae9cbab6f33008ebc11e6d3;e9b9eaad16188cd262d99a3a4671d874d2623ce1;cba59a736cb54dc5a94d9ec162b61f341942e65f
+jackfirth/resyntax,505,closed,True,copilot/fix-351,,2025-07-24T05:36:12Z,3,80f064b4b1e105e3c971555d67839883db0183d3;c1337ecc900d6f08087fbeb8da0693c26a77ea72;9701d6df155c3c7b0e335be2500eb748a1906bbc
+jackfirth/resyntax,504,closed,True,gitignore,,2025-07-24T05:27:51Z,1,f18d6e4819d4517c753ef3f24030efbbfb18e29b
+jackfirth/resyntax,503,closed,False,copilot/fix-f484c71c-4b55-414c-8b15-f00ab720ca95,,2025-07-24T05:02:10Z,6,a5950930c1426aeb68866baaa8cad42db8e89f4d;6035bbf59bbf92b8f75752f8d3e2c1d797a55e38;d816cf732648bdd68f6013d2ff2666817869dc8b;249ff9e8f898b22ebdecaf5106911cc30b6e94a1;c7de6e41b1988c167ceb8bcd6c2a03f170633829;12b51345a0c1c708a6a92d63424ed138424381fd
+jackfirth/resyntax,502,closed,True,copilot/fix-467,,2025-07-24T03:38:56Z,3,6467ce2e283a1a0df8c39065eb264d82b5a219f1;fcbb73f58024a6d6ee247afb8147041ce70d789b;df69914d42cd73320781ba86b18e6c4e16488e04
+jackfirth/resyntax,501,closed,True,copilot-setup,,2025-07-24T02:59:09Z,1,71074e1094422ef9bd60487f866c1928d593d6ff
+jackfirth/resyntax,500,closed,True,copilot/fix-9911c51e-4ec7-4c14-86a2-17482abf3659,,2025-07-24T02:23:01Z,5,3b94d7f96e8bc403f77012cf00aef7f43f725b06;28cc93039ddbbab1b28558bc1eb598b720b12b0f;5e3a01c4d86cdc03c9f8ee40e10f51c6655e8b71;e1f6684f07593a57892de2b75c4ed1ae1c004cef;37fb6b0645301552e1d27627393da7f478ca4e4d
+jackfirth/resyntax,498,closed,True,originality,,2025-07-20T21:38:54Z,1,17f547ad1f32cfdbd14456a97bd858a14b269bdd
+jackfirth/resyntax,497,closed,True,logging2,,2025-07-20T21:16:47Z,1,6ce19fd22fba3dd9b6d5c7859928e75eb8c67041
+jackfirth/resyntax,496,closed,True,test-printing,,2025-07-20T00:03:16Z,1,558182c2414ceeda8c74450c5d832efcd997c0ef
+jackfirth/resyntax,495,closed,True,replacement-copy-merging,,2025-07-19T23:27:12Z,1,7631380f7888d2a44d5df5af62677fac281c0ec9
+jackfirth/resyntax,494,closed,True,binding-logging,,2025-07-19T21:13:42Z,2,1913293373021c92013f64bb26f462d384838064;ad011c1075157c345d9bef3fc7aa1b09348beded
+jackfirth/resyntax,493,closed,True,syntax-path-list,,2025-07-19T21:09:06Z,1,f26da5688770b6aff754e08a311b1212c820ad2e
+jackfirth/resyntax,492,closed,True,depluralize-context,,2025-07-19T20:37:41Z,1,4b6a3c43944d246cf28a7fefb2538753735a62f6
+jackfirth/resyntax,491,closed,True,syntax-movement,,2025-07-19T20:36:05Z,1,ede753cb9945094fef2c023ed047c251c7916e4d
+jackfirth/resyntax,490,closed,True,logging,,2025-07-19T20:33:05Z,1,9475c4f8b08d03dec32fea9c64dea7a47b1ed409
+jackfirth/resyntax,489,closed,True,traversal,,2025-07-19T04:15:03Z,2,3ffb69d5c1414bf529c90b935161f169b80fc04f;76615a4d13bfba987cc13b7ea10eae09a57fde54
+jackfirth/resyntax,488,closed,True,analysis-rework2,,2025-07-19T04:08:35Z,2,3e8944b3e48f7b9ee458c67bd92b29ccc697a54f;415c6a11a29147e29b109b1d3f697bd34833fe61
+jackfirth/resyntax,487,closed,False,analysis-rework,,2025-07-19T01:26:22Z,6,df4384773f552f8bc1ee42c0827acfad9e34ba98;904dd340ec21982aa223abbe1718570312be9e0d;30963bb51b02658de4e1b93e06d85a45d8f714a9;5384b175092bca22e993b25051d85b8d5d6adaa9;7fc0a3b8ce9c785652c4f9137e971d407d8e8728;0e38d9c096aa9c9f471dd9df32b2db17d6bf9cbb
+jackfirth/resyntax,486,closed,True,better-replacement-logging,,2025-07-19T01:18:11Z,2,df4384773f552f8bc1ee42c0827acfad9e34ba98;aecc11a04979b67f1fbfe3f1ac483326d8bd82a3
+jackfirth/resyntax,484,closed,True,syntax-path2,,2025-07-17T00:15:36Z,1,af3c15247099af5430af7eba530d71651808baf3
+jackfirth/resyntax,481,closed,True,syntax-path,,2025-07-09T05:28:39Z,2,94ef4f1d7a01486c2b24a078e39e90efc9fccca5;bfa5259ce0fa8defaf41ae4d9701cc007b2a930f
+jackfirth/resyntax,480,closed,False,lint-424,new lint,2025-07-08T23:42:38Z,1,6e2343b9f5e855255b97710b11f0b2f5ca8d5e3c
+jackfirth/resyntax,479,open,False,deprecation-migrations,new lint,2025-07-08T23:40:48Z,1,2ff14140c75ff11d64ceada15d71138d457e94ea
+jackfirth/resyntax,478,open,False,better-expanding,enhancement,2025-07-08T23:39:06Z,1,974a8abd2df2a2dd657f2bcaf7f66dbef0abb416
+jackfirth/resyntax,476,closed,True,fix-for-fold-formatting,bug;existing lint,2025-07-08T04:47:51Z,1,05f16390f135335b3c20cb7c06ba9ec7738b539f
+jackfirth/resyntax,475,closed,True,fix-literal,bug;existing lint,2025-07-06T08:46:37Z,1,bbaeea53821fb1f0f46f63b4b871194998e25d9a
+jackfirth/resyntax,474,closed,True,fix-425,bug;existing lint,2025-07-06T08:00:17Z,1,cd2b33ad4e9c82dbb84df6403446c432ea86bef0
+jackfirth/resyntax,473,closed,True,lint-384,new lint,2025-07-06T07:51:36Z,1,e89937b0ec9f86937c9b115a4a4557eaa0f3d93f
+jackfirth/resyntax,472,closed,True,lint-426,new lint,2025-07-06T07:24:44Z,1,87b90d9d72bd1770dd511036df9f00871fafa73d
+jackfirth/resyntax,471,closed,True,namespace-management,enhancement,2025-07-06T07:07:45Z,1,24d35c45eb8bcea0c787179b9e22f2630bfaa829
+jackfirth/resyntax,470,closed,True,feature-386,new lint,2025-07-06T06:48:34Z,1,3a5d30e2cfd7cb1899f9b6e13eb0ff6cb3f8b4d7
+jackfirth/resyntax,469,closed,False,add-raco-command,,2025-07-06T01:17:04Z,1,4d214c4d5ca1508918932acaeede88480291e69f
+jackfirth/resyntax,468,closed,True,fix-if-else-false,existing lint,2025-06-29T23:36:26Z,1,8d2ec9b71cb25ce110080a1e86c2eb36667524fd
+jackfirth/resyntax,466,closed,True,lint-454,new lint,2025-06-27T03:21:33Z,1,6a238d536734286441c8381efe7f4eaed12c90e5
+jackfirth/resyntax,465,closed,True,fix-match-define,bug;existing lint,2025-06-24T01:21:51Z,1,febb9c7a2fb8fbddd83d31d77121829f82fd4c83
+jackfirth/resyntax,463,closed,True,fix-fail-to-or,existing lint,2025-06-23T07:33:43Z,1,c7e36229f1426a41a8b4e8357943a9747fd2839f
+jackfirth/resyntax,462,closed,True,lint-throw-unless-to-or,new lint,2025-06-19T04:42:44Z,1,a434b529dedfa173f775f1985f57bd1d59249bfa
+jackfirth/resyntax,461,closed,True,syntax-find-first,,2025-06-19T04:25:26Z,1,d05bb2b1f186715d9fdefb710ef2282cc140cd2e
+jackfirth/resyntax,460,closed,True,lint-predicate-pattern,new lint,2025-06-19T03:26:14Z,1,0fcd57807147c551db2f804a9de0479f96df2cde
+jackfirth/resyntax,459,closed,True,fix-static-cons,new lint,2025-06-18T02:44:10Z,2,035e365286d6c145676ada8b57ed04c9d02861dd;6de3c97b22f80590f09dbea88902b765d882cffd
+jackfirth/resyntax,458,closed,True,syntax-search,,2025-06-18T01:23:57Z,1,a12bc6964cb9b3420291ed4d31342a9c9e5d3180
+jackfirth/resyntax,457,closed,True,remove-posneg-comparisons,existing lint,2025-05-21T06:03:57Z,1,9f6f25c53486abbd9f65ef9b0094f675469fba41
+jackfirth/resyntax,455,closed,True,fix-inline-commented-begin,bug;existing lint,2025-05-07T03:26:40Z,1,24c6a08cc9a35ddeef82baf3b374227c74687109
+jackfirth/resyntax,453,closed,True,fix-or-cond,bug;existing lint,2025-04-24T20:06:06Z,1,7851b6e6ec7d5eb676973bc8cb7ce5a84cbe892b
+jackfirth/resyntax,452,closed,True,hash-for-each,new lint,2025-04-24T19:43:20Z,1,dcabf03c34925af9aa4f66fea3bfaeb01fc9d032
+jackfirth/resyntax,446,closed,True,fix-comparison-shortcuts,bug;existing lint,2025-04-15T02:03:47Z,1,ad9591528f3938c5f52ee23da1560562b6fedab8
+jackfirth/resyntax,445,closed,True,fix-begin-extraction,bug,2025-04-06T10:51:57Z,1,5ff9b43ddd8818f9ce659af2f61ebb289fd0532e
+jackfirth/resyntax,444,closed,True,lint-take-drop,new lint,2025-03-09T22:49:51Z,1,3212849000552087a4af9fb556eb90df973f0e29
+jackfirth/resyntax,443,closed,True,jackfirth-patch-1,ci-integration,2025-03-09T21:29:07Z,1,cec0f17c72960b9484ded8a9abb87c2f8f76e6d0
+jackfirth/resyntax,442,closed,True,lint-format-symbol,new lint,2025-03-09T11:44:52Z,1,7af94a9171dc52b84a783a8d90f1fda296972798
+jackfirth/resyntax,441,closed,True,remove-apply-append-for-loop-to-for-loop,,2025-02-25T00:21:22Z,1,9a1c390a1c0273cdc31c46e31dabe99577a0f12f
+jackfirth/resyntax,440,closed,True,docs-note,documentation,2025-01-13T09:01:58Z,1,1cb6f3c045dd0d410859d78da61e5ecf94d54286
+jackfirth/resyntax,439,closed,True,fix-string-join,bug;existing lint,2025-01-08T09:29:07Z,1,53a62a61df2c5afeff4f0a777fd46352cf0767c2
+jackfirth/resyntax,438,closed,True,fix-recursive-definition-inlining,bug;existing lint,2025-01-03T00:59:55Z,1,40bfe685b5650c45125f8f394164b78b2300bda0
+jackfirth/resyntax,437,closed,True,432-disable-tidying,bug;existing lint,2025-01-03T00:29:25Z,2,46a1d011074012a1c663b5cd1ab05375bf35cb8d;7cb1b40c51f1e42dfea3f5ccea07119d33a2dddf
+jackfirth/resyntax,434,closed,True,jackfirth-patch-1,bug;existing lint,2024-12-13T02:27:21Z,1,7c649ab3ff9039057cc9416ae18c1583a1aa3f94
+jackfirth/resyntax,430,closed,True,fix-exp-output,bug,2024-12-06T03:08:03Z,1,8bb3bddb0ee869f9f09a7f0c84ef39a13c61666a
+jackfirth/resyntax,428,closed,True,jackfirth-patch-1,bug,2024-12-03T20:12:40Z,1,886326cdbd542dd3913695d1f1fb40da3fd465db
+jackfirth/resyntax,423,closed,True,420-cond-void,new lint,2024-11-24T23:11:08Z,1,8b791f744781bf8cc95bd043c896164dabf2bdb8
+jackfirth/resyntax,422,closed,True,418-instantiate,new lint,2024-11-24T22:44:32Z,1,a16747f1daf94363af07b32af80fb984113723a0
+jackfirth/resyntax,421,closed,True,419-update-eta,enhancement;existing lint,2024-11-24T22:26:52Z,1,8666e860ea7c73968e7284614ba5db9ca2b00607
+jackfirth/resyntax,417,closed,True,build-list-const,new lint,2024-11-22T12:53:13Z,1,0a399ce023aa74763f27ac9356cf34187d0c7cc4
+jackfirth/resyntax,416,closed,True,more-comparisons,new lint,2024-11-22T12:41:58Z,1,cf852cfaafd6c670d3f1083fb32f981c1bf9f2ee
+jackfirth/resyntax,415,closed,True,quote-error-msg,,2024-11-22T11:42:27Z,2,14ab065bd2de079c01eba798cb2b2ae9357adfa6;92f80f35c598beba0ca7c58840802bf4ba6b2de4
+jackfirth/resyntax,414,closed,True,fix-quotes-for-real,bug,2024-11-22T08:53:15Z,1,fdeab64f5d9c65cdcc504ae135b21a8561ffda59
+jackfirth/resyntax,413,closed,True,fix-quotes,bug,2024-11-22T02:18:54Z,1,bd6ef5307e24d0dc485fb318c4f6241640d39199
+jackfirth/resyntax,412,closed,True,411-summarize,enhancement,2024-11-21T22:28:40Z,1,d96ed6faa388f84bc5ae8bef405d132a745c39ae
+jackfirth/resyntax,409,closed,True,390-send-chain,new lint,2024-11-20T05:19:28Z,1,97d43e87f0a6cd7ef7e341190104c24c9295507d
+jackfirth/resyntax,408,closed,True,405-begin,new lint,2024-11-20T04:58:19Z,1,2bbab7d560224ad1b614b4135f0898fc64b27d32
+jackfirth/resyntax,407,closed,True,404-begin0-begin,new lint,2024-11-20T04:44:13Z,1,62a6e709e12d0e4e87567c8edc2d25bb7ece1e27
+jackfirth/resyntax,406,closed,True,375-begin-splice,new lint,2024-11-20T04:25:52Z,1,7acf8c70689b5dce2ca584d07c0e9a471e009a03
+jackfirth/resyntax,403,closed,True,fix-reviews,bug,2024-11-20T02:42:33Z,1,a3aa2b3933e5783c1519df59a85a28601f27c3fe
+jackfirth/resyntax,402,closed,True,383-tidying,bug,2024-11-20T02:36:55Z,1,322dd035606763e861952e8f22cfeb82cfed1330
+jackfirth/resyntax,401,closed,True,autofix-14-1,,2024-11-19T00:25:43Z,1,dfab18e56b48617a507f38a7b4a62efc9b145c51
+jackfirth/resyntax,398,closed,False,autofix-13-1,,2024-11-18T00:26:04Z,1,ca9445eeb791c75e87ce0cdad940e26355a21953
+jackfirth/resyntax,397,closed,True,ci-head-resyntax,,2024-11-18T00:10:22Z,1,3f9b13dc7890b1000a1786d2d4a009bacfe5ca80
+jackfirth/resyntax,396,closed,True,fix-autofixer-output,bug;ci-integration,2024-11-18T00:04:02Z,1,be5f58ba6dc327c0528bc0d0815a2b353e9866e5
+jackfirth/resyntax,395,closed,False,autofix-12-1,,2024-11-17T23:55:07Z,1,e100d7dd4aeba18e153b896dea589189d33d8341
+jackfirth/resyntax,394,closed,True,jackfirth-patch-1,,2024-11-17T23:32:04Z,1,6d269ec15ac99f98e9be93300a8ad4a058b22805
+jackfirth/resyntax,393,closed,True,392-split-commits,,2024-11-17T10:10:07Z,2,73a5781de9776dd669f9eba774211e6aa4b57129;93de39aa8de9e36ad44248cb98233b493482b91a
+jackfirth/resyntax,391,closed,True,380-true-multipass,enhancement,2024-11-17T02:53:46Z,1,385a65f74ca92363cbbaeea77b27af8b24584a29
+jackfirth/resyntax,382,closed,True,fix-resyntax-fix,bug,2024-10-25T22:56:56Z,1,d0dc9f48a645be2f21d498b6c4bce1b111ad1a8a
+jackfirth/resyntax,381,closed,True,380-modified-sources,enhancement,2024-10-23T08:07:07Z,1,bd6dbd0b89b200e3a8fc2d66fc2e3ea09f8d9765
+jackfirth/resyntax,378,closed,True,autofix-8-1,,2024-10-22T00:24:49Z,1,5cae5df7066d70a3cb11b910ec260301715eb4c6
+jackfirth/resyntax,377,closed,True,374-expansion,enhancement,2024-10-20T05:45:27Z,1,15f0d2236c6aec3e16e5dd01c804c24566b5eb40
+jackfirth/resyntax,376,open,False,153-in-range,enhancement;new lint,2024-10-20T00:15:20Z,1,a278b56f2048761d23fe69785cc6b65e1389969c
+jackfirth/resyntax,373,closed,True,jackfirth-patch-3,documentation,2024-10-16T20:41:48Z,1,343027aca69e8107794b952310324e08773789f3
+jackfirth/resyntax,371,closed,True,jackfirth-patch-2,documentation,2024-10-16T19:24:23Z,1,36b780336beff208f826c581f2371c72417c5bad
+jackfirth/resyntax,367,closed,True,314-line-range-testing,testing,2024-10-15T07:18:50Z,1,8ccae43460439695a4495310a82f6ccfbf58f051
+jackfirth/resyntax,366,closed,True,testing-lang-redux,testing,2024-10-15T04:32:12Z,1,83ee6961ea93cae6ccbe59f7b7965698d9bbc46f
+jackfirth/resyntax,365,closed,True,test-lang-rename,testing,2024-10-12T03:04:13Z,1,974526d991a4707d35b347a27e936dd9d84ac784
+jackfirth/resyntax,364,closed,True,privacy-policy,ci-integration,2024-10-12T01:56:53Z,1,1ce6bef67a001af813230a77da360bf423f694c4
+jackfirth/resyntax,363,closed,True,348-defcontext-docs,documentation,2024-10-11T06:01:10Z,1,778d81a3d45f9275cc978e60953a823e9060dcc0
+jackfirth/resyntax,362,closed,True,fix-define-values-reformatting,bug;existing lint,2024-10-11T00:59:05Z,1,2936f988c1e451e30444b9f6ab3648171cd74fa3
+jackfirth/resyntax,360,closed,True,355-no-op-tidying,bug;existing lint,2024-10-07T23:30:11Z,1,f61e90f6856024b8019e0ed7d73343bab568fe92
+jackfirth/resyntax,359,closed,True,357-return-or-in-for-and,bug;existing lint,2024-10-07T23:14:10Z,1,fc00b4f395b2686da3ca94b73e53f661d9b81c12
+jackfirth/resyntax,358,closed,True,fix-defcontext-reformatting,bug;existing lint,2024-10-07T22:56:35Z,1,f71222ec5ba7fe39d9e9397074d841f5d07b65db
+jackfirth/resyntax,356,closed,True,349-partial-docs,documentation,2024-10-05T23:09:01Z,1,f9c687cb9aca89c3c62915ba45800560677e20e6
+jackfirth/resyntax,354,closed,True,352-for-clause-syntax-protect,new lint,2024-10-05T16:33:44Z,1,0c38e01ea2a5efab2c867159703227d698263482
+jackfirth/resyntax,344,closed,True,fix-let-to-define,bug;existing lint,2024-10-02T10:19:36Z,2,b39d36c4cbdabf3b28c576bbbca4ce25ac5e1daf;b9921b63f6e35e463bbcfffa9bef183f1f92bd6b
+jackfirth/resyntax,343,closed,True,feature-more-for-folds,new lint,2024-10-02T06:07:07Z,2,0aede4621fe35a78025b2e6ae8db186c4df12d05;51998720ab4158a05571e65c7ee8ccd58f01c220
+jackfirth/resyntax,342,closed,True,jackfirth-patch-1,documentation,2024-10-02T03:57:43Z,1,63e34dc904d5912e117ba2c3027134f1aeb714a8
+jackfirth/resyntax,341,closed,True,fix-defsimplemacro-fmt,bug;existing lint,2024-09-30T01:45:01Z,1,1b18560ef561b9f3e182a45a565da23cc7f3b2c2
+jackfirth/resyntax,340,closed,True,fix-defcontext-fmt,bug;existing lint,2024-09-29T20:49:00Z,1,5847a6661884c9bb9336bb041d760fd3f3a9ab7b
+jackfirth/resyntax,339,closed,True,fix-inlining-formatting,bug;existing lint,2024-09-29T00:41:18Z,1,024a656db1294225a65054375b249d61b1840101
+jackfirth/resyntax,338,closed,True,fix-185,enhancement;existing lint,2024-09-28T06:22:19Z,1,5ef84cdf2dce6ddec3690298acd4527a8cae38e2
+jackfirth/resyntax,337,closed,True,fix-fully-expanded,bug,2024-09-27T23:27:59Z,1,5aab09315b0041a588e7bbf0a6d0bc669374bcc6
+jackfirth/resyntax,336,closed,True,feature-unused-defs,new lint,2024-09-27T11:03:01Z,1,12de493ffec7ef51b9037de5b099d8ec33c428bf
+jackfirth/resyntax,335,closed,True,fix-61,bug;existing lint,2024-09-27T03:01:15Z,1,31fa00023e3dcade529c87c41659df753608b65d
+jackfirth/resyntax,334,closed,True,fix-333,bug;existing lint,2024-09-27T02:19:28Z,1,5d9dc38a5a006e324283d7c8bd1659b565aa2369
+jackfirth/resyntax,332,closed,True,fix-define-simple-macro-formatting,bug;existing lint,2024-09-27T01:58:15Z,1,2dee549c663a034d0ff280f6f2b22d10cbee3f12
+jackfirth/resyntax,331,closed,True,more-docs,documentation,2024-09-26T07:18:33Z,1,82b8c5aa2721438e4cb658acf736b9fb080a63ac
+jackfirth/resyntax,330,closed,True,feature-321,enhancement,2024-09-26T04:24:15Z,1,4d01add87863fe9fe9e0533ec077653b9773df0c
+jackfirth/resyntax,329,closed,True,fix-327,,2024-09-25T06:15:23Z,1,17dc59c4059ab7bec8dc95ab9ee398aab7c6ce03
+jackfirth/resyntax,328,closed,True,fix-326,new lint,2024-09-25T06:04:24Z,1,2dc55c194f9324ca87067c47fc2fdb71dba36051
+jackfirth/resyntax,325,closed,True,fix-323-part2,bug;existing lint,2024-09-25T02:07:27Z,1,da747111396442fe6d74af2f63662992c0ab29c5
+jackfirth/resyntax,324,closed,True,fix-323,new lint,2024-09-25T00:41:29Z,1,d6e893ff6e35a1ef7d7d471ec8d97cda02c27e22
+jackfirth/resyntax,322,closed,True,docs-base,documentation,2024-09-23T05:49:56Z,1,d1bf37e83ce76d7e1f5f06b106d2e4112c340d03
+jackfirth/resyntax,320,closed,True,fix-311,enhancement,2024-09-20T05:04:49Z,1,ec0ddaffd3950bc206e06ad144908a3b52fd40df
+jackfirth/resyntax,319,closed,True,fix-316,bug;existing lint,2024-09-20T03:15:44Z,1,492c3b38de2df90d8e7eecec38400a71d328f812
+jackfirth/resyntax,318,closed,True,fix-317,bug;existing lint,2024-09-20T02:42:46Z,1,988d1bdda033156d1a25a1920ee200c13766e3cf
+jackfirth/resyntax,313,closed,True,feature-max-modified-files,enhancement,2024-09-19T01:47:01Z,1,c25e4f8af022ae023d5bb14737a20dbe63177788
+jackfirth/resyntax,312,closed,True,fix-306,bug;existing lint,2024-09-19T00:59:09Z,1,b806bfb4814ccef85ed2a7a4b105fe2719704fbe
+jackfirth/resyntax,305,closed,True,cleanup-resyntax,,2024-09-18T09:48:59Z,2,f663c1d8d49da2e1991002db36b43962ca6f3489;086c58f1652bfe10973ed46d7cd577eaec3cc581
+jackfirth/resyntax,304,closed,True,feature-read-line-any,new lint,2024-09-18T09:00:22Z,1,0bad0a7756b89122bdbea50a36ace1de9d0f038f
+jackfirth/resyntax,303,closed,True,feature-for-or-nesting,new lint,2024-09-18T08:24:15Z,1,1496dc534bffbadc443b06aaea22abf0d7f6761e
+jackfirth/resyntax,302,closed,True,cleanup-modules,,2024-09-18T08:01:11Z,1,4396285a2dd4298c3863bdc8c7d8366c120de3cb
+jackfirth/resyntax,301,closed,True,fix-github-comments2,bug,2024-09-18T07:31:30Z,1,10d24de9bc48c03f7ba80d7c273b46bba1ce1bd2
+jackfirth/resyntax,300,closed,True,fix-github-comments,bug,2024-09-18T06:13:55Z,1,ed199be61eb60e363e4318b4eec616a4569df88b
+jackfirth/resyntax,295,closed,True,fix-tidy-require,bug;existing lint,2024-09-16T02:38:58Z,1,109f3028e59605e890eccb8c9282cbd89af05a50
+jackfirth/resyntax,294,closed,True,fix-narrow-formatting,bug,2024-09-15T08:45:28Z,3,2774f3e3639e1fc2b695b9a071efa71bd2212e9b;8e92eec6bfc8489cda3fc33d24825dac9b513f6c;727bd9c94a5fcf90bd5294459b98c2962a046379
+jackfirth/resyntax,293,closed,True,fix-212,bug,2024-09-14T09:03:55Z,1,fb7fcd1cd7a70c54528b4cea1415b4579b8334cc
+jackfirth/resyntax,292,closed,True,fix-require-dedupe,existing lint,2024-09-14T08:42:46Z,1,2d4186a0c018332f1fb2f8675c118fa4dde1d02b
+jackfirth/resyntax,291,closed,True,fix-empty-let,bug,2024-09-14T07:59:52Z,1,f71386c038799bd3184e99f4d272b565cae2ba14
+jackfirth/resyntax,290,closed,True,fix-module-let,bug,2024-09-14T07:51:09Z,1,0f77fce5ce63a2031e0ebc9f2327bfd320c7ba9a
+jackfirth/resyntax,289,closed,True,feature-284,existing lint,2024-09-14T07:34:18Z,1,87486516a48c4063455a6bfc8b39591860b6e0c9
+jackfirth/resyntax,288,closed,True,feature-132,new lint,2024-09-14T06:05:43Z,1,b7947608002556b99c09d540ea613bfbac13bcc4
+jackfirth/resyntax,287,closed,True,feature-280,,2024-09-13T03:55:59Z,1,82b914eb98e2cf00d974d015d3333a75f825969f
+jackfirth/resyntax,286,closed,True,fix-135,new lint,2024-09-13T03:10:49Z,1,2bbce66cda005c3d373ee70598ae1e8f7d800456
+jackfirth/resyntax,285,closed,True,fix-191,new lint,2024-09-13T02:47:10Z,1,7f7ee8ca83e923edb725f06fa1270378eddb1262
+jackfirth/resyntax,283,closed,True,fix-230,existing lint,2024-09-13T02:21:27Z,1,31647958ea6e23b937bfe83f30a8b4eca36ae111
+jackfirth/resyntax,279,closed,True,feature-full-scoping,enhancement,2024-09-12T10:00:19Z,1,39ba3b14cb9982e7c5bb35d4f21cf069df07197d
+jackfirth/resyntax,278,closed,True,feature-tempdir-migration,new lint,2024-09-12T03:33:33Z,1,170d369411290efdd3797296ffa0e483b7bfb17e
+jackfirth/resyntax,277,closed,True,feature-provide-dedupe,new lint,2024-09-12T02:30:53Z,1,7646d4bcc24e4111d2dfe74875c50a36b274b2a0
+jackfirth/resyntax,275,closed,True,feature-provide-contract,new lint,2024-09-11T06:03:45Z,1,b30801b8ffcf97de2aef9b5e318d99f4129ccefa
+jackfirth/resyntax,274,closed,True,fix-272,,2024-09-11T04:21:11Z,1,1f0bded4e93b3638b0071898a93e7b20c09219ee
+jackfirth/resyntax,269,closed,True,cleanup-original-gap,enhancement,2024-09-04T08:17:45Z,1,427f063e1d2c550c7563cbcffe02846a0e0b9a40
+jackfirth/resyntax,268,closed,True,feature-named-let-to-for-list,new lint,2024-09-03T04:16:36Z,1,6631a4db9e55085c65b48def0dd4d1980e0a4d98
+jackfirth/resyntax,267,closed,True,feature-splicing-replacement,enhancement,2024-09-02T08:53:18Z,1,eee2372c05df8e79cfd499580fb956aca3538ba3
+jackfirth/resyntax,266,closed,True,feature-for-fold-result-keyword,new lint,2024-09-02T04:27:08Z,1,fba1467fd3e3d050284ba25a3f6a004953acd8d8
+jackfirth/resyntax,265,closed,True,feature-variable-inlining,new lint,2024-09-02T03:40:29Z,1,966d241451ea56987aeada71caf2ef6cae9f66cd
+jackfirth/resyntax,264,closed,True,feature-ignored-map,new lint,2024-09-02T03:33:50Z,1,11ea393510aa077d3ab740a4b8d261e46283ed75
+jackfirth/resyntax,263,closed,True,feature-begin0-let,new lint,2024-09-02T03:20:33Z,1,45a288589f5297f324bb7d2a603564acea87249c
+jackfirth/resyntax,262,closed,True,feature-let-to-define-comments,enhancement,2024-09-02T02:40:15Z,1,d6a5b3eede6dcf06fff7002e4f1015c7065b9f88
+jackfirth/resyntax,261,closed,True,cleanup-definition-context-rules,enhancement,2024-09-02T02:33:11Z,1,fe391df7d05c37a6b1541b9cf1e352736d31fe21
+jackfirth/resyntax,260,closed,True,feature-case-lambda-shortcut,new lint,2024-08-31T09:26:37Z,1,b86bc92fdf0be6f9ca70fe5710e5005756aed4f8
+jackfirth/resyntax,259,closed,False,better-always-throwing-cond,existing lint,2024-08-31T06:45:50Z,1,8ceaed66e87b7abc7309d97ff143e35b4bdb0349
+jackfirth/resyntax,258,closed,True,improvement-better-error-printing,,2024-08-31T06:16:02Z,1,57e50b54911e73d19886d3a3f75ae9b0c0640ee9
+jackfirth/resyntax,257,closed,True,feature-better-if-to-when,existing lint,2024-08-31T05:56:19Z,1,2a6a8c64ade7f1281dbd6a1920cf46c5b78231ab
+jackfirth/resyntax,256,closed,True,feature-delete-redundant-let,new lint,2024-08-31T05:32:02Z,1,68691e139a1bdcae33d447e0b9d644d7ab3cd17f
+jackfirth/resyntax,255,closed,True,feature-let-extraction,new lint,2024-08-31T05:03:53Z,1,8f032b5d5d370d1dd39eda669197a5b4f753855f
+jackfirth/resyntax,254,closed,True,feature-map-to-for,new lint,2024-08-31T03:03:18Z,1,4d188ccd284370d8af711e66a67027340a1dbc37
+jackfirth/resyntax,253,closed,True,feature-better-hash-ref-shortcuts,new lint,2024-08-31T02:08:32Z,2,414f778a082d26af1ca2c27b6fde6a6cba54ac87;11b7097e525c0694fff39cb419d9542e9bd6a162
+jackfirth/resyntax,252,closed,True,feature-better-hash-ref-shortcuts,existing lint,2024-08-31T01:40:02Z,1,414f778a082d26af1ca2c27b6fde6a6cba54ac87
+jackfirth/resyntax,251,closed,True,feature-failure-logging,enhancement,2024-08-31T00:10:48Z,2,d80b31f3782e14ac131086738b465194d4d39d2f;3024f281a5709a1a347772c9d926b8bb9e82c241
+jackfirth/resyntax,250,closed,True,feature-hash-map-shortcuts,new lint,2024-08-30T23:50:16Z,1,56fa33d1bd6bd17946e3fd327970ea7719c11603
+jackfirth/resyntax,249,closed,True,feature-for-when,new lint,2024-08-30T23:37:16Z,1,4035441ca262f1cb5ab9ff5c79341a012099949c
+jackfirth/resyntax,248,closed,True,contract-refactoring-improvement,existing lint,2024-08-30T20:34:48Z,1,5724dcee201748113abc62c18f417d0a94750390
+jackfirth/resyntax,247,closed,True,cleanup-replacements,,2024-08-29T02:10:39Z,1,44e9a61bd159378c4eed7839129e864a20b71bf7
+jackfirth/resyntax,244,closed,True,cleanup-splicing,,2024-08-28T08:23:00Z,1,1050838aded37ade04b994162e3cf876d8b299a0
+jackfirth/resyntax,243,closed,True,cleanup-automatic-original-splice,,2024-08-28T07:10:52Z,1,5ee38b97689e6ee1618b339e19c19b3cbacd4f3c
+jackfirth/resyntax,242,closed,True,debugging,testing,2024-08-28T07:01:11Z,1,2a6111e6ca61f53026748caf6b1766eb4a504899
+jackfirth/resyntax,241,closed,True,cleanup-obsolete-formatting,,2024-08-28T01:59:37Z,2,c520e3d815149b4d5307d7b3185ed0e39a0ab692;9d7cfb8db300807334811c8b2e7af427b372936e
+jackfirth/resyntax,240,closed,True,fix-229,enhancement,2024-08-23T09:32:34Z,1,d1e22bdfbc3f839f63a27be35cf070b554e0fc65
+jackfirth/resyntax,239,closed,True,cleanup-dead-github-code,,2024-08-23T09:16:33Z,1,c5c911186a8ac15337559f58140510e45f8b8bab
+jackfirth/resyntax,238,closed,True,fix-226,existing lint,2024-08-22T06:02:45Z,1,72e2440821da92f4b468b4908c960aef801cd114
+jackfirth/resyntax,237,closed,True,cleanup-guard,enhancement,2024-08-17T00:49:23Z,1,ba95c310b61c07fb4bba4b0649bf8ed4afb74bc0
+jackfirth/resyntax,236,closed,True,feature-fmt,enhancement,2024-08-09T01:13:49Z,14,92eb8ddbef9806ffc7e8a3e1b8027d5ac716302a;4484a1f4adf7be9f2ef2258c7aaad5a34ca3a932;8acf36bec3f05178d0bd65b1d7720ebb2e58f2ec;2858f08b60041f14abd20b00ca5bb07226a694dc;cb4997c60463c3dce6de56d10981a674548e8798;1dea67645a16d3ba26da31f99811b527ec9a30e7;c854925ebab2485f3eaf12bb27734939ad8d32cd;311adf1d736f0bb0bb35075839bd1087c13ee0e5;8a38dd9d58f3dda420a6db21c2b37267a55e3e14;50b958ff7d85a05d455f6c4fac2a5d80bd834067;e0b5b974a549abea6afd83c35da6da2b03201e69;fd6ab437fe63bb4ee38b7c05c935d9f8a4125534;b13d6b46bf33f950c64d02e8e1fefb7c1391f2bc;f4dc41db12d61ebf42c4cb2e654f1ed606f39dc3
+jackfirth/resyntax,233,closed,True,feature-batch-removal-shortcuts,new lint,2024-04-17T02:03:26Z,1,35333cac530b14306f98774c187a989e3df723c9

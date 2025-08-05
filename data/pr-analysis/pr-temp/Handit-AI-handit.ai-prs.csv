@@ -1,0 +1,10 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+Handit-AI/handit.ai,12,closed,True,github-pr-connection,,2025-07-31T21:43:21Z,1,468eae399548b94e94956f7917117d0763264353
+Handit-AI/handit.ai,11,open,False,prompt-optimization-1753997138215,,2025-07-31T21:25:42Z,1,96dfc5527e0229cc940c9974dc28772f0174c6dc
+Handit-AI/handit.ai,10,open,False,prompt-optimization-1753993408935,,2025-07-31T20:23:31Z,1,acd218603231df324a9e5cfb090021a6acf33659
+Handit-AI/handit.ai,9,open,False,prompt-optimization-1753993152966,,2025-07-31T20:19:15Z,1,5c5dbb3405e144032213bc1a8274e808e51d4726
+Handit-AI/handit.ai,8,closed,True,feat/token-count-on-llms,,2025-07-22T13:01:45Z,1,82de771a2c1068b59829bd2e564bbdc719c7eaab
+Handit-AI/handit.ai,5,open,False,feature/improve-llm-evaluator-pairing-ui,,2025-06-12T20:36:59Z,1,c78d8cd0c2ec0eaf074f4896bb86446b9852e79d
+Handit-AI/handit.ai,4,closed,True,refactor/readme,,2025-06-03T06:17:34Z,4,9b73501cdea27219c7fb45f8f2b603390a946509;1420b2712b89f2e1ee9329b613f1f5d037448705;baa7528394653844ff779f28f412c8c1c16deb70;35611458489c2d73db23c72c504fdd51ed2a8539
+Handit-AI/handit.ai,3,closed,True,feature/remove-agents-creation-interface-frontend,,2025-05-30T16:57:53Z,2,97f202c35d4f8eddc037fc855b5ef99c37dda5bf;c81eb00e14c7b99d631b49d3fbcd0d4ae00f283f
+Handit-AI/handit.ai,2,closed,True,issue-1/simplify-user-onboarding,,2025-05-30T16:38:15Z,3,f5c715ad1a2037768810aaaa832509b7bab25b63;82fcf4d48372e8f8ea303aad42cd6fb978f42b12;17a396147a8f426b24af97f03dd00cb0200c9547

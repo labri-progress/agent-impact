@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+pioug/atlassian-frontend-mirror,1,closed,False,dependabot/npm_and_yarn/media/media-viewer/pdfjs-dist-4.2.67,dependencies,2024-05-07T10:59:31Z,1,bb2f6c3d70ad0fc9f7bebb6ddb1d5481b6c18dfa

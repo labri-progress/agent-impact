@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+scopecraft/command,2,open,False,patch-1,,2025-07-08T05:26:04Z,1,765af72cf4fb235f1dcc8bccfc1b24d3755a815f

@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+fantastic-admin/basic,46,closed,True,fix-logout-bug,,2024-11-21T03:19:06Z,2,a479e2ccd26d9b449651c9391b4b0b5f6975681d;c00b34374c196a0e05c7a357e9c1f96e67b47504
+fantastic-admin/basic,45,closed,False,fix-menu-bug,,2024-11-21T03:09:04Z,1,ea8b72882c8955d200c00362e7c8b40b5029447a
+fantastic-admin/basic,41,closed,True,patch-1,,2024-07-30T09:04:22Z,1,8f038dcf900aa6c7e1d2dd480d0e1a4d640eb647

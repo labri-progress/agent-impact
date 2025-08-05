@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+RostislavDugin/postgresus,6,closed,True,feature/update_readme,,2025-07-21T11:44:23Z,1,9a9c170ffcdb2786a131713b00156ae6a36d17e7
+RostislavDugin/postgresus,2,closed,True,fix-ai-rules,,2025-06-22T11:25:45Z,1,d93bccdd2bbc68a31d01d69d72dbb316d49e13a9
+RostislavDugin/postgresus,1,closed,False,patch-1,,2025-06-20T13:36:47Z,1,12f6b9565784ccf9959fad6fb3b747b4b33dd6cd

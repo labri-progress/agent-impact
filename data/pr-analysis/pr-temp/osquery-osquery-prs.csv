@@ -1,0 +1,248 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+osquery/osquery,8659,closed,True,micah/add_version_collate_to_os_version_table,,2025-07-30T15:55:37Z,1,5b5498cbc292c007116950b3bce970f1a234f692
+osquery/osquery,8658,open,False,master,,2025-07-30T08:17:49Z,1,ef5b9c42ca3904891ac1aac390c70686530a6965
+osquery/osquery,8657,open,False,deb-package-files-attempt,virtual tables;Linux,2025-07-29T16:47:36Z,7,48381b25a923420e3d5e8991750456061f3f6578;98855f1df9130047351de308a1beb772cc504c71;a7bdd7a0a15e04a2764bc32f257b2192dc9f9839;4dbbdc889b4e3ea2222f9f075ce9566d6085b459;d4d8715ec9244885e86f6473a6bcea7ab029745a;31a9b4e413525f162f702b941c110e535aa3f66b;3dd1428d0e65d4227ac26d1d338c93077ca22cc7
+osquery/osquery,8656,closed,True,cursor-configs,development,2025-07-23T17:31:42Z,1,9eb8bad0cdb9610367eea463a3227d6e9eda5f31
+osquery/osquery,8654,closed,False,bitlocker_info_add_proptector_types,,2025-07-22T22:51:55Z,1,d6a1b1d2e380aa911c9f7fdda31497c5248760aa
+osquery/osquery,8651,closed,False,windows-arm-debugging,,2025-07-16T23:09:36Z,1,8fbdd9cd549d9826b79fcf6ad7e878c477193bc8
+osquery/osquery,8650,closed,True,update-build-instructions,,2025-07-16T17:30:15Z,1,759594fa5f412a11e161cc3d365e1d514032a709
+osquery/osquery,8645,open,False,macos-system-profiler-table,virtual tables;macOS,2025-07-10T02:17:34Z,10,04811b81c546231bd1e925f18ac5e2f0c297e92e;b90f72565561e3b45326278d7d62228662e674d3;9f222c3e33ab6306c568e8deaf5643890e7e03bd;d8457475251def65eab64efbaa4e2ea042b4ab5b;f313e06da9e82b40ba79f33c3e47bea3296e564d;7198511bff07367ef0b591f3d2d405b7d409690e;9bb73479bf2caa6b0cdd4ba59cb10e03d7e491d0;31e3abe108705ad12296347f343c7301bbc09765;7fc81b4bb1245253b5dc20b9b8f3e175325f6ffa;99fd130150ae8ae2acd5b125b9ef2c63c4304771
+osquery/osquery,8643,closed,True,yara-4.5.4,,2025-07-08T06:24:32Z,1,d78058dabd03d04298d2dba80c245aa0344c5bee
+osquery/osquery,8642,open,False,libarchive-3.8.1,,2025-07-08T06:06:49Z,1,c99eefae7aaf65535e92bf51ffe1cc5f8d4b847b
+osquery/osquery,8641,open,False,upgrade-boost,,2025-07-07T16:43:08Z,9,161fad89fb669da5de779a7166555069774e183c;466b577acae594b577b436e48dfe03785e81e430;ba37eb5fdc5943591002e46a1fbfb6dbd118bc67;1e6ab99ac25dbc65f82361548c709c5cfc9eb58e;c10d04d77a3d09aa8326b7ac33a517292dfe59e3;c991e72616ca3a991576dd47d2726bcb98e2c53b;56802037fa463d70cf6efde9e0323d4bca4c4f8a;18b365a5032ce60addd1d945ba66be2c4c0778c0;070cfaf5330365f29b7d258f7c6b4645f66a603c
+osquery/osquery,8640,closed,True,test-build-fix-for-xcode-sdk-16.4,,2025-07-07T13:16:27Z,1,987970e9928ab69f31dfa411e44f0288c13cfb4b
+osquery/osquery,8638,closed,False,patch-1,,2025-07-03T16:02:41Z,1,a526e8476a1d279ed4176eda4291901adad0e1ed
+osquery/osquery,8636,closed,True,revert-8633-revert-hosted_runners.yml-change,Windows on ARM,2025-07-02T17:32:44Z,1,4971bcca6aa0b2b93473b60481e3b9413e8d7e1b
+osquery/osquery,8635,open,False,fix-counter-resets,,2025-06-25T20:38:39Z,2,ad79c3383a1de162f6ca9d00a5dda9de7dc83f99;a18c8a2ae4f540a073286f53b4b28708d5443914
+osquery/osquery,8633,closed,True,revert-hosted_runners.yml-change,bug;build,2025-06-20T14:36:07Z,1,734e110f03de2365147cf52e5b1095eafb7e251f
+osquery/osquery,8632,closed,False,revert-8572-windows-arm-cpu-detection,,2025-06-19T20:29:22Z,1,f0821af5fbe7510d86e07034f37648ccbb0aa377
+osquery/osquery,8631,closed,True,firefox-atc,virtual tables,2025-06-19T17:08:47Z,1,da651747b706cfd6b95c4546406ff284a027a6b4
+osquery/osquery,8628,closed,True,fix-rotation,API change,2025-06-12T21:59:13Z,4,98d3f79ba8d6a1e551d766076e4117ee95242bb4;76a0c3875398f1fb5c8ac5b56f7708557e43e4f8;abadaf7b47b13ef4128c1ab1650bb91306a26e3e;5f0b8adf7f98c2d6e4a76ee6420f53c19895f526
+osquery/osquery,8626,closed,True,28577-reduce-hash-table-log-noise,,2025-06-11T13:29:30Z,1,a43a254520c1b371aae528846259ad5757cd0c73
+osquery/osquery,8625,closed,True,upgrade-zlib,,2025-06-10T18:32:49Z,1,d893584310dd8f61bb9979c492d412b1dd7c4628
+osquery/osquery,8623,closed,True,jetbrains-plugins-table,,2025-06-10T00:16:22Z,3,4b56279fa9c8bf6af81a60d8526f8a35e385cc10;8a1df0f36f57c0d8e6dae6b68d644457cc78f7ef;78f1ccd77e781e25f90ed4f198d8814a3abd6625
+osquery/osquery,8620,closed,True,patch-1,,2025-06-05T10:15:21Z,2,8c8670fff17021b3c3b2aac103422635f29e7a03;62125a062f221a3a182d60479adaa77e1789599d
+osquery/osquery,8618,closed,True,zwass-patch-1,Windows;CI/CD,2025-06-03T17:18:26Z,3,3f33755aefc84742a981efe25d5cdeaad8b930c9;5dcb88f541f099f7336024b0a30e2f43ab8e2935;ffe87865737b1a5ef360dad5b4ae17e8191604c8
+osquery/osquery,8616,closed,True,sgress454/28535-fix-hardware-uuid-detection,,2025-05-30T17:10:35Z,1,babae5ca7702665b8628321a503b3c0e5fc366e2
+osquery/osquery,8615,closed,True,prefetch-windows-11,bug;virtual tables;Windows,2025-05-27T22:46:29Z,4,e27650f7c1da940c1c60e375f952ab797e08a0e1;8dd383db14e2daf0650da32b2b71be53aded270b;229ebc9a6920a211ab6de15b2c09e9e2e0e89425;ade07f2c7791c1262f8177e492973f26d9e110dc
+osquery/osquery,8608,closed,False,sgress454/27007-pr,,2025-04-28T22:12:06Z,1,6ec3b58064f2ae3979cff723a47c63cbeb0e00ae
+osquery/osquery,8606,closed,False,master,,2025-04-25T20:24:10Z,3,5ea98a6d9022d05b597f8497fa8b7ec4b1ed2f51;bb88bee4210fe2e01737810a74ccbf22136b8c20;60418458a7d1440b75e8221e121cc8f223400a85
+osquery/osquery,8605,closed,True,libarchive-3.7.9,,2025-04-22T10:42:48Z,1,589f700d28715a3c5af65e5e6d186cc2628e2e17
+osquery/osquery,8604,closed,True,stefano/libs/update-googletest,libraries;test,2025-04-21T16:19:53Z,1,b90440767c873234435b3a33e117760c37d791e4
+osquery/osquery,8603,closed,True,windows-recent-files,virtual tables;Windows,2025-04-18T00:08:25Z,8,cb377f7a4565fad315c8e10722f798835d00ea35;5933f71433275ca2dc00ca6e8bf0d5c8a14272fb;69d716bb367650b406162d25fe17c25e89d5a12d;806bfe92261ab02c5b9e834db18f726b26962c89;a6849814a2e22a45c470a01771f026649e38b253;626f074469d75225d048355116957be25299494b;46a1aa4d825833bf0c347d6111ac83c7868642b0;ac9e3eaa863e061fe46ea522fa936f9804af6be0
+osquery/osquery,8601,closed,True,fix-lnk-parsing,bug;virtual tables;Windows,2025-04-17T22:18:16Z,13,a1c944b2c60743ccfb16faff0b9a0f70519ce0d0;d4e87c3f401f852736f2bfb505fed92e08fa121f;2a4a338e7717c16429b5684c56828d0409768db3;57cc69de609e79c40ef9990bef04db515e594665;e9df1fc69b773c94a9dc3b41ef9e440fe05e336f;0fc5e74f11e10bb1b464f56d0d12ab96c549b605;680309e1c946b1f9d31f65d4d03b91311e5da90f;f4b73f7e451415188c273da56c0f3043d0ab56e8;8539cf6da583b09a57ef16f361277353ad65f20c;236b4e4886be0700c52f6d37c140f5343bab8f45;4e64522eec2888eb228db787f177c566a15e8461;7671263ef0a7d9ce2172d70be1aaf1b435e8f9b8;3546847728ad3c641a6b6b64c088d4e0760872ff
+osquery/osquery,8600,closed,True,patch-utils,,2025-04-17T22:05:12Z,1,be493f47c6a27c2e18d65dacc46e079c354945d5
+osquery/osquery,8598,closed,True,faster-windows-startup,,2025-04-15T22:21:26Z,1,09fa2f16ad5f7ce6711791fcac8fcad8616c352d
+osquery/osquery,8596,closed,True,etw-unicode-fix,bug;Windows,2025-04-10T17:18:16Z,2,a8fcc6e1389d349d58fd41369d679dc914cf5f2d;7a28ac0e2612f31aac1965534898cddb70732668
+osquery/osquery,8595,closed,True,libs-expat-2.7.0,,2025-04-09T16:59:05Z,1,cee885f9b3bdaa8f69fba1b9897bc7ce5309af4d
+osquery/osquery,8592,closed,True,ubuntu-runners,,2025-04-08T17:47:00Z,5,261883a0220ec7f92167a688e99de176700085f9;73b9fbc1b8f7929938f3939f630175fc29111e32;65327c498edad697c45099860db39998e6b8467d;b9a82d4c14449d0daa430160a5e1beac28142133;3c78084fb4f52ce7091b179545fffa3e848511b3
+osquery/osquery,8589,closed,True,fix-mdfind-test-2,macOS;flaky test;test,2025-04-04T19:53:00Z,6,7d9179c645676601ecb20b4fc12392ba32b67970;bb78c81f0b448951952e051bf41253c1f17f5c7e;06239463b94533dc410362c070f4368bdd6c83c8;0d7c6090b769efab5ba5597a2b6644915d838537;cf9ef172aeddf1ba52fc51dd86ee6c365545d7a8;4a106c04e8ec54618f646917236766803aee0914
+osquery/osquery,8588,closed,False,fix-mdfind-test,macOS;flaky test;test,2025-04-04T19:29:00Z,1,66ee7b05e6d2e7cfaed9f01feee01b20a56a428e
+osquery/osquery,8587,closed,True,27759-upgrade-code,,2025-04-03T05:35:13Z,1,91fcbeb06c1ad68f5fe2350adc091c870d741010
+osquery/osquery,8586,closed,True,openssl-3.4.1,bug;security;dependencies,2025-03-29T17:05:13Z,1,1f93b6952ffb2a5fbe97da0dcece4c387580f87c
+osquery/osquery,8585,closed,True,msix-programs,,2025-03-29T04:22:49Z,1,88f5be44e3b0953a6e5cec84c13780294f26bb6d
+osquery/osquery,8583,closed,True,26583-fix-smc-readings,,2025-03-28T21:36:14Z,1,77218cb2005931818fb3ce6c3310c1f1226f5724
+osquery/osquery,8580,closed,True,yara-events-windows,virtual tables;events;Windows,2025-03-25T19:24:29Z,4,8aefd12b562ed7f1d798965fd4d249e56204cd18;73449d415668603717458e2fb06a554b021dc882;f6f5a9eca7f14978fd4ba6c0bea31bb547ea7988;4b4d797f3e52c7348e23698da71a5e0578c86502
+osquery/osquery,8579,closed,True,stefano/cve/ignore-CVE-2024-28085,security;cve,2025-03-25T17:40:53Z,1,9fde9618e1eb81d90ab63ea793eef0eae439c68c
+osquery/osquery,8577,closed,True,master,virtual tables,2025-03-24T18:26:03Z,2,2d5e897f76aa0949c553a37d77e9e2b30c74f79f;3a3db92703763a505efd94cada6f004d790a3d98
+osquery/osquery,8572,closed,True,windows-arm-cpu-detection,,2025-03-19T16:24:38Z,9,c4dc6e3ad2ad93275fa3354c0eb912d2a10b3daf;ce2174eb8210d23d21ed7548753e3b1c91bc202b;0628adb7bdee429c5a34fb2cdfd8a54b76dc5cc7;ab0b9956f278f88e86473fe8e6085eeb82ce7a75;c7d7b22ad8bb70317e24dc0160e9c4acc10a121d;50d80f2476607df27e45938f50b254912dafbc08;09ed9d1819cb9302356f467d0bbbb5b64ba36be0;c4a6e376e652b2161208284536345ddfc57db08b;0bc6ccb7671f3dc5ce903ab5cdc422b50e26c3ad
+osquery/osquery,8571,closed,False,libs-expat-2.7.0,,2025-03-18T21:27:20Z,0,
+osquery/osquery,8569,closed,True,fix-unquoted-path,,2025-03-18T19:58:48Z,1,f2956fdc8926e3f996822a007225b8972c737473
+osquery/osquery,8568,closed,True,master,virtual tables,2025-03-17T19:07:32Z,1,f28d048fc8109a07832f9799d790f9019f4e34d9
+osquery/osquery,8567,closed,True,fixes_network_metrics,,2025-03-17T13:12:36Z,2,bc786f9ea5cc00724101a02f39591f594fc31784;3b171c8537078ad4905588df02053d3c511b8e86
+osquery/osquery,8566,closed,True,fixes_container_disk_read_and_write,bug;virtual tables,2025-03-17T11:31:26Z,2,a25ca8acdef1a4d177819f9bf450a8641aa6c348;3e6c2c66b0a5e4ce829331ce0137c8abd614e38c
+osquery/osquery,8565,open,False,endpointsecurity-expansion-1,,2025-03-12T04:06:02Z,2,96535792776f83259be30eebceb7568885995618;1bf9f49de164da9a7f704a4f6d514cb6047d68ea
+osquery/osquery,8564,open,False,endpointsecurity-expansion,,2025-03-09T23:37:49Z,4,8072efa230a62eed1d8b5b08df88f4fb0d393e7a;226ee5b48a1cb2b6e532a11f3712053953efdb83;f5ec4034ee0a25b5b0c98f0f8a342c7919322e22;917116559649f8bbc2244a096f506d435b67f690
+osquery/osquery,8563,closed,True,dependabot/pip/jinja2-3.1.6,dependencies;python,2025-03-05T23:24:24Z,1,56a54bf724d7c6a4f0ec42f3f52aa04db5e3f9a3
+osquery/osquery,8559,closed,True,patch-1,,2025-03-03T19:43:42Z,1,f6701310df0a0492a11997047279b2656565bda1
+osquery/osquery,8556,closed,True,deb822-apt-sources,,2025-02-25T18:59:47Z,7,6d1c1e68ec3b7d2ce2b14423200e0d15664bd78a;905a084f32952683df3b016fe8661bdf925a3764;66accac3d3cea0be7f54ae69018410c94512c001;b5ddfd8f1b3b808f8d4a0f74afe8ff230a2872a5;5b8127e50f9db52c7c6d84fe98d2b4c4c9c8fd68;01fe47edb8db056fbb1c37c2a36fd7015f58b628;e6ba4aaf79db0c40cb1d353ed27a41cee2805460
+osquery/osquery,8554,closed,True,micah/allow_scheduled_queries_to_run_at_startup,,2025-02-21T19:55:17Z,7,76e2a038601292f1ebdef1271d03e9161f3c4f00;f1b40bced4b77cd384ef50d5f09f9d5916608fc4;cb8c10dc96c469ce8ed7f5b54f43b99ee45965c1;8d9c29f7997633f94e7f96f053a0191b86439b94;e050a27310f68557a2133ab8d581b6eb4d33cf91;1e9f570eb67e5b17e08f57b9d0a1a7402537fe89;f0c9e310cf3faba102effbfc03b5d931532c6f41
+osquery/osquery,8553,closed,True,dns-lookup-events,virtual tables;events;Windows,2025-02-20T19:57:47Z,15,eb44f508a57b253b7d9fdb7cc7e314b0c154e4a3;39c83c06de89565ef1baad96a360127230f5ba4c;eab717cfe0b307c474befd8ada81edb7fbe2ce4d;38bce79efe2939657fe3d310ee2bcafddfd19898;9a70eb59e9b800c21d36d975d3993ab0dfc80ca3;b11055190d2958af00afd6b92d17bfdd9986012c;4ac8d679095c276311884ab75cfb90847b2515c5;b4b089e237d9fbdadc75f98c2d8f149c02f82ac3;c1e22f9c2c68188ce465f4f0b5e902331c54ae0b;383663fa4871a0994f41b30cb3fa88528e80b9d0;fff26fe457ffc6e2fdec2562a273caee942cbb28;c31a437303839d3ea2fbec16943667a175c0453c;98efc48d6374e8d51d2c1aca79af07144d419ef0;bebfce81e0c3e8e52846fc70cde239a6a9bf41c7;2ac2d2b23defdf1a3d7c7cec9c2eaccba7519083
+osquery/osquery,8552,closed,True,zwass-patch-1,documentation,2025-02-20T18:42:27Z,1,8eaf2620be6356682d0e16639463f83bbeffbfda
+osquery/osquery,8550,closed,True,zwass-patch-1,documentation,2025-02-19T18:11:55Z,1,80ad5205ba54858e1e5585b64b0a7bb6bce57f2c
+osquery/osquery,8549,closed,True,windows-helper-fixes,bug;Windows,2025-02-18T20:29:42Z,1,645617b57488a1320455b1f5e5e6eb18acf06d65
+osquery/osquery,8548,closed,True,add-changelog-for-5.16.0,documentation,2025-02-17T16:09:58Z,1,daae157079a872c12b1cbe9e96ca3a979fefb77b
+osquery/osquery,8546,closed,True,stefano/cve/ignore-CVE-2024-26256,libraries;security;cve,2025-02-11T18:29:20Z,1,564c71ed0c8738950c104209dbabd3e37ec92638
+osquery/osquery,8544,closed,True,python-packages-optimization,virtual tables,2025-02-05T21:53:35Z,1,a69c8704fcb220aa4da8a92ad413cff4a2d6ac25
+osquery/osquery,8541,closed,True,micah/fix_schedule_denylist_when_watchdog_disabled,bug;query-scheduler,2025-01-31T21:16:13Z,8,a8990760c4ea5e374f8004597dc3112fc79488e6;3e9f5cc3ec179c44df5af12509d65eff59d1c510;b27fbd93db354847e950223862c1b3c4f58791c5;559c7333ef34d3c85fe7e0f6a78046c43fab0448;68e82e13c0c1fe4a9d7e12e637bea40cd7be8bac;e36b64190c196c0339b4eae8b1875dd4300551bf;fc895397598539e8fb8a79c2c2017e8df96d1bef;d4154768ab24a9e833073b9b9e21dfcc8fd0f642
+osquery/osquery,8540,closed,True,sgress454/24877-fix-logs-on-fedora,virtual tables,2025-01-31T15:49:07Z,1,56d427edcf4d63399308a45720bacbf468ba621c
+osquery/osquery,8537,closed,True,micah/optimize_table_generation,,2025-01-24T21:50:31Z,2,bbeac4e5e231ea3308acf0386612afc00815c66b;48a68c71408ed7a753b77cce6a239e0e7ef7cbf2
+osquery/osquery,8536,closed,True,fix/startup_items_parsing,,2025-01-22T12:25:04Z,6,679a270840c2d9a522ca74d392e81e14c769dcf1;98f27ab211379ab31e85fcc830b7f3cb88108628;248c6f871a5adf42091864095a04ff3ae448bb07;aecf05bb97d91fddee3977bacf413cf4853a8806;59d4f6b2f49633d3ec1012a1a7796484160c136c;387a603989554dfd55b8e7cffeb30e4999a7e2ed
+osquery/osquery,8535,closed,True,fix-events-expiration,bug;events,2025-01-21T18:25:25Z,3,62b2f75eced6c4d7ea72e4a3c36da4da6af425e7;eaa821f3b433314e45ecadce4270d9e542f21ccd;b882b3a1e3e858477c531637dda72fe0e9c04b4a
+osquery/osquery,8534,closed,True,sgress454/21648-fix-hardware-model-on-lenovo,,2025-01-21T17:24:23Z,1,9a5f8b96aa349dd0ccde93609cce6fb1f05f5e6a
+osquery/osquery,8533,closed,True,boost-1.87-compatibility,,2025-01-21T08:58:14Z,1,ef5eccffa9d42b3d9fa9aec51333e97c6c082aaf
+osquery/osquery,8530,closed,True,sgress454/22195-fix-wifi-network-in-wifi-status-table,bug;virtual tables;macOS,2025-01-13T19:12:15Z,1,c84fc7d8de8aab3a72352a9a39b3c26b8d244ce1
+osquery/osquery,8529,closed,True,22236-rhel-python-packages,virtual tables,2025-01-13T18:16:44Z,1,bab974066940fc07c04ba8a0cb857f961afe367d
+osquery/osquery,8527,open,False,ssid-description-spacing-change,virtual tables;macOS;ready for review,2025-01-12T14:43:31Z,1,9d8544fd4d21f86729313b35b545f8e703a68737
+osquery/osquery,8522,closed,False,converting-ssid-value-to-ascii,virtual tables;macOS,2025-01-03T16:35:04Z,1,a99e752c8c4902bf40c6a52fe902985a0d7ff33d
+osquery/osquery,8521,open,False,remove-manufacture_date-macOS,virtual tables;macOS;API change,2025-01-01T18:05:28Z,1,54480dbcab48778ef70265a3eae80ad8fa7a5118
+osquery/osquery,8520,closed,True,guillaume/add-auto-update-field-for-casks,virtual tables;macOS;ready for review,2024-12-31T16:40:44Z,4,c0f7917a6806375d9cc4f79060d37d0e986e924f;b7ddf74e21ef9105be2b61cd0be812d4e286de3e;a020dc9629f70311d989cef11cfd06467f115939;87f669e7fd1510de71405941b0b39d57d9504304
+osquery/osquery,8519,closed,True,fix/non-ascii_crash,ready for review;Windows,2024-12-31T12:19:04Z,3,9a4338f60dec5dc1a9cd54116772216b0e51e4c0;8a68e8e096ba266fc632c29fde000a939fe82b55;2c137c6a67c82bccfe3884d7b8973e3d0fa32c6b
+osquery/osquery,8518,closed,False,fix/non-ascii_crash,,2024-12-31T00:10:45Z,1,9a4338f60dec5dc1a9cd54116772216b0e51e4c0
+osquery/osquery,8517,closed,True,add-changelog-for-5.15.0,,2024-12-30T20:51:50Z,1,7d64ee05fd6d060d29eafc9ef4ff704e6474a6af
+osquery/osquery,8514,closed,False,1230dev,,2024-12-30T09:32:56Z,4,c016b3803ee99fc175ec63a6aef2d6d4e7d2b210;b82ee46e54853302447f07db5d737b74c5206b09;224547e07ff01d0c269ca311bc7b810d3e92e373;877710b9de115f2547498d55377ac82f54e5fbb2
+osquery/osquery,8513,closed,True,fix/windows_events_log_crash,bug;virtual tables;Windows,2024-12-28T13:37:52Z,2,eb473baabe4201fd690cb1da52455430d4390d7a;391f960a76cced724d32407191de18759fd2d08a
+osquery/osquery,8512,closed,True,master,build,2024-12-27T10:49:43Z,1,6cc6e57eedf19e4f37ce2cd916f2dc4149527326
+osquery/osquery,8511,closed,True,fix/windows_events_leak,bug;virtual tables;Windows,2024-12-26T17:38:57Z,2,1337e47b138de7fb5e40cf415def635aeae6e42c;8cb61e878fecf351d1f9613aaf5c9d5ac18f4104
+osquery/osquery,8510,closed,True,socket-events-remove-explicit-zeroes,virtual tables;macOS;Linux;events,2024-12-24T18:55:00Z,1,cc8f92e0087f3b4860e1757ce88cc0f4fe345c18
+osquery/osquery,8509,closed,True,doc-endointsecurity-entitlements,macOS;documentation,2024-12-24T18:48:20Z,1,23562e09eb110601e84c927c5f3bb644dab6b042
+osquery/osquery,8508,closed,True,socket-accept-events,virtual tables;macOS;events,2024-12-24T18:24:45Z,3,cddfe1fee3caabffb518a2172e3d600e559e81a5;01711bb90d60a58b2813f112f29d3681a1c38dc5;d7c2a0f57544a4071408aae39be03c7ab81e09a8
+osquery/osquery,8507,closed,True,dependabot/pip/jinja2-3.1.5,dependencies;python,2024-12-23T20:21:52Z,1,a522a3aef0a31c94ed057d0b515d609c2152022e
+osquery/osquery,8506,closed,True,es-process-columns,virtual tables;macOS,2024-12-19T16:31:46Z,1,4b68679ad773021541a66236dae5d2f7b1d30a63
+osquery/osquery,8504,closed,True,8500-python-packages,feature;virtual tables,2024-12-19T04:05:01Z,1,ec1103b033e019cdfb30004f8b43ef638a5330e6
+osquery/osquery,8503,closed,True,socket-status-linux-only,bug;virtual tables,2024-12-18T23:12:38Z,1,449a2df52ffa53b8959b505d531d1facf9e390ae
+osquery/osquery,8502,closed,True,guillaume/add-target-for-symlinks,virtual tables;ready for review,2024-12-18T20:26:28Z,4,26b3a22e99c6d3fa16bbecbd3a18a1da20cbf4bd;ac7f311f473a24e784f621f72b354c3630fa526f;2157fa9e1ab597d399d440b9c8b96863e110ffb5;83793122e121f57ae1fb70a42637ca580349208e
+osquery/osquery,8501,closed,True,fix/ebpf_parent_pid_parsing,bug;bpf,2024-12-17T20:11:26Z,2,ccc9fc8e16ef03ade226e36e18b71bf325ea7d3b;41bc68d160fb26e50c2d5b6048bde36a53ebeef2
+osquery/osquery,8498,closed,True,micah/add_all_platform_optimized_columns_3,virtual tables;performance;SQL,2024-12-11T18:14:39Z,1,314dd0119151dcb00cd12bab9509f39c9c0d585c
+osquery/osquery,8497,closed,True,micah/add_all_platform_optimized_columns_2,virtual tables;ready for review;performance;SQL,2024-12-11T18:14:36Z,1,c149e19f89289ab339400cd231bfe87c2801274e
+osquery/osquery,8496,closed,True,micah/add_all_platform_optimized_columns,virtual tables;ready for review;performance;SQL,2024-12-11T18:14:32Z,2,6edec88cc020e27c4c3249f41a495aef11467238;41b9f618bad3ec8c03fcedc99ea821bbd42d86a0
+osquery/osquery,8495,closed,True,micah/add_windows_optimized_columns,virtual tables;performance;Windows;SQL,2024-12-11T18:14:26Z,1,13d33dec40ac0b05a5669d487c28d999765fa239
+osquery/osquery,8494,closed,True,micah/add_posix_optimized_columns,virtual tables;macOS;Linux;performance;SQL,2024-12-11T18:14:21Z,1,a403f739e3ed68f3f78321164e2123bde4023d71
+osquery/osquery,8493,closed,True,micah/add_linux_optimized_columns,virtual tables;Linux;performance;SQL,2024-12-11T18:14:17Z,1,ea2b0df08e2c73adcd21a34424f208270580c237
+osquery/osquery,8492,closed,True,windows-installation-doc-change,documentation,2024-12-10T16:20:23Z,2,21595b7a9a5eb675fb7bee25682c333c9e801648;b77f28ae48ba4116a3072bc63b69c92f899341f7
+osquery/osquery,8491,closed,False,windows-installation-doc-correction,,2024-12-10T16:03:20Z,5,24e0c2159a548a650e15292ae347cc33a101b7d2;8ae1a010341ea3236def9a9906317acca5edf3c5;188eeb1df6bc24d151c35fcc7dd73d4a5ff91884;d29311a68b40bc0263885b5951a73692206f2bc4;d3a28cf007d0570d92efc25160e04cfc9e20b7d9
+osquery/osquery,8490,closed,False,windows-doc-correction,,2024-12-10T15:43:41Z,6,f3139976e39f1da9d743fae43b3fa2af7d4186c9;83bd127618066cfb1ed8d3c6605550875efe84c8;15c394e2c492516f3efe9fa45d7b4e38a07efa36;f9cb34a8ad790655516aa34ef8aba78e94335095;cbe1b547f0fe17bc06443087b705d85a995ccd2e;1d3242491db0180598fb539f5ea821dafe292839
+osquery/osquery,8489,closed,True,master,ready for review;performance,2024-12-06T17:46:41Z,3,82ba3f7f0ec618a143b31e2b78e3ff75970446ce;bb8930ba528bfd8d73457254f043ae78bd4c2c53;f772027a1fbec53b0110bf94d10f120fec181b65
+osquery/osquery,8488,closed,True,stefano/docs/update-slack-invite,documentation,2024-12-03T18:48:11Z,1,63a992722e335dd7e57695df3cd3602533c1812e
+osquery/osquery,8486,closed,True,fix-windows-incorrect-SID-in-logged-in-users-table,bug;virtual tables;Windows,2024-11-28T10:49:28Z,4,1ab3d7aee6e6ebb9c72e42aa80085a82a9743a0e;48d1172b0b75d02311c03e987f4e0a3f0c09645f;b56fef830d606e0593fea5835ee85ce4acae558c;f958a8363f27e71f39fbfc865eba43bfac784dc8
+osquery/osquery,8485,closed,False,fix-windows-incorrect-SID-in-logged-in-users-table,,2024-11-28T10:00:06Z,1,b6d92a2cc869b1327e3342ccefb605968ce83f4b
+osquery/osquery,8484,closed,True,micah/add_darwin_optimized_columns_3,virtual tables;macOS;performance;SQL,2024-11-27T19:16:13Z,1,0e1888ac16ac9fc43df3981fc8507736767a4dd4
+osquery/osquery,8483,closed,True,micah/add_darwin_optimized_columns_2,virtual tables;macOS;performance;SQL,2024-11-27T19:16:06Z,1,fd67def232317096fca6dae0f0b9b76017c95e35
+osquery/osquery,8482,closed,True,micah/add_darwin_optimized_columns,virtual tables;macOS;performance;SQL,2024-11-27T19:15:59Z,1,6c6a0bbb94b436e73a35853f4b080db1a684fb3f
+osquery/osquery,8481,closed,True,iokit-refcount,bug;virtual tables;macOS,2024-11-26T19:34:26Z,2,fa0112749f85d2b7fa37896e944c9ab3a88b3e62;bf9ec5104b73e2148d95348bcb1b610064fa1f07
+osquery/osquery,8478,closed,True,bugfix/firefox-extensions-paths,bug;virtual tables,2024-11-20T08:03:27Z,1,60575b6f2be980cb4779dfc23da6b52898370101
+osquery/osquery,8473,closed,True,chrome-arc,feature;virtual tables;ready for review,2024-11-14T00:12:13Z,1,afeff75a4e2c58bd47b986710df590d697db0c15
+osquery/osquery,8471,closed,True,8470-add-hash_executable-to-signature,virtual tables;macOS,2024-11-11T13:58:38Z,3,db874edaafa7254b516ba4761546889c61fe3371;e1be1b470dfe59ab2f09a8339f0c83303db1504e;172f614883426472db770e25edecbf5cea9a3d02
+osquery/osquery,8467,closed,True,stefano/ci/macos-update-xcode,build;macOS;CI/CD,2024-11-07T19:02:18Z,1,d34ce81dde7338ee7a72ea7585c0c8e66b1483d2
+osquery/osquery,8463,closed,True,stefano/fix/diskarbitration-leak,macOS;memory leak;events,2024-11-01T19:53:32Z,1,e679562937499d75a8dedddc5b0f7ada315cf43d
+osquery/osquery,8462,closed,True,stefano/fix/smbios-leak-macos,macOS;memory leak,2024-10-29T20:04:31Z,1,fed57a6ff4d0f96681b9fe9aa551c69003eb8c90
+osquery/osquery,8461,closed,True,windows-remove-yara-events,bug;build,2024-10-28T23:51:41Z,4,623802291b8671555cfc9260b927cfd99b815a46;7769d7f7633fc542361685ce01652cf9f204f4c0;e04dff011c9b2d65af93106336158ea4899cd770;8591949aaf3d1beff2591f1cbc15625f22098157
+osquery/osquery,8460,closed,True,seph/docs,documentation,2024-10-23T15:34:05Z,2,92d6570ff4d02048d8ea9014ea30a756880ea938;b29d327ec3647c6195cde1aae34ccc4e2d022edd
+osquery/osquery,8459,closed,True,stefano/ci/update-macos-test-runner,CI/CD,2024-10-23T11:03:23Z,2,329b1118e574b53bad8d60482180e603112d6dc4;bf1413af84151bc69d9d60bffd83d09f19d0d21b
+osquery/osquery,8458,closed,True,seph/cve-ignores,CI/CD;cve,2024-10-23T01:48:53Z,1,dc4dcd56bdcbaec72e6fbef44cfa13ba7f241b9b
+osquery/osquery,8457,closed,True,stefano/ci/slow-down-schedule,CI/CD,2024-10-22T22:59:19Z,1,9bff1853d9b3dff14e7a91f91a12edcd3c74fd0d
+osquery/osquery,8456,open,False,stefano/fix/cpuid-null-bytes,bug;virtual tables;Linux,2024-10-22T22:35:07Z,1,9819cca40fd33069f588f93a40f88c81a2bd03a5
+osquery/osquery,8455,closed,True,add-changelog-for-5.14.1,documentation,2024-10-21T13:31:54Z,5,46f675449e66abe7e9af1cb287c1cc4d0e1fea58;074661acd909540d64d39e05236b2cd88b8163e0;c78c52562849bb89590e3f910f71599cc2746bbc;198572f3592fcf24a5e135c73b5e04a9e0a4680f;4f8881bc359543516b7cc7e5c7991e0a97768a96
+osquery/osquery,8453,closed,True,stefano/ci/update-python-version,CI/CD,2024-10-19T14:24:25Z,1,51813fb97c43ceb6dd68591b179173eef3c2137d
+osquery/osquery,8452,closed,True,stefano/test/fix-macos-http-tests,test;CI/CD,2024-10-19T14:04:57Z,1,92d2981ea15368bf4d2478b272bf083275295c0c
+osquery/osquery,8451,closed,True,stefano/fix/unified-log-timestamp,bug;virtual tables;macOS,2024-10-19T13:44:59Z,4,38208f0ba51aca091a6b2b9cda8b37d611b44541;6af1deef7d60abeeac9f1d41f48bb0e35aece74d;277424c2cf1736a777975e3e4f2b4123e35822cb;8cdfcdc72c38f92615d1c275c8517fcc14c61024
+osquery/osquery,8450,closed,True,seph/ci-bandaid,macOS;test,2024-10-19T11:43:13Z,4,22ea77848c908cfec0efe38aeae2ed1c31c2a5eb;d0ddc04ae7c30759749c52a4ac790c39c672aeb8;0c5df9d302d68c1e24c931d1dc9828514604adb6;6f22d07b27776621638d56befebc4e432800c576
+osquery/osquery,8449,closed,True,stefano/ci/update-actions,CI/CD,2024-10-18T12:22:17Z,1,d57335108d3c26198d06deee590c8fcb382d10d4
+osquery/osquery,8446,closed,True,stefano/ci/windows-package-build-folder,Windows;CI/CD,2024-10-17T18:59:49Z,1,ef369ec19d6de6c78f80313f89fbc35c3baeaca7
+osquery/osquery,8445,closed,True,zwass-patch-1,flaky test;test;CI/CD,2024-10-17T18:18:07Z,2,42168c3f0c52b89bce6a12bdb5ee63ffbc6faf69;131bd6d858e56cd85647e34e393701e2ab3baeb2
+osquery/osquery,8440,closed,True,master,virtual tables;Windows,2024-10-10T15:16:47Z,3,81a5ae7b7b6b78cca42a1d307d3087dfc62a7fc8;56ac5d0f561c980956ddd045818d6753d8fbbea3;9af2d8ed8aa7f9b890c640779ee39f96ded4795e
+osquery/osquery,8439,closed,False,seph/ci-tweaks,CI/CD,2024-10-10T00:22:39Z,3,76112c81a8b55a2f1739a0c5fbc154add1283a34;68027d4bb6dd63c857bd9a483c99f74407591de5;e20da76071ee811c30bdd31f362d09d835a9dfee
+osquery/osquery,8437,closed,True,yara-sigurl-authenticate,remote,2024-10-08T19:11:32Z,2,765a0af30dae2a971183fd54688cb695044e1a96;d462d1883f6b67110d86ee2f04cd52157b88dc9e
+osquery/osquery,8435,closed,True,8433-macos-15-alf_explicit_auths,virtual tables;macOS,2024-09-26T16:51:02Z,2,278e2d1549fd51d9b105b057647667212f2acb60;49ed68abfed299b04658fb9ebca98446a3d9f4e6
+osquery/osquery,8434,closed,True,8432-fix-alf_exceptions-macos-15,virtual tables;macOS,2024-09-26T16:18:39Z,1,584c7670f0d6e57333babe66af75bdb97d312764
+osquery/osquery,8431,closed,True,stefano/fix/time-table,bug;virtual tables,2024-09-25T21:18:04Z,1,43ef8c6fd315fa29d8e5d236fdf3d4fa35716d3a
+osquery/osquery,8430,closed,True,run-tests-on-macos-15,macOS;CI/CD,2024-09-25T20:47:10Z,3,db8eb14de1eccc460965cc42f8100b3d06f8c93f;fdac2e50fc1be3fa428c8a9547834d84fe31bf55;c9e8533b815cee8b82fa29eb0055489508d7e06c
+osquery/osquery,8428,closed,True,macos-15-alf-support,virtual tables;macOS,2024-09-24T20:47:09Z,4,0cd22602d570f45bb0b0c810c5223ccf9e0afffa;88302b5477bd4fe07687eaf6285155821613c742;819b520a9f6e5b93ac727951ae39264154cf8605;7f9b12b1dd58ba0098b4593384ebd90df09d8a45
+osquery/osquery,8427,closed,True,stefano/fix/safari-extensions,bug;virtual tables;macOS,2024-09-23T19:35:33Z,1,72f13e2c9249fefb89f8328a0456d2c35f6f51a7
+osquery/osquery,8426,closed,True,stefano/cleanup/safari-legacy-extensions,virtual tables;macOS;dead code,2024-09-23T19:06:17Z,1,f83ca2cca0e9ff0db96a1ee3d895c5403b7f9b59
+osquery/osquery,8423,closed,True,seph/actions,build,2024-09-19T12:17:31Z,2,8bac3ab6a1942c94d70a1251e730218a2d661f74;71fc50f6e84a52d0f37831b771de88e8c429100f
+osquery/osquery,8421,closed,True,fix-non-terminated-registry-values,bug;Windows,2024-09-10T11:06:48Z,2,9ae448bab092b0db76d2bdae6dae2274a9d1ea16;cec74dc73979559e7c18a4cb55d0c39d927e4939
+osquery/osquery,8420,closed,True,certificate-context-bugs,bug;virtual tables;Windows,2024-09-10T10:55:07Z,2,16c88624f286865f19986083521bf6542717ce3b;3ac6a687d8292f76131577bb509784d223fb0ca1
+osquery/osquery,8419,closed,True,socket-table-parse-access-violation,bug;Windows,2024-09-10T10:42:50Z,1,b9611e84ef5d52b643d1c36e7e54e6a111574b53
+osquery/osquery,8416,closed,True,stefano/ci/update-upload-artifacts,bug;CI/CD,2024-09-05T13:27:14Z,1,9e283e2bc8385fb1e3ca87674e359b571b0ff862
+osquery/osquery,8412,closed,True,stefano/build/clang-fixes,build;Linux,2024-09-04T21:49:06Z,1,d96add12ec68e39ebe8d40ecd7b99c418d28a0fb
+osquery/osquery,8411,closed,True,dependabot/github_actions/dot-github/workflows/actions/download-artifact-4.1.7,dependencies;github_actions,2024-09-03T22:08:18Z,1,5a0568865ddb8abbea03358ce54f64ef63e8716c
+osquery/osquery,8410,closed,True,stefano/improvement/readfile-nonblock,core,2024-09-03T18:57:40Z,1,0d5203b160c8b4ec58b660779f20b120d74f2795
+osquery/osquery,8409,closed,True,boost-1.86-compatibility,build,2024-08-30T11:40:02Z,5,95b86d92a351175b7a8566831a62ae8f5a450b5e;5483caf4a6cf65f6c8b3d596d378c05db0a10878;ce4bc8d3fc5ed9333092ad2412d019ec2a923773;5022ee76b41deb5d62c70f97fdfead26449883f2;b46f71d97015454e7d24f1e8afc999cf065d1dc1
+osquery/osquery,8405,closed,True,stefano/build/vs2022-warning,build;Windows,2024-08-27T18:46:57Z,1,1806ae126f06f04eb587ae8e132f154ecdb95132
+osquery/osquery,8401,closed,True,removed-libaudit-function,build;Linux,2024-08-10T14:02:44Z,1,9772b0285c58f2719c0ebab2db0142896e25975e
+osquery/osquery,8400,closed,True,missing-includes,build;Linux,2024-08-10T13:57:07Z,1,bfe9a467f3d466fefc9407e8780c5a1dc6330fac
+osquery/osquery,8399,closed,True,inotify,bug,2024-08-09T16:52:31Z,4,f28fbc42000e19168d9988cff3be0616f312ac73;3cc00ada81b281b94db5f6f2853ff9c8d94c5487;a22ce8320dd980afe52fa0b38240dec997cee3d4;d16b8938426aa38bf294f2e1b4f73d6de1cb17d0
+osquery/osquery,8398,closed,True,stefano/improvement/hash,core,2024-08-09T15:27:20Z,1,c02eee8515c286c7a616676930b92e9f034dbdbf
+osquery/osquery,8396,closed,True,include_vs_code_insiders_extensions,feature;virtual tables,2024-08-08T01:59:37Z,3,172ab8acc978c4b81f2b8949f639ea06633eb735;4c831f72304bdd3e3dfb6fb1310c0fb2d22a2099;ff6d341c68a87076fbc52ba00a505d92c3f0f9bf
+osquery/osquery,8394,closed,True,master,virtual tables;Windows,2024-08-05T08:39:36Z,1,bbfed7f8dbfe6815623c8152028d05616a3d3c9e
+osquery/osquery,8392,closed,True,seph/linux-filesystem-error-8391,bug,2024-08-02T00:28:14Z,2,8309709fcee3c8aa3884e294e81d47c16f93e990;c1cf3a3124a33cc557e826eb18c8749e687c3c46
+osquery/osquery,8390,closed,True,master,bug;virtual tables;Windows,2024-07-29T19:10:48Z,3,55f763969f45ed2166809bcac45ef22b1f1931dc;70c2584db6d97553890d91e8fee1c64fd2cff8fe;596f7d8504a0c623c4cb89b17d1d1462c2a9c3a5
+osquery/osquery,8389,closed,False,master,,2024-07-29T16:53:11Z,1,d6098015b87a7a74e216287f722d4e3359c97556
+osquery/osquery,8388,closed,True,stefano/libs/update-librpm,bug;Linux;libraries,2024-07-26T22:27:23Z,2,af4cb2947527a35469837610b5f2da6fe2b7c365;a216eb6f150c3ae83124b1c65fd436d70b236981
+osquery/osquery,8387,closed,True,master,virtual tables;Linux,2024-07-26T16:59:34Z,2,d13cf7ea5b7a7289a807cac70fd5501948be86f9;8ab8b8e3cf114757aec534484638e12693dc995d
+osquery/osquery,8383,closed,True,stefano/build/correct-xz-submodule-url,bug;build;CI/CD,2024-07-24T15:19:27Z,1,652c0c5f023abb305b8470726f5fc44184d807d8
+osquery/osquery,8378,closed,True,micah/revert_8352,,2024-07-22T16:45:55Z,1,7819a5a9b0502f7052730d82a3a7780ebd2f485c
+osquery/osquery,8374,closed,True,feature/firefox-addons-snap,feature;virtual tables;Linux,2024-07-15T14:27:23Z,5,b080c38cf45ea5aefcca15275f179aa3e87517c5;7716c63d4d7117b4bac2264ca4655c4b951f0084;236792f7f30ab4ba0d40b6c38bdad0bf84ad3f67;1262020aac92f237fb10a28828c361af496d7896;4def3dc51fa72cc77ad91b919ad86f4b9bf8643e
+osquery/osquery,8373,closed,False,master,virtual tables;Windows,2024-07-13T17:07:36Z,0,
+osquery/osquery,8371,closed,True,update-schema-docs,documentation,2024-07-11T04:03:52Z,1,fa8936198528d35c7df2c21174b80906a27ef993
+osquery/osquery,8370,closed,True,add-changelog-for-5.13.0,documentation;release,2024-07-10T11:08:28Z,5,9922f29e6993fb65bd6d43cd4f1a9dd51729edfc;b2056eb80244bb08e441e4260e1a439d61f8c8e2;12b5c2fb546d936065faad166ed5d1897cc95c9e;9ac963cfae72038624260a2504830119583e4b38;1aa64ada6094d51db8ef41e00d780875b55c80fa
+osquery/osquery,8369,closed,True,stefano/ci/update-docker-ubuntu-20.04,CI/CD,2024-07-05T19:17:11Z,2,7e9ee0339f6a65cbbad5be67fca991fccfcfa3e3;68283ce28623fc839942494be6a84a193e59636b
+osquery/osquery,8368,closed,True,master,,2024-07-04T16:48:44Z,1,cf312fc1062ee05d90103f5a16efa411432de6c8
+osquery/osquery,8367,closed,False,master,memory leak,2024-07-03T14:40:01Z,0,
+osquery/osquery,8366,closed,False,master,,2024-07-03T10:06:02Z,1,d8ef864401071504af6c0f811f650529fcbe256e
+osquery/osquery,8365,closed,True,fix_issue_7392_tables_that_require_arguments,documentation;website,2024-07-02T06:23:10Z,1,39a9a18b5195679d0ff15676a69a22ca82fba265
+osquery/osquery,8364,closed,True,fill_in_missing_table_spec_description,virtual tables;documentation,2024-07-02T06:05:54Z,1,8942d35f76f13befda3088bbc48eeaff902362f5
+osquery/osquery,8363,closed,True,fix_issue_7750_processes_table,virtual tables;documentation,2024-07-02T05:16:13Z,1,5e953e484eba8eb87216c707f2da8943f29ee15e
+osquery/osquery,8361,closed,True,patch-1,bug,2024-07-01T18:25:32Z,1,896aa2e3dead76b96d0747ad48f5db1a50642f3c
+osquery/osquery,8359,closed,True,stefano/ci/update-macos-runners,macOS;CI/CD,2024-06-30T08:21:23Z,3,73b36cd514c75b2f57bfa01152234d6abac0295b;961c36c128741acc1193ec87fa382f8e44b3dc97;b49ee8aeaede5a62503a70c53d4e195e977df1b0
+osquery/osquery,8358,closed,True,required-where-error-msg,user experience,2024-06-27T21:55:14Z,1,41c648bf9aa1e816dad33f7f0b6322f0f004c043
+osquery/osquery,8355,closed,True,victor/8301-real-recision-fix2,,2024-06-19T22:15:44Z,2,889f43d5a797136b6ac28468cd0576bf05750e4b;1c0fe40cae1e1fd167c215f880e913829b6ab112
+osquery/osquery,8353,closed,True,master,,2024-06-15T10:01:16Z,5,cdf4d1fb5014e109b33b298b8b4776543078dd1d;808aeeff35b4da97b111b310149192e05103af63;42f39d329817703eecb9b7d200c5aecd66a13b8d;7ddb6c0f0b4961324ef31e3efc9abcfcf060be0b;2f3c8678ed543ee5d8c2dfedca71673c61a18ceb
+osquery/osquery,8352,closed,True,micah/add_new_alf_plist_path,,2024-06-14T17:09:10Z,2,f845c0cd50b1297e1e4ee037e3f328304c88db73;f6d470f290804f0f9ed039a23da48a7bc7f5af17
+osquery/osquery,8348,closed,True,stefano/release/correct-5.12.2-changelog,documentation;release,2024-06-11T10:12:59Z,1,88eddd81962cff110391ea79c2cfbf0d003a9453
+osquery/osquery,8345,closed,True,change-apparmor-hash,virtual tables;Linux,2024-06-06T18:05:47Z,2,6018a59720f109c4293202c30dbf61dd5d8d6c63;c87ad70207536e3c473f56eb7e4436fd1da55a10
+osquery/osquery,8342,closed,True,8337-users-table-only-local-users-on-linux,,2024-05-31T19:52:54Z,4,8fcbd56f04719c68f06909434a53c6ef14d9dfb2;b765493bf29d2040f454cb837e834d995d05e431;b555a477e0ca1d0f28bd9d33d9e732aaf969bd06;7cb18520e188b79c3c0bad383c32a6e0674b6322
+osquery/osquery,8340,closed,True,add-changelogs-for-5.12.1-and-5.12.2,documentation,2024-05-29T20:59:52Z,6,efa864e569420921a5fc23b370645f0e7fb3953b;7c850cb932b3a560de6391b8d7ec2dbdc96a45f1;c9dd95ef10867e8ec7b219703e347acdf5d4a2a8;8ad174449a2a67ffd6dcc1695251497796181307;d0f73989afeb4ec9de862a43e4dd24eb1129c073;450044cd95e443c711db3b2bd26d5787a222f0bd
+osquery/osquery,8339,closed,True,master,bug;virtual tables,2024-05-29T18:04:24Z,1,1e6d24c060f229ab9efb58a6addf9a7e16c8220f
+osquery/osquery,8338,closed,True,MacOs13Fix,macOS,2024-05-28T18:44:19Z,1,73a2cd165e3aff988d01e614027cf6e0f31d3f25
+osquery/osquery,8336,closed,True,master,documentation,2024-05-13T10:30:04Z,1,b9fd30104219f1ceaea59e17a635baa91a4c4d21
+osquery/osquery,8334,closed,True,micah/revert_8233,,2024-05-07T19:48:01Z,1,34b97a7cb196f7cdc8bec0a43b4f410ca917b613
+osquery/osquery,8333,closed,False,revert-8233-master,,2024-05-07T19:37:01Z,1,6a7674c5d46cc9649bab90e4e6ddc1dbe12ad559
+osquery/osquery,8332,closed,False,feat/dns-configuration-mac,,2024-05-06T22:58:04Z,1,16cdf7132560368deb17dcbe3eca6446eebd79bf
+osquery/osquery,8331,closed,False,dependabot/pip/docs/jinja2-3.1.4,dependencies,2024-05-06T21:24:34Z,1,cf8367e15d4dedc51ba906d55166b58a50cf01e4
+osquery/osquery,8330,closed,True,dependabot/pip/jinja2-3.1.4,dependencies,2024-05-06T17:14:05Z,1,3d9e2c80fbeb0fdda07718da8e7c5d0306af251f
+osquery/osquery,8329,closed,True,patch-1,,2024-05-06T11:25:59Z,1,95cd1215098428e9f71a1bfaa095c3d18bafa0a3
+osquery/osquery,8326,closed,True,patch-1,documentation,2024-05-03T17:04:38Z,1,bde8c87cbbf2606ca1019b7ac809e3be9fe06d5a
+osquery/osquery,8325,closed,True,victor/time_machine_fda,,2024-05-02T21:12:21Z,1,3bc0cb9e2fb4572c9f863a8aab5c4f7b2dbfddd6
+osquery/osquery,8324,closed,True,fix-atc-initialization,SQL;core,2024-05-01T21:10:48Z,2,761b2226e90289cb7b0eea0bac1e116027ba57a5;64c259e40189a47d5c8eaf32e0db12b4bac05002
+osquery/osquery,8321,closed,True,add-verbose-logging-on-distributed-retries,,2024-04-30T21:38:56Z,1,40a55c4b1a1fccb8450573d206db32352240433f
+osquery/osquery,8320,closed,False,micah/fix_atc_registry_call,,2024-04-29T21:53:23Z,1,4b2b30b5aa4bc02711a74d9953858f9c8f858e12
+osquery/osquery,8319,closed,True,fix/add-missing-fido2-ssh-keys,,2024-04-29T11:57:39Z,1,d2c6e7247bc184cbeda8eafe2bce879f9d5d83ef
+osquery/osquery,8318,closed,True,fix/python_packages/egg-info-directory-is-flat,,2024-04-28T13:38:10Z,1,ee5ea0001495f2f26c8c8df10e4ac7d08da2449b
+osquery/osquery,8315,closed,True,fix/set-afunix-family-and-protocols-fields,bug;virtual tables,2024-04-23T18:28:10Z,1,0bf4f85a37d686d6776c06d7e0ef967356f79ba2
+osquery/osquery,8314,closed,True,add-ssh-key-length,virtual tables,2024-04-22T21:51:45Z,2,0939c0edd2f17a80fd1e101128ddfe0fea71b856;3342238d8c3bf718cfe6cad27bc4610a6a2d4801
+osquery/osquery,8311,closed,True,seph/macwin,,2024-04-18T14:01:27Z,3,b5dd0fc84b7cb88f4b0f0aa1037ed98ef05545de;87bd7c013e91440d9cd4d72616513fd8b2847e35;679f710344450e3fecd3d590b09bbd16429af4f2
+osquery/osquery,8308,closed,True,stefano/ci/macos-fix-python-usage,CI/CD,2024-04-08T18:51:42Z,3,650fe4cc195decfc57a2d6a7b9a624c00322511b;0fa061db967418f2a1ad08336c477a1f84a3f023;ab5033837120ccbe2ca797dcc143ef7d5d378885
+osquery/osquery,8307,closed,True,feat/enhance_yum_sources,virtual tables;Linux,2024-04-04T14:25:43Z,2,55d3cdee74682fdc032f69e4b9893503405f42bb;dd78aae7dda79ed14e538ee143fd20cd67a86bc0
+osquery/osquery,8306,closed,False,feat/enhance_yum_sources,,2024-04-04T14:04:13Z,3,c317e0fad85b36c696299c9b22e762b06a7fcfca;585a9fe40ea804d2c3816b3643facb8f78d8a391;8161230598f1502bf541a856680568acc8b26f26
+osquery/osquery,8304,closed,True,fix-xz-submodule,libraries,2024-04-02T07:56:59Z,1,95a2577bd40f6bf489a886bcf3a12299f0950ee2
+osquery/osquery,8303,closed,True,fix-util-linux-submodule,build;CI/CD,2024-03-27T09:04:07Z,1,db029fa2bb52014082a5ae177930d58101ec83f3
+osquery/osquery,8302,closed,True,8301-real-precision,,2024-03-26T21:01:30Z,2,77df9033551254223d73410cfb92998c37ce317a;ec892254e33cf41a8efe4c2e2f8afcc9dbfd2f69
+osquery/osquery,8297,closed,True,fix-carves-exception,,2024-03-14T22:17:58Z,2,a056ffd995dd56a88327cb01a23cf49aeb7642b7;d44db9cf6706b0a941b171e1f63703ffceca343e
+osquery/osquery,8295,closed,True,stefano/fix/sqlite-regression,bug;SQL;libraries,2024-03-13T16:14:16Z,1,7b5aeea76670b6ed70b5ffa35240d43dcf087418
+osquery/osquery,8293,closed,True,zwass-patch-1,documentation,2024-03-06T20:46:12Z,1,108d36bd8251a4bffe51f4bb353a4ea4c4cd70f8
+osquery/osquery,8292,closed,True,vscode_extensions_check_path_exists,,2024-03-06T17:06:12Z,1,844ed7e062ef88b780aec942b61dddd6353dd2ab
+osquery/osquery,8289,closed,True,zwass-patch-1,documentation,2024-03-01T22:11:14Z,2,f9cc2fb982a5406d88a83448656e5fe62736239c;95b2982950640dcac5f9059b32addccffa09c084
+osquery/osquery,8288,closed,True,8055-8286-deb_packages-ignore-inexistent-dirs,,2024-03-01T20:04:52Z,1,0fee20f80d97491de863572c7bfbe29118ba864a
+osquery/osquery,8287,open,False,stringFromCFData,macOS;needs response;core,2024-03-01T17:07:28Z,2,57535b18767dcfa16338e22f4da3c6a2dcf764fa;ace17c555c18876dc602808da21624ea645dd3b6
+osquery/osquery,8285,closed,True,update-jinja,,2024-02-29T02:57:57Z,1,16729b96604ebe5ea6f944cc7f0d8e24c0eaf8e6
+osquery/osquery,8283,closed,True,micah/fix_semver_collate_returning_wrong_value,,2024-02-26T23:01:04Z,4,540da27ef5c948c3efaf10ac94eff2ed741e2081;a3ab3a0a939a7e0f77838bd78518e4584584cb7e;b383f95fdf26fc98c0ce70f25f95c39c23f2c7b3;400d1c2c39ad18f3ecf75cf5524995cfb7e5cb5f
+osquery/osquery,8282,closed,True,stefano/cve/remove-libxml2,libraries;cve,2024-02-23T21:38:26Z,2,de3a765ffb8f70fb558a86895bbdd0df9b7d3b4b;bf939e38ac9aa99b2121db3d64476d588c0e81bc
+osquery/osquery,8281,closed,True,stefano/cve/update-libexpat-2.6.0,Linux;libraries;cve,2024-02-23T19:51:56Z,2,b9ea40829344ea0669691394986d3eff892ec566;1bc8ccad10be30160af8ba327c66d1f647a3763f
+osquery/osquery,8280,closed,False,logging-retries,,2024-02-23T17:23:26Z,1,644dc7b93b101f5e56efcdbd192ce7a05980ba7f
+osquery/osquery,8278,closed,True,seph/remove-worker-threads,,2024-02-21T14:36:27Z,1,8ae03deeb5509a9d417a27ef2e67492d3c599c82
+osquery/osquery,8276,closed,True,homebrew_casks,,2024-02-18T15:29:22Z,4,ebd0f465b847e39272edec6bdf7d655fc271eede;ee1bff7d79039ba816d1f07d0a6f664728f29ddb;fb963d3023d2e4822e9b3bbb1644a6f38d7be205;a765bb71fcc11e3a8caa360202027dd973c70f65
+osquery/osquery,8275,closed,True,seph/load_percentage_for_windows,,2024-02-18T14:52:19Z,3,b54b6a09577712e55d24a4ff6f81cc2b85784cf4;cc97f24d00148e4276e283df4213d11d4584b465;2094c16abeb0d593fe791e63c70cc7bec001e000
+osquery/osquery,8274,closed,True,micah/fix_7914,,2024-02-16T06:35:33Z,2,5a857b72ea50fe3ec510d785d2ba9105bf0c1648;e56426c30dba1687f232091ca33eb60371723d81
+osquery/osquery,8273,closed,True,micah/fix_8210,,2024-02-16T02:19:29Z,1,2b8daf4632fff79f6028dddc65693143a2590ffa
+osquery/osquery,8271,closed,False,rocksdb-logging,,2024-02-12T14:02:56Z,1,a9c7bc2e5efefb8576c531e16c0a47a9b022c08f
+osquery/osquery,8267,closed,True,battery-table,virtual tables;Windows,2024-02-09T18:46:21Z,8,2d1ba03039d2e9d56c54d08bb615ee01d7eb6efb;7d3b86a7f304b5198db7a909bac4c36ce674a16c;197851c7bd787298793aa33f62c74a7acb8b9fb3;97353fe570e8b6b8756fa3350827010d2e2fe92f;04f50f312baabae5f73ec86f118dfdcc278b34ce;18939348f898016febfce3a6337330a5468cbdb6;da2eae121c8d66d5e75669f35e564d394071cb89;0ff60fe40715521796fcd1b472bf66e39fc45cfe
+osquery/osquery,8265,closed,True,master,,2024-02-05T10:13:28Z,3,cdf4d1fb5014e109b33b298b8b4776543078dd1d;808aeeff35b4da97b111b310149192e05103af63;42f39d329817703eecb9b7d200c5aecd66a13b8d
+osquery/osquery,8263,closed,True,micah/allow_xfilter_to_process_in_constraint,virtual tables;SQL;core,2024-01-31T19:56:01Z,36,d1b68520ccab380a8721a4755bcde99f641971c3;d851960226e36dc23c8fe61d659eec5f08a87815;3995d8f498365fb58f9e7a95ac871e19076fe41d;a1956840466c713c50ef219559d7f620584854a3;220bddf12303c884585c24470c9c86cff2282eb3;e67536dfee2e17864cc721b14ed6f191705b1c81;609f8e6b790a5f3c7d09490c9b71619141a5129d;f8c6618f4f57738d7ff6cc55881955fa3156c04a;a7237044a4c3004dc8ec9c3a9642cf5fb9109f22;76918e1154b1fd94fd5916a4face3fd3cdfc5bf5;7cf88157d6445c465c861c0f0d92ffc9be1513e8;7728bfd335a1221de96f5cf70b81434fb47efdef;6724f4a5736eed4173a4d4fc2c5a574ad4d60bd6;a32a23ca4337d2fecf025b239996f85749aa2f26;f6a7e00588fa636b40c6bc9768e84a655aa79102;e8dd9719b7915b8ec6280071323d61fceeacaac0;f0b1913b7e7338921485a460daa8fc05c1cb5b79;f1e5fab186f0bef8cc9c01544a3ead1bdaa903b3;df1b3f48ebb9b745a1ed0e8b509948817eafc7a9;b804a8f4fa6d3e5c954ce23de5715beb7bd08ebf;2cf43ba1b9dbdeec8bde046cfb1c8c55055558ab;f02c56c60ef00632b84fa0327f7bf0a0eb9f4149;25524cff15ce193768cb1a5ca3e15429877ef080;7c6e9f4c9ab9810084c9464676f67ff6b6d520e0;f87223581cb4607cf3fcf546adace5f73feaab63;20952570871005829f370dab36134ccc2dc93681;77a72867191c1c89ad0d0d1b37071e432bc0afc8;39d03ab5cad3b5b4d46005395d1a8232fd5d06ff;10dff9179ca3dfd3517fe2538035348135bf85a3;1bcd90373950a6d0444a9822e3951c59afa69c8a;2ef314ceee53f949a4404fe5985b011932a9dfdb;4bb3918aa8e7a335cde884e6713ae59c0b3da7db;efad34cb185ae16b6231af71b11eec81eb1bc840;5fb9f475254165ca862f9cd79f8db835f84ce1ea;4061800d9703e032bad40012f15b0126b7ac19eb;cd11317f34a316e43a2000ca8bbc28b8db3e9f29
+osquery/osquery,8262,closed,True,stefano/cve/openssl,libraries;cve,2024-01-31T16:10:26Z,1,e01a4d44dcf687a7cd259aeb7f5f8e208c566c8f
+osquery/osquery,8260,closed,True,8254-error-when-extension-cannot-be-loaded,,2024-01-28T20:38:04Z,1,c573d1860625bd2dd0fe7dea28037d4a7478e21f
+osquery/osquery,8259,closed,True,stefano/cve/update-sqlite-3.45,libraries;cve,2024-01-26T20:29:51Z,1,01f1e9caf4ab289a9d2b4658094a6f9ac551d4f0
+osquery/osquery,8253,closed,True,update-battery-doc,macOS;ready for review;documentation,2024-01-22T19:59:54Z,1,84571d311f724a2bfe3c023c064e7b3f24a5a463
+osquery/osquery,8251,closed,True,system_profiler_refactor,macOS;ready for review;refactor,2024-01-19T23:51:53Z,2,22a3b3362ecfbe9dfadc8dc8b87b6ee82fa4d874;44b5db8d16dba38f704593aa652cf155d0fae6a1
+osquery/osquery,8250,closed,True,7694-persist-query-perf-stats,,2024-01-19T17:48:36Z,2,cc8ea639bc0bb3ef046320cd7dea7b9f8e236836;0c211881ac294391a2fe1a1018df534e8f29c652
+osquery/osquery,8248,closed,True,stefano/ci/more-cores,CI/CD,2024-01-18T15:32:17Z,1,b5cc694baca1d49744cd3f1eb3a98d176954ee0c
+osquery/osquery,8247,closed,False,master,,2024-01-17T20:37:15Z,2,6274a0cb7ec32583a67e299ad2f6ac0ea2e95c56;184bde5019217d8e35248b56b38158a7349d240a
+osquery/osquery,8245,closed,False,dependabot/pip/docs/jinja2-3.1.3,dependencies,2024-01-11T20:41:42Z,1,97b6c00c544b1e2dceba20f95b9801d08687f9ea
+osquery/osquery,8244,closed,False,dependabot/pip/jinja2-3.1.3,dependencies,2024-01-11T18:15:55Z,1,a287ed36fb520c6b09c51eedec7b60c913d3904f
+osquery/osquery,8239,closed,True,8209-clear-perf-stats-on-sql-change,,2024-01-09T01:19:35Z,1,ee6050d5817026dc7a5f283686dac1c8e2199dac
+osquery/osquery,8237,closed,True,stefano/cmake/googletest-config-speed,cmake,2024-01-05T22:57:52Z,1,9c3b4e19e89b64746d17f913a68520536a623529
+osquery/osquery,8236,closed,True,stefano/test/fix-vscodeextensions,bug;test,2024-01-05T22:56:49Z,1,536aa085f5620b335364d6586ac2ea6eecc0ea53
+osquery/osquery,8234,closed,True,stefano/cmake/typo,cmake,2024-01-04T16:23:15Z,1,f3eab7fd6d12a5f13804eb7ad71c94f3d5a5896f
+osquery/osquery,8233,closed,True,master,,2024-01-03T22:20:40Z,1,c0a28d248fea15638d672a5ee51d4bcdee6f19f9
+osquery/osquery,8231,closed,True,stefano/release/5.11.0-changelog,release,2024-01-02T22:01:38Z,3,c12166ba4a2a02af2459b76d318568b8e5f0230c;f6a1b552e3c4c5040442ffa25f854c548207f7ac;a6c63af0be75edcdd3c1018a9be1a2919e6b843e

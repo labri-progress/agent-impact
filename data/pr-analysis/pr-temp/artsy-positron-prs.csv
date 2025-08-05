@@ -1,0 +1,93 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+artsy/positron,3218,open,False,narikazu/PHIRE-1987/flag-migrate-es-to-os,,2025-08-01T16:47:31Z,1,7eb738cbf19c99e61433e0f93b10ce673bc68bc2
+artsy/positron,3217,open,False,narikazu/PHIRE-1987/migrate-es-to-os,,2025-07-31T14:31:09Z,4,1e249168c8bf371d0dfcc597eaed8b0e185af444;abbdf342bf33d6f1bb2bf7d671408d4ef2fae719;4859cf8c9fc2658879bcb84fca830d23efbcf926;2bd0596d6807862de41119384e0c8b351fc18171
+artsy/positron,3216,closed,True,DIA-1418-add-support-for-additional-socials,,2025-07-30T12:33:59Z,1,13a35f6ede63cab55b157a90915943c4aba6b941
+artsy/positron,3215,closed,True,staging,,2025-07-30T12:10:38Z,6,f104df91f9aba234364f7fbcd40974d502281100;02f59770af186202a51f239425108e806c111653;35d4115d022e50f74cd2e164c644a4dae15408f7;00e40a6a1285cdcff4c29b8a89160e1c8a6f9975;13a35f6ede63cab55b157a90915943c4aba6b941;cbfaaab34c3fb01dbe1ca87124f430d463c33573
+artsy/positron,3214,closed,True,DIA-1424-add-author-role-field,,2025-07-30T11:44:16Z,3,f104df91f9aba234364f7fbcd40974d502281100;02f59770af186202a51f239425108e806c111653;35d4115d022e50f74cd2e164c644a4dae15408f7
+artsy/positron,3213,closed,True,staging,,2025-07-25T12:00:54Z,1,f181190418721361345403e4bc4445ab0f05a869
+artsy/positron,3212,closed,True,docs/PHIRE-1949,,2025-07-24T18:07:19Z,1,ffebbc52af399b3ce7cf150fd2736312ff17dbd5
+artsy/positron,3211,closed,True,dzucconi/fix/query-author-ids-correctly,,2025-07-24T13:31:00Z,1,d44b489d317c1674371985c132c8f7b066bb8db2
+artsy/positron,3210,closed,True,dzucconi/fix/fixes-author-ids-query,,2025-07-24T12:19:33Z,1,0c102b232e582e5448761cfc4c5668f04498b16d
+artsy/positron,3209,closed,True,staging,,2025-07-23T16:41:11Z,6,207c8bcf5cba368790815a7d3cf72ccc788cf99e;0c102b232e582e5448761cfc4c5668f04498b16d;095bc9e4c8803a4e550219df4a14111cf0fda64e;e5207063d7f81eaf99031154085ddcce4b9e9980;d44b489d317c1674371985c132c8f7b066bb8db2;9b8839cdcea97066ec50c5a161e1ea62f7e38448
+artsy/positron,3208,closed,True,anandaroop/claude-settings,squash on green,2025-07-22T19:40:22Z,1,4b7bf57ae4e72e11f17f649f4d4c22bc0886839b
+artsy/positron,3207,closed,True,staging,,2025-07-21T12:00:43Z,2,bad4e84b35a6d2a7824106a486e085a8c1417301;d3f495b5d7923ffaee7358ab1646845e9b04ab8d
+artsy/positron,3206,closed,True,iskounen/fix/blank-article-api-params,,2025-07-21T11:39:30Z,1,bad4e84b35a6d2a7824106a486e085a8c1417301
+artsy/positron,3205,closed,True,staging,,2025-07-18T13:40:39Z,9,43cc6d675396b14894de0a54c206756209af55b3;07a9585826e77678c999232e3af1c00cc9315c96;b8b7f31709734fcadc2734702e217e3fc138e258;32d3e15a1f9873c1761d82889d214c67ca4934e7;d1b34d2b9faae13321fe24231828ccc7ba381bfd;76caee730376e263dbf322cfa35c1d00cd827959;7c76b6e5493ced902112e076ce18c67b192bbc4d;8eb9a25b54275aac67e92404456e4e1ba8b0cb7e;0c2459b8fc18fa5a3d3217f343b45c203b2fbaa9
+artsy/positron,3204,closed,True,ci-fix,,2025-07-18T12:58:25Z,1,76caee730376e263dbf322cfa35c1d00cd827959
+artsy/positron,3203,closed,True,DIA-1401-explore-data-needs-of-positron-for-author-bio,,2025-07-18T12:30:18Z,2,b8b7f31709734fcadc2734702e217e3fc138e258;32d3e15a1f9873c1761d82889d214c67ca4934e7
+artsy/positron,3202,open,False,renovate/artsy-palette-43.x,Jira Synced,2025-07-16T18:55:31Z,1,00086db384809273a4098ca308ba717bb6c1b597
+artsy/positron,3201,closed,False,iskounen/fix/more-failing-ci-tests,,2025-07-15T11:11:17Z,1,f00344f7aa095e5046d2b50f881d48c6ce21c364
+artsy/positron,3200,closed,True,iskounen/fix/failing-ci-tests,,2025-07-11T15:56:05Z,1,43cc6d675396b14894de0a54c206756209af55b3
+artsy/positron,3199,closed,False,iskounen/feat/dynamic-port-assignment-in-tests,,2025-07-11T12:24:47Z,0,
+artsy/positron,3198,closed,False,iskounen/chore/allow-tests-to-run-in-parallel,,2025-07-11T12:18:24Z,1,4d4fd90446cfd97d7500e90875b23d10f5c7a691
+artsy/positron,3197,open,False,iskounen/chore/run-test-suite-locally,,2025-07-10T20:13:49Z,4,400746b530378421a9681597ba76509544f19008;ebd735cff3f76461166a2954f85377de10829ef5;35b28dde4628d5656eba41f2c7fb91deda30e536;36a119e82fad9933dddc6f694c0ed404749507c2
+artsy/positron,3196,closed,True,staging,,2025-06-30T13:40:19Z,15,0964b49e5119d3401eb2bbd9e0df3c712cdc6937;b3636454d72e5d467b3b2ab2d98f66f7f7eca4b6;ef177b6012c933eb450084e6e8792aa9d273cc74;b4724c1260669ae656b5296f4cc48908c0f1343b;5b09f3c0b4898543757177e401bd5422591b2d1b;6825acc8896d3d1911a2e38f52decf91a0b979a7;ddee64d0e062d2a916c9e8ef5c14364bb40fa737;e92216d7ddd89d6df17261a2c3dad52ef3612547;77ec6d795605288f03c209a65e58ac9c0996b60c;e3e373425febb02ebac539d99d46861256d24ed0;294d6a1d42aa9072dccc40ab48b1e80a93ee32e4;05eaf14b2b34689a41bee33b8db229eb8b49043e;86060d93bc218c7a8ca083ba58963bd56599a2d7;f437d38c5518cc31ec6dc684a71d4828d55df948;9d354d08cb5a8e3e6c4f08b41ea083bbbf5402e3
+artsy/positron,3195,closed,True,mc-jones/node-options,,2025-06-26T18:14:06Z,1,f437d38c5518cc31ec6dc684a71d4828d55df948
+artsy/positron,3194,closed,True,mc-jones/revert-k8s-config,,2025-06-26T18:01:57Z,1,05eaf14b2b34689a41bee33b8db229eb8b49043e
+artsy/positron,3193,closed,False,mc-jones/update-assets-script,Merge On Green,2025-06-26T15:54:07Z,3,16823297a522936f3ada54a9c1cec093900d7ba8;fcc8f26987474ecfd3be0676a6026ab32a5098a6;87a80b664a951d1ae06adce575191bffe5dd0f24
+artsy/positron,3192,closed,True,mc-jones/fix-hokusai,,2025-06-26T15:16:56Z,1,e3e373425febb02ebac539d99d46861256d24ed0
+artsy/positron,3191,open,False,renovate/node-7.x,,2025-06-26T13:16:48Z,1,03d5e2e2b4cf127f0d6c07eeccfb06d6a93f3933
+artsy/positron,3190,closed,False,renovate/artsy-palette-42.x,Jira Synced,2025-06-26T13:16:43Z,1,6065ac426ddc488b093672aef7d0e2804a477abf
+artsy/positron,3189,open,False,dependabot/npm_and_yarn/babel/helpers-7.27.6,dependencies;javascript,2025-06-26T13:12:48Z,1,6dc7f80477271246acabfe647397cf45c78a111d
+artsy/positron,3188,open,False,dependabot/npm_and_yarn/brace-expansion-1.1.12,dependencies;javascript,2025-06-26T13:12:35Z,1,7fe2a05c667ea49d6a60a22d8be7ee365fd5e04b
+artsy/positron,3187,open,False,dependabot/npm_and_yarn/babel/runtime-corejs3-7.27.6,dependencies;javascript,2025-06-26T13:12:34Z,1,9bec020e236979babdc71aadc17b37f486c439f5
+artsy/positron,3186,open,False,dependabot/npm_and_yarn/dom-iterator-1.0.2,dependencies;javascript,2025-06-26T13:12:32Z,1,a8700bae2caaf0b36e70dec2da60e213ccd85990
+artsy/positron,3185,open,False,dependabot/npm_and_yarn/elliptic-6.6.1,dependencies;javascript,2025-06-26T13:12:31Z,1,4570960e17ca353608513dd617b8fac9e16ee73e
+artsy/positron,3184,open,False,dependabot/npm_and_yarn/babel/runtime-7.26.10,dependencies;javascript,2025-06-26T13:11:38Z,1,b0cec8ce4611ac98bcdda2219813af03e7c9d074
+artsy/positron,3183,closed,True,mc-jones/use-node-22,Jira Synced,2025-06-24T20:47:39Z,8,0964b49e5119d3401eb2bbd9e0df3c712cdc6937;b3636454d72e5d467b3b2ab2d98f66f7f7eca4b6;ef177b6012c933eb450084e6e8792aa9d273cc74;b4724c1260669ae656b5296f4cc48908c0f1343b;5b09f3c0b4898543757177e401bd5422591b2d1b;6825acc8896d3d1911a2e38f52decf91a0b979a7;ddee64d0e062d2a916c9e8ef5c14364bb40fa737;e92216d7ddd89d6df17261a2c3dad52ef3612547
+artsy/positron,3182,open,False,dependabot/npm_and_yarn/pbkdf2-3.1.3,dependencies;javascript,2025-06-24T05:22:37Z,1,5ef97ca0b2796d60ed2741843594d1cbf9a2b5b5
+artsy/positron,3181,closed,False,iskounen/chore/upgrade-node-16,,2025-06-16T17:59:14Z,2,afba1781fc17190451f56a9f364409f9a5417413;3edb46208719b0a63a2aef2a366e8c08bf5647fb
+artsy/positron,3180,closed,True,iskounen/fix/add-defaults-for-missing-params,,2025-06-16T10:27:15Z,5,90d0c4c4d016e3a19115b8b1afb11c0f87dd8357;2303373ad05fed8f99d9cec90960171c84650900;baf321abb48131b7b96d855e95aa4624aa09be8d;919850f93d159b6a6b71c4f10709a86e307761c5;ab80ebc8d4ad04ad6ee14b52cb36b530c3fb6894
+artsy/positron,3179,closed,True,staging,,2025-06-05T18:41:49Z,3,3c86dc8c2f626d0c3bcc1933819d127a62a5bd98;1137fcc8d41fb3cd6ff7e27d2a1f3abb95f760de;3f8803a70d5fd5cfb9f0e9a1a091fbdd8f4cd2c4
+artsy/positron,3178,closed,True,mc-jones/use-mongodb-7,,2025-06-05T17:16:37Z,2,3c86dc8c2f626d0c3bcc1933819d127a62a5bd98;1137fcc8d41fb3cd6ff7e27d2a1f3abb95f760de
+artsy/positron,3177,closed,True,staging,,2025-05-16T16:41:22Z,1,fbb989da60e79f61a0de793eece4b7e78c0db1cd
+artsy/positron,3176,closed,True,jpotts244/retire-jon,,2025-05-16T16:12:38Z,1,c07aa4de07a915839a25f35082ab5c81eb4b0a00
+artsy/positron,3175,closed,True,staging,,2025-05-12T11:01:40Z,1,42cac58c783edc2894d472489d5b8eff2494f62b
+artsy/positron,3174,closed,True,PHIRE-1726,,2025-05-09T16:13:36Z,1,b647d09b76bcc63fc51bc3851476a034e15be059
+artsy/positron,3173,closed,False,renovate/artsy-palette-41.x,Jira Synced,2025-04-19T00:37:05Z,1,42215dab65211353d05bd6ce9f96dfd3ced2b265
+artsy/positron,3172,closed,True,staging,,2025-04-07T13:10:58Z,4,18521316cd58eaddb4765b434c4a931574d758a0;0add44c860115b6a45e06063e3d30943d95a3549;7dcbcf695df257381de2fe62b5c3ea36ad85d27d;c9962537e174b99bc477cdeb10871273f8ac140d
+artsy/positron,3171,closed,True,nickskalkin/fix-elasticsearch-indexing,,2025-04-03T08:56:01Z,2,18521316cd58eaddb4765b434c4a931574d758a0;0add44c860115b6a45e06063e3d30943d95a3549
+artsy/positron,3170,closed,True,renovate/artsy-reaction-29.x,,2025-01-28T19:36:51Z,1,313fda7c34eafec1eec0d3b51b421be62c038684
+artsy/positron,3169,open,False,mc-jones/feat-support-marketing-collections,,2025-01-23T16:13:03Z,17,48d7f969f1f7420a00aefb77d642b40dcf880ac3;6c6fe2ec1fad50644bb2d2f533a5a1df86730b42;a82aafb5da0e45dc1616977e26c8da9564da38d3;073f6387badf58a330f6f8633085cfdb1e535e61;d215a0f441417ad0886e0e87fd184913e5f96e20;48ac648d6ea4dd894e41f9799302e797d7a7f2f6;4ea1f196b92634a71e2bcb00169d9c049c93b7c7;b30260a4a279360e8b0e174a7271d8e8a561666d;79ab6cb3c1a4307a89ee32f6f7f540649cab8712;ee04384e8690f1c8a5fedaf94bc51e1c3b1281c8;a4e1392fce042ec498e312b210ccc504f6a53bbe;f4648df146d68f092b61caff7c05fa038704feac;ae8d97101bf2d422ee0fcd9eb76c29c30dc7dd2c;e1960f14410f74f2101ec6053549da7788da7472;41a531669c17721f013c61c032a612e7d77c3a5d;0cbcfeb56533fb6799f5902501ca031a49721cd1;911c06c28a661a45b2d4a2216a1b4078e4689932
+artsy/positron,3168,closed,True,staging,,2025-01-16T14:10:43Z,2,bcad472b6c5008ecf889896858e72d2008509a1e;4389943ab7d2db6c0c76c99b2a7807f361a97db6
+artsy/positron,3167,closed,True,mc-jones/refactor-rely-on-image-load-script,,2025-01-14T17:46:17Z,1,bcad472b6c5008ecf889896858e72d2008509a1e
+artsy/positron,3165,closed,True,mc-jones/fix-secrets-cron,Merge On Green,2024-12-11T18:49:00Z,1,c24000e3f5f7d0b9a24c859ebcea43006fa21333
+artsy/positron,3164,closed,True,staging,,2024-12-10T18:20:37Z,9,c90afd8b850a37de2da36f40f2b36f1e0ac34b1b;59ffa4e7a6ad7b556c6505958d1eec653962a8bd;fa5b60dbe3c2f30477220e1134545c52bda79edb;2e38b3e41075d90bb99c354dadc1d656ee598b22;a15274db5831482771edecd6e1406bd417c82bdd;9bd507ce84fe3706ce89d9cdcf2dc7130ca99c6f;c24000e3f5f7d0b9a24c859ebcea43006fa21333;5ba5c1584a2f8ad2a81a276d5fcd24545f188e63;f1c316a125c278e95cf2a09941e237def6f748b9
+artsy/positron,3163,closed,True,mc-jones/fix-spec-spacing,,2024-12-10T17:34:10Z,1,a15274db5831482771edecd6e1406bd417c82bdd
+artsy/positron,3162,closed,True,mc-jones/fix-config-typo,,2024-12-10T17:16:39Z,1,fa5b60dbe3c2f30477220e1134545c52bda79edb
+artsy/positron,3161,closed,True,mc-jones/chore-use-vault,Jira Synced,2024-12-09T21:59:20Z,1,c90afd8b850a37de2da36f40f2b36f1e0ac34b1b
+artsy/positron,3160,closed,False,renovate/artsy-palette-40.x,Jira Synced,2024-11-20T01:43:17Z,1,2b19ffc7fa8180066eb52afbdec2e4b4dfc954db
+artsy/positron,3159,closed,False,renovate/artsy-palette-39.x,Jira Synced,2024-10-21T23:19:26Z,1,2b9db91c443888494b6318c35b1a23dd689ec43d
+artsy/positron,3158,open,False,renovate/codecov-5.x,,2024-10-17T17:20:43Z,1,f9f2ef855829ee614007890eecefa28ef2433344
+artsy/positron,3157,closed,True,staging,,2024-09-18T19:50:41Z,2,5ead03cfbd8fa889cce76fff58b42edf89e46c72;7c6e07f9eacf1b94e7440b6e9db1222eb9443cf7
+artsy/positron,3156,closed,False,renovate/codecov-4.x,,2024-09-18T19:33:53Z,1,f79637d9137a16289e7c3520a4e8d6bf4540e676
+artsy/positron,3155,closed,True,joeyAghion/cf,performance,2024-09-18T19:24:36Z,1,5ead03cfbd8fa889cce76fff58b42edf89e46c72
+artsy/positron,3154,closed,True,mc-jones/bump-brewfile-mongodb,,2024-07-15T20:31:22Z,1,9c26bf05ee177be09ccd541dc36186bd11d37401
+artsy/positron,3153,closed,True,staging,,2024-07-15T19:41:04Z,4,c9940a040e65df9b19bf6fb0019b4e759b7f1ad2;905a4847cce91a1cf7b5228f83fccff6abcc99a5;9c26bf05ee177be09ccd541dc36186bd11d37401;b8c6900af6707c26ede4c4e3c32d70df58697bd3
+artsy/positron,3152,closed,True,mc-jones/bump-mongodb-6.0.16,Jira Synced,2024-07-15T18:52:58Z,1,c9940a040e65df9b19bf6fb0019b4e759b7f1ad2
+artsy/positron,3151,closed,True,staging,,2024-05-09T20:41:12Z,2,d5f655f696f94c3e181fe1347f041505208e8024;9ea829fefe6bb1118131c0fc3ff429e357507afe
+artsy/positron,3150,closed,True,detect-secrets-baseline-regen,Merge On Green,2024-05-09T20:16:45Z,1,d5f655f696f94c3e181fe1347f041505208e8024
+artsy/positron,3149,closed,True,staging,,2024-05-07T15:51:00Z,1,0dc02f210e03dc94fd658eff4382c6dc9e7387c6
+artsy/positron,3148,closed,True,secrets-baseline-version,Merge On Green,2024-05-07T15:01:34Z,1,5986b562d2cdc50ef92ce29ef0eecf84170b6782
+artsy/positron,3147,closed,True,staging,,2024-03-12T17:40:27Z,2,3b0d613fabfb01614cf9ef9118ed4db04581af23;90f30920383ec3fe4aded1e20c133557870a531a
+artsy/positron,3146,closed,True,update-es7,,2024-03-11T21:15:11Z,1,3b0d613fabfb01614cf9ef9118ed4db04581af23
+artsy/positron,3145,closed,True,staging,,2024-03-06T22:30:39Z,1,4ce886dd5cb9e5a7722565cc6105ed922c8ec8eb
+artsy/positron,3144,closed,True,k8s-21-deprecations,,2024-03-05T18:47:29Z,1,ff54e2c064152ce9cac161b90f6fa69b4dc7a978
+artsy/positron,3143,closed,True,staging,,2024-02-09T14:30:23Z,2,1d98db9dc98b555de33489a85f1b5e37b2a732fd;b746ad4503cc25da0dc0ce3ef227ad0d63d84239
+artsy/positron,3142,closed,True,egdbear/chore/DIA-452,,2024-02-09T09:13:43Z,1,1d98db9dc98b555de33489a85f1b5e37b2a732fd
+artsy/positron,3141,closed,True,staging,,2024-02-07T20:30:57Z,3,038feb535e65f6912588857a1426382741427625;14abd0ac748c28586cda4e30f53f42de51f4d21d;71af07bc62c49c7e8dd50d830e1eef3f269017fb
+artsy/positron,3140,closed,True,mc-jones/fix-use-countDocuments,,2024-02-07T16:57:05Z,2,038feb535e65f6912588857a1426382741427625;14abd0ac748c28586cda4e30f53f42de51f4d21d
+artsy/positron,3139,closed,True,mc-jones/chore-bump-dd-trace,,2024-01-30T16:13:36Z,1,33d5b8a11530883cbc4fad8d1af928e4d41561e3
+artsy/positron,3138,closed,True,mc-jones/fix-use-find-for-user-collections,,2024-01-29T21:37:08Z,1,2d5a068e77c50a12418d9407ea8d0b599ab95814
+artsy/positron,3137,closed,True,mc-jones/fix-use-objectid-class,,2024-01-29T19:30:34Z,2,d4b6439e78b998947bc46d5164d53754a35ab29a;b47b08cfda07d2fe31d02210df8dc7425590ad0b
+artsy/positron,3136,closed,True,mc-jones/fix-users-save-collection,Merge On Green,2024-01-29T16:13:23Z,1,8cf65db51c8fa48d056e34d47d5ed65cf5e235dc
+artsy/positron,3135,closed,True,mc-jones/fix-model-persistence,,2024-01-28T23:16:19Z,4,cda551807728b21f70bd18efb0aa5735354eaeba;ee975b92f2128b0bcdfc02d138f62dd304bd7aa1;882b3fa64aa2a9dd38c1afb663753875deab0c1a;2390853731a98a5cd152827aac347b59b83ba869
+artsy/positron,3134,closed,True,mc-jones/fix-save,,2024-01-26T18:33:37Z,2,0eefe2a037b8ba29869925e7b29ed771bfb9112f;5246774c9d52c8a2f74772cebe86d91ce0f16529
+artsy/positron,3133,closed,True,staging,,2024-01-25T20:31:22Z,12,fada33157ff1d80afe36cd307595c9112834bb84;7e29133a7ca9d5248a0fa966eceeb85175b17f6d;27cdb35d9b285ea63364ac794e50a4a477722ba5;8cf65db51c8fa48d056e34d47d5ed65cf5e235dc;48f539bd50c6cd552af0d8fb6090d834edca4109;d4b6439e78b998947bc46d5164d53754a35ab29a;b47b08cfda07d2fe31d02210df8dc7425590ad0b;86580dc99b53929502576b91094df1f39c2d8e59;2d5a068e77c50a12418d9407ea8d0b599ab95814;02d97a2fbc800a5c02f8754904282c650b0c4bb6;33d5b8a11530883cbc4fad8d1af928e4d41561e3;d1223f7012e6c1f7436a2e508a0f7b5deeab25d8
+artsy/positron,3132,closed,False,renovate/artsy-palette-38.x,Jira Synced,2024-01-25T15:06:01Z,1,b99a9c2a31f1611573319144a266cf6666991ef8
+artsy/positron,3131,closed,True,mc-jones/chore-native-mongo-driver,Jira Synced,2024-01-23T21:11:29Z,23,74bb4145c4dc7cbaac449c6ecb5ea783a1744337;1276386d366beb711230102108f22ea49304ebb8;324fefc5794d90ebbe80fe52619f51733176eacd;5fba3a1ebcf83d3cd0c4eec8af7445d88d415cdc;cb894a760bee77e5ca273facfb8d08b5eb81d4c1;beb9087d39669bb0adf80193107e59b04d51f454;05f2dbeadfe08acc21bb9029cae58828372b657b;86551238c313bb4b74dcc174a0d766a72fc9e5ac;9435e2c4d7202a2a756b8df2cb5805a6a3ff0bd1;ee177ddf3db3396a0f206b7e4ca3e2761505e427;4d7dc364db952c2252f339154bb839e20c353419;c9770ba9b2876ab8c70082b81135bc627926eaad;f14d1c8abcf1fef12833d733c0dcd887f9a7f9c3;206f74f73f77627f7c449c4f7ef29d7076134915;7d155baa9b6e8732c6aea9f5ba605cc1b1c8798f;7d67a7672c2e5d2af9acab4f0016a0cbf2a053e7;5370e556c8815c7e221f4a026e4d69657af8259e;81fa8f2b2f96e648c665edb2ef77c035f1f3f5d9;0315f0d4adbc3440b73b8570d18e211c8ee21035;11a20445d3611826927eb66a3cd9833919d7ab1e;5c2305499b213c9935c2026152b0c2fe995dbaa4;15008868a3e5eef71d9a5203612cade72dab3c74;22b08acd788c39ba0191e66b2dca765566e2c7f5
+artsy/positron,3130,closed,False,renovate/codecov-4.x,,2024-01-23T18:15:22Z,1,32ab400d1982748b1d8fd3507f9411a24c03d142
+artsy/positron,3129,closed,True,staging,,2024-01-23T14:21:20Z,2,8fe5c1d2c5e6da448b114a59be709eb75585848d;bb6ebe6563bd374d046b1b8c44a7b9698b638394
+artsy/positron,3128,closed,True,PHIRE-513,,2024-01-23T12:23:31Z,1,8fe5c1d2c5e6da448b114a59be709eb75585848d
+artsy/positron,3127,closed,True,staging,,2024-01-16T21:40:54Z,2,b033426ba8e1791e00c116de8c64f5130eccdae4;a883d290c3a9ea226be88b607b04ba7b627ee291
+artsy/positron,3126,closed,True,egdbear/feature/use-editorial-role-only,Jira Synced,2024-01-03T13:07:20Z,6,eb428311f4e698789fdb9b1e478261fd8bfb3d05;b76ddd0fe2da1b14773a6d4bc63d970cefd63ff0;34c1ea15612a263bdc5f425a7c85d010e23f9088;de8bebad4493cf5193276187ae37245955a2bc08;1cd17dec97e8e6a8f5ea87f265f9192ff56a7870;7876fd3885cd07dd550dc6b3ca1fcb82169df81f

@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+mdevils/css-selector-parser,48,closed,True,part-is-string,,2025-03-27T13:50:30Z,2,db4dd402ba63715532e19c5ffebe7509e227ae4b;e6bcef677a0dddaf413fd8a1a782bb58654d3d49
+mdevils/css-selector-parser,46,closed,True,patch-1,,2024-12-07T00:35:42Z,1,5e33e69059faf2dd7d4d7708e0f1e7a9f1c7ae6a
+mdevils/css-selector-parser,42,open,False,dependabot/npm_and_yarn/braces-3.0.3,dependencies,2024-07-17T04:50:03Z,1,ab5d2d401bddd3888a9f86bb2e8067b0405c9c03

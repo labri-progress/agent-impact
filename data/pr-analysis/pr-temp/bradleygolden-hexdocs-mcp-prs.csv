@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+bradleygolden/hexdocs-mcp,10,closed,True,fix/nil-version-argument-error,,2025-06-02T03:51:44Z,1,1d430519c6af01bd5a75000a006c9e5afc4a93ed
+bradleygolden/hexdocs-mcp,9,closed,True,extend-claude-md,,2025-06-01T10:13:07Z,1,0e76d52c9fc7fc7d67be3f55706a3b85cf8b2ab2
+bradleygolden/hexdocs-mcp,8,closed,True,fix-build,,2025-06-01T09:51:53Z,1,c1d13102581566e114536864ce9cf4d406a5483b
+bradleygolden/hexdocs-mcp,7,closed,True,codex/check-auto-fetch-behavior-for-latest-version,codex,2025-05-19T21:22:19Z,4,a1d07021b5268cc387a48e56fa95defa73b43af7;7b56223ca4a1ffede55b7f5465abfbb0cc6bb1c9;038a06b6077062dda311350988f44443164d9c11;411133f2871468ad0fdcc25e15b9e2104b603106
+bradleygolden/hexdocs-mcp,3,closed,False,release/v0.3.0,,2025-04-19T04:08:14Z,1,4e35b6ef3a479dd7b38e74f702967057b5158a06
+bradleygolden/hexdocs-mcp,2,closed,True,prerelease/v0.2.0-rc.2,,2025-04-14T15:47:43Z,2,0dab08af3cfe51178868759163f5b29b0d40f21b;d888e181dfd763dc719bc4df0490f818cc954d4e
+bradleygolden/hexdocs-mcp,1,closed,True,prerelease/v0.2.0-rc.1,,2025-04-14T11:46:13Z,9,99542cdc9837af6b5e4a244d21b539d79129ac5f;55bf6a5418c2ed63f8b55f142538d7d5e4feb227;0a11969fcb490e5d1312d5093606d9bda8e4ef44;ec350d9439cc463c87cc3920bd7d048fcd7fdc47;cf24d10ad9f0259b2bc5e739c757a13709894331;190697eb9fa6954541c78cd0a9a2f169b8414897;dc43d2174548f9a479e9a0d368032d771cc26bc2;dac23e698bc89f7aa40fdd38fbcf3aee9fced86f;d822384fb5c36310c9d0fe24b96d321c116c23ab

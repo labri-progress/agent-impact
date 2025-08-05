@@ -1,0 +1,10 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+gladly-team/tab-homepage,416,closed,True,issue-415-website-corrections-for-new-animal-cause,,2025-07-30T23:32:29Z,1,4bdab662cf45d1d7b16231042b1611e672e02e0e
+gladly-team/tab-homepage,414,closed,True,issue-413-launch-tab-for-animals,,2025-07-30T02:55:27Z,14,fd6741368d3b77edf6584758c0165f8a2c806594;cc06e01e394c099e08255efb0b6eb5994f436e2e;a3e04359a10d1d43c0315193e756aef1ab70cf02;b9789acfb4b3634456fb1acc546eea614aea6962;ad534cda3067ec4afa896f3d4dbfec7e9d042866;5fb25eef566848d95b8c63b6bd74359c00fc2521;de1ac5d5f20106139c295781ef35baef04a97dee;cc5a49326d59dc51750879fad528f2422babeac7;ffa6ba66914d606af5e1d56e756d93f231f9dce7;22cf394795261f178bcdceb044308438855c8087;e28c2643a7d5630e717d1fa8ce17b9867446820d;ae8c531026809ec320e83584d4b15c700387ffc7;c77e368305ec6263eb6b1acbabd460c870d256f5;4f9cb628e69c28bce4f0b0bb82e2233018f6341b
+gladly-team/tab-homepage,412,closed,True,add-dogs-cause,,2025-06-10T03:47:46Z,2,cb2dbcfd641152bf8b130cfa39c65c93f903f2e7;1c094de9531cc3ccff0edbd30f4dfff79ad7e545
+gladly-team/tab-homepage,411,closed,True,sagehen47-patch-1,,2025-03-20T18:54:09Z,1,48e4ad85ea199aa6b1f2cb341e7994b51ab9d59a
+gladly-team/tab-homepage,410,closed,True,spicer/disaster-relief,,2024-10-10T07:12:53Z,2,8aa4b5124b48489294905d2dadbd844262b8aed8;94f492d6db3fbd5b217148370af5484f488533c7
+gladly-team/tab-homepage,409,closed,True,spicer/tabfordemocracy.org,,2024-07-17T06:51:54Z,2,8671a050a388de8e0d7b1c8d9faad429adda3219;40fc058ba562b37751123c35e7a41b24af8d2329
+gladly-team/tab-homepage,408,closed,True,spicer/tabfordemocracy.org,,2024-07-17T06:23:29Z,1,ad244e1618bc73858ec8fdb205724d395eb6eca1
+gladly-team/tab-homepage,407,closed,True,spicer/privacy-redirect,,2024-01-08T23:53:53Z,1,479426cb4a6e67c75da3db286b93655785455dcf
+gladly-team/tab-homepage,406,closed,True,spicer/updated-numbers,,2024-01-03T01:45:48Z,1,3f97f7b3a334c2787c0fde117523a14ff5273df1

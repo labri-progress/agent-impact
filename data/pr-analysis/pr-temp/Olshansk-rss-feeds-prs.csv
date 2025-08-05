@@ -1,0 +1,7 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+Olshansk/rss-feeds,18,closed,False,main,,2025-06-16T11:31:34Z,3,c6627d4f1556b40f5f3ad5d9985a273b8548c51f;773d463ad78abafe5c45fbce15d79112f2d5c54d;76a8697f7ef15b6b05338ef0ed3dca599c120c9a
+Olshansk/rss-feeds,9,closed,True,add-pr-template,,2025-01-12T18:29:24Z,2,b1aaf6fa2d83df317f2dec2f73bc6cef4244664c;85170494bd11a3105985c1f7999239b9ae32012e
+Olshansk/rss-feeds,8,closed,True,openai_rss_feed,new-feed,2025-01-12T18:07:21Z,4,79d75cc1292b933debb87cf8234437000d176713;00960c26eb9de5880a2ec72fddff84056ffb3fc4;befb7b6928c31ec272ce8a59d10c694f17a13cf5;e7ef4c63c45e3e4b62c9586f87c00b1db70f8134
+Olshansk/rss-feeds,7,closed,True,anthropic_rss_feed,,2025-01-09T02:53:57Z,3,4f98f2847e3878efdf903e542b484b88cfa7263e;b577c55555d048dfb27656b2efcb9e9adcadaae9;f57c2cadab03b836a68f2e712fd88db02ab72a0c
+Olshansk/rss-feeds,2,closed,True,add-rss-feed-request-template,copilot,2025-01-04T19:25:53Z,3,28116df4ef3bde214d525ccb83820b901aa6269a;ae2ce0b6207706419d220cba9055025683319c81;309788130e279cd602fcd34e2aed6abdfcd0eab9
+Olshansk/rss-feeds,1,closed,True,add-github-action,copilot,2025-01-04T18:50:07Z,1,16ba96d09d3e10874c398858c101efc810c160ba

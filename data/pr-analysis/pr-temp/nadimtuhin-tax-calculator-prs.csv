@@ -1,0 +1,12 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+nadimtuhin/tax-calculator,43,closed,True,add-claude-github-actions-1753875681530,,2025-07-30T11:41:43Z,2,01cbf3b029ca1dec082c4fa1fef2b925c36370a0;65eb03b2c19e31b83157afb93d03e3c605e54daa
+nadimtuhin/tax-calculator,42,closed,True,taxpayer-profile-feature,,2025-07-30T11:29:53Z,5,164f2a745d77f83c5ff6789e7bdc937e4df3db47;f954652f0172954713d43ef04d7823c8df499229;1d61df339594cea7939f672ecbc1b2e40bcfd3c6;9507f1072bc89ca11975226d4dd772592be39c12;09b96b452529446c3ba41edaf18924608a6f7d03
+nadimtuhin/tax-calculator,41,open,False,dependabot/npm_and_yarn/ws-6.2.3,dependencies,2024-06-18T18:03:57Z,1,6eaa8dc9c038a97dc060202533d520f0ad6c8682
+nadimtuhin/tax-calculator,40,closed,True,dependabot/npm_and_yarn/semver-5.7.2,dependencies,2024-04-12T08:30:30Z,1,87bb916ce640091d8bdfb69f608c7ec8326a6235
+nadimtuhin/tax-calculator,39,closed,True,dependabot/npm_and_yarn/word-wrap-1.2.5,dependencies,2024-04-12T08:29:05Z,1,6d3574dfa676c035f44a85460b0aa785dc890ca4
+nadimtuhin/tax-calculator,38,closed,True,dependabot/npm_and_yarn/babel/traverse-7.24.1,dependencies,2024-04-12T08:26:58Z,1,2a888d4f7d381472b2952b0bd782e33ac65b5845
+nadimtuhin/tax-calculator,37,closed,True,dependabot/npm_and_yarn/browserify-sign-4.2.3,dependencies,2024-04-12T08:26:58Z,1,c90f3bd31874f3e7314ffcb538c229ccf38be998
+nadimtuhin/tax-calculator,36,closed,True,dependabot/npm_and_yarn/express-4.19.2,dependencies,2024-04-12T08:26:57Z,1,7d397eb4e69c2bb15d543073bfe92fa0316321df
+nadimtuhin/tax-calculator,35,closed,True,dependabot/npm_and_yarn/shvl-2.0.3,dependencies,2024-04-12T08:26:55Z,1,7de820947761f3fb3ff6b0b0200db18bf876ea08
+nadimtuhin/tax-calculator,34,closed,True,dependabot/npm_and_yarn/ip-1.1.9,dependencies,2024-04-12T08:26:55Z,1,03912a468f7f0cae9bf472d7f7c9b50446da51c6
+nadimtuhin/tax-calculator,33,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.6,dependencies,2024-04-12T08:26:55Z,1,db505e56e564a1a8f1f1857e3dfdd87392d8d428

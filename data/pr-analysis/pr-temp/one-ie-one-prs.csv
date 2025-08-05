@@ -1,0 +1,10 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+one-ie/one,11,closed,False,dependabot/npm_and_yarn/vite-6.2.7,dependencies;javascript,2025-04-30T19:11:01Z,1,d47ef2c69199811e9fb50f98c4a6fd0faea20f74
+one-ie/one,10,closed,False,dependabot/npm_and_yarn/vite-6.2.6,dependencies;javascript,2025-04-11T15:33:44Z,1,34f1deb1815798a1381456b2b9d128ab96c34d70
+one-ie/one,9,closed,False,dependabot/npm_and_yarn/vite-6.2.5,dependencies;javascript,2025-04-04T16:20:40Z,1,8eabee2fe354f5c94373e5097f281a3056b857cb
+one-ie/one,8,closed,False,dependabot/npm_and_yarn/vite-6.2.4,dependencies;javascript,2025-03-31T18:24:27Z,1,25b2e748f650965b4131eba92b0a5101b5aca94e
+one-ie/one,7,closed,False,dependabot/npm_and_yarn/vite-6.2.3,dependencies;javascript,2025-03-25T15:05:45Z,1,b7ce6dfdedd881a5e7311e6263d2df5097ce95f5
+one-ie/one,6,closed,True,vercel,,2025-02-14T05:41:22Z,3,bb28f973aae8ffc1eb7b5a97514a3f6e4b9e48f7;ce38d5a4dad5c03968cb92cecf17536837ee639a;810f5d08c46bc22fb483bc2de28635e2955358d5
+one-ie/one,5,closed,False,install-fix,,2025-01-06T19:59:17Z,1,ca7c4d1e2a903b45be4940e4f35cc55fbe03e862
+one-ie/one,2,closed,True,main,,2024-11-19T22:00:20Z,1,d6936962997868f3aa851508e546ae3ff2f1b08f
+one-ie/one,1,closed,True,astro-shadcn,,2024-11-17T06:35:40Z,2,a751bf98fbbc850f2dd8c4506079050e5f42189f;7fa411d4531bb57ee36a5f729af53f92d5f21bc4

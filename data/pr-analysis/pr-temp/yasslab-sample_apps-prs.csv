@@ -1,0 +1,14 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+yasslab/sample_apps,97,closed,True,fix/manifest-link-tree-error,,2025-06-29T13:32:33Z,1,9980a35885e43ea5087b3a433a176ab9cf342965
+yasslab/sample_apps,96,closed,True,fix/7_0/ch03/views/static_pages/home.html.erb,,2025-06-26T02:35:44Z,1,e50067bedd86cdbab5a29088a0b5aa831a3162e9
+yasslab/sample_apps,95,closed,True,update_for_ruby_v3.2.8,,2025-04-14T03:44:01Z,6,e39dfaa10011afaa879bfa1a89966d0921b68f8a;5a323908a56161bbec7333c549eecd551255f856;9acb936b64e1fa0d5b038c8c47cf3bb52f8af9e8;edc261e9af9b7a287685dfa7aeed542eadd89279;3ec9d7e9084e1ae937b7b2844cd853f23d08ffb5;af8fd720882ea5fec219a58281c52e8b5f3c94c5
+yasslab/sample_apps,94,closed,True,update_for_ruby_v3.2.7,,2025-03-24T03:30:05Z,6,0d5501269d3bd12168b44dadfc9f7ccb3ccee335;b1a7ed50a35c7fd79b826f0244653c4fc43133d1;b5b03dd96e31d960ae49b81362316509055cf51c;312df982f4052a95965b8d8e821c1dc39e21c55f;b7e9a93818c5f0efcfedd60b77a7739773587cdc;f99dd4e17def699f1ecd2df028513484170dc5be
+yasslab/sample_apps,93,closed,True,update_gemfille_7_0,,2024-12-18T05:35:23Z,1,db8e0b8f860b0ea2fbd801f1fda75c098db71acb
+yasslab/sample_apps,92,closed,True,update_ruby_version_3.2.5_for_7_0,,2024-08-16T02:17:35Z,1,4d9e443b19da9979dc4d6b8f80c1d763a95106ab
+yasslab/sample_apps,91,closed,True,update_ruby_version_3.2.4_for_7_0,,2024-07-17T02:48:06Z,1,71d84c0465e9c43db382087158e79f515119cc1f
+yasslab/sample_apps,90,closed,True,add_nil_element_condition,,2024-04-04T07:48:54Z,1,147ad085025f3e7a760ddc15efafc5889f741c0e
+yasslab/sample_apps,89,closed,True,fix_readme_for_7_0,,2024-03-27T06:56:26Z,1,6aecfb4a32b77bc7b4f26f9a052ac65b3484d5a0
+yasslab/sample_apps,88,closed,True,remove_unused_class,,2024-03-15T07:14:46Z,1,455940f8bfde945ecf0e0fd82c4ee8eca73e2b73
+yasslab/sample_apps,87,closed,False,patch-1,,2024-03-10T00:56:08Z,1,cf355e5ccb32350c4a5c41270c569327b3857f42
+yasslab/sample_apps,86,closed,True,update_to_ruby_3.2.3_for_7_0,,2024-02-14T04:45:45Z,2,767ad2a51ce622bf554035104da1fc794f0f8a55;231a0e64ce44179acd573f358fb23b00646e2738
+yasslab/sample_apps,85,closed,True,codespaces_adjustment,,2024-01-17T07:56:39Z,8,db401c0e8edc5d997272304028d063ca52ec1d60;e57e9b2f1d7de82c3b108cfee80c06351472ee32;e7ae995ea6e7c1c7878ecc593e089a5da591f69d;5f849d63582a94ad86be519112c78168cd200db9;5d9b998266d49347025d4dfa6f39452632218d18;b3dd2dd0aa04042ac4d116ab5c5833d2ee35d9e9;d5de0fd6e2f060134391ebaabb6bea16f50bcd9f;573a7422f4bef43b3f3b37f8a1f71fbf4c851361

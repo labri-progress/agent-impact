@@ -1,0 +1,12 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+rsscloud/rsscloud-server,22,closed,True,fix/mongodb-getdatabase-usage,,2025-06-25T17:29:42Z,1,f47c096d0e2e0934b6543d3213944c734701a5cd
+rsscloud/rsscloud-server,21,closed,True,feature/remove-unused-dependencies,,2025-06-25T16:41:16Z,1,8a6a0e1bc1ccc84e4960259738476a9f264348c4
+rsscloud/rsscloud-server,20,closed,True,feature/cleanup-logs-and-subscriptions,,2025-06-25T15:12:51Z,1,5c3f2dbc6da71f026cc34fab0e23315f98879f24
+rsscloud/rsscloud-server,19,closed,True,pre-production-cleanup,,2025-06-25T13:58:28Z,1,6fc24df459709a588a28c920d8117ff56e24ca75
+rsscloud/rsscloud-server,18,closed,True,remove-davexmlrpc,,2025-06-25T13:03:15Z,1,d30eeb5ff8369dc8570d6b35e4332cfea978474e
+rsscloud/rsscloud-server,17,closed,True,stabilize-2.2.x,,2025-06-25T12:48:59Z,1,12540c503a675ee6a907744f0ccde68289a1c7dd
+rsscloud/rsscloud-server,16,closed,True,replace-moment-with-dayjs,,2025-06-24T14:06:18Z,1,0aab2eac792f846a0e47070e61e62f3c8a8707ef
+rsscloud/rsscloud-server,15,closed,True,replace-request-with-fetch,,2025-06-24T13:39:02Z,1,e0b575f00078a15f1790fe4085c339cb0a1bb3c7
+rsscloud/rsscloud-server,14,closed,True,update-packages-and-modernize,,2025-06-24T13:14:23Z,1,cd68fc698294f9ec30f8fa8da7ff6eb3bfa2037e
+rsscloud/rsscloud-server,13,closed,True,modernize-js-patterns,,2025-06-24T12:00:58Z,1,2cf97f6ae9153c1d1a30f02a82259881ff7690d5
+rsscloud/rsscloud-server,12,closed,True,issue-11,,2024-05-14T18:23:19Z,1,ba30791c75d43132704ab8d9ee5fffb23a043cf9

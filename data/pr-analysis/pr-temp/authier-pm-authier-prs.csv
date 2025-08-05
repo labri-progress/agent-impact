@@ -1,0 +1,11 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+authier-pm/authier,504,closed,True,new-device-policy,,2025-07-27T07:12:29Z,6,f9fcc44e3fe01ab3e2bf44337be655f49ef9d8e8;eda58bc5f5db35898bb0122e5eb19f71d07a46dc;2927ae58de56ca12d9cee3771f1c3ec41236fc6e;cf8186270513d9e4214186e0f0f6ce8e069b7f12;20bedd6fb2119c71463439b8ba1719508b73036f;21ab4f01ea14436318306ca2352ef5a94a0720fc
+authier-pm/authier,502,closed,False,broken-ci-vite-6.3,,2025-05-03T16:02:19Z,1,5cbffe3b3eb35429049d5d04c7b07a508428dde9
+authier-pm/authier,495,closed,False,mentat-branch-for-493-1,,2024-07-10T14:45:16Z,5,407c5a98155d69327c6b74c61b0834a5afb6e5ba;8e26b5cc7e91ad571577bcd523ee8265568f0091;321344d8580a66b5ed08edd821af6b84b9f0a6a3;67b31a0ebd7c8b12ab452edb84a4b44dbf989ba7;410cb0f1b877ca4e02c61a913b1df50a1ba37b93
+authier-pm/authier,486,open,False,dependabot/npm_and_yarn/backend/class-validator-0.14.0,dependencies;javascript,2024-06-04T11:04:43Z,1,61206d39dbdd87733b04a7725d9e196699318b54
+authier-pm/authier,485,open,False,dependabot/bundler/mobile-app/rexml-3.2.8,dependencies;ruby,2024-05-16T20:28:48Z,1,2d96f3dae1e4fcb7eb62d226f2441282c7f1ee9b
+authier-pm/authier,482,closed,True,fix-totp-autofill-for-okta,enhancement,2024-03-24T16:12:35Z,3,cdfef288e602b3f2c27d11bcc0f0295c2e77c4e7;7748791e870656e2a2a55c16aadcb4a5d4d0f2b8;9fea5822b6278a9b3f8581f94dc67cfe8fcef712
+authier-pm/authier,481,open,False,dependabot/npm_and_yarn/mobile-app/sentry/react-native-5.19.1,dependencies;javascript,2024-03-14T22:04:22Z,1,71bbd7e472c1846f0b185380e1df512f36461b94
+authier-pm/authier,480,closed,True,trpc-browser-switch,enhancement,2024-01-20T00:30:09Z,2,eba57ee2e58539ea873d7d7d1c8a53ddea23a4f5;284139c346550b0a7aab02138e821226330fc887
+authier-pm/authier,479,closed,True,persist-cache-for-apollo,enhancement,2024-01-19T13:37:31Z,5,0aaa628685bc85378695c2c31e8e98ce9c8840bf;5035111da6b98fb91dfb61da34726b9588202cbe;18c2692635cd5935787077855e42465a9b117e46;e5b6eea22abac8160645d95c75fab0a7ca34aa4e;f1e55d77df593d3c63fc2283d23c015615dc377d
+authier-pm/authier,477,closed,True,wip3,,2024-01-04T16:32:21Z,5,3819d6a0361d168740f088e3ebd778cb52d7d19e;7edcfda3504b77d4e6cd70163d041f5ab67c605f;34531106487ff11dabc907e549a10693826a0a39;8cf4205f007e55a5973d527e7b87a386bad4368c;9c60b414ea9408f287a33da365c0e05338b023cc

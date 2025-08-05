@@ -1,0 +1,164 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+anolilab/semantic-release,183,open,False,renovate/major-22-github-actions,github-actions,2025-08-01T15:31:21Z,1,9e185a26cfef3d379c5994357ffdbd804589f5f1
+anolilab/semantic-release,182,closed,True,renovate/github-actions,github-actions,2025-08-01T15:31:12Z,1,357c89a23677935f02dc8a36757c699569d8b142
+anolilab/semantic-release,181,open,False,renovate/lock-file-maintenance,c: dependencies,2025-07-21T02:05:30Z,2,2f510ebbfc0b72b40bd7a0f553e200f92c650c21;b3773872c31bcff566e043719ad1144b12ba27ae
+anolilab/semantic-release,180,open,False,renovate/patch-semantic-release,c: dependencies,2025-07-18T13:36:03Z,1,d1c812c91242b55b559b4e92c4f6a7cde85a4613
+anolilab/semantic-release,179,closed,False,renovate/patch-nx-monorepo,c: dependencies,2025-07-18T13:35:54Z,1,00ae81251ae79e1dbd62452a853e2c9f009ee563
+anolilab/semantic-release,178,closed,False,renovate/semantic-release,c: dependencies,2025-07-16T08:48:43Z,1,1356ddd6c0417d0c4964dcd41a6a861733c3aff1
+anolilab/semantic-release,177,closed,False,renovate/patch-textlint,textlint,2025-07-16T08:48:24Z,1,ad978b9532c1969f3230464165a44f71bc485881
+anolilab/semantic-release,176,closed,True,renovate/major-6-github-actions,github-actions,2025-07-02T16:03:06Z,1,92018575fb59d3088c95a96d27580c6f4e41f51e
+anolilab/semantic-release,175,closed,True,renovate/github-actions,github-actions,2025-07-02T16:03:01Z,1,51faef21608c2c4ebeec4bd3401d4eada9c28db4
+anolilab/semantic-release,174,open,False,renovate/patch-semantic-release-monorepo,c: dependencies,2025-07-02T16:02:53Z,1,851c79a8b0e282a985b7a23306c428b19cde472d
+anolilab/semantic-release,173,closed,False,exclude-dependencies,,2025-07-02T11:43:52Z,3,a4c7a19e1fe726ec40bc53d4c1fcf9e9e206f26f;805a54e0cb0a46f3762bf80924825d58f36b5000;f1ef58777ce853b04926e7bf2620fa981f4e9bc8
+anolilab/semantic-release,172,closed,True,cursor/add-or-update-jsdoc-comments-1891,,2025-07-02T11:02:09Z,10,f19465297dd1fb1410108b6a83d5815f4ca31840;5c3d68881c9e25c6bf1cb37b6860de039711bd8d;a11fb3ac727915a26ac104e421e82222b7558d8c;2d7e921a0e441e70e3ee0989b2b49f1146678a74;92d9264a413c7564ec21a99a1afbd7b301b5a933;60b80e6befee8a09c8cdeb4b962deb55049c0ae9;7d74b6a5e00c8e47606928e12c2158c91f6ea9ef;cd49ff6b2f5f105aefc57ad09732f4352bb72dbb;c2c5e433f45468ba36dd9850a43357bb721cd4cb;fbaf42939934f09bebad5b438a76c6069b43427f
+anolilab/semantic-release,171,open,False,renovate/undici>=6.0.0-<6.21.2-7.x,c: dependencies,2025-07-02T10:28:49Z,1,e94e6430c95f0b8febcd230ff3c473da75515b2f
+anolilab/semantic-release,170,closed,False,renovate/major-24-semantic-release,c: dependencies,2025-07-02T10:28:09Z,1,274f142caa316bfc3a7ce3f01dc6db68364b2487
+anolilab/semantic-release,169,closed,False,renovate/major-23-semantic-release,c: dependencies,2025-07-02T10:28:02Z,1,75885b23d0b1e551da866fbb684be5cf3af18710
+anolilab/semantic-release,168,closed,True,renovate/github-actions,github-actions,2025-06-19T15:54:26Z,1,d6a68ca98d52761e2a2944727983f73c55a0a680
+anolilab/semantic-release,167,closed,False,renovate/brace-expansion>=1.0.0-<=1.1.11-2.x,c: dependencies,2025-06-17T13:30:18Z,1,832bd56b5b021500a1679364d04bc67b0ae6337d
+anolilab/semantic-release,166,closed,False,renovate/lock-file-maintenance,c: dependencies;Stale,2025-06-15T22:55:32Z,2,2f510ebbfc0b72b40bd7a0f553e200f92c650c21;b3773872c31bcff566e043719ad1144b12ba27ae
+anolilab/semantic-release,165,closed,True,renovate/major-46-github-actions,github-actions,2025-06-12T08:06:15Z,1,f0ecb43a6e11d655196dd8e43018432a8c7b70c0
+anolilab/semantic-release,164,closed,True,renovate/github-actions,github-actions,2025-06-11T12:46:37Z,2,0c3683471e67a3c6dceafb2493effa4dde05c4ff;8f3e6771570575df26faaf0382d715b1536ed04a
+anolilab/semantic-release,163,open,False,renovate/minor-updates,c: dependencies,2025-06-11T12:46:32Z,1,b196acb5b51569599295ee291c11d796b038ba57
+anolilab/semantic-release,162,open,False,renovate/patch-patch-updates,c: dependencies,2025-06-11T12:46:28Z,1,e7390984ed99e40415b689c5ead6d9a6e0c5922d
+anolilab/semantic-release,161,closed,False,renovate/patch-semantic-release,c: dependencies,2025-06-11T12:46:19Z,1,55089b0e752142ca8cf70e892edcef8ac52d3677
+anolilab/semantic-release,160,open,False,renovate/tar-fs>=2.0.0-<2.1.3-3.x,c: dependencies,2025-06-09T15:14:09Z,1,1cf34af24857a9d649f4f1c6a41f1d7f13394d01
+anolilab/semantic-release,159,closed,False,renovate/anolilab-eslint-config-16.x,c: dependencies,2025-06-09T15:13:43Z,1,d8a6a1fca0c911239b88e2b55fe04d337c246089
+anolilab/semantic-release,158,closed,False,renovate/eslint,eslint,2025-06-08T01:57:21Z,1,90c53ae44cf92fd9750a4ecbfa73da5d1beb5084
+anolilab/semantic-release,157,closed,False,renovate/patch-babel-monorepo,c: dependencies,2025-06-04T15:48:45Z,1,b4789b59da440e1cccaa5de95a9963d92c820c3e
+anolilab/semantic-release,156,closed,False,renovate/patch-nx-monorepo,c: dependencies,2025-05-19T12:19:40Z,1,d5ff41f79f5ffa1f48a1fbc1e0faea297b45b274
+anolilab/semantic-release,155,closed,True,renovate/minor-updates,c: dependencies,2025-05-15T12:03:03Z,1,aecd993bea43a25b23bec63da69541c12f2a439b
+anolilab/semantic-release,154,closed,True,renovate/patch-patch-updates,c: dependencies,2025-05-15T12:02:53Z,1,1c7e5ab5d29942c73420546f4098ff6f4b962655
+anolilab/semantic-release,153,closed,False,renovate/patch-commitlint-monorepo,c: dependencies,2025-05-15T12:02:45Z,1,f1557b61f4363b4573d2afb86cef66b5a91ee191
+anolilab/semantic-release,151,closed,False,renovate/octokit-monorepo,c: dependencies,2025-05-13T12:26:10Z,2,fde16137d6912c548d5507d0e4d42bcb79fb5755;2de5607921b8911c978880db43bb55174e4d2cba
+anolilab/semantic-release,150,closed,False,renovate/babel-monorepo,c: dependencies,2025-05-13T12:26:07Z,1,10ab29139de11b1528e8a5a1ae96647977264977
+anolilab/semantic-release,149,closed,False,renovate/patch-octokit-monorepo,c: dependencies;Stale,2025-05-13T12:25:23Z,2,4b4e974e3d28f394539cb604f67b1d796af3d5f1;6448462c6c5f1472fe80c61e6cd4f8b8ea0e6b97
+anolilab/semantic-release,148,closed,True,renovate/patch-semantic-release,c: dependencies,2025-05-13T12:25:17Z,1,b7c59ab6da5da76b199a01c9272a4107a0bbc7ba
+anolilab/semantic-release,147,closed,True,renovate/node-20.x,,2025-05-10T15:13:35Z,2,c47de29eb301a8fe436af27caab29859d64c41bc;af5ecee79a01a5cf4708e19ecd4eb34da6f932c0
+anolilab/semantic-release,146,closed,False,renovate/major-6-octokit-monorepo,c: dependencies,2025-05-09T12:16:35Z,1,ec388b4eddb2bc82ddbbd286bdca549e559f3e67
+anolilab/semantic-release,145,closed,True,renovate/major-10-octokit-monorepo,c: dependencies,2025-05-09T10:59:08Z,1,1893a874d91a0f97be1f5e7f7101053640063e54
+anolilab/semantic-release,144,closed,False,renovate/nanoid<3.3.8-5.x,c: dependencies,2025-05-08T12:45:04Z,1,4dd365f77f6c0ddd0bd89dc62f3fea45324feba0
+anolilab/semantic-release,143,closed,True,renovate/major-11-octokit-monorepo,c: dependencies,2025-05-08T12:44:38Z,1,2fb939c96277417d070177dce0220583ef7e2418
+anolilab/semantic-release,141,closed,False,renovate/lock-file-maintenance,c: dependencies,2025-04-28T00:15:56Z,1,b98bc5878a9e840cc244ae0a59623ad9d59f9f84
+anolilab/semantic-release,140,closed,False,renovate/npm-vite>=5.3.0-<5.3.6-vulnerability,priority-critical;security,2025-03-26T19:36:27Z,1,a5f6fd11ab19c66847a2e274577da0296024cfdc
+anolilab/semantic-release,139,closed,False,renovate/npm-vite>=5.3.0-<=5.3.5-vulnerability,priority-critical;security,2025-03-26T19:36:22Z,1,a5d0595c16714663e7831256895a9019d5a684bc
+anolilab/semantic-release,138,closed,False,renovate/npm-vite>=5.0.0-<=5.4.11-vulnerability,priority-critical;security,2025-03-26T19:36:17Z,1,039350adaf6abfefd933586cc32cb3a369134eb2
+anolilab/semantic-release,137,closed,False,renovate/patch-types,c: dependencies,2025-03-22T02:53:01Z,1,089d0395176c60d925172d8143391d3ce5271f2a
+anolilab/semantic-release,136,closed,False,renovate/node-20.x,Stale,2025-03-04T23:36:49Z,1,b9cb03286a1fcfd41016dece1a38be0cc0952fdb
+anolilab/semantic-release,135,closed,False,renovate/lock-file-maintenance,c: dependencies;Stale,2025-02-24T02:13:38Z,1,b98bc5878a9e840cc244ae0a59623ad9d59f9f84
+anolilab/semantic-release,134,closed,False,renovate/node.js,,2025-02-20T18:26:29Z,1,dbd22f12d3a947b5d16a75489f5403915fe165bd
+anolilab/semantic-release,133,closed,True,renovate/github-actions,github-actions,2025-02-12T14:35:25Z,3,8bedf7471c01855edfca4704bc78c7ce2e19d0a9;1c0b264a8dd9ade9d90bed9973e9eace635ed4ba;c75c57b2fb1b4e8e3c4b15da7e6929807729649a
+anolilab/semantic-release,132,closed,False,renovate/minor-updates,c: dependencies,2025-02-12T14:35:17Z,1,79fe0b202301e9d33a5156edd84c66ff37fecb1f
+anolilab/semantic-release,131,closed,False,renovate/npm>=7.9.0-<8.11.0-10.x,c: dependencies;Stale,2025-02-11T11:46:18Z,1,1440919ed29648a0ba1913f47c5f22fe13939647
+anolilab/semantic-release,130,closed,False,renovate/nanoid<3.3.8-5.x,c: dependencies;Stale,2025-02-11T11:45:55Z,1,e9b60aacbc7abf897907d66e098a87e26506d686
+anolilab/semantic-release,129,closed,False,renovate/nanoid<3.3.8-4.x,c: dependencies;Stale,2025-02-11T11:45:36Z,1,f1e72cf7c20d8cb223f6e51edda60812fc1fe42a
+anolilab/semantic-release,128,closed,False,renovate/node-22.x,,2025-02-11T11:45:15Z,1,a8a63d11bf561c29a02b070691d3d267256b55fa
+anolilab/semantic-release,126,closed,False,renovate/eslint,c: dependencies,2025-02-02T01:53:18Z,1,bb658996d05c8ce508dc601e30e253970b41a0eb
+anolilab/semantic-release,125,closed,False,renovate/npm-vite>=5.3.0-<5.3.6-vulnerability,priority-critical;security,2025-02-01T21:08:33Z,1,5642929c00519f76072a55d2741643f8f62a8b45
+anolilab/semantic-release,124,closed,False,renovate/npm-vite>=5.3.0-<=5.3.5-vulnerability,priority-critical;security,2025-02-01T21:08:29Z,1,3a70f3828683b078700cd34ecea2c270a0c5ea4c
+anolilab/semantic-release,123,closed,False,renovate/patch-vitest,c: dependencies,2025-01-29T13:58:16Z,1,5469c44a336ad854312b238e0953f30b789dadbb
+anolilab/semantic-release,122,closed,False,renovate/patch-nx-monorepo,c: dependencies,2025-01-29T13:58:10Z,1,7642a6e896aeff913cf55b94f982362682d52789
+anolilab/semantic-release,121,closed,False,renovate/patch-vitest-monorepo,c: dependencies,2025-01-29T13:58:05Z,1,0a2d91268e9b58ca48b5983ea271fff30ffa49d3
+anolilab/semantic-release,120,closed,False,renovate/patch-babel-monorepo,c: dependencies,2025-01-29T13:58:00Z,1,3fc7bc703b76526d809a083b66d5a88843bd4f8e
+anolilab/semantic-release,118,closed,True,renovate/tj-actions-changed-files-45.x,,2025-01-23T23:35:55Z,1,8f1e4eaa6782f2dce9df7153d8958daafb033888
+anolilab/semantic-release,117,closed,True,renovate/stefanzweifel-git-auto-commit-action-5.x,,2025-01-23T23:35:50Z,1,0ed2e0bfc4084ac7516d235aeed32dc488ca45e3
+anolilab/semantic-release,116,closed,True,renovate/semantic-release,c: dependencies,2025-01-23T23:35:44Z,2,e29b080711072e5534807840e83d58163ed73318;178dab49ef9427ac34b0d90a8dc0063235484480
+anolilab/semantic-release,115,closed,True,renovate/actions-upload-artifact-4.x,,2025-01-23T23:35:09Z,1,c035131b2bb3e1529dd90c5d91cd9f55bf39e70e
+anolilab/semantic-release,114,closed,True,renovate/marocchino-sticky-pull-request-comment-2.x,,2025-01-23T23:34:04Z,1,23eefdf071ac567bfb7b20cbbb1dcc46a475e328
+anolilab/semantic-release,113,closed,True,renovate/node-20.x,,2025-01-22T09:05:18Z,1,93f9e45bf98049398de5385eeb7f274aab14ca52
+anolilab/semantic-release,112,closed,True,changed-states-of-plugin,,2025-01-21T22:39:38Z,1,b0b8500132d1e99df07290f87624e5fc88973c80
+anolilab/semantic-release,111,closed,True,renovate/actions-checkout-4.x,,2025-01-21T14:28:48Z,3,0e4ef72dbb0fecd8b6df6aa8226244bf9c6218d8;993b33d35d2b72611d6579eb36457a6678808b82;bece388a898fa83ae85a80d0fb73eb88024f0fae
+anolilab/semantic-release,110,closed,False,renovate/patch-patch-updates,c: dependencies,2025-01-21T14:28:44Z,1,fbe284abf0c5fba44aad010b5d5f96dc365e8c4c
+anolilab/semantic-release,109,closed,True,renovate/step-security-harden-runner-2.x,,2025-01-21T10:42:03Z,2,e3262c0ed74d4c4cf492d77c04050569605ae2f5;f1e84ccca1dc291663f658bd2227a0eefd2e0866
+anolilab/semantic-release,108,closed,True,renovate/nx-monorepo,,2025-01-21T10:41:56Z,2,09df930268d52d47611a72a8b6df901927e7ce5a;72ded61553f31823b21c14451d408952c4b43141
+anolilab/semantic-release,107,closed,True,alpha,,2025-01-15T18:53:04Z,17,94218d72b21e698f46b96749d9216209782d381a;dc2529a069edc32ffa169c504f65f923526edeca;93b51f9c03503e10f0c0a23dcd55273622b40aa0;cd507f2b77b593d7b8487911fea1a36acc3a922b;5ae3efbb51e30439dfb9453f2a0efcd07d701506;cf5f6f7678b3a40a05a759fa1e67f089c89d7aaa;f2d18dffa56ef8ae4123ea304eabe64be41fd85c;89b69c4a64ecaf15c01a7e3a5027435e71145ccb;6673e69723fd340380250fa2d986e4c37091351f;fa3bdf9abfab33c183dda4411466f88a7b259efc;f6b76a25d2290b89198639d0caef608f0c4baa2f;24abe7355cf27b26f7552a510aa1f4bf92c7305c;2e0630577d4da361791f61fae9469658b9e631f3;4d0a202fa7ed5a7b28645dded7a46bc572795639;f3f1f11a7cc0f9cc73d8505aa96d8940aa16035a;e1264026bd5f8f651f8ce26e55fd55affdfdc3df;0b012a5d21d97f76b7bcd93cb49ff20705d4469c
+anolilab/semantic-release,106,closed,True,clean-package,,2025-01-14T19:52:15Z,12,b45a129553663b534e2f1134840450fe67abd248;7c7d60c5f5923bad8353796cb250ea30e72894cf;a24bc25a2e4e831c3c7188c489bd6df30b0e9d58;eb04155dbdb5e046347b93d5267aea231bca1e09;946265a67fe9c2859c2f94dd7fb7ae7e36993c2f;58d61f21e3e3180d7dba804c575d93943e6f0874;a240aef279b456223ff44168caa15d6205f3f908;5cc2a7c256fc7926fceddf0cef166252cd91f77f;711eb4515edef5b968a0f3186a54665afe60c57f;03036529251611fd2d6562252ca0ab9199afe481;e8130ebbbb66d92bf8dd744912ac89d994f63574;39d56adfcda4b0252b7bca08b12f23e767b6a95b
+anolilab/semantic-release,105,closed,False,renovate/patch-semantic-release,c: dependencies,2025-01-10T15:24:32Z,1,ee509a393bd79a48b0b11d2ed1cdfb56dff1e33e
+anolilab/semantic-release,104,closed,True,renovate/tj-actions-changed-files-45.x,,2025-01-09T10:57:16Z,1,5b4a6620422b0784d138299b2ce0ec774bd25eed
+anolilab/semantic-release,103,closed,False,renovate/patch-eslint,c: dependencies,2024-12-23T11:32:58Z,1,a24897a23aa016c371581bc4be3225e30ded13ca
+anolilab/semantic-release,102,closed,False,renovate/lock-file-maintenance,c: dependencies,2024-12-23T01:30:25Z,1,8dd78925afb6f0a97e73146963bfa8b82cbee4c4
+anolilab/semantic-release,101,closed,True,renovate/actions-upload-artifact-4.x,,2024-12-20T09:29:33Z,1,241dce91ce5878d29b5e39833e4958deee649949
+anolilab/semantic-release,100,closed,False,renovate/patch-semantic-release-monorepo,c: dependencies,2024-12-18T17:21:05Z,1,842096d18c9396c9b1c48d84d82bc532afb90f88
+anolilab/semantic-release,99,closed,True,renovate/nrwl-monorepo,,2024-12-15T20:35:52Z,1,f1748e7102b80b1775b9ac380fa29df9b78dc1ff
+anolilab/semantic-release,98,closed,True,renovate/tj-actions-changed-files-45.x,,2024-12-15T19:50:53Z,2,5ea4485dfc71f09c658434b03aaa501823d21d05;b1e5d1526a6549959f3d9f5f357c891d94227a82
+anolilab/semantic-release,97,closed,True,renovate/step-security-harden-runner-2.x,,2024-12-15T19:50:21Z,2,85e77d0a5e090f4315416153c833558fd25c3b1f;549e5bca422918b60812a68c337eb3b59e880449
+anolilab/semantic-release,96,closed,True,renovate/github-codeql-action-3.x,,2024-12-15T19:49:34Z,2,e371a9273c1c8fc7681359b08372f421e2e5f68d;0f47dafdbcdb88d111d10de618a801e43a41b6eb
+anolilab/semantic-release,95,closed,True,renovate/actions-dependency-review-action-4.x,,2024-12-15T19:48:59Z,1,d831be14ce7a53c806d5ab54c65c11e3b1ffdc00
+anolilab/semantic-release,94,closed,False,renovate/lock-file-maintenance,c: dependencies;Stale,2024-11-11T01:30:49Z,1,272792472997db3640eba41f7e3e88a693c7bc1f
+anolilab/semantic-release,93,closed,True,renovate/minor-updates,c: dependencies,2024-11-07T13:54:42Z,2,a0d7283ef99a59c972b9bbc7a7fb6314eb1643ec;e9770f741c06cfcc71886bcf0704fcb5f6bf1b20
+anolilab/semantic-release,92,closed,False,renovate/patch-nrwl-monorepo,c: dependencies;Stale,2024-11-05T13:55:26Z,1,84c4e217ea2fc4059f5eacf12d73d95cbe16f865
+anolilab/semantic-release,91,closed,False,renovate/patch-patch-updates,c: dependencies,2024-11-05T13:55:21Z,1,9fca011255b8f09326bd3cdab6dc17554cf5dd7a
+anolilab/semantic-release,90,closed,False,renovate/node-22.x,,2024-10-30T17:49:13Z,1,e1644bb8e31612b9ff765f786c094029f39e281c
+anolilab/semantic-release,89,closed,True,renovate/minor-updates,c: dependencies,2024-10-30T14:41:17Z,1,2f2679e07bfdb8a96cd40c775c7461b04fd48600
+anolilab/semantic-release,88,closed,True,renovate/actions-dependency-review-action-4.x,,2024-10-30T14:40:19Z,1,09a639cf7523e61dc16ec4f8c2e600a9fb1c293f
+anolilab/semantic-release,87,closed,False,renovate/patch-vitest,c: dependencies,2024-10-30T11:15:41Z,1,2d1aa54795350c92757e749051251f4a582e8434
+anolilab/semantic-release,86,closed,False,renovate/patch-vitest-monorepo,c: dependencies,2024-10-30T11:14:53Z,1,03f3342c0a1d921b6354aac11482ebafd4def118
+anolilab/semantic-release,85,closed,False,renovate/semantic-release,c: dependencies,2024-10-29T11:41:24Z,1,e07fbf1822e384044b8b5223c9677c3858d5f431
+anolilab/semantic-release,84,closed,True,renovate/actions-setup-node-4.x,,2024-10-25T10:33:34Z,1,ca93bfc0e2258e979fcc7de1d60a306aa38f313c
+anolilab/semantic-release,83,closed,True,renovate/tj-actions-changed-files-45.x,,2024-10-25T10:30:44Z,2,ef68f9daac898b8194f147476a63a14e0a47ee42;fc4d4905b31b453288d40372a15c3dc9d05354e8
+anolilab/semantic-release,82,closed,True,renovate/nrwl-monorepo,,2024-10-25T10:29:52Z,2,88ab07dc0dc86e4a2ce69ecdf5db7ae9f47fcf90;634c4c09e5f4a4f85515b653c42779ef1ad83174
+anolilab/semantic-release,81,closed,True,renovate/github-codeql-action-3.x,,2024-10-25T10:28:54Z,2,3bc9266b891f3c095f4a10926429374c9ed939d4;7264e310c5e5dc777ed8fad9cf9573623a2c4076
+anolilab/semantic-release,80,closed,True,renovate/step-security-harden-runner-2.x,,2024-10-25T10:28:14Z,2,2459e4f3c1e945514c9e1b49c79af558bb97b1ae;d2021f4c5f3d4c9620d3cd68703ce728e0a812d9
+anolilab/semantic-release,79,closed,True,renovate/ubuntu-24.x,,2024-10-25T10:26:53Z,2,4ea0686776f9e5ff7b8d43085f6973f13b9b5872;3f2262588207c9842c8925696f4ba79fa3fb6936
+anolilab/semantic-release,78,closed,False,renovate/actions-upload-artifact-4.x,,2024-10-25T10:26:15Z,2,481b044680c31a74a59e94416a275b255713a4c0;68d84e58ef60e2ffd5aadc01da3cd0735c9da83e
+anolilab/semantic-release,77,closed,True,renovate/ossf-scorecard-action-2.x,,2024-10-25T10:25:44Z,2,f1e459fdb80fd7e0d0d53b38ed476942daca7620;1fbeb6ef98b1ba4b40dee238daa0ab0aac2530b7
+anolilab/semantic-release,76,closed,True,renovate/tj-actions-changed-files-45.x,,2024-10-25T10:25:07Z,2,fd9e523e7e530c04082d37c329c434df308918e4;257f9f329f97213c7e3df9f342f37c36dfb908ca
+anolilab/semantic-release,75,closed,True,renovate/github-codeql-action-3.x,,2024-10-25T10:24:36Z,2,1fae4e89e34018df959d6fab67b93d87aec54ec8;7c66859424ff3cccd04703586956c333f985ffe3
+anolilab/semantic-release,74,closed,True,renovate/actions-upload-artifact-4.x,,2024-10-25T10:24:07Z,2,b00e84f50f1a71448865ecd11db346fb8ed15618;6df0262d790307e8ce52b0887b993e986763b395
+anolilab/semantic-release,73,closed,True,renovate/actions-dependency-review-action-4.x,,2024-10-25T10:23:14Z,1,236a2e213d6f86cc4736c2c24c17e23caf88474c
+anolilab/semantic-release,72,closed,False,renovate/node-20.x,,2024-10-25T10:22:16Z,1,cdb990527c62d60f658bfb45e40f61253e6cf145
+anolilab/semantic-release,71,closed,True,renovate/actions-checkout-4.x,,2024-10-25T10:21:55Z,2,0a2eef89dab2a7b034b72fef4cc58fb6db21255a;69bdb8a99114ee724e4b2cc735a2f9f5e0c541c6
+anolilab/semantic-release,70,closed,False,renovate/semantic-release,c: dependencies,2024-10-03T12:01:55Z,2,5fd110ab1445d5851ebcf4b21ea15a3ac6818bba;f50a148c6ab53f72ef87d1022e41d56113e71682
+anolilab/semantic-release,69,closed,False,renovate/babel-monorepo,c: dependencies,2024-10-01T16:38:28Z,1,acd7681eb83af6fc6949b289731e4f66f94dbe0c
+anolilab/semantic-release,68,closed,True,renovate/actions-upload-artifact-4.x,,2024-10-01T16:38:25Z,1,a178b53d97fb1e4cdc254122e1fea0f9485f8f28
+anolilab/semantic-release,67,closed,True,renovate/actions-checkout-4.x,,2024-09-27T13:15:23Z,1,da9aa1c0da50e314c526715efcabae43b42048f0
+anolilab/semantic-release,66,closed,True,renovate/patch-eslint,c: dependencies;Stale,2024-09-27T09:37:23Z,2,1410cb86162ab2bbc159d07c7e8fc35ba5685e11;c1125bdfec57ac65ee4d399435186f23b7a8cbaa
+anolilab/semantic-release,65,closed,True,renovate/actions-setup-node-4.x,,2024-09-27T09:37:19Z,1,b990cad923558aac74b36e520f8b0da1b98f8efa
+anolilab/semantic-release,64,closed,False,renovate/patch-semantic-release-monorepo,c: dependencies;Stale,2024-08-20T14:17:00Z,1,acf565e6aa5abc9d64dbb27bb7092c35d5ddbe54
+anolilab/semantic-release,63,closed,False,renovate/patch-textlint,c: dependencies;Stale,2024-08-13T13:16:52Z,1,05b1e4833e295dfc6efc74ad7bfcd5b6279c3fc4
+anolilab/semantic-release,62,closed,True,renovate/tj-actions-changed-files-44.x,,2024-08-13T13:16:49Z,1,0a24072a770ab3e6c5e43769eb79905be8964032
+anolilab/semantic-release,61,closed,False,renovate/patch-prettier,c: dependencies;Stale,2024-08-13T10:33:53Z,1,bd9c0aa4ee254b50b8ceb40227dbe48a6d7a6105
+anolilab/semantic-release,60,closed,False,renovate/patch-babel-monorepo,c: dependencies;Stale,2024-08-13T10:33:49Z,1,932df73747a2ac85bc195d9c0adfe43d41366943
+anolilab/semantic-release,59,closed,True,renovate/amannn-action-semantic-pull-request-5.x,,2024-08-09T13:41:44Z,2,8b26549ded113da1293996b87ff06a6d45a8c797;7c29cc098dedf75505c3a699fd5a70a1345eec35
+anolilab/semantic-release,58,closed,True,renovate/actions-upload-artifact-4.x,,2024-08-09T13:41:42Z,1,81d28db1fe8a7f1849c3fd486eb1456ece21ab39
+anolilab/semantic-release,57,closed,True,renovate/actions-setup-node-4.x,,2024-08-08T15:05:40Z,2,fba30041c530a000efcec634c33d76d6a2fc317b;e0cfff2e32b7a1e067b6e2e5d3b4dd237f0588ec
+anolilab/semantic-release,56,closed,True,renovate/actions-dependency-review-action-4.x,,2024-08-08T15:05:38Z,2,3dc81fa299f19f8fcbcc611fca117c1f0ed879bf;6a88bdffb50bceb6b217ff6ceda2a2a96e10117f
+anolilab/semantic-release,55,closed,True,renovate/lock-file-maintenance,c: dependencies,2024-07-01T01:03:45Z,1,0af994bf6ae3497793f63615b670901fc4b90964
+anolilab/semantic-release,54,closed,False,renovate/nrwl-monorepo,c: dependencies,2024-06-19T15:14:27Z,1,00b8d849bf7d8d3b4a63321652f5c285dac27a3d
+anolilab/semantic-release,53,closed,False,renovate/eslint,c: dependencies,2024-06-19T15:14:23Z,1,1a3b5ca6a78d8df1ab82b909c4266c1e311ecc3d
+anolilab/semantic-release,52,closed,True,renovate/actions-dependency-review-action-4.x,,2024-06-19T14:20:56Z,2,4f1780cb6468d2ba95ad5416f0231500455338b4;03aaf50c1f52b6739c6945c25fb0c1ae8003ffd7
+anolilab/semantic-release,51,closed,True,renovate/actions-checkout-4.x,,2024-06-19T14:20:54Z,1,8d2ee7932851ff1f5a01d6f4bd6f18a1c2d3be41
+anolilab/semantic-release,50,closed,True,renovate/github-codeql-action-3.x,,2024-06-17T10:16:53Z,1,a20eeb59dbe005b104d71cb51079b90436635c70
+anolilab/semantic-release,49,closed,True,renovate/tj-actions-changed-files-44.x,,2024-06-14T12:07:13Z,1,5326c95d4cf07f4fc8ef86ae16c5ac88f26f0aaf
+anolilab/semantic-release,47,closed,True,renovate/pnpm-action-setup-4.x,,2024-06-13T12:33:40Z,2,6b00bc47623611a7ffafd059669ae4eb9c7bb093;312309379891aaea6b472e5d605c2e76d134230a
+anolilab/semantic-release,46,closed,True,renovate/step-security-harden-runner-2.x,,2024-06-13T12:33:38Z,2,73e6d844faa13aa8c4de1ab54ed4f2d8dbba4001;6bb7b1a9d45cbb3523edbfc221225bcdc9f47a65
+anolilab/semantic-release,45,closed,True,fix-matrix,,2024-06-11T17:31:18Z,5,d516c4a8d25fdae3a0860b2bfdc776bd0a5dd663;70c03ec07a5d4ee15224602c68fcd2c861a4cee6;254a19bb16d97d517423ea04bff5e5a23ea2bcf4;f9d3a61e76cf280be0357236b2f93155569032b9;f2e134f8cd8c106be204993865e4a129fac07a77
+anolilab/semantic-release,44,closed,True,renovate/patch-patch-updates,c: dependencies,2024-06-04T15:04:51Z,1,a33bd799921d2dffb8986536fedb7e32460c3736
+anolilab/semantic-release,43,closed,True,renovate/patch-nrwl-monorepo,c: dependencies,2024-05-31T10:43:28Z,1,1a9ade2f2ddb883a0d6737af7b01d083d476c25d
+anolilab/semantic-release,42,closed,True,renovate/minor-updates,c: dependencies,2024-05-27T15:50:59Z,2,25b7105695f7c934c41dd5134d15a31fd900edcd;d78d6d8aa110295d8c5c6c1faf3e8a8dc541d1c5
+anolilab/semantic-release,41,closed,True,renovate/actions-dependency-review-action-4.x,,2024-05-27T14:01:43Z,1,9eb2cb9cbdee6bbc6184d38e0e038e7b24a1457c
+anolilab/semantic-release,40,closed,False,renovate/patch-semantic-release,c: dependencies,2024-05-27T14:01:38Z,1,a49317b20c54cab2a39924f1baed8b8ab5f9c3dc
+anolilab/semantic-release,39,closed,False,renovate/patch-secretlint-monorepo,c: dependencies,2024-05-27T09:39:10Z,1,5e7cbea02df572b9c7fc7f437d863477ec31c2d0
+anolilab/semantic-release,38,closed,False,renovate/patch-semantic-release-monorepo,c: dependencies,2024-05-27T09:39:07Z,1,4c9bf733e8342300e2e538a445b3632dfab351f5
+anolilab/semantic-release,37,closed,True,matrix,,2024-05-23T17:13:43Z,1,8a870a2729323e662a9f5348b337f9c836c28fc7
+anolilab/semantic-release,36,closed,False,renovate/major-12-semantic-release-monorepo,c: dependencies,2024-05-23T13:08:28Z,2,1bf879611d70bcd8a989880759b1bd6a9444a0f7;4acdb42f1377a770c7801809c84c9ba444c784f1
+anolilab/semantic-release,35,closed,False,renovate/major-13-semantic-release-monorepo,c: dependencies,2024-05-23T13:06:54Z,1,ff71ac26975f35084e79476042828d35c06eaeb1
+anolilab/semantic-release,34,closed,False,renovate/major-9-eslint,,2024-05-23T13:05:19Z,1,5adfcd2980047e5f388818739393c1d3cebb7323
+anolilab/semantic-release,33,closed,False,renovate/major-8-semantic-release,c: dependencies,2024-05-23T13:03:57Z,1,3eb1728c87d27a253be3db906420b9fa157cc2dd
+anolilab/semantic-release,32,closed,False,renovate/node-20.x,Stale,2024-05-23T13:01:09Z,1,999a61748d37febd19eeb79cd0688abbd121092b
+anolilab/semantic-release,31,closed,True,renovate/ossf-scorecard-action-2.x,,2024-05-23T12:55:20Z,2,5f70bac0a296894d5ccad74924a0f259220df76e;37bff4aab97212a5130020115e9aa25cd05aa09a
+anolilab/semantic-release,30,closed,True,renovate/lewagon-wait-on-check-action-1.x,,2024-05-23T12:55:17Z,2,911788193f23d66ef70e1d3da79590e5f9dba0cf;7329a4fb66c27ad03790ce78a908a6a8659efa12
+anolilab/semantic-release,29,closed,True,renovate/actions-upload-artifact-4.x,,2024-05-23T12:52:35Z,2,cd32a3197afbda9f7c8d8fe892d3a773abab1282;3d607a7bf7230c401383faa6c9ec55e96d6654f3
+anolilab/semantic-release,28,closed,True,renovate/nrwl-monorepo,,2024-05-23T12:52:32Z,2,d4b6b3097d6fe3583d23f01c15950bec78bf1879;046bdaab05eede5bc56868817e8cc82bec6f5a2b
+anolilab/semantic-release,27,closed,True,renovate/ljharb-require-allow-edits-digest,,2024-05-23T12:52:30Z,2,9c4978c56886c75a85f0f54dad4e7ea8ba6afb47;fee4d0ed4da3597492b4931f0a91607c31c9e589
+anolilab/semantic-release,26,closed,True,preset,,2024-05-23T11:37:14Z,11,b80ef5eb74aaa7f02aee928034bb796508a742e1;3ab4f6eaf2caadde80a0db7539c06f2c6f926f82;34794d465fd7a0888bed73d6d3e6ef2aed6ef060;0e14bc1fad6ddeea8dda951b0573aec008b61576;c792c18a38c28ee1af3ccd53d3fe70fc059fff04;cc3339798fa390e3a2636c13159c703bc1b9665c;30a833982476bb88888a84c80fd499c33661e631;4ae73ea8c37af52b587f1df794c9b324ab1cfec2;57930124620a46d0fbd28b375cf1e090e8323897;566c71933440b8499a316ee12f6357ec94459fc7;3da77f84db18648225736b18a8212bf835f357c8
+anolilab/semantic-release,25,closed,True,pnpm,,2024-05-22T20:01:04Z,4,4f40377a73b82607eff14342de3d609583f39361;ba9e10d83d2636a3f364d4737f3c9867ae153dc7;1aa691b3092521d2568b4f94b82cf53f98836dfe;e919c696429262180bddd27a5396cc57f3a64bbe
+anolilab/semantic-release,24,closed,True,readme,,2024-05-22T19:42:21Z,1,ca4a29337aa552327e81509bc843bb0b40622f55
+anolilab/semantic-release,23,closed,True,node-22,,2024-05-22T18:49:14Z,3,aec9233d4b710e46a570cdb79620ca87eac32d64;0264e3331471a9e306c2e93773df5b364a66af79;582d2169491ff6e15f41419a96258da496d6f1ba
+anolilab/semantic-release,22,closed,True,fix-urls,,2024-05-22T18:49:04Z,6,b93c937b211c9424aee9375353149844e977dcc2;47e29c789e5b9675012c814f56f13767dba7b3aa;9b7f1f1def8b802d0246c0794a7d6427fdb1b72f;00fb614d9a7ee565d44045a50cc08bd43f2f795c;a9fede9e357bcb7c294f5c0388288d5cec3b2fbb;2a20a63c7193d68cb0762c87bf2282bac31b353c
+anolilab/semantic-release,21,closed,True,renovate/actions-checkout-4.x,,2024-05-22T13:36:54Z,4,5fce951d4ed0ac8d665cff284f19ed9b9ba72073;5f1a951dc4883f25cc6ddfb342a86b253eb174bb;dbed964b9fa7cddc1bdce83df26a8e3d5740c642;cfa3365ab478bfffb4ffd516842103628dec7315
+anolilab/semantic-release,20,closed,False,renovate/actions-cache-3.x,,2024-05-22T13:36:50Z,1,86a156a45d2c7fb97e543f6da12e42d25f2aa167
+anolilab/semantic-release,19,closed,True,multirepo,,2024-05-21T20:27:34Z,12,c460ff6d9bbd03c117b4e9bfda5ac2b808b4285d;e0fad619e51bc0fe6c00dd4ec638923f9ca905f4;f7e21cb4527d604b7110aca485b1232bce0e95f8;8ec9ddc5f4cc52a178d7dadeac601091b11bed64;8e84ca13faf0c2ea489cadc9e086e3e7a201d1c0;d59a4561d77723a3e3a2af5a10d2e77fd47f9da8;3e5b50787e4c4dbe0b8b205fca71fdc57085e7cc;ad4b580ef740c3c0a1415f26e3b1be5e3b761dc1;2e35481e5f33c43c5d0b3750681e9387c1fcbf8c;8002daa9ddb0c34d2e2bfb7ec1f6b31ab5635cbd;65471177e59b8cca47ea8184c1aee313da0a1eac;260c2cdebc7a13f78f04bdea8a88d128db476441
+anolilab/semantic-release,18,closed,True,update-deps,,2024-05-14T22:11:00Z,1,0e8b91404d0417c148256fc6c6843c162597cdb5
+anolilab/semantic-release,17,closed,True,dependabot/npm_and_yarn/vite-5.2.8,c: dependencies,2024-04-03T17:55:15Z,1,45230393f77eb420abfe7fe5d683bc3530904d87
+anolilab/semantic-release,15,closed,True,dependabot/npm_and_yarn/vite-5.0.12,c: dependencies,2024-01-19T23:06:46Z,1,eaeddfa78d8235f37ea89ce7fe8077f63ccba852

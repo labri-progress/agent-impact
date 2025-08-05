@@ -1,0 +1,215 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+tscircuit/circuit-to-svg,293,open,False,codex/add-visualization-for-pcb_groups-with-annotations,codex,2025-08-02T13:58:39Z,1,39d96cdf4c940259fdfeb49c683bdba9b2d3f2d8
+tscircuit/circuit-to-svg,292,closed,True,update-footprinter-dep,,2025-08-01T11:11:29Z,7,6bebadffbeab4d8dffc4d4366d076bc8ab8ce426;9a6570324b71af5a82c1a16b0fccdfdbcb8f12c5;11ebdf2107d8a08ec6739f19dff30acbaec61613;9c702ca1940989949ffe0435f51937194e58bf2e;6d6ac461d70c4f0736853deb3afa51d586dd2738;17241f0dee32878d76483506b0e2e16d8b863e28;8560494773b5f685082b2d014c5cb6f8476f5a24
+tscircuit/circuit-to-svg,291,closed,True,codex/add-support-for-rotated_pill_hole_with_rect_pad,codex,2025-07-27T17:49:38Z,3,1403bef06ddba8546b1f3d080611e4bad35d5509;cb7795c1896d119ccca483faec2eafbaf2b7bf25;91afca5f6d7486caa1985057ff69b805d0239a0f
+tscircuit/circuit-to-svg,290,closed,True,main,,2025-07-21T20:56:45Z,1,535d8b911b84e1a9393990590e819f647c5271e9
+tscircuit/circuit-to-svg,289,closed,True,main,,2025-07-20T17:25:39Z,6,50cca6b81c2f1e63f92d6cd28ec5bb12aaf24acb;f69cf16e3713b40c295f20d45fb022249b0c40d9;260d37ea11a0a8faa78ec171f86ab3e21d341d48;c3fdbc81cfd3a774ad950f3eda1263a54b341faa;2710ad6fc47ecb5b21b380a9e66bd3da0a3a6e21;0a42d7910dc0f2be4bf29e832aaaecf7eccc7d06
+tscircuit/circuit-to-svg,288,closed,True,codex/add-polygon-shape-rendering-support,codex,2025-07-19T13:31:55Z,2,8a57bf21323822a3c20205af7c4b69d639a175a3;ada09b29da66ba01f61e18e0021a09b49e7d8e6a
+tscircuit/circuit-to-svg,287,closed,True,update-dep,,2025-07-18T17:27:43Z,1,94aa02cab52c7e3cd69ffed894f15f90553f5ce8
+tscircuit/circuit-to-svg,286,closed,False,update-footprinter,,2025-07-18T17:12:01Z,3,3ea33a560e670239e6ff53f1cd430022bd276abe;86b26feeacc57d67b80c86149b73e9230bab7a7c;1275f1d7f160f44d73bbab76cba70609559a1e92
+tscircuit/circuit-to-svg,285,closed,True,codex/add-schematic-port-hover-group-above-trace-hover-out,codex,2025-07-15T00:37:27Z,1,68e5ffcfa90ed221f567c73acf6c82f81f3e10b0
+tscircuit/circuit-to-svg,284,closed,True,main,,2025-07-14T09:09:48Z,2,7a22ed67adc717c01780b10e7c933b62115766d5;0cc9ff551582e2b9a874a5e9a22729599f8af3c5
+tscircuit/circuit-to-svg,283,open,False,codex/draw-x-at-disconnected-schematic-port,codex,2025-07-12T04:13:58Z,5,7f05c1c52f530d77932ab11b1f023b9f0ad5d726;712c1500c1a8b60559d1371be31bb0a87509d543;e7d598b5dad47c035cdd54aa42863d6356e73c74;ba931866b4fc185d508a498a0a2448767bd57ac2;374625332e09f003f02413a07ff07b6775257b6c
+tscircuit/circuit-to-svg,282,open,False,codex/add-support-for-schematic-symbols-connection,codex,2025-07-12T00:32:21Z,2,6a276049451d1f68500eeb66021f1911a99fefcf;e6c87d9e79e916d68dbc134a256916a86b39b143
+tscircuit/circuit-to-svg,281,closed,True,codex/add-transparent-rect-for-hover-events,codex,2025-07-11T23:58:13Z,1,f29144e6b497f5efdf259d86ba5c6c240f3c3fc6
+tscircuit/circuit-to-svg,279,closed,True,codex/add-package-version-attribute-to-svg-tag,codex,2025-07-07T22:15:51Z,4,92e03a255ad0ce2743147520278e85ca1d8a7ffc;21775450b817ae6b2b794114eeb814a74f94a302;8e25654dc8ca42b3aae4571beb1c9bdb5d791279;d30a5d4b57f4b64b158ed63e3f94450c4534b7d4
+tscircuit/circuit-to-svg,278,closed,True,main,!⭐⭐⭐⭐,2025-07-07T21:36:58Z,2,707d8f737d35a715a03d9643c18aca8b6ece992e;9cf0f598a2e03c1e89964a10584eea34bfec3447
+tscircuit/circuit-to-svg,276,closed,True,fix-overline,,2025-06-29T16:50:09Z,2,037f202dfe1e08f7186160ecfada1e9e26008a51;0d40f7be2465112ba93eb61c7524d182e8a6204e
+tscircuit/circuit-to-svg,275,open,False,mbravg-codex/round-svg-positions-to-1-decimal-place,codex,2025-06-29T16:21:34Z,1,44d4206fc23baba86b418e2b983ece20511f18e8
+tscircuit/circuit-to-svg,274,open,False,3abibx-codex/adjust-overline-height-for-n_-net-names,codex,2025-06-29T16:08:59Z,2,d81b05fadf1e84f705b94115d2238e43ea09fb53;dec5ed1d2c2b64938924fa9ca3ac62977af4304b
+tscircuit/circuit-to-svg,273,open,False,codex/adjust-overline-height-for-n_-net-names,codex,2025-06-29T15:59:52Z,2,6107ab5d69d9df1b41da0a0d6ec6e79ddda3e037;a3c510944e52cd834866194361b589891d557701
+tscircuit/circuit-to-svg,271,open,False,codex/round-svg-positions-to-1-decimal-place,codex,2025-06-28T18:30:21Z,1,d339044259564e644b6cf0c589db33db85d3bb2d
+tscircuit/circuit-to-svg,270,closed,True,main,!⭐⭐⭐⭐,2025-06-27T19:46:08Z,1,c60a0313db16680952f092c2cceb3d3a97be216e
+tscircuit/circuit-to-svg,269,open,False,codex/create-group-around-schematic_port,codex,2025-06-26T00:35:37Z,2,3d3e6c8fed8cf37f297fa9c92425a07c490bf68c;bf185c7f09edc694f0d379f28646576fced5ed97
+tscircuit/circuit-to-svg,268,closed,True,codex/update-pcb_silkscreen_text-for-new-line-support,codex,2025-06-25T22:37:03Z,2,3c5073d379095bf6ff4f09c522ed64ca5e7f6a2f;0051dd395fa61499ec7299e280717acd91f77193
+tscircuit/circuit-to-svg,267,closed,True,codex/remove--n_--and-add-strike-through,codex,2025-06-24T17:45:13Z,1,6cd9a88bbfc4092cc146bba6238c5c722badc748
+tscircuit/circuit-to-svg,266,closed,True,codex/remove-port-circle-for-connected-pins,codex,2025-06-23T18:36:28Z,2,ae44148e06f851bd8d1ce424490c22e39c5256ea;864ca3ee91986d6863af94f39191f9687b08a00a
+tscircuit/circuit-to-svg,265,closed,True,codex/support-newline-character-in-schematictext,codex,2025-06-23T11:34:01Z,1,08fe0d070a0e0e076f48d427688fa3b2bb969617
+tscircuit/circuit-to-svg,264,closed,True,codex/fix-trace-layering-issue,codex,2025-06-22T18:05:15Z,2,1cecc76afd6c585f40de9d0971c1d5e939311dd4;cf52328b71fe7cb3da00dbae0aba1a8bda2a4efd
+tscircuit/circuit-to-svg,262,closed,True,codex/add-data-software-used-string-to-svg,codex,2025-06-21T17:11:14Z,1,b6a7441a8d8d4e910962c347cdb8c5e60835ff6b
+tscircuit/circuit-to-svg,261,closed,True,main,,2025-06-21T17:07:53Z,1,e3d266e4cc0706579590041ef85504579ff8de49
+tscircuit/circuit-to-svg,260,closed,False,codex/fix-inconsistent-stroke-size-in-create-svg-objects-from-sch,codex,2025-06-21T13:52:55Z,2,6dd06828a14cda7dd4fb6bf0fe28a218a525aa34;f9710dd1ad49f4e3d2aded438dba265e961392d9
+tscircuit/circuit-to-svg,259,closed,True,codex/round-caps/ends-for-schematic-lines,codex,2025-06-16T17:17:08Z,1,964e8ca0d953f4c23fa482fa95e1bc38b49ef6c0
+tscircuit/circuit-to-svg,258,closed,True,codex/fix-inconsistent-stroke-thickness-in-schematicbox,codex,2025-06-15T18:02:43Z,5,e7fb13a9e11a872517680f54cca90d6553eda81c;af780b0d858ab7b9746b9e979b656d56f8683b46;a5688fb39f582e6baa6dea110dc41dbf4e694627;b000d33169595cfdd1ff988f89e658f1655a7359;289c489bdcf39267b6a8206979f64fbedfbb91a5
+tscircuit/circuit-to-svg,257,open,False,seveibar-patch-2,,2025-06-15T14:31:01Z,1,4f44ce7b093410c8c731a36491d99a2240fc03e9
+tscircuit/circuit-to-svg,256,closed,True,bound,🙋 Bounty claim,2025-06-15T07:02:13Z,4,0c8f8f40a41020bca029a35a451ebea9aeeaf2c1;c0c6256e0c1427d674c5c056ac2b7fb514d3f33c;a3e5798ca026fd49e6f9dc4b08762bfcb7885555;784c7d6b0d2c8c16bc830250439605a44a98c0f3
+tscircuit/circuit-to-svg,255,closed,True,codex/fix-color-inversion-on-path-junctions,codex,2025-06-07T19:14:04Z,1,8ed6ce9ed21aba0dc2a109dda6dd9de6beb97a35
+tscircuit/circuit-to-svg,254,closed,True,s6w4og-codex/fix-issue-with-ground-and-vcc-symbol-rendering,codex,2025-06-07T14:43:12Z,1,2ee8f29409334497872780e8c8ae6cdceb05038f
+tscircuit/circuit-to-svg,252,open,False,6gwdym-codex/fix-issue-with-ground-and-vcc-symbol-rendering,codex,2025-06-07T04:48:03Z,1,a4b728c6da505fa1e4fa2a02011a6795660d2240
+tscircuit/circuit-to-svg,251,open,False,at2tnp-codex/fix-issue-with-ground-and-vcc-symbol-rendering,codex,2025-06-07T04:38:49Z,1,0b53b3cb1c125d5ed509a369e98eebb8fdb3da0d
+tscircuit/circuit-to-svg,250,open,False,mz5owx-codex/fix-issue-with-ground-and-vcc-symbol-rendering,codex,2025-06-07T04:29:01Z,1,6bf3522020e5b1f5b825d2e818fd086cf7d93aba
+tscircuit/circuit-to-svg,249,open,False,codex/fix-issue-with-ground-and-vcc-symbol-rendering,codex,2025-06-06T20:54:45Z,3,341bd837aed59404de3194d5174569847fa845c1;e3b4bd7776c16abdeca518e5490733d16bda9ac2;e6bed7cdde8b5d559f226677c0a1146a1a4e641d
+tscircuit/circuit-to-svg,248,closed,True,circlepad,,2025-06-05T15:53:31Z,5,2208000d6b3b7f533942f6a1b21addecdcc1d3d4;c602bcd5c589f1f9f1105af944b267ab2f1b1036;2001e18d75b732cbdb2a8f5b6dd4fac1e269f4c7;45cc200cd591ac759cae3f601c3dc93f0c5c6002;825be625f1e4bac9813343e0f2b3a16c06274270
+tscircuit/circuit-to-svg,247,closed,True,codex/improve-readme-usage-section,codex,2025-06-05T07:05:06Z,1,543d2412b65cb73fb6d26d7bd6aa16fadd22e724
+tscircuit/circuit-to-svg,246,closed,True,codex/ensure-traces-are-covered-by-soldermask,codex,2025-06-05T06:32:26Z,1,647b7152b20e8aa123b7287009f356f3acf9999f
+tscircuit/circuit-to-svg,245,closed,True,codex/adjust-svg-bounds-for-convertcircuitjsontopcbsvg,codex,2025-06-04T19:00:09Z,2,bf7c249c2963a9a8b21e0e011c92633ec622a526;93cebd7dca8a70268e6056b70da3195a842ab527
+tscircuit/circuit-to-svg,244,closed,True,compblack,,2025-06-04T16:45:30Z,3,2eb593480e850b2fec2cec46fdde6c26a83d1cee;1ea7d69b612837eff5ae2312af01643d0d2ec7de;0842f0d70a1be4da938b89a07d1d595b67731c48
+tscircuit/circuit-to-svg,243,closed,False,remove-black-box,,2025-06-04T16:32:47Z,1,7cef5ca61f26dd1a4c72f69e0d9f8f1343c52052
+tscircuit/circuit-to-svg,242,closed,True,poly,,2025-06-04T15:09:25Z,2,3e0e1ab09ed9f73426ca8328c62b5e82c3f29d6f;6ac2fd44420c16bb48d9a2abcde55da5fdee1bdc
+tscircuit/circuit-to-svg,241,closed,True,codex/add-coloroverrides-option-to-convertcircuitjsontopcbsvg,codex,2025-06-04T06:45:25Z,4,268c1685bffbc7cb85ef4dc7b055bf21ce137376;653dd10f6d24cc7cb0a6be46a1773e97821b4210;7143dafa207e60af7b903174d6d8de7b3bdb4201;11fec2067e7eb0ad748badfe2ef08f4f66fa48ff
+tscircuit/circuit-to-svg,240,closed,False,polygon,,2025-06-04T04:40:37Z,6,68262b73d29932339b1dc9d67d0fc9e7df252c11;35a9c1d75ed8f18254ffa6452b823253aa7df3da;5c7bffd0fc2e8d9427da95e9465467d619de3733;7c45d4f932e66fa99e52f901d6878fcef7179b63;a90bdb29fd8be5d438b6cacc9ec6aa732ee43e80;bb3b3c0aec60d6133101a957cf811dfd6f2d3118
+tscircuit/circuit-to-svg,239,open,False,codex/add-drawsymboldebugboxes-option,codex,2025-06-04T03:44:03Z,1,a65594906c45f03cfd806a36d08ae8fa9de9bfdb
+tscircuit/circuit-to-svg,238,closed,True,codex/add-drawpaddingoutsideboard-option-to-convertcircuitjsontopc,codex,2025-06-04T03:32:59Z,2,b1725d9d4e7e9c13c0c9932b81a720821b0b4370;51883f8e768a326009cf4b4385f926f6ae13eabe
+tscircuit/circuit-to-svg,237,closed,True,codex/add-background-color-option-to-convertcircuitjsontopcbsvg,codex,2025-06-04T00:07:02Z,1,ebefa9c838871ae58e425631806a7cf8e489fa78
+tscircuit/circuit-to-svg,236,closed,True,main,,2025-06-02T16:53:48Z,3,90e46bc0e653ad28d7caeaa78368c63aea2b705c;b6abe15df19798c8142b60cdf7feeb0445d9936a;84365754068e193f91fcb1824163c9d6a138adaa
+tscircuit/circuit-to-svg,235,closed,True,main,,2025-06-02T16:19:43Z,2,a2c0df4a53c5ed7d89f9d7aa1484d0cd381d6b3a;7cd21c207aabaa375fc1985e2c1988ced16a2543
+tscircuit/circuit-to-svg,234,closed,True,main,,2025-06-02T14:36:05Z,1,3752b4e2ac4f1daf61cff93d3a3c74550d0cf745
+tscircuit/circuit-to-svg,233,closed,True,circless,,2025-06-02T02:53:06Z,1,bb3ca1146c3dedf6be4bf600ef47b5352ec1958d
+tscircuit/circuit-to-svg,231,closed,True,circle,,2025-06-01T18:10:33Z,2,3834b4ce8fab56ff1d839307cb34464e2b90a7cd;04419e9b9fc24f85c89e15ec06da56f5948bea27
+tscircuit/circuit-to-svg,230,closed,True,dep1,,2025-05-31T17:33:29Z,2,171289df4999af861338864fe6a193b097121fd5;4d1b4564de728a489ef219540d425ce27b7b1398
+tscircuit/circuit-to-svg,229,open,False,dep,,2025-05-31T17:29:05Z,1,77b082078c3691e72b9088f8349e0ba7e5598eaa
+tscircuit/circuit-to-svg,228,closed,True,codex/add-matchboardaspectratio-option-for-svg-conversion,codex,2025-05-31T01:41:10Z,1,be467f9269a0793acec0359f56f05d9d1333a40e
+tscircuit/circuit-to-svg,227,closed,False,hh4ool-codex/add-support-for-layer-options-in-convertcircuitjsontopcbsvg,codex,2025-05-31T01:30:14Z,1,ff27fdd9e7523ddb591d77875ee67d3bf68334b8
+tscircuit/circuit-to-svg,226,closed,True,by4dvy-codex/add-support-for-layer-options-in-convertcircuitjsontopcbsvg,codex,2025-05-31T00:37:01Z,1,9604d940c37d3eebc8263ad293804495f6065e91
+tscircuit/circuit-to-svg,224,closed,False,codex/add-support-for-layer-options-in-convertcircuitjsontopcbsvg,codex,2025-05-30T22:44:12Z,1,a6e10d68105194bde2648308cdff083666e37721
+tscircuit/circuit-to-svg,223,closed,True,main,,2025-05-30T12:54:59Z,1,ccab46fcc5aa0025ea91ec767c57069cec31d312
+tscircuit/circuit-to-svg,222,closed,True,main,,2025-05-27T17:02:11Z,3,9f0b3a191d5300a0b2abd3519770c2dcab848e93;c506500d0c46d2b065e3aab3e9810b75b856f21f;6787a8b6ea59539ba1db89561a144b3e53a308e5
+tscircuit/circuit-to-svg,221,closed,True,main,,2025-05-22T13:18:26Z,3,839d866a01cf45d317bdea38ab1e5766c801e386;172d758fb1d9864ef5aa8d2e1c8265880eee07b5;9d0e1e31c2cac30e01b2e2a489ddac7d6d5df710
+tscircuit/circuit-to-svg,220,closed,True,main,,2025-05-20T16:54:27Z,1,d176389019094946bd8933a509d600127dd82f46
+tscircuit/circuit-to-svg,219,closed,True,main,,2025-05-19T15:14:33Z,8,1cc744d54a9d637b9b2d71e06985c4b9bb547521;493119258da66d297d7a96f7c1c10feea5ac4dab;b453032426d760326dc287f33a264d9748825eb2;486a7746473d7c1291a9dd74ce9bf6ef138f13be;0242855585d212fcac597e9c6e5628bcf7be3b5a;0223d83189e4b4229d6e9ebeabdc6fbb98d4b164;c8379fb22f9e946a5476762cd1f36eb9800bbb1a;14e2b9b0af3350445886f9f0cbd22a6537b2e3cf
+tscircuit/circuit-to-svg,218,closed,True,main,,2025-05-18T16:57:39Z,2,5c62f23b7af5f980dadaa8b1b10d7d42ba1c6cae;fef39e3a647b62fd46f22b0da8acc925fc36a808
+tscircuit/circuit-to-svg,217,closed,True,main,,2025-05-17T12:46:01Z,1,40c6eb5419ee9520e601c905f79c0a9048d18f74
+tscircuit/circuit-to-svg,215,closed,True,fixdeps,,2025-05-12T01:37:32Z,2,650e23da85de2ff9d3c5e73d8328353beac30d2e;21482038ec3ee9c8ab494f1718a7ce6965c41c62
+tscircuit/circuit-to-svg,213,closed,True,solder,🙋 Bounty claim;💰 Rewarded,2025-05-11T05:29:27Z,1,7499bfd0745b0a25a7ef300a330bb4d49f24043d
+tscircuit/circuit-to-svg,211,closed,True,main,,2025-05-05T14:54:12Z,8,1c8da4ecba4ee5abbf88e2ddb1b27fc2f08d021a;a96af3fd7b3f056c79a6759a09e7ab5272ca5034;74bb8d06c3458c7a6ffd5f94919f6bcefb4589a7;330e6a49bc69bcc358d433a1e97571176cfe843f;0c64a016aa48bb6a86e44185e5198939b0a44f78;ec79100086291947589f06007cf8280b64075175;9bca1596d5696a1ddf74367a5a8515f0c2c48770;e25649299954200cf2e5fc2771b707a7b2846a1b
+tscircuit/circuit-to-svg,210,closed,False,solder-paste,🙋 Bounty claim;💰 Rewarded,2025-05-04T17:34:06Z,11,e5d1dacfec5ee56222b30ba33dee87a967285082;73fb32ffeb3d2453a66ebd2866e608ec09fc2ddd;18a90cb34651654c387cafbf442baf9f1c130786;29ab91acbe10ee70413768ec7499fb65263f8560;234ee6ffa3ddfffde01f5ce4c76dff9ad014ead0;2e27e8e6610d139f4e3042715de51f57ce5080e2;75299d525141400ba5a3c7f34a1e2b316407e067;94fb247300a9a39c4ed7f2cf0aa1a55d4bf8eb0f;97e144c98bb1080428956002740ed38a32401660;bdd1bcb0253dcbf5734d0d730b9d748391cfaa75;bab67dc20c5736b460aaf1966a074e90ea3ae5d9
+tscircuit/circuit-to-svg,209,closed,True,dev,,2025-05-04T16:48:18Z,1,67883c3d54f011a921706efae25f0d499884ef85
+tscircuit/circuit-to-svg,208,closed,True,main,💰 Rewarded,2025-05-04T16:06:51Z,8,1ecc050ea034c89214df7b60ae5c06e3c8fad370;0a3134d605d9bae8a81d1476262403b87c209211;9ac19c5cadf17ab65cbc194b8655316b28318fb9;6d2bbc335dabf6fb4902c5d09d7a21b9c0509ef6;a319ea8ef28e9f7f8c94bf5a0d50f0d9e0120517;ee445f61d485e1c5257c4c679b7d9f3dff1a9c5a;fb5cb7aad10d76aab625e512fd577436ccbb594a;31a57e66e1798a5e054b4fc0c9c8bcbabae424d7
+tscircuit/circuit-to-svg,207,closed,False,solderpaste,🙋 Bounty claim,2025-05-04T15:21:30Z,1,8ec63d45ca9504dbae09d3281e5ec9c0418a8893
+tscircuit/circuit-to-svg,206,closed,True,main,,2025-05-02T16:26:16Z,1,341905c317c74044f87a2755b7b54e01e950f2a2
+tscircuit/circuit-to-svg,205,closed,True,main,,2025-05-02T12:52:39Z,1,1c36e276932eb944104b9906a96f4233e9cff0f4
+tscircuit/circuit-to-svg,203,closed,True,main,,2025-05-01T17:33:40Z,3,0142983d932fd0edae048f95c44cb7cb11bd2093;3dcf1051fa35792c4c5ba05219ebe219913f111a;dbeda7e6a608a2a459d6ab91e12051f0f72151c5
+tscircuit/circuit-to-svg,202,closed,True,main,,2025-04-27T13:42:52Z,5,5857fe6fa8895dd24377d87c31fa9e5666e9fa5e;31773d6d5f7b5ce4e7af9c9904a970b5edffd153;4026767be8087fada618a5bceee76a0532c51d48;eecf5b2cdb03affeaeab6e9521827087fb74e6fc;9b3ac5ea4d2ccadaf8778b78f5dfa24b06ed3b62
+tscircuit/circuit-to-svg,200,closed,True,main,🙋 Bounty claim,2025-04-25T14:35:37Z,6,edd7f81268dc47d793b39b6130cd160d66227724;30a1bab99c973ed9da4713396f698064445dd8ae;54729c9354384bcb6fb7f070d69ff1cc9da49e45;b86844494d246b504c1752c01565f334b0dd8133;99bfd53e03ef44d9f83e90c5a04fbd4f755db53b;6462495e855f605610d25d0049d37902509fb9c4
+tscircuit/circuit-to-svg,199,closed,True,main,🙋 Bounty claim,2025-04-21T18:40:14Z,12,7e33f5621c41b3a395c0ddfc03da2e55afd40825;d046dce2c6930866b826192df60137f357554b05;5ff4e39d6fe9d3dd15163ab76ae7b8623253a22a;08fcd7e13863eef2b2b2056f2cdc0c19e6f3643e;2938b8edeac0bac7ae8d57c794af36a8186645b9;3f4fea38cd128a4dea29ead39437c39b90faa71c;467b04768fbb8a938853908d6331e4ef1726831a;83942e307601d690d0190a25450a34221bc6ec5a;f1578636436e899f2ca0628fcbb050c1c61164df;d711dacd37ed7dafc10a9b0662efcbbbaa9238ba;5168786a47d40ffc12a874232d962230177adcee;ff00d0831bda6ab2d40042630ce7104c0cb66ee8
+tscircuit/circuit-to-svg,198,closed,False,main,🙋 Bounty claim,2025-04-03T11:47:54Z,2,203362ea82a5e66d748d080ff8a28939f176d013;cc5157d3bdb361c2f592475748c051cb18afb75b
+tscircuit/circuit-to-svg,196,closed,True,add-line-cap,🙋 Bounty claim,2025-03-30T19:25:01Z,3,60da23ed559730e1057bfd07927c4426dc109c81;4407c122074a1ab38a5d09550fe9d2b0c6efb521;bdd1f14a51cc9c4223c64323e012647e0a715d49
+tscircuit/circuit-to-svg,193,closed,True,pillhole,,2025-03-11T04:52:46Z,5,2117bde71b0814c1509d3e9a84f45d10f84342d5;4a545b223ba730166e0253a1326812a06d8dfc64;31dcad98f0c1c4a0fabddd87521c662086b54df5;bd1ae3777849097766ad6419aac74c700de00b32;18989697d82b873b81dcf907e6ae98a00a25091e
+tscircuit/circuit-to-svg,192,closed,False,ppill,,2025-03-10T19:23:35Z,2,de501cbe159e538b0d20c589c56c7b8f0821a85f;bd542b22565b83f727b657ec5ef4239d71d7c7c0
+tscircuit/circuit-to-svg,191,closed,True,fix/visualDiff,🙋 Bounty claim,2025-03-07T08:31:29Z,2,ae43c10aaa71aa3ee96033189a87f89bf50ba7d1;7a1f26703b56576e12da853684f5d72f038d6bb7
+tscircuit/circuit-to-svg,189,closed,True,rect-plated,,2025-03-01T06:40:45Z,1,588f2a811e1f652ebbb0723d3f2ca7cc0d8c96cb
+tscircuit/circuit-to-svg,187,closed,True,classname,,2025-02-28T19:30:52Z,5,0916dd82a6b189cf25942c0a8b9fb5b8d219db15;171feddb59efae27a2487f674f2a3a0774c3b481;e9b6ce342918e944bb5fcb1ad3fc7d6a8eb7fa91;4e154844eba7941fe2cad5e5a6ef36a9f1e79629;79e40b218d41acd99de246188ae8d30c39578e1d
+tscircuit/circuit-to-svg,186,closed,True,layer,🙋 Bounty claim,2025-02-28T05:28:52Z,8,2cbfa157412d70d44aa129bdede29b24a445a0cd;40819a41127bdc2df7b913f2b81c547c5424cfd2;c92a668ae9a35894c7b222d84f6734c968704e9d;49fba70c15d0cf5da4fe6dfe006b798bf3e4b304;573a4f6d989393c990807416cb713eeddd0e7272;ee49f5a2cd4a40d6d83e5cd385997c05c0b3bc3a;30e220b9b5bff31b8c4d346e84c54e7143afc930;c042f25f7d37880d8f31c4b84128b1a4229644f1
+tscircuit/circuit-to-svg,185,closed,False,style-class,,2025-02-28T04:46:05Z,5,2cbfa157412d70d44aa129bdede29b24a445a0cd;40819a41127bdc2df7b913f2b81c547c5424cfd2;c92a668ae9a35894c7b222d84f6734c968704e9d;573a4f6d989393c990807416cb713eeddd0e7272;fcd2863cf6ebf406d6b3d3a4ccb9b46e41bc53b1
+tscircuit/circuit-to-svg,184,closed,True,silkscreen-text-style,,2025-02-27T23:29:00Z,3,970eade5881b159dcb91cd5a04959f5cfaf533c1;f05cddcef3bb23f9f1efbc1417a5ff8e4b47628b;8c056d7fb3d144f2ad6c330da08de5fb3c80fb04
+tscircuit/circuit-to-svg,182,closed,False,classname,,2025-02-27T04:48:31Z,7,4d669b9b017e88a539bc0b6b54ccacdcac5000f1;997b0d8862f1a85f8242005b098348619b769910;ffa985d07de3fe62b92051b4bae25db5271d981c;fd1f30e9c5f836321c0c74ab58e26f27ef5f1fd7;8d4166e4dbbe77f0ac0e1c9708b3d20a51609a73;beb2a8a47bcd18c39431d7eb308d87244d8a8b0d;51d010ee2ec76c7e63483b8c603c06dcb02e5599
+tscircuit/circuit-to-svg,181,open,False,seveibar-patch-1,,2025-02-27T02:36:25Z,1,a80d0473ccda730de15b9fcef9d96cabc377de11
+tscircuit/circuit-to-svg,180,closed,False,type,,2025-02-26T21:57:13Z,2,909b2123629e0a83d5898a726526508988806ff6;f95d7494ebf217c454281e5b6368c312d8e5b7a7
+tscircuit/circuit-to-svg,179,closed,True,fix/textRotate,🙋 Bounty claim,2025-02-26T16:52:12Z,4,0493e0177af5ac8b2c2d2664dc5b39f77a4f1ca5;e6b430bcf77e6da3a8ca89defffbdc5c6f66d07a;87ff31140c7ef99f82b6f793c38ef6de366d4960;8d31a8713a37247cd3d82c4ba226ee9a2917171a
+tscircuit/circuit-to-svg,178,closed,False,text-stroke,,2025-02-26T13:17:28Z,2,5c9127f3fb9a3b7b388e06aa894536948bf339a6;971f9d51ee11b42f77d03164d6d7eaa7b52c75f7
+tscircuit/circuit-to-svg,177,closed,True,res,,2025-02-24T18:59:58Z,2,9a0d3998fca95d38c03d64968be76e4e175f1b43;d281260192dec7c54f1084bb0ebb1ebe2ebe575d
+tscircuit/circuit-to-svg,176,closed,True,imrishabh18-patch-1,,2025-02-21T21:09:21Z,1,64de65ef9b03be0ce9ebfa7df1cb023f1d85be45
+tscircuit/circuit-to-svg,175,closed,False,stroke-width,,2025-02-21T20:31:24Z,7,a5528164b56fa0339dd0ae941c46191974779a49;949605af7c81e732dcd2f5445de004df66cfcb9f;1abd7ffbc4e62d4dedbb1de8b923041e1e5f6203;55a294f657f7579de9e67f2ecc4af0077c2e1973;60173f8a0b99800edd15173a8d76fd0416bfb4d9;cb571304d3d15a2c739e750c7cb1360b24b6045f;85c871acd6b2f1998935c22b9d5a2c3da86b6fef
+tscircuit/circuit-to-svg,172,closed,True,update-bounds,🙋 Bounty claim,2025-02-20T05:30:46Z,1,47b56b099de0d808e93d61ccfb69975156bd2196
+tscircuit/circuit-to-svg,170,closed,True,silkscreen,🙋 Bounty claim,2025-02-17T09:12:57Z,4,839f7a0d60887803be17278fd565c982220f3ee3;f9bc457853562c2f4f0ba7fd2a604642829abbd3;d59656dde20e75eec1ea9906cd74b9aed623aa5c;d90bc4589afda27c755a1304a28a89cd91cc1f77
+tscircuit/circuit-to-svg,167,closed,True,main,🙋 Bounty claim;💰 Rewarded,2025-02-11T16:04:30Z,13,0833f5ede45df683f621c0e714fe1b3d3f49dae1;6f27a65ecc690c9445fb603fa147d1601e79a5cc;b48f877e4dc6839691bc0853091c8569587b06b4;c6d22db75c364696f84bfd8607d56d59ba8c94ff;b3f0fe4dfcc49a1f0bba51e410f8596ccf90e351;30c6a8466469ead995d91e07d742a6ac621ab12e;ad7f582484305959419d83c4729d8638ac8441ce;5aae7341f35689e5b2a567991b6d590757d06673;5f4f4913a0a4b723868a3b9958753d052538a18c;ec9ed6a3bc2f903472126588935d256ad2255d68;048ad858bfbcd2ebe1368d1912400baa96245669;b77c21dcf48c77f1740e9555d0160f99f48a52d4;b75a58acb45878ed94e9529f21c0375d27a4ed55
+tscircuit/circuit-to-svg,166,closed,False,convertCircuitJsonTo3dSvg,🙋 Bounty claim,2025-01-14T21:24:44Z,29,e2b56397bff22f8f7bc3ca9adbe1c02e7eadfc31;eaf17f5656fc290f838929feed09c14c495c3c5b;f1d091244be34dc81bde2d9fdab57bfe6c7c4e00;9f151f3e8aa3798e122613eb6637851e0cbf9bd1;e0b6f2c570b38b42e610790be1324a06cf07659f;776d6ef1bc1675e2f695ad51e97dbb25b762312d;af71a7a5fc739b97f6d89138ea1f0accf62ce752;5a399fc69306e5914c6a44df1c0c46fbcfe2cab3;adc0e6edcb96d7edefa3a03df13096040058a7b4;74d75cc53c53555ba59475e761efe52cee05a8ae;8d15d2542291e5be5bfd1f0a9bc8cd9b2d039d79;5383b59f53cfb2fa47644cf7bfa73e895bd9cecf;d9a2c592bbde3c9347b13224cf41bb4aeaf578ec;7f00494b6c5ce19b6569c36c6bfad457e9b2cd7d;0a4d5cf2857017e8bdeacc5af1eef8614316ea8e;207fa22b209103c8ea3be85b9189134f4c9f26d0;d0f472b85510268d20c0b9d0af2703cc49a2b86d;0549b054a389790d478e259e55028f6d7bd4b896;ac8b5eba8de34aad22ba9700ce0b7530bff64688;54457ae223d7c90aa93f3f4667c81f41de62469c;7fb6d9da24aff2628affae225894ef9b74db8d1b;e9aecd1965984fa0a765556593e31456b1acf8fa;6d1a01bdf171358e9db26b9c0fa75cffaae1732d;d7d35791b0b070481706c17de0d722423f5fd4df;626decfc62de8df39d2ab879f211de54148ec3ac;28500dee6a2c7861df5413037f333cc49c27aeaf;906c7410ae03338e3fd644951e8e08ab835cac2c;d0b489e818b4e8a80a4da2f95e963ef954070d27;fd2e2d7ca957a15c926054ea83a5a40dccc8a50c
+tscircuit/circuit-to-svg,163,closed,True,pill,💰 Rewarded,2025-01-10T15:45:25Z,5,375bcccbd10ed61e5ef62d752669d52d29588068;a7b157f719d9101d5b01dc65f2f2482a83bf2a34;4416c1db8ec7c228670e7792f8fbeedd956fb926;f7c6e15804e2c45b4b76e2b634001e682d447dc4;5473c1b7bd75406b45d00fd1a6bce6eb94be8573
+tscircuit/circuit-to-svg,161,closed,True,transparent,🙋 Bounty claim,2025-01-10T04:16:33Z,9,41a61b64cae46059fbca802579435af615b931ad;13f9fe1ee807918b0c539ba53a6e1b18ca941d7d;898d2412147402d7cfe181d8b451aec6ed8f9236;4f3f1886e7053d2dfbfc26f05216cb1071cc79d3;0a9e8309e33ee196877228b5e6c5a56f2c9bf565;61699d0204084eae2393d586e97e7441e8ac39e8;863c80ecda34a13d7ec1ec9705d1341720109492;639977a0427112b80c9a6d776ff2db76ea864c47;8d6c167ed3bbf61142af8414325c2a6bcffc6045
+tscircuit/circuit-to-svg,158,closed,True,main,,2024-12-24T20:07:43Z,1,f359e0e1fc2254727648ab0026a04773e82e13a7
+tscircuit/circuit-to-svg,156,closed,True,main,,2024-12-23T18:58:27Z,1,8068794c5e4b1f6d091f000e0ccb00b500bdf569
+tscircuit/circuit-to-svg,155,closed,True,main,🙋 Bounty claim,2024-12-22T20:16:06Z,5,dec070695c3a14ffea30fccee23ece32d0c3d565;be9ea3a409b49cb46797b49e2eb503f18ea49e52;f7e1c1cff8a15bb5ff3e5716353be91f239ae9f2;7fc7168ad4c9d8d1eed40839ddd658d52bc39175;5a10e32e81fdf11b071a4586d7faa2c265c468ad
+tscircuit/circuit-to-svg,153,closed,True,main,🙋 Bounty claim,2024-12-21T18:32:03Z,6,9194bd9ad0e10642eb365cc3600524b83c3942d3;75acddac2c959650970d6a132c164b69cebd9607;857302e999ded9fa1723e9ddad854ec7a489274e;d6673adff7775573fdfcb641a130a45e16239b82;56105fbc5027e14979304fe36cf169ddff111ae1;fa60bb7cb9a583fee8813f953a5e2b3e205fdfd6
+tscircuit/circuit-to-svg,151,closed,True,schbox,,2024-12-19T01:52:48Z,2,5e4a806fb50ff64cd712ba2656bf47d5c72629a7;e8b0d20317d7aa6443263b4f420d057d58b8f077
+tscircuit/circuit-to-svg,150,closed,True,schtrace,,2024-12-19T00:37:21Z,1,593e112cc9f30de503f0d40dcc7d2ac81fb80439
+tscircuit/circuit-to-svg,149,closed,True,main,,2024-12-15T19:09:53Z,2,652ce0574233ca7dcec944cc33379093e5e7198b;b0c693712007b0c7de74320339b56fa9b375f9b9
+tscircuit/circuit-to-svg,148,closed,True,main,🙋 Bounty claim,2024-12-15T05:31:15Z,4,649a3c7fdb334c73bb231f31e6c8f268c343c408;6b1fba3eeb83ecbc865581d3b54ed6c48dd2df80;f8fd53d86a3ac43351dc041c697c17d6c0b973fc;7d47da64c9e65b1a4669b7c62c68d1e6972e2eb2
+tscircuit/circuit-to-svg,147,closed,True,main,🙋 Bounty claim,2024-12-10T19:29:55Z,2,9780fbb9a74447b4e6ff179dd8eb1f493a454aed;f64c3c84d8f95f4a61adb79b64d5c5b7e35b82da
+tscircuit/circuit-to-svg,144,closed,True,main,,2024-12-07T21:25:08Z,1,13ec8171d83f3df1bb61b37a6affdb6a861035d7
+tscircuit/circuit-to-svg,143,closed,True,main,,2024-12-06T15:14:13Z,1,4038bb89c751fc47c9c093dca025d7d34fc218ac
+tscircuit/circuit-to-svg,142,closed,True,main,🙋 Bounty claim,2024-12-04T20:38:08Z,3,d755dd89b8853a40e70c5c8332cfe5c2a022fe65;db90de6fbde2b8d49c01677ce354bb3c27029716;57dc3b096983ed5cd227586a724527fb332fe910
+tscircuit/circuit-to-svg,140,closed,True,bundle-size-workflow,🙋 Bounty claim,2024-11-30T16:15:02Z,4,be9c853987f104e06e0d26d1c8cfc8e21297f36d;ba2a06be27d5894680732f9ad944f559a1c8defc;c5cfc4f5ab2412da6bb70aa3fb90626459da7091;81cfb0454bf01bb7d8bbd7cf8ff5961d540b1c69
+tscircuit/circuit-to-svg,137,closed,True,main,,2024-11-22T06:10:33Z,1,7ca2a75372c202de5eef1c7e1cc00153904a96fb
+tscircuit/circuit-to-svg,136,closed,True,rotated_rect,,2024-11-21T20:29:42Z,2,e8d8b5a2a1401fef42196a15eda25a488cc799ad;26e07eb27cca1b30c93c36ade9dae9b1cdecaa00
+tscircuit/circuit-to-svg,135,closed,False,main,🙋 Bounty claim,2024-11-20T15:23:55Z,0,
+tscircuit/circuit-to-svg,134,closed,True,main,,2024-11-19T22:33:53Z,4,e74538edfefad571967931997f7f6d65552371e8;18f15cfc850ae46aad3e42aa13958f2e19b31635;02e143bb33fea072d26255873103dd75b38a7504;f4dabbaaa4be07fa2f785ec17f36bf7695e5d030
+tscircuit/circuit-to-svg,133,closed,True,main,,2024-11-17T20:41:31Z,2,d70d4517fe727d41b7906546e655b65599ced2f7;89d2928536537b99c1b2422ff1e3093de60e3f50
+tscircuit/circuit-to-svg,132,closed,True,main,,2024-11-17T15:47:25Z,4,8b462e391f5acde170ffe650518bbc8c9a22169a;52ba53a7263b2183055b1d5f5f5dc6ceddf3ca8b;509a116a94dfce3f93a54f9e52ebe393a6035590;ad6da30fe7441b8e452bf0aa1de3074aaa1da1fa
+tscircuit/circuit-to-svg,131,closed,False,fix/resistor-drawing,🙋 Bounty claim,2024-11-16T14:10:34Z,3,6f2b45d98b09a5dd5586ef57b792886ffcdb548b;c128bfc1b20abdb9f3f8585aea9774c9105f2a3b;c34c88773c3770da7be75905774959c25b44abee
+tscircuit/circuit-to-svg,130,closed,True,betterhover,,2024-11-15T22:38:00Z,1,62de2b3ef1c96dac52aa8bba835dfaecbf86dbeb
+tscircuit/circuit-to-svg,129,closed,True,foff,,2024-11-15T17:59:17Z,2,ca88418611ccf66020f7e12e3afff692e4fbda65;5a2da24093e2c966492301808d6195e8953e5702
+tscircuit/circuit-to-svg,127,closed,True,circuit-json-sch-peers,,2024-11-15T02:43:49Z,1,80eef8187bd0798409efa6701ff2a6541ecdee70
+tscircuit/circuit-to-svg,126,closed,True,minorfixes,,2024-11-14T20:18:58Z,1,4410737310b46dbd84dec01ffa0e67043af12ac8
+tscircuit/circuit-to-svg,124,closed,True,trace-color-hover,,2024-11-14T03:02:16Z,2,094cecb026bf74f9d9374b04f5a7d881a74407d9;eeb8a7e3cefeee621d537375741e63056d49189b
+tscircuit/circuit-to-svg,123,closed,False,repro-trace-crossing,,2024-11-14T00:20:39Z,3,82d07835272553aaa9e4be7e1e8c4c22dae9f353;1593dfae4143ac575f8f6575ae1f6bcf49218fc6;9055aa918f71dea99489597c2766b7ef99802ad1
+tscircuit/circuit-to-svg,121,closed,True,revert-120-fix/anchor-position,,2024-11-13T15:13:43Z,1,1898a121138829009360036e79efad276bc1959f
+tscircuit/circuit-to-svg,120,closed,True,fix/anchor-position,,2024-11-13T14:31:52Z,2,1ff83b8cd4fa0789d804ce3327d4c1c57ce3ed9a;7e776104b4e8cf7ad9f92c2f757dd2afdd6c7e81
+tscircuit/circuit-to-svg,117,closed,True,nonexistent-symbol-handling,,2024-11-10T04:19:33Z,4,1b00d3699c749dd47dbc6cb15b5eb6db49066061;1449904c686f5c0d84b7bca7ffe1dbaf247030b3;e5bcf0f91afceed85d0e41f975d7b3e31937375d;8ed970ae51ff3f4cd84bc9c234c1caf9c40191f2
+tscircuit/circuit-to-svg,116,closed,True,revert-115-feat/label-name-for-pin,,2024-11-10T03:09:59Z,1,ba449bddb2b9ec9c9c075070f32fee21ec1a360f
+tscircuit/circuit-to-svg,115,closed,True,feat/label-name-for-pin,,2024-11-10T02:45:50Z,3,70ca7a52a67342e2b67e950dc380c492c0c27e35;9dee7316e9520bb1e9fd1412dcd995e82d3f569d;2e8de187e07e5e1fe3c1fee885412e7037b58674
+tscircuit/circuit-to-svg,114,closed,True,main,🙋 Bounty claim,2024-11-09T18:38:56Z,2,60e7ed0fedeed8562e694fbb79d428f89ebe830f;75034b183e87d21eec09efbddf44998b697c4d9c
+tscircuit/circuit-to-svg,113,closed,True,netlabel-comprehensive,,2024-11-09T01:32:24Z,7,59f5983d2ff215ae45df9a6b21ce1da326d06359;88594b73fd4212e5e648e543305d2320e1a9131e;60b14f9d4b044b6746fb5c3b641fb899a91e0b09;6ae45f68fe464b92ee3b03447a805bd9975ea02c;be61588ffab0bef0ef42d0af42e7ef21cb68d81d;57030764ccc9c6b8cb2294edeeb3f472e79a160c;0e1581e8031e9e25f9b6ac9304c23a075ac48bb2
+tscircuit/circuit-to-svg,112,closed,True,junction,,2024-11-08T21:28:12Z,3,5f86558160b8bf32bfbb7a0f42527553e0df5751;2e1f9ad571347a5c7da3fc1c642120f3eebc19d2;b2fa19af0eac1b971219e6b597112baa40624ced
+tscircuit/circuit-to-svg,111,closed,True,improved-labeled-points,,2024-11-08T18:41:10Z,1,dc3365c1cca2d049d628455257b2551773d0571d
+tscircuit/circuit-to-svg,110,closed,True,crossing,,2024-11-08T04:44:09Z,2,cbd0ae141b28903d8564fcd34ae9df67e8b97e50;01d81285a495983941158492ada4c4d6116e8325
+tscircuit/circuit-to-svg,109,closed,True,portcore,,2024-11-07T22:32:22Z,1,1b1638abd53cc561a8a973c6d2bf2497de9b3606
+tscircuit/circuit-to-svg,108,closed,True,sdv,,2024-11-07T21:04:09Z,1,264417c45acdbf9a8698f5794ab00d370e74927a
+tscircuit/circuit-to-svg,107,closed,True,format,,2024-11-07T20:28:37Z,4,9c915e843c26db442a9e0d10c453c20602c1c213;eb7f0a490cc8c2a55a180de6087541bca02004d8;a0f159d6418066b4cf60e91ea1cce0741eb93f8f;184ce908955efcc121d20fa5c3ede09cbd583c01
+tscircuit/circuit-to-svg,106,closed,True,fix/schematic-wifi-module-bug,,2024-11-06T14:02:26Z,3,89405d052219c25734dc06c45cd5d859ad171517;ad53fe24cf001ff2c656985e66966dbb20f3103e;dacbc0e3022abb958cd0a743a0e77ab7b2f8e48a
+tscircuit/circuit-to-svg,105,closed,True,upcore,,2024-11-05T16:37:43Z,1,904f256b1d2917f0cac65457b4a1cb3af60fdb5f
+tscircuit/circuit-to-svg,104,closed,True,bigrefac,,2024-11-05T02:54:03Z,11,303e1a3ff5b0a8ba098af7f80b9f55d1487f8038;a9abf6f12798da13d9467b883952a82f32f06b69;52cf71bca2a822e7b417829f46cc64e6be454cad;624b928ce9515e0cae291d93d09e09cf9b12327c;abb50f1521bfaf3e33b69d5df4067698d0d1aed0;010c50d8713dad47ece370bd8a174a170bb27ff9;705af33ebc67b98ba3240e90116113e1fb106f6e;5ed55a80becd77b9a911f55d775adae49bb7af25;fa3335553307d47e2f3984370436d75c942fdaf4;29a058f4a86cc0846846756df86712d7d2d99862;88cc8abefa2b0d8c20d491d6bb4f8bc702a91ac1
+tscircuit/circuit-to-svg,103,closed,True,nonstan,,2024-11-05T01:40:02Z,1,7e44572c9597f9e7b7730ef4048846dbb49e6f15
+tscircuit/circuit-to-svg,102,closed,True,main,,2024-10-29T10:48:59Z,1,802473e9cb1a78406d2aa99532d3bb8cc2debb2a
+tscircuit/circuit-to-svg,101,closed,True,fix/scale-y-direction,,2024-10-25T18:36:54Z,1,e18e3cf47d0fa7cff785163130891f88018902cb
+tscircuit/circuit-to-svg,100,closed,True,fix/scale-y-direction,,2024-10-25T12:21:40Z,1,22a7ce538e2957588c16c788f1a81d739c8e95f0
+tscircuit/circuit-to-svg,99,closed,True,schematic-trace-fix,,2024-10-24T16:42:32Z,2,274f2c0ac9a909fa0274ec90a48de36c64d38aa0;9cebca3150c2582576d8050455b7b8378390dc0e
+tscircuit/circuit-to-svg,98,closed,True,debug-obj-fixes,,2024-10-24T16:23:11Z,1,3e24b7ff726bde21c5bc8ccd0b2a620f532be3c6
+tscircuit/circuit-to-svg,97,closed,True,sch-pn,,2024-10-24T15:37:30Z,2,3b62a2d5f7ba8b5bcf11b131dd6d05cd8d4de698;7c445aa20fead53affd3b1fefb61127e591e0473
+tscircuit/circuit-to-svg,96,closed,True,feat/sch-switch-to-transform,,2024-10-24T14:43:22Z,1,121ceb8231390d6ea28ea42b00bea9c828720c2e
+tscircuit/circuit-to-svg,95,closed,True,labeled-grid,,2024-10-24T00:57:31Z,9,6c46520f221ac1800537e092168965fe494be255;2706c99b11ccf96d1bee9d7db0fc071fe383d1c1;f33932ac45f5771a29b14ac5e3facb6d34e61c33;8227a902de138067414eec111025d6435663b42b;9b9e84c292c866ec3e5750dc6f927cc02ef8a8d3;9237d9835e40e3ec5112fcfeed3fcec9eff670cf;ae7763349e4929cc29fc98a9497e9a740368bc3b;2f2f53efb61a840495787d439c82287e7761631c;29f68b4858d862e9dbca1ff32c295c622e8ac004
+tscircuit/circuit-to-svg,94,closed,True,labeled-grid,,2024-10-24T00:32:59Z,2,8c11953a2949cddc33d31cd83201285f99ea9b30;7a11e507411a37c652cade4c1d0692ed2385e884
+tscircuit/circuit-to-svg,93,closed,True,gridpoints,,2024-10-24T00:11:40Z,1,a5ce89d5b6be8ca1ce5114503243722d8420b15c
+tscircuit/circuit-to-svg,92,closed,True,schematic-debug,,2024-10-23T23:10:32Z,3,86e83d68277d3e685e3fdeff04a05bfdfbdf1668;330210d0cd5289ed682d1a1d8084d6d2a2c935cf;4272409b17f186dd0be742fc8617b64f13d1d3c0
+tscircuit/circuit-to-svg,90,closed,True,revert-relative-position,,2024-10-23T19:22:43Z,1,ecf8529e1190998c1ab0bdaf42175b0b2153f851
+tscircuit/circuit-to-svg,89,closed,True,main,,2024-10-23T17:09:15Z,2,624143c8ba086636f1abafcb4980b480a65500ad;0e553e57b1b0493fb8e867e05b0c208b09943ea4
+tscircuit/circuit-to-svg,88,closed,True,fix-relative-position,,2024-10-21T04:23:51Z,1,0ed3f455b13f5d8d6c60174a420027dda66bdabb
+tscircuit/circuit-to-svg,87,closed,True,open-path,,2024-10-18T19:58:25Z,1,965e33451fd12218fc8015d9c3e620562d5bb597
+tscircuit/circuit-to-svg,86,closed,True,main,,2024-10-18T14:23:21Z,1,cb29778aa33d0042ef5b416bd71d86c6533ece6e
+tscircuit/circuit-to-svg,82,closed,True,feat/schematic-port,,2024-10-06T20:07:09Z,4,38033c0930084680ccdeb2522c80a847befb6c73;0059a482f16e89385b953240d883ddce3d7fd487;4b387714da381c529b953eede343b18cdfd304e1;45ec6a1911aabc8c243680ddb699b0c0186ed979
+tscircuit/circuit-to-svg,81,closed,True,feat/schematic-kicad-style,,2024-10-02T15:11:34Z,2,de685095b8237eed9e926037f8914dd5050d4541;bd9ce1f36c43de01117fe96ffdaee84e16869ced
+tscircuit/circuit-to-svg,80,closed,True,main,,2024-10-01T17:49:53Z,1,da442d9cdd3e46a31c37dd993e24cd41f0b6edd6
+tscircuit/circuit-to-svg,78,closed,True,main,,2024-09-23T14:06:28Z,3,6ce5453a14247abe4a2034ee7481e8764c2c6fca;20484b5f0f26fa08f389eb16d59445bcc68be4e0;0bf441ee431481d529c7f7349e0866e753b4ea73
+tscircuit/circuit-to-svg,77,closed,False,chip-snapshot,,2024-09-21T03:45:13Z,1,4ef6de8db6ce47d045366b59a3348314212a03dc
+tscircuit/circuit-to-svg,76,closed,True,reorg,,2024-09-21T03:34:48Z,4,50d1dcb675abad0ebeb75447a07400c947fa7d95;3c07074347916992032ee5a5bf84b1601ae81436;3bfd875ffda790ea14fb48e8bf6de669cbcc3fb7;5932f52aae9af27c3216b79c42558d35d16d57e5
+tscircuit/circuit-to-svg,75,closed,True,hole,,2024-09-20T20:52:09Z,4,73e7650e8791a4d9790fec8f86f68121e13a15e4;fab599e9276186acb30cacb71308f7884c5452bf;293402d7c8b66c6905563b6b62a69b8ddf47701e;f0bc434e303cce65480d016852ec2c65696e127e
+tscircuit/circuit-to-svg,74,closed,True,test,,2024-09-20T03:30:45Z,4,4dc79b11b791aeb9d1aa8e6b8dea370d850f93b0;680166c7a2c2cd807e4c9439d256486b4d0c497c;b2eb255876bd04c89ca06a95af777573305cca4c;d6f89cb60815eb0a589a52a17765093561da9766
+tscircuit/circuit-to-svg,73,closed,True,main,,2024-09-17T16:54:45Z,2,b7f8325e3d15c795a30d656a1b1e7686fb0cb552;95636eb2168896c914151fdae202c95e073ef81c
+tscircuit/circuit-to-svg,72,closed,False,feat/pcb-via,,2024-09-16T18:33:51Z,1,2cfe9b359c7aa2f5adb784543c235898af13ebd7
+tscircuit/circuit-to-svg,71,closed,True,feat/pcb-via,,2024-09-16T15:41:58Z,1,cd5b58681551ad4ff2d6078f829aa6b6f6388634
+tscircuit/circuit-to-svg,70,closed,True,feat/pcb-via,,2024-09-16T15:39:27Z,1,13ba88db0b4673177b60010e0a271315d701fe30
+tscircuit/circuit-to-svg,69,closed,True,main,,2024-09-15T14:11:22Z,1,344e98ed9de4acc53e10e20feff4d8ea1c8dda23
+tscircuit/circuit-to-svg,68,closed,True,feat/size-of-svg,,2024-09-13T15:29:55Z,2,15cd66ede14c84e8c91489f1b4ec38a10a8d8aef;e664b6f9f745f1fe76c97e81718f4b06155c27c3
+tscircuit/circuit-to-svg,66,closed,True,feat/add-pill-shape,,2024-09-12T23:02:47Z,1,92060774070311365bb665e15b2510a9a890dad9
+tscircuit/circuit-to-svg,65,closed,True,fix-fab-note-closing,,2024-09-11T17:30:39Z,1,1aeeae7ac4c199914fcf7251db5f2ba234d5730d
+tscircuit/circuit-to-svg,64,closed,True,order-fab-notes,,2024-09-11T17:11:55Z,5,6f6edf29fad7eeda9abbf2353d69ca22aaf27614;2f07add543d37782b6af3ca7982c49c7fa3df2cd;f7addae5ca7f8328a9f0ac511d02f2bc61ee9e6d;ae51f8f5165d42d42200b50cd2db70deab4d0b6c;d5f8dbbe2066ea9b1e11db329d1aa7137691d862
+tscircuit/circuit-to-svg,63,closed,True,fabnotes,,2024-09-11T16:45:21Z,1,ccf1da8a343f8eecd06ccc4c95299a9213d1bddd
+tscircuit/circuit-to-svg,62,closed,True,feat/pcb-silkscreen-text,,2024-09-11T13:54:01Z,1,1ec67e1170f3e4d97f1b4ef2ba1ef0f358caef1c
+tscircuit/circuit-to-svg,58,closed,True,smtpads-blue,,2024-09-09T19:38:24Z,1,fbfba9feb20ff3c59fed240dff4583772c2d5fb5
+tscircuit/circuit-to-svg,57,closed,True,ref1,,2024-09-09T19:07:08Z,4,be02be6504211dc0db4511547ca85086667a95b3;f9e94ba1abb3cac6431781cf7414554169617d78;2c1073cee754043503fe2ec7a04d3e9c1f8c0f53;af74cc33a1c67ff8e09f9bed91ba3227d7bdc9d1
+tscircuit/circuit-to-svg,56,closed,False,main,,2024-09-09T18:27:14Z,2,c3753765d64269f88c7d0df8126a4a9c55fec81c;6bec0273b0c3586036514363bb5df47ebbda45ae
+tscircuit/circuit-to-svg,55,closed,True,snapshot-tests,,2024-09-09T16:56:45Z,1,3ccc0c4b75f7b3ac73ffe9df79d2c49255a766af
+tscircuit/circuit-to-svg,44,closed,True,fix/plated_hole,,2024-09-02T20:05:51Z,1,6cf15cd50f3489a783a95e944cbaec97e0b5fd49
+tscircuit/circuit-to-svg,43,closed,True,fix/plated_hole,,2024-09-02T15:47:36Z,1,57df2036ef0a26272fb54079dd44e477df5d8d5c
+tscircuit/circuit-to-svg,39,closed,True,fix/plated_hole,,2024-09-01T19:43:15Z,3,cb05d29962fe3fde7131eee79462144cfb7aabe5;a39db1230268687a371252edbc2de39331393818;a56a51295316aa98f2f92b175e260e23df4165b3
+tscircuit/circuit-to-svg,38,closed,True,fix/plated_hole,,2024-09-01T19:09:14Z,2,5b8f3d184ff5ce3ee598ee68f9b06af43005c37b;a2109ec198b4ee18192dd8777fbd4860384dc215
+tscircuit/circuit-to-svg,34,closed,True,feat/rename-file,,2024-09-01T11:44:51Z,1,893430e07278e04c9064304c0390db3b873c6715
+tscircuit/circuit-to-svg,31,closed,True,main,,2024-08-30T13:21:18Z,2,25a6371f6f6d6318a11e3affa336d7594202d7d1;8a199b90bdba66e93647aa6311bd314e803e057c
+tscircuit/circuit-to-svg,30,closed,True,main,,2024-08-30T13:09:30Z,1,712b6887ca4965047365f795606e8feb0b7b68fd
+tscircuit/circuit-to-svg,29,closed,True,main,,2024-08-30T12:58:23Z,2,8f9de71a4cb09cfb80cff8f8d59ff053a611c237;02262e23c2cb0022b9be2fbd3e9ddb676b1cd81a
+tscircuit/circuit-to-svg,28,closed,True,fix/schematic-symbols-attributes,,2024-08-29T21:03:22Z,3,07e01e3b0ff0ed3a752f20e26b8c6ce9c97985df;846e44798a92ec893bbd9ba89a2834e21a1ea4e0;3d8c3cd8d77ae54592bd903c9e405b52ec936a67
+tscircuit/circuit-to-svg,27,closed,True,main,,2024-08-29T20:33:01Z,2,bff9b402d4bbe5b634127cb5baded38f6ff56aba;e6609447eebe1ce3dcd34490979969d9e8514c1f
+tscircuit/circuit-to-svg,25,closed,True,feat/Integrate-schematic-symbols,,2024-08-26T17:02:57Z,3,436c63c391d959c85918308197be014513d5f5bd;900947cbf623e0a934ebfd39207d5f5dca69d203;500a1b5f24b3eedbaab7297ddf0d56a408589d77
+tscircuit/circuit-to-svg,24,closed,True,fix/bg-schematic-white,,2024-08-22T17:30:37Z,1,e81880c5f5782ed412f67def16b702e335d5541b
+tscircuit/circuit-to-svg,23,closed,True,refactor/function-name-update,,2024-08-21T18:13:23Z,1,446d743227012d43fc2329048921b3350a8b8dad
+tscircuit/circuit-to-svg,22,closed,True,feat/add-svgson,,2024-08-21T18:10:50Z,1,b89d159951b2f47b4db52e5ee5c640aa99908b7c
+tscircuit/circuit-to-svg,21,closed,True,feat/add-svgson,,2024-08-21T17:51:04Z,3,5abf49ecd11d41c3b5ae1c260087a2d138dc3bc8;fb96fd4b33130f90f770a446736864a9e98d44f0;64ff4736e111418cb86ee6bd68421321242b6e25
+tscircuit/circuit-to-svg,12,closed,True,fix/schematic_port,,2024-08-10T20:51:16Z,3,dbc5fc7e922432f6ba79aee4ded36e3eb634aafa;3d5447d4ecb428d72b26b977c68704c6ff10402e;977ca6d32a775335667348b60350e56c582607fe
+tscircuit/circuit-to-svg,11,closed,True,feat/add-transformation-matrix,,2024-08-01T19:14:45Z,4,12f0d5f74971d7229a26f67380afd05aaff2fad0;695b300f0be07ecf4bcdc857e735dbcd0ae5f470;2624bd241f15de3337b65ee9695cc88db3ca9a61;eecd7c98016936b5ccf76b2275baf703bbcfb5a8
+tscircuit/circuit-to-svg,9,closed,True,release-config,,2024-07-26T16:09:02Z,1,20f9421b58a370dffff46ad76c24ea619a7a1e7a
+tscircuit/circuit-to-svg,8,closed,True,publish,,2024-07-25T16:01:47Z,1,4f877074b9086f760bf549ec2270f59eefba125d
+tscircuit/circuit-to-svg,7,closed,False,feature/svg-to-png,,2024-07-24T19:44:04Z,1,e9702acef798e1a6f1ab17ed3526f404a0b47772
+tscircuit/circuit-to-svg,6,closed,True,feature/pcb-rendering,,2024-07-24T18:13:49Z,3,c1d8487a28225308ceedf3cacc514563d0179901;59fd4ac1667268539f1d778648e2bc8d757cd0d6;019e2ac6a6a5ebd39b9d8863005db4cfaef284fb
+tscircuit/circuit-to-svg,5,closed,True,feat/add-storybook,,2024-07-24T04:57:40Z,1,1d5368f4449163121275b27d6508a00c88fa8bcd
+tscircuit/circuit-to-svg,3,closed,True,feat/soup-to-png-function,,2024-07-23T16:10:19Z,3,9623d1558f6cba283dc43dc744d14ca702eb13ca;28de91d17b0956b36168b694a94009df027d9a16;8d2f7c3e494cbac26c033244b2b23565747de2cc
+tscircuit/circuit-to-svg,2,closed,True,initialized-repo-with-build,,2024-07-16T14:55:19Z,2,c6d1c748327b85ee4580f744d6a6a091be6e68db;f808614212dcdea65c5252a2563ef8d7453bc432
+tscircuit/circuit-to-svg,1,closed,False,renovate/configure,,2024-07-16T14:52:49Z,2,04c30921b64e64dcc3a800fd60276b2b037b6d2d;fb60618e9ff94826e590714a99c39521b9c1e2d3

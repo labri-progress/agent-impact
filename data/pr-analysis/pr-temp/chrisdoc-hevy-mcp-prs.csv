@@ -1,0 +1,80 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+chrisdoc/hevy-mcp,85,closed,True,dependabot/npm_and_yarn/development-dependencies-55b2fa557d,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-28T10:38:36Z,1,bb87438bbfeb6b431c015104d2b7d4bb7ffede60
+chrisdoc/hevy-mcp,84,closed,True,dependabot/npm_and_yarn/npm_and_yarn-459f987eb5,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-23T17:23:27Z,1,577a962df5b29682d22f980d666e46e82f641753
+chrisdoc/hevy-mcp,83,closed,True,dependabot/npm_and_yarn/npm_and_yarn-e04d5d616f,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-22T12:09:00Z,1,8f3b5c4ae741e1940902e4cc56ef9cbdcfad4203
+chrisdoc/hevy-mcp,82,closed,True,dependabot/npm_and_yarn/development-dependencies-ee0ace8c8d,dependencies;javascript;safe-changes;1 min review,2025-07-21T08:18:27Z,1,9144062a05d00cb1fb4b2d0e8b0b85923e4a6d81
+chrisdoc/hevy-mcp,81,closed,True,dependabot/npm_and_yarn/biome-dependencies-c49f54d8ae,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-21T08:07:36Z,1,17fef4fab25a964bf675647e7abc9f4fd5974f3f
+chrisdoc/hevy-mcp,80,open,False,add-mseep-badge-73113e40,,2025-07-17T06:15:15Z,1,8f85decb383eb17b31304522731eef417166488b
+chrisdoc/hevy-mcp,79,open,False,dependabot/npm_and_yarn/production-dependencies-e1aac36732,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-14T08:46:50Z,1,d89f296e0ae5fde7036a9b56c40eb1fa2e4038d9
+chrisdoc/hevy-mcp,78,closed,True,dependabot/npm_and_yarn/biome-dependencies-3e28e50d32,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-14T08:19:16Z,1,31b848e9d6dec87ff79bb465263121f5bd823b98
+chrisdoc/hevy-mcp,77,closed,True,dependabot/npm_and_yarn/development-dependencies-18cc054b48,dependencies;javascript;safe-changes;1 min review,2025-07-14T08:16:07Z,1,584a760544bb1387e6fbf0a868e31248323ffcc1
+chrisdoc/hevy-mcp,76,closed,True,dependabot/npm_and_yarn/semantic-release-dependencies-6a7f2f9128,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-14T08:05:22Z,1,39965bd9a40b357e8baeb5b9eba05e0bf123ea26
+chrisdoc/hevy-mcp,75,open,False,new-release,safe-changes;5 min review,2025-07-09T04:16:23Z,13,3d4161c2060fa8a560bc928d3d6455c996af9066;0db87ea74c21c3a6553607d094019c7aa1804a65;a3625dcdb8ae306bd1135ec7d5a95a4f17d422cc;eeae94ccf1f96fe0cab5245d936e7053041a3c0f;29929ba90b54da6ff8063b5f66aeaf6ab9233014;8d338cd16fed5c8b3d18117534eef29e73487426;7aeed6283f68d4bcdee1e7cad4b33721c3b1cfb2;a3004a10a93ae250753f70f57c61eca54b05d3d2;36142a452ca678683a431ce8350c886175b4db28;d7c84e51475031a77f65839e331c30843d486bec;091e0ad832d0fa95c20c18440e55b269182b1d1c;ffb9f624f8021e23e7cf45a9ba441132d0421e68;e11fae19671ffa7f7acc71b6e58a93105e6e7452
+chrisdoc/hevy-mcp,74,closed,True,new-release,,2025-07-08T19:26:31Z,2,3d4161c2060fa8a560bc928d3d6455c996af9066;0db87ea74c21c3a6553607d094019c7aa1804a65
+chrisdoc/hevy-mcp,73,closed,True,new-release,safe-changes;1 min review,2025-07-08T19:20:31Z,1,3d4161c2060fa8a560bc928d3d6455c996af9066
+chrisdoc/hevy-mcp,72,closed,True,refactor/kubb-typing,30 min review;safe-changes,2025-07-08T17:58:12Z,6,111b4e7052aa0cfe04d2cd27c97f34379b5991fb;4dcbf2a4a82218df2141fac36fca791b9797edf8;8e957810deb42fa2c9533539e39f5df93535b491;84f7d73c7453982fd14e2ba50ed28584fdf438b8;8fb8f07977cf33ea8208960b8f43971ef9e4ea9c;9909a5ec5e10e85c75ee8ddda8af7306c8c1822a
+chrisdoc/hevy-mcp,71,closed,True,dependabot/npm_and_yarn/production-dependencies-fcd39212a3,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-07-07T08:34:09Z,1,d0d6e94324f060d6a2e3936754e12eb5f7e04353
+chrisdoc/hevy-mcp,70,closed,True,dependabot/npm_and_yarn/development-dependencies-b1e61f7acc,dependencies;javascript;safe-changes;1 min review,2025-07-07T08:24:14Z,1,78208f53ee37cea6d7eeae0f5c15131f41835b91
+chrisdoc/hevy-mcp,69,closed,True,update-biome,safe-changes;1 min review,2025-07-01T19:23:43Z,1,2d77c78bea2f021e099e0ffd484e45197f99608b
+chrisdoc/hevy-mcp,68,closed,True,dependabot/npm_and_yarn/development-dependencies-27fea2d348,dependencies;javascript;safe-changes;1 min review,2025-06-30T08:33:25Z,1,a2dcd32316cc23243c0b717b9c92089826d1bd44
+chrisdoc/hevy-mcp,67,closed,True,dependabot/npm_and_yarn/production-dependencies-275deafdf4,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-06-30T08:29:54Z,1,5f73e61410c94eb1ea2001664fafbdb5a667c08b
+chrisdoc/hevy-mcp,66,closed,True,dependabot/npm_and_yarn/semantic-release-dependencies-d0af6e03c0,dependencies;javascript;safe-changes;1 min review,2025-06-30T08:11:24Z,1,40562bd5e36ba4c87c93976b5529e06b3b9eeec9
+chrisdoc/hevy-mcp,65,closed,True,dependabot/npm_and_yarn/production-dependencies-2ac09ceba5,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-06-23T07:15:07Z,1,3ff6a66af1cae3f2e347958aed561cdfe991ba21
+chrisdoc/hevy-mcp,64,closed,False,dependabot/npm_and_yarn/biome-dependencies-9020c3934c,dependencies;javascript;safe-changes;approved-dependabot;1 min review,2025-06-23T06:42:54Z,1,71735da81eccb82b2f30d2db326e245f1773920d
+chrisdoc/hevy-mcp,63,closed,False,chore/rebase-kubb-branch-and-fix-integration-tests,approved-dependabot,2025-06-19T05:27:25Z,1,b4c79d170105555bcf34f853b9d67841e377eefa
+chrisdoc/hevy-mcp,62,closed,True,openhands/implement-gitstream,cm-changes,2025-06-19T04:45:13Z,3,8229cf81af6bb9bcef75e1a54a4c11d90bb07d73;62ca2571fea9a97cf5979ad182160c8e4c6ae2b3;10e174b2b7e41855df72dc9aade26bc2a42f7fb8
+chrisdoc/hevy-mcp,60,closed,True,dependabot/npm_and_yarn/development-dependencies-5f0408bcaf,dependencies;javascript,2025-06-17T09:30:21Z,1,a516f4128b2b04720f6ecc665bac756dc8c4d3c9
+chrisdoc/hevy-mcp,59,closed,True,dependabot/npm_and_yarn/microsoft-dependencies-8554f4bd41,dependencies;javascript,2025-06-16T06:53:06Z,1,628de43ab00dbdda8bb7aab4328255b2bbb3554a
+chrisdoc/hevy-mcp,58,closed,True,dependabot/npm_and_yarn/production-dependencies-eb6181d5b3,dependencies;javascript,2025-06-16T06:53:02Z,1,a868c4b50c5550babe3b9d6c3ac48936815bbbbb
+chrisdoc/hevy-mcp,57,closed,True,dependabot/npm_and_yarn/vitest-dependencies-839059904d,dependencies;javascript,2025-06-16T06:52:39Z,1,7ae264dc924542dc647b9c8c77a34003ee47d9e4
+chrisdoc/hevy-mcp,56,closed,True,dependabot/npm_and_yarn/development-dependencies-a314cada8e,dependencies;javascript,2025-06-16T06:51:58Z,1,387a8f58c2322e74891d1a93312ce4487ba78213
+chrisdoc/hevy-mcp,55,closed,True,dependabot/npm_and_yarn/development-dependencies-1eccf95907,dependencies;javascript,2025-06-09T07:18:02Z,1,977f4c9d1fe2bd2ae1a2d6cac02c9a9f21c1196d
+chrisdoc/hevy-mcp,54,closed,True,dependabot/npm_and_yarn/production-dependencies-1931de1053,dependencies;javascript,2025-06-09T07:17:39Z,1,c5d4956ebc303a63332a911b3c0fc7cc47ae6893
+chrisdoc/hevy-mcp,53,closed,True,dependabot/npm_and_yarn/vitest-dependencies-d3e765c0fe,dependencies;javascript,2025-06-09T07:14:26Z,1,89b94203bfb8fb85092dec7f0bc12df6682948e1
+chrisdoc/hevy-mcp,52,closed,True,openhands/add-integration-tests,,2025-06-06T09:07:54Z,9,c9d5a44ec28ae8b14b811dae21a3c82babb1b2d3;b03f5dcc9b6c4ae961685679fb4c2c0b4f7d98f8;1a7cbfb9ed82b70201b90a9cb7a9a2ed8ab9644f;219ba834d95d7d80436139df15732dcd651c8e90;e2f313737fa2012aba421302135ff93c32b73802;e79b4b73f8f26528b4572cea1c2bb19d8779d9b0;bdff7d2ea75a802bef84c24309e5bcad5b2c7112;dc12bf5cb47760ff89450ab0728d52dbfa76b6c9;9873e14818f497e62f977add39097c176b1144f8
+chrisdoc/hevy-mcp,50,closed,False,openhands/replace-kiota-with-axios,,2025-06-04T13:51:44Z,1,8ba1fa078573564c8dc3eaa6627a750b8e2cdafb
+chrisdoc/hevy-mcp,49,closed,True,replace-kiota-with-kubb,30 min review;safe-changes;approved-dependabot,2025-06-04T13:45:39Z,12,c6490ceda3f5b4024326bedf961f4c085e88cb62;1e6ad0816ba109cd2a0de27e060b6494b41fd494;c312b29ee16fd084c5c5fd215a52bfb376871b60;8ac94fc7fe6116e941792fef1ab4961c3b79061c;4ab8ffff0a308bcceb44ece2e068f184b94b4462;5925ab9606e6f6a9e4f2d68fe684aa9a0687bc48;5c9374b749c9423396ddfa6acf98aa9a12453b22;13cb1a75c680fc29a8bf3e03176554bf75d481bc;2c4ab02f641aa1b26540189a5a22cdbf722e8768;665fa636c39a34bd5bee8806dcd9bbf9413f62d4;a34cc11796b3e2ea6e764e36e034844ae8e63f49;9a4bddc124a774015d7e50e66e8bb9654fb04f45
+chrisdoc/hevy-mcp,47,closed,True,improve-test-coverage,,2025-06-04T12:24:57Z,7,3b841bdc15d1fd9efb92b2e99e507cbf5d737759;4f4c017b8a43b227f8d97cf01b2a6df8916cb152;a5b78201fecd47db2b0b0139c6d0c5c5cb92f1b3;46f4d4fbe0222e2b85eff2210ee7f168229453c8;3af3414dfd7831cd022a2499895836655d5a2cea;fb20bab310cf893b335dcc182c3bbc484e0bdf1e;03da9a39eddc15c9390a9a04ada8657d3290f88a
+chrisdoc/hevy-mcp,46,closed,True,dependabot/npm_and_yarn/production-dependencies-09fb0b70ed,dependencies;javascript,2025-06-04T12:08:26Z,1,ebf38d9fce0cd57923596470919a03bd332c5def
+chrisdoc/hevy-mcp,45,closed,True,dependabot/npm_and_yarn/development-dependencies-96134b1a04,dependencies;javascript,2025-06-02T08:14:02Z,1,b85a84c90bc26f4488238705d7b3527b0f9d5eca
+chrisdoc/hevy-mcp,44,closed,False,dependabot/npm_and_yarn/production-dependencies-73115f2b88,dependencies;javascript,2025-06-02T08:09:48Z,1,e6cae8d0feaa2e31fd84046e83bee22e97c32795
+chrisdoc/hevy-mcp,43,closed,False,dependabot/npm_and_yarn/types/node-22.15.29,dependencies;javascript,2025-06-02T07:20:07Z,1,2c9355368df91e9b3a2d61487addda1e901ecdbe
+chrisdoc/hevy-mcp,42,closed,False,dependabot/npm_and_yarn/vitest-3.1.4,dependencies;javascript,2025-05-26T06:45:56Z,1,6efd9294313877d744016073c50f54bc658f37ce
+chrisdoc/hevy-mcp,41,closed,False,dependabot/npm_and_yarn/semantic-release-24.2.5,dependencies;javascript,2025-05-26T06:45:40Z,1,41dfcc1423577096677fb5bf11c3747e1159b5f6
+chrisdoc/hevy-mcp,40,closed,False,dependabot/npm_and_yarn/types/node-22.15.21,dependencies;javascript,2025-05-26T06:45:17Z,1,6c518c8295eeccf3be02a9931d4d0d63b4cff3b1
+chrisdoc/hevy-mcp,39,closed,False,dependabot/npm_and_yarn/types/node-22.15.19,dependencies;javascript,2025-05-19T06:50:55Z,1,1fb23850b0217ed262881c836ce55ae0d87a3512
+chrisdoc/hevy-mcp,38,closed,False,dependabot/npm_and_yarn/tsx-4.19.4,dependencies;javascript,2025-05-19T06:50:49Z,1,6ba19dddcb5391673dd6291b3b70c61702ff3bfb
+chrisdoc/hevy-mcp,37,closed,False,dependabot/npm_and_yarn/vitest-3.1.3,dependencies;javascript,2025-05-19T06:50:41Z,1,ecc70588d0726d82a711ad0986404a08e6d876ec
+chrisdoc/hevy-mcp,36,closed,False,dependabot/npm_and_yarn/commitlint/prompt-cli-19.8.1,dependencies;javascript,2025-05-19T06:50:30Z,1,7d77018b02a7728513a43aa755f9cc9e689b2e6a
+chrisdoc/hevy-mcp,35,closed,False,dependabot/npm_and_yarn/semantic-release-24.2.4,dependencies;javascript,2025-05-19T06:50:22Z,1,29df69d3e8ea67630ef5719407b1385273bec051
+chrisdoc/hevy-mcp,34,closed,True,dependabot/npm_and_yarn/types/node-22.15.17,dependencies;javascript,2025-05-12T06:48:37Z,1,a54284c44b74d34eb72dca42d2249e8cc6bf4fb1
+chrisdoc/hevy-mcp,31,closed,True,dependabot/npm_and_yarn/microsoft/kiota-abstractions-1.0.0-preview.93,dependencies;javascript,2025-05-05T06:52:13Z,1,febfd4573fcbbc1128faac90fc2183e8f2a3c7e4
+chrisdoc/hevy-mcp,30,closed,False,dependabot/npm_and_yarn/dotenvx/dotenvx-1.43.0,dependencies;javascript,2025-05-05T06:52:00Z,1,bba195aee2ce635d20fe37d642b68f847a3be99a
+chrisdoc/hevy-mcp,29,closed,True,dependabot/npm_and_yarn/lefthook-1.11.12,dependencies;javascript,2025-05-05T06:49:31Z,1,bbed887c2af23d5f9a51b9ce91be0dadbf192e95
+chrisdoc/hevy-mcp,28,closed,True,add-mseep-badge,,2025-05-03T18:49:48Z,1,df9993d1f8f3ec09a81c621264e7adde4770daf4
+chrisdoc/hevy-mcp,27,closed,False,dependabot/npm_and_yarn/types/node-22.15.3,dependencies;javascript,2025-04-28T07:05:44Z,1,bf503b7b1167495df3f81e371d879a900736a2cf
+chrisdoc/hevy-mcp,26,closed,True,dependabot/npm_and_yarn/modelcontextprotocol/sdk-1.10.2,dependencies;javascript,2025-04-28T07:03:44Z,1,152968c7770ded900df1b3d904d50d1ecdb75bb4
+chrisdoc/hevy-mcp,25,closed,False,dependabot/npm_and_yarn/lefthook-1.11.11,dependencies;javascript,2025-04-28T07:03:14Z,1,b224843b1c2fca73c50b03766e3a1b9b1ecb79a4
+chrisdoc/hevy-mcp,24,closed,False,dependabot/npm_and_yarn/modelcontextprotocol/sdk-1.10.1,dependencies;javascript,2025-04-21T07:19:27Z,1,15b101132489a42813c81b7b75e5d090a6eb6a8d
+chrisdoc/hevy-mcp,23,closed,True,dependabot/npm_and_yarn/microsoft/kiota-serialization-text-1.0.0-preview.93,dependencies;javascript,2025-04-21T07:19:00Z,1,2c7d6839a7d3373046e027398098668ccde7c764
+chrisdoc/hevy-mcp,22,closed,False,dependabot/npm_and_yarn/lefthook-1.11.10,dependencies;javascript,2025-04-21T07:17:13Z,1,a1c104ed3a9e5fc56102d6d55e5d0a052954df0b
+chrisdoc/hevy-mcp,21,closed,True,dependabot/npm_and_yarn/dotenvx/dotenvx-1.41.0,dependencies;javascript,2025-04-21T07:16:56Z,1,6a47110e7974a7d3eb544a55b647dde3d182ff98
+chrisdoc/hevy-mcp,20,closed,False,dependabot/npm_and_yarn/dotenvx/dotenvx-1.40.0,dependencies;javascript,2025-04-14T06:40:47Z,1,7d3100f351b155636a3e88504b76fc19bc709a17
+chrisdoc/hevy-mcp,19,closed,False,dependabot/npm_and_yarn/modelcontextprotocol/sdk-1.9.0,dependencies;javascript,2025-04-14T06:40:16Z,1,5874b42aa0d40e00ea9f61d674b6f394e1228dc7
+chrisdoc/hevy-mcp,18,closed,False,dependabot/npm_and_yarn/lefthook-1.11.9,dependencies;javascript,2025-04-14T06:40:06Z,1,2f15f3a8e72b55ad9c3f44c42af9b8fe3ba1e1f1
+chrisdoc/hevy-mcp,17,closed,False,dependabot/npm_and_yarn/types/node-22.14.1,dependencies;javascript,2025-04-14T06:39:53Z,1,470b9723dfc8d16e4bd573510e3d4546efbe95ab
+chrisdoc/hevy-mcp,16,closed,True,fix/get-workout-count,,2025-04-09T17:04:21Z,2,7327290ec664ce3f1b4c9032eca96ba1358ae805;0898d4b6b392358e5cabd32512a31a40945f6b93
+chrisdoc/hevy-mcp,15,closed,True,code-quality-improvements,,2025-04-08T09:24:44Z,6,a5ea4a038ab582af02293ae14cbf7b86cbe65ad8;f41870028aa5d66adef2b237d39bcbc50d8d61dc;643d03789043d8dd4bb563980581b679f6341908;7e29993ba341b8c3ea37a650206037ba96977510;ad179d5e0bf8b38e9df7f9f5e3b09d5705b5937a;59a98e8043fa303f3764dacd6b15547bbca34bf1
+chrisdoc/hevy-mcp,14,closed,True,dependabot/npm_and_yarn/dotenvx/dotenvx-1.39.1,dependencies;javascript,2025-04-07T06:57:45Z,1,2c76c7a09bbaeb7f3851d51cea6381e186721c62
+chrisdoc/hevy-mcp,13,closed,True,dependabot/npm_and_yarn/vitest-3.1.1,dependencies;javascript,2025-04-07T06:57:11Z,1,c23e01eb02cf4f34a3a63ffc051b55552c1a4e04
+chrisdoc/hevy-mcp,12,closed,True,dependabot/npm_and_yarn/types/node-22.14.0,dependencies;javascript,2025-04-07T06:56:18Z,1,13797ab225c264c09ce8b0434aea9a8571ad3976
+chrisdoc/hevy-mcp,11,closed,True,dependabot/npm_and_yarn/typescript-5.8.3,dependencies;javascript,2025-04-07T06:53:40Z,1,da5e0397a6101f0dd5100d02fa09c5336a099070
+chrisdoc/hevy-mcp,10,closed,True,dependabot/npm_and_yarn/vite-6.2.5,dependencies;javascript,2025-04-07T04:31:57Z,1,c09832c4f1c1ec0c6c44afaffef6992db3e45560
+chrisdoc/hevy-mcp,8,closed,True,dependabot/npm_and_yarn/lefthook-1.11.6,dependencies;javascript,2025-03-31T09:09:58Z,1,1c5d6dc095322587a2e338a69bac20ccd9b6003a
+chrisdoc/hevy-mcp,7,closed,True,dependabot/npm_and_yarn/types/node-22.13.14,dependencies;javascript,2025-03-31T06:28:15Z,1,afc211511ce8ca6afa11a45bdd3c691c2e7dddbe
+chrisdoc/hevy-mcp,6,closed,True,smithery/config-n131,,2025-03-26T10:04:47Z,4,fea25d684b0dc9305663b09b69b7f34f89ed75ed;fd1a3b3ad0453832b4e386b9f25b4a405c68b21d;6ff27e17b371fa403a9c8b82948b0d9a4e1ffb15;78dd89bef55c9905172b21a130fe366447990507
+chrisdoc/hevy-mcp,5,closed,False,dependabot/npm_and_yarn/microsoft/kiota-serialization-json-1.0.0-preview.92,dependencies;javascript,2025-03-25T18:29:10Z,1,1a7e9f263254abab2d80b825743450493e7fd304
+chrisdoc/hevy-mcp,4,closed,False,dependabot/npm_and_yarn/microsoft/kiota-abstractions-1.0.0-preview.92,dependencies;javascript,2025-03-25T18:29:06Z,1,a991db1de2459c879b1ab0d3130f45f8472e8714
+chrisdoc/hevy-mcp,3,closed,False,dependabot/npm_and_yarn/microsoft/kiota-authentication-azure-1.0.0-preview.92,dependencies;javascript,2025-03-25T18:29:03Z,1,5ed0882eb875dc7c23af5906d8697edd3c3742c0
+chrisdoc/hevy-mcp,2,closed,False,dependabot/npm_and_yarn/types/node-22.13.13,dependencies;javascript,2025-03-25T18:28:57Z,1,d5244f042f4015074d9ef9ad4edb84c12f35837b
+chrisdoc/hevy-mcp,1,closed,False,dependabot/npm_and_yarn/microsoft/kiota-http-fetchlibrary-1.0.0-preview.92,dependencies;javascript,2025-03-25T18:28:48Z,1,f865edea0e09a703ce21e512ec8becba6bf10d9d

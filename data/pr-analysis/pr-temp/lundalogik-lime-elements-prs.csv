@@ -1,0 +1,843 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+lundalogik/lime-elements,3628,open,False,list-item,maintenance,2025-07-31T13:03:55Z,5,0b3c9bba251b377dcb8ec32cdc57a946e531f89d;36a4e501bc75f4a1b820f678af1f3297ccd6d852;26aaaa7266df27b79a8475bf22f08476bb89ab6d;1fe2ada308d886b26a00dfde0094f80a24ee70bf;4c51f40754ef7262b5604958602414154afbe969
+lundalogik/lime-elements,3627,closed,True,no-beta,maintenance;released,2025-07-31T12:17:37Z,4,c021823bcf6d48f614e2969dbcc87f36f6168e75;30d7f6a78faa6aea33c09943aa9f55728a909e26;352424075f5dfece8bad396fa5ee8f7e52ffe986;4222c40eef494b31539dcd8475561a0eb89227d3
+lundalogik/lime-elements,3626,open,False,notched-slider,visual design;maintenance,2025-07-31T10:11:29Z,4,6f1617fef9a2f87f1dae5713fdc40e4c6176130a;5e5c77e5f6a65d5d179c24b607be683f3b8070af;8141044e830b4257b92b60697193b2341cc14eda;daae1d5215eb59befb1500a277e1449b326fc10f
+lundalogik/lime-elements,3625,closed,True,deprecate-grid,maintenance;released,2025-07-31T09:10:32Z,1,6d7f58add95a494617fa23e86985e6d4e0a16989
+lundalogik/lime-elements,3624,open,False,theme-cleanup-v2,,2025-07-29T12:22:32Z,9,40d88042a4d57aa44b838f8466c3b2a6a51a63b5;67bc13d8bf82f9c72b94e9a94cefa2226528ba8b;2778a65943edf1b13ce14aee1e4394c9754e29c5;cbafa6814b076655154165f6460b31f9122801af;c9a5c7f067c435cae42bcdd79ecc09f290005ee3;65a8b377d7d126332f1b903360a423d28e4ccb54;6867d01820169e5037759a5d9bf2c8fdcd46f45e;f6881eb9d1e5b08b431ac761016645068bd6c3ae;fd3d9d0c323c66e59960e2762c9ccc23bc8969f1
+lundalogik/lime-elements,3622,closed,True,dependabot/npm_and_yarn/form-data-3.0.4,dependencies;released;javascript,2025-07-21T23:04:23Z,1,7778acb460311c3dd250f98fde32f00962f8d607
+lundalogik/lime-elements,3621,closed,False,form-array-modify-prop,,2025-07-18T11:23:05Z,1,c49dc7fd512c6293649681c7f3ae3397218604db
+lundalogik/lime-elements,3620,closed,True,fix-list-sorting,released,2025-07-18T09:28:23Z,2,319198aa9fe0bebf5ba74e10c1e16df4a13d3740;781eb045b19339deb9175f6471ad57fabefc8a55
+lundalogik/lime-elements,3619,open,False,dependabot/npm_and_yarn/stencil/sass-3.2.2,dependencies;javascript,2025-07-17T18:23:40Z,1,7e76f03a286b60cf25b3ebb7a1a98546e47a1f60
+lundalogik/lime-elements,3618,closed,True,update-coderabbit-config,released,2025-07-17T12:22:00Z,5,716534964408509b5e3435ae852062bdcb029d0b;7a546963dc28eba5491a176919dbce2112898368;552284642dbc3a1c52fd08aec7874c23ee0f4633;de0b812c36299aed8167466c58284a073b2e78b4;de2c2c1888d92406af7cef579cc60e54370372ea
+lundalogik/lime-elements,3617,closed,True,reload-table-if-new-data,released,2025-07-16T11:47:00Z,3,1396fe362652aecb3a49291a8ae3ff1c60becda2;a1ae0d33d619cee608d1cdb549587f2d1d146f70;9e62742d404cb0ece8338e77f38f41551b9912a0
+lundalogik/lime-elements,3616,closed,True,fix-popover-surface,released,2025-07-16T11:24:20Z,2,89c4bc7e207226627c6a9c0d7549daecaa1349e3;f33756d074b79c96cb011166316e307f67d4dd3d
+lundalogik/lime-elements,3615,open,False,dependabot/npm_and_yarn/codemirror-6.0.2,dependencies;javascript,2025-07-15T03:09:23Z,1,696d0dafc52a27e0b8c99dcd4933ae61eba9be21
+lundalogik/lime-elements,3614,closed,True,dependabot/npm_and_yarn/multi-a301ce0388,dependencies;released;javascript,2025-07-15T01:38:17Z,1,a42680db0400443ea33333320a40f85a5981da6a
+lundalogik/lime-elements,3613,closed,True,dependabot/npm_and_yarn/lint-8ef8b4faff,dependencies;released;javascript,2025-07-14T21:52:13Z,1,093737f44bb1c80473d0e546edcb011210013301
+lundalogik/lime-elements,3612,closed,True,fix-broken-styles,released,2025-07-14T15:49:15Z,7,747cdec65b13bd82b16b9142f15da49d4569fbd2;f7417c3b222d7b8d419535a5db87127defcea69d;6cfcb629cee966407bd490037da6f9be9a19be73;04eed6b0f0d869a75e30759075d3c66a53265718;458fb5ce90bd4fc3a97f767d3fc6b77fd51da5cb;af341df9c6de0b6bc71cb7600fe3307e6fc66fb4;7a5ee9650889cf5297a1908110b17c7e6248f8d2
+lundalogik/lime-elements,3611,closed,True,dependabot/npm_and_yarn/style-to-object-1.0.9,dependencies;released;javascript,2025-07-11T18:21:09Z,1,d36d0fea44947b164702fdbfae0685d475aa9551
+lundalogik/lime-elements,3610,closed,False,button-and-progress-colors,,2025-07-11T14:35:53Z,2,9127860d82eb6341eea1963927946632e0bc264a;dcf410034c04fc4e652bc54151fe6ee1679176a6
+lundalogik/lime-elements,3609,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.52.8,dependencies;released;javascript,2025-07-10T18:59:37Z,1,add90fd687cdf7a4f2ce39013ecc7cd795398868
+lundalogik/lime-elements,3608,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.8.1,dependencies;released;javascript,2025-07-10T18:48:04Z,1,48f38c1f6572017dee885954d5bc1d8f4aeda1d4
+lundalogik/lime-elements,3607,closed,True,improve-docs,docs;released,2025-07-10T14:43:09Z,8,e4373260c6fc84aa476f5e3f0e411c9b859ae8f8;c18c4cfb67f3f6187a96264f541680bd864325a8;56bf5c6c63758d7329e65fd7bd5685544b554838;6591b91c7a7c78b281639ca0de0688213fc654bc;db18b2269f31a4527de234a38fa77288693c69d3;e35141137a12ba3ffbc1b5bfdfa49096c7f47e79;cd5162b595dd79dc162a76a59d280ed5371f474b;b4955016c40d3d852d59717ae259c8a12172ff7b
+lundalogik/lime-elements,3606,closed,True,theme-more-cleanup,maintenance;released,2025-07-10T09:12:00Z,1,bc6c439ba16b35415a622a2d73feeb4f299ad0d7
+lundalogik/lime-elements,3605,closed,True,dev-lib-es2022,released,2025-07-10T08:39:13Z,1,3252ea6fd31c97174dce117c4111539e6dc10a73
+lundalogik/lime-elements,3604,closed,True,dependabot/npm_and_yarn/lint-437e93e567,dependencies;released;javascript,2025-07-10T07:51:55Z,1,bbf892d588361dbf2f3749df684deea9349016d4
+lundalogik/lime-elements,3603,closed,True,markdown-undefined-value,released,2025-07-10T07:40:16Z,1,1a61247a9db895b2cd3f15e38ae2b892ea8e0e52
+lundalogik/lime-elements,3601,closed,True,theme-cleanup,maintenance;released,2025-07-09T12:34:21Z,6,b177866938ee0c80bf95caf1177a44066decf610;f75d75398f6e8ec8a33fb8b9b35ebd458c013b4b;8068737a63dbc0bd164346e8243d147bd62b45d3;43ee0db800e230e3ef3c883a8d0a756a455cd59d;5367fd68a5fcf53532657aeb862775232f536e99;17f2fb50e6dc8086fa3d7d81151a340e2f69ac84
+lundalogik/lime-elements,3600,closed,True,dependabot/github_actions/cycjimmy/semantic-release-action-4.2.2,dependencies;released;github_actions,2025-07-07T21:07:18Z,1,883bb5c238f56783f5f8eaf2882ca9769b82d7a0
+lundalogik/lime-elements,3598,closed,True,chip-size,released,2025-07-03T10:02:57Z,2,dfcf057f6e6d32dd66cb494a5aa245d3f83f42f0;055df7053b53b38f4e7c5c51c5cd749520a595b9
+lundalogik/lime-elements,3597,closed,True,remove-icon-finder-from-docs,released,2025-07-01T14:32:24Z,1,d413ac8a6e915d60be507070aed8425695b932f1
+lundalogik/lime-elements,3596,closed,True,shared-eslint-config,released,2025-07-01T10:52:30Z,3,bc804564c53847b2586474e4a9dbbc2bef2e4575;46029a5185319addf9d639d22b0b3c1fabcf2708;c4fca10ac1b09d6fc318298746e0f1bf6f2773a9
+lundalogik/lime-elements,3595,open,False,auto-focus-input-field,,2025-06-26T18:15:43Z,1,884f09a5fbd8e02b4cf1637e7eedeb6b9be4dcbf
+lundalogik/lime-elements,3594,closed,True,color-autocomplete,released,2025-06-26T09:19:59Z,2,700155b58af9aaab403c5902452ef673c5149d76;73494f797f52eb927b95be1087b1284afae93d73
+lundalogik/lime-elements,3593,closed,True,lint,released,2025-06-25T13:12:40Z,2,76172e52527549fba05122ef8d2b851f1b788d69;c758af8c07ceb1512ac141cd25cd473dc51173a8
+lundalogik/lime-elements,3592,closed,True,update-contributing-docs,released,2025-06-25T12:46:08Z,1,c7747ef0318cd36ae1cb20d7390bb25e8089578c
+lundalogik/lime-elements,3591,open,False,fix-layout-trashing,,2025-06-24T13:21:26Z,1,c8a39021376b17ba4ebd87441fc2cf757bb1b340
+lundalogik/lime-elements,3590,closed,True,markdown-blockquotes,released,2025-06-24T12:19:52Z,4,105297052b624cacc1f3dbb6111c0e00f9de82cb;fc42907bf8acc65aa8e1eb03211f88c1b7222a3a;0c32fa8279660b97668c515ec7a61665e16fc6c5;06ef907beefac03205e7a683542ae631a9208238
+lundalogik/lime-elements,3588,closed,True,collapsible-section-header-icon,visual design;accessibility;released;🦄✨ yolo,2025-06-23T12:56:12Z,5,087322552bded86881ef47532f72438de2a54015;13bc50f59bdb149f47f54c4bf43044addbf59b98;75f08d933a755538f48a65f5d03176b41520978b;9ba2c9222353a39488be10637fddd1209748c26a;d32620717359ef468e7886c95a152a8c041c6288
+lundalogik/lime-elements,3587,closed,False,dependabot/npm_and_yarn/lint-0baf860e4c,dependencies;javascript,2025-06-13T18:49:07Z,1,4be279f14e5279cd8722e00c2ad58721ba00649c
+lundalogik/lime-elements,3586,closed,False,dependabot/npm_and_yarn/lint-6540495d56,dependencies;javascript,2025-06-12T19:05:30Z,1,61524e07c51806b5c4dbc37e493089641bc2dd00
+lundalogik/lime-elements,3585,closed,True,menu-surface-width,released,2025-06-12T10:31:04Z,4,913ca1162c9bcb456464d23ce36d12cece8885b4;1d5eb633e0e01c577dc9851d300bf00faf5b92c8;c9962ab9004f54685003ad4d9df0305fd7f8180e;dd4dd992bb80cdc04874c344f248c8e8efa88cc5
+lundalogik/lime-elements,3582,closed,True,link-rel,released,2025-06-11T14:56:37Z,8,411bc75289fa135480ae9529ae5d641bc10cbc60;cc8276aa56ba1b0df7575617059be09341d9c035;d88dfeaac4f03e6db868266e368ceee2d51d885e;800285dd4bdc1d61004b4126fbdcedd2c4ae7508;9cd4e0ae35d25f5f5b481c5c6cfd8bd06736511e;08d17f406e81cf0d399b91cb93d4ef933f2a1f89;33f398416afd9d31ec05bf69dd35161e75b33e0d;9d5422c371e0d3a6cea4cc579b110d7f02b7a7e8
+lundalogik/lime-elements,3581,closed,True,file-chip-menuitems,released,2025-06-11T13:59:00Z,1,a9a9411e18ad83328de206cbbd9524523a9df59b
+lundalogik/lime-elements,3580,closed,True,infotile-slot,released,2025-06-10T13:33:07Z,3,66d2dc2c93ca66aeeba4c30294ccf277609b2f05;17f184e1e016ae61332344bb2502144d771ec9bf;4935101e846b0df949fe040ba99131a2faee0215
+lundalogik/lime-elements,3579,closed,True,collapsible-section-update,released,2025-06-10T11:25:57Z,3,5089d3f355bd7fc55d70ec108cf17a322b530cf8;31f641ec2ce19f238f406604cf139f0e53fb95f7;33ae38d6d561d0aa54d859004084cc50bf81b61b
+lundalogik/lime-elements,3578,closed,True,dependabot/github_actions/cycjimmy/semantic-release-action-4.2.1,dependencies;released;github_actions,2025-06-09T19:09:13Z,1,a816351cf1d8b725f4b5548999fdfd101ce1932e
+lundalogik/lime-elements,3577,closed,False,limel-list-title-on-hover,🦄✨ yolo,2025-06-09T12:32:54Z,1,028fe25639e6d730b434dec227cf197d7dfd8d05
+lundalogik/lime-elements,3576,closed,True,chip-border-prop,released,2025-06-09T09:01:49Z,1,e9fcf0eaf796d9e73516562a0df12d7fc7ddc11e
+lundalogik/lime-elements,3574,closed,True,limel-card-empty-value-markdown,released,2025-06-04T09:08:45Z,1,eb99cd31ccfee8a86c94ce5213d61be0ba600bc9
+lundalogik/lime-elements,3573,open,False,dependabot/npm_and_yarn/multi-04390d5f35,dependencies;javascript,2025-06-03T06:18:46Z,1,bca3923b43075f54df30259bdafe58989d17cd8b
+lundalogik/lime-elements,3572,closed,True,refactor-split-translation-keys,released,2025-06-02T11:23:39Z,3,e2425e6567304c844cc60ef1814f9e570f697a88;31ed670b49915e657e17b813c718f395363070a1;1978c5aacaf0eea5dba6962f1e097bc8f2ccc026
+lundalogik/lime-elements,3571,closed,True,add-drag-and-drop-tips-translation,released,2025-06-02T11:11:47Z,3,4918d9ecf5065eea4fe15fe06eb2a5379ede4a38;d8a7ea18d37a77b4916429fd9a129ae45248bdc7;a93e68bedf1d88d591842ceef386128417da2de6
+lundalogik/lime-elements,3569,closed,True,input-textarea-height,released,2025-06-02T08:18:33Z,1,61860cb09d803310fd63632af7e06e998819b996
+lundalogik/lime-elements,3568,closed,True,ai-avatar-lilla-fix,released,2025-05-30T11:06:55Z,1,1527ef740ee9cb22087c85cd13ae49376bec4bf1
+lundalogik/lime-elements,3567,closed,True,ai-avatar-animations,released,2025-05-28T08:09:20Z,3,006451ff6e5e1e4d17a58df2cdc47b1ad8cfe892;645da1babe9c725fa392115d203c22245ae563e5;4a3626d5c4f4fe22db5d52f5f36c3655f7de709b
+lundalogik/lime-elements,3565,closed,True,fix-command-injection-vulnerability,released,2025-05-23T10:10:15Z,3,0f8914dc7b853051c9ccf19cf13e38bfbd331722;cd6b67c23a2e36524a685b21385d9be9c96c142b;2124c5b11f7d83c6b87c32f5c824b9e51bc4663c
+lundalogik/lime-elements,3564,closed,True,fix-command-injection-vulnerability,released,2025-05-22T09:09:01Z,2,4099d10a229582c336cbe9a3a8563949e02a3732;4ca7a37375da3c2c7458b74c6ae57da9e2dd607a
+lundalogik/lime-elements,3563,closed,True,internal-vs-external-links,,2025-05-22T07:38:32Z,1,a56a90fbd49abef49fc850d8b7d8ef3b35ad37b9
+lundalogik/lime-elements,3562,closed,True,link-improvements,released,2025-05-20T12:46:56Z,3,8997a7756192dc6e950dfdd089d3f48e6d2795eb;d938e4756b5db16e09ee752ceaf6be5e5ffaed13;09dcdcd1649762d2d570f3a65d6e4cdfb480b729
+lundalogik/lime-elements,3560,closed,True,kinder-ai-avatar,visual design;released,2025-05-16T12:30:41Z,1,92e159a63e3acb9276d4841ee165da1be45709c2
+lundalogik/lime-elements,3559,closed,True,lazy-load-images,released,2025-05-15T13:40:24Z,2,9e5fc57294568a1ed14762f0875f4312be6c14e9;bdc1e9b530777cdb77de7e3d5f83aaffc869e842
+lundalogik/lime-elements,3557,closed,True,text-editor-height-overflowing,released,2025-05-14T13:15:57Z,2,5fc401c23708cd209ff5695536667662caefbe43;9f76755d7153b4a5ff0f4ab7098860c100235a83
+lundalogik/lime-elements,3556,open,False,invalid-fomr-sections,,2025-05-13T08:20:52Z,1,d4e92740389be82baa280123d8c61ba5165be69a
+lundalogik/lime-elements,3555,closed,True,dependabot/github_actions/SonarSource/sonarqube-scan-action-5.2.0,dependencies;released;github_actions,2025-05-12T18:11:04Z,1,f69a1ad1371858e37382a1b94f858457dee7e64e
+lundalogik/lime-elements,3553,closed,True,notch-not-gorw-large,released,2025-05-12T10:37:31Z,2,ae2dceef9bdf8bb1797069209c1db4323826ef03;10ebb17f69e375c31b121e15462f3e8f57462b87
+lundalogik/lime-elements,3552,closed,True,tables-vs-images,released,2025-05-09T13:18:01Z,1,957c36c1136be566c1856b56c4cdc191dc40243e
+lundalogik/lime-elements,3551,closed,True,force-selection,released,2025-05-09T05:11:47Z,3,ca6e0444e3ea2e1b5bcc9c0363f965d2ade0a638;34de246c373780cb30949aae76c0fb36b99ef8a0;d004367642533745b8f9dbf948f4f10e24d2d912
+lundalogik/lime-elements,3549,closed,True,relative-imports,released,2025-05-06T07:52:21Z,1,3e4b6922da7381e41128d76ae2221976d57255d4
+lundalogik/lime-elements,3548,closed,True,ai-avatar-colors-and-dot,released,2025-05-05T12:51:22Z,1,d04a471db1c0b3c0b7164c31f59bb692f443d91e
+lundalogik/lime-elements,3547,closed,True,metadata,released,2025-05-02T05:49:37Z,1,a596a399265df8f730688ef7a3b6152b6627a1d8
+lundalogik/lime-elements,3545,closed,True,button-icon-interface,accessibility;released;🦄✨ yolo,2025-04-29T11:23:35Z,3,87fd7f25a0466bf91afe07efb8f7abb6e912db40;cb562cd6b83f8e2395520358e5276f9cc229f648;cb7c03bb2e0fef3b5628248134847713ab906d7a
+lundalogik/lime-elements,3544,closed,True,docs-dos-donts,released,2025-04-29T11:22:52Z,2,e1c6c213b7169f989608594e6b6d6ac0edd8ee10;50580e0905732c070942c0e49c5ea3251368b5f3
+lundalogik/lime-elements,3542,closed,True,tab-bar-scrolling,released,2025-04-24T14:20:55Z,4,0a50e79f40f57ced571eab8ee7bca742aaea9124;ebf18d4da724e2a72af63f76053d61f73532fc39;4eed61099c59ec267da1cb37b56d5a970255e1ad;ebbd12262f1759dfa0fe368a60dd078271825b8d
+lundalogik/lime-elements,3539,closed,True,text-editor-readonly-long,bug;released,2025-04-24T07:28:33Z,3,4c891b9e1fb23823cd58ee14920afc9c44d80f2e;f0ec693b9d6ad8eacbeaadff0889dbe4cef6b66b;bf5b40fa1d3e34d7f4f335d9686a48ae00bb6c47
+lundalogik/lime-elements,3538,closed,True,select-empty-option,released,2025-04-23T14:31:48Z,1,2d9842531c393ed08a1baf5d56217134adcaa3c7
+lundalogik/lime-elements,3536,closed,True,input-color,visual design;accessibility;released,2025-04-23T08:52:16Z,3,ee8eaa448b0c199c0e5ab9bdfd2206dc060138eb;1bed2f69f04735684f80259ff9caf85e668ca947;90aca582b09ac2bd74f224c516d3dab1c9a703b3
+lundalogik/lime-elements,3535,closed,False,dependabot/npm_and_yarn/multi-4c4407d2a4,dependencies;javascript,2025-04-22T14:16:45Z,1,908d0910f9e9700e9fd8c6cc91c380628fa31fd1
+lundalogik/lime-elements,3534,closed,True,table-last-row,released,2025-04-22T12:40:54Z,1,87ea7902c1b40853093b7ea8b7199332f97a922b
+lundalogik/lime-elements,3533,closed,True,input-field-height,released,2025-04-22T11:42:01Z,1,6c47b673cc828cdb4af4c91926ed077f9deb0f79
+lundalogik/lime-elements,3532,closed,True,notched-line-height,visual design;released;🦄✨ yolo,2025-04-22T09:12:11Z,1,2d9e550c928e3abd686ff850c0655a51e276461d
+lundalogik/lime-elements,3530,closed,True,text-editor-no-toolbar,feature;released,2025-04-16T13:40:32Z,2,3917a9c1c67928ab4821a695cad21684b72084a3;d57b992ac57f357827c5d0f4fc1c9853a70710a1
+lundalogik/lime-elements,3529,closed,True,ai-avatar,released,2025-04-16T12:40:38Z,1,653c2c21bdf011fb40fdacbf711f30938f99c536
+lundalogik/lime-elements,3526,closed,True,invalid-collapsible-sections,released,2025-04-15T15:00:00Z,2,264f10e14db11316b9bcbb543cc1e09ff7274d1b;a9a66483ae3e5099a6d80ec1ce66f50c2617495c
+lundalogik/lime-elements,3525,closed,True,dependabot/github_actions/actions/setup-node-4.4.0,dependencies;released;github_actions,2025-04-14T18:29:15Z,1,75f07d6e1f1c0a7f6b42ef57175cce18ace33999
+lundalogik/lime-elements,3523,closed,False,remove-image-filtering,,2025-04-10T19:06:11Z,2,42a1689d663502aa981a2a1454498454b4a0f018;680576f3aa5b63fee739205ffc2341fd780b865f
+lundalogik/lime-elements,3521,open,False,action-bar-render-collapse-button-only-for-floating-layout,🦄✨ yolo,2025-04-08T13:43:07Z,2,60a6ae33ae0022e93590e6152d943d60fa98afa7;8c2a764b36461cab84a73b1c7d01959a9e1b2024
+lundalogik/lime-elements,3520,closed,True,fix-icon-finder-copy-to-clipboard,released,2025-04-07T14:26:40Z,2,e3616c703fa553b6efb82d529acfa1314013db28;7b221b2c3c941a1847416338720d185e16b80acb
+lundalogik/lime-elements,3519,closed,False,dependabot/npm_and_yarn/lint-69d5df78dc,dependencies;javascript,2025-04-04T18:28:39Z,1,65391cbc5ba75aa4fe33166a4535941f05293278
+lundalogik/lime-elements,3518,closed,True,limel-notched-outline,visual design;maintenance;accessibility;released;🦄✨ yolo,2025-04-04T09:24:03Z,10,8d029ce7f547c3b57b0a73c56e617693e68c3cc9;3a25170d6957f749bcc90923b162a481fb48ea4f;869172bb04ec9dc9ca707884abff443ad7ddc367;bb3a2a4796b728095685e9b4a55655bdcd788136;4c02e5435e58fb7f204fe24c9f88212c810d5d56;047c4bdab49474861c8398b505ec53acc12f0488;0131237a14c2a3fa8b65e5e6dd38d2d014ee4a47;f718f6628c8dc275f00a4e815ea8a08c7cf26fe5;d04fb0d2abac03bcea62236ad67ea9661b3e1a23;9ac173ad92c5cc18c7fe8729f19426064893d0dc
+lundalogik/lime-elements,3517,closed,False,dependabot/npm_and_yarn/stencil/sass-3.2.1,dependencies;javascript,2025-04-02T18:30:12Z,1,2f79fb7e959f51c9da044a7f2caac82d5e112e62
+lundalogik/lime-elements,3516,open,False,hack-table,,2025-04-02T13:29:31Z,1,f3d65f7dc0667731442381ff39195be20d392dce
+lundalogik/lime-elements,3515,closed,True,action-bar-expand-min-lenght,released,2025-04-01T06:49:32Z,1,96d3e792bdce1ddc342e2069a96fba736fd9f15d
+lundalogik/lime-elements,3514,closed,True,dependabot/npm_and_yarn/multi-eeeba236cb,dependencies;released;javascript,2025-03-28T22:18:12Z,3,0aa0ecbe867e7ef6fe4be8c61f99a0e233bdf4d4;effeb13ddf0070d4619ffe99a5cb0617708ea4fc;38b5f00ce5c94682a4844c4c0f1d7eb42fbb9e9e
+lundalogik/lime-elements,3513,closed,True,update-dialog-form-example,docs;maintenance;released;🦄✨ yolo,2025-03-27T16:54:39Z,2,74dc73f792262f87bbbb16d8ed2def2b588f778f;ac47724236f498613e1f6297501ccbe239876d1f
+lundalogik/lime-elements,3511,closed,True,action-bar-expand-feature,released,2025-03-26T10:39:27Z,2,5fac1b94cb410ed1da8d76e9d30f746af43e76f7;5c3e55c27fd02fbeed2ca573f296b7217e6afd13
+lundalogik/lime-elements,3510,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.52.2,dependencies;released;javascript,2025-03-25T19:07:21Z,1,2c3d2c950efb883178747ba2ebcb1ffc8ef3d721
+lundalogik/lime-elements,3509,closed,True,dependabot/npm_and_yarn/eslint/eslintrc-3.3.1,dependencies;released;javascript,2025-03-25T18:48:04Z,1,6a3a1a8fed964f656a6dfe5f16cc494a9967f1e8
+lundalogik/lime-elements,3508,open,False,create-text-editor-test-suite,on-hold,2025-03-25T10:14:23Z,20,aed855dd050689fcab567387cc7b178e736f7284;b613ce7f93208994eab0f52fccfcefe7efcdc9e3;f4a5cd3826e4c0442a738e639f44a5ba71d8646b;5ffc33bcdd82d73e32e60fed658d3006ec9cdbd3;e55666e17573433c63391d561cc1ea880b3e90f0;afcdf5b506ce8488b54539bfa984aa586ed0a78d;fb9a5abe29a081de8e8f1eba3280ee3766b81607;4ac5cca552447b720ef373d7ce2862f191e664b0;b016c72e859accde0de1bde6ab742841936c3363;5bb0220a20dcefc0d2229dad41705cbad69433f9;835deed9e94422b7a0049edab0bae48e5a4f7ecb;ec8558ac32d09b3e6d844eb172d2412476c4a62d;5e2c94ae312ea234fbedf45645d6a98b6a4b9fe6;f8889be8a8751970e09997da47caf2493d4da64d;236165e7edc5ac178f521efa76a4f4eb1c91c776;84c14750b1f3e1bd0eed5c4d2831a363d07fcaee;30d5ed4cda10678dd0c6e5807737b9c973fa03c7;f227bc3f5d027680d32bf50e1fe951de2d6fe508;10128a09b6e07ded618fbcd8abb0476848af9708;70a54955015de9036a3723a4b2bf050724805eea
+lundalogik/lime-elements,3507,closed,False,dependabot/npm_and_yarn/lint-b7a56c3bf6,dependencies;javascript,2025-03-24T20:26:46Z,1,63ec789cc0696b0e342cbcb032fd4e57fb89a5f3
+lundalogik/lime-elements,3506,closed,True,dependabot/github_actions/SonarSource/sonarqube-scan-action-5.1.0,dependencies;released;github_actions,2025-03-24T20:06:57Z,1,6956f0423957e985e71a665b18d9ed1a7b0416a3
+lundalogik/lime-elements,3505,closed,True,dependabot/npm_and_yarn/eslint/js-9.23.0,dependencies;released;javascript,2025-03-24T19:25:56Z,1,90138d0dc713b585f585c7a84f92a293ddc5dc76
+lundalogik/lime-elements,3504,closed,True,dependabot/npm_and_yarn/types/react-19.0.12,dependencies;released;javascript,2025-03-20T19:06:45Z,1,20a7145c932a7e1f889d50f14dd4591c861ee9a5
+lundalogik/lime-elements,3503,closed,True,dependabot/npm_and_yarn/prosemirror-schema-basic-1.2.4,dependencies;released;javascript,2025-03-20T18:28:49Z,1,015f258b834338218f3d98057f6416181c2f5cb8
+lundalogik/lime-elements,3502,closed,True,dependabot/npm_and_yarn/prosemirror-markdown-1.13.2,dependencies;released;javascript,2025-03-19T18:50:20Z,1,94f9bf3ae0c14f43e263cc35a41ed3d39e73bbf4
+lundalogik/lime-elements,3501,closed,True,sonar-stuff,released,2025-03-19T15:23:20Z,3,2674b47bc4216c4a5f966e89a5f4155685aa4ff3;dc7c37122b40b2e8d23fb4cd4814fe96110a7405;3fc7759a834074c8e5b5df1f7f574b9d3229ee02
+lundalogik/lime-elements,3500,closed,True,missing-loading-prop,released,2025-03-19T11:42:32Z,1,5e37123c722718f6ba7227daf0e775963961b9ee
+lundalogik/lime-elements,3499,closed,False,dependabot/npm_and_yarn/stencil/sass-3.2.0,dependencies;javascript,2025-03-18T18:12:02Z,1,df63e248b29def65b8e28556f6c259841977bb1e
+lundalogik/lime-elements,3498,closed,True,dependabot/npm_and_yarn/shelljs-0.9.2,dependencies;released;javascript,2025-03-18T18:11:42Z,1,4b024cab7632bfcd19965bd8a542bdb844f1be86
+lundalogik/lime-elements,3496,closed,True,dependabot/npm_and_yarn/shx-0.4.0,dependencies;released;javascript,2025-03-17T19:33:17Z,1,8455390c767c7d8d8b84ed804c13f81c131eb00e
+lundalogik/lime-elements,3495,closed,True,dependabot/github_actions/cycjimmy/semantic-release-action-4.2.0,dependencies;released;github_actions,2025-03-17T18:40:14Z,1,8202b640406cba44e84f661b0f5cb90cdafcdca9
+lundalogik/lime-elements,3494,closed,True,dependabot/github_actions/actions/setup-node-4.3.0,dependencies;released;github_actions,2025-03-17T18:38:42Z,1,56d8b002c2dfc753a6333c54ec13e8297abc21c3
+lundalogik/lime-elements,3493,closed,True,markdown-p-and-li,released,2025-03-17T15:41:32Z,3,ab1d7e061b5badfc7695cbca94f1cd135b7f9aa1;a0b2a378a0fe65d1a304e6b6256c4a996b34c0e8;19d9f1e72e8f88d012c3bd632c2d8d0ae188b715
+lundalogik/lime-elements,3491,closed,True,badge-max-width,released,2025-03-17T12:17:04Z,1,33f2f0e3b606e359772f43539fe7cbf347d96b96
+lundalogik/lime-elements,3490,closed,True,breakpoint-variables-mixins,released,2025-03-13T14:07:16Z,2,d366dea1fb35a7a6ef2a7fbde88956da257a6482;a9f85ab47eb3a78c01d02ebe2313733755c17c5c
+lundalogik/lime-elements,3489,open,False,dependabot/npm_and_yarn/rollup/plugin-node-resolve-16.0.1,dependencies;javascript,2025-03-12T18:27:38Z,1,9c2ce5a35b3f9e7386937e090586f96c0e00da68
+lundalogik/lime-elements,3488,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.52.1,dependencies;released;javascript,2025-03-12T18:27:27Z,1,c5e7457fdad24fe33ba1a4771d47bbe24969d5ac
+lundalogik/lime-elements,3487,closed,True,translations-and-other-issues,bug;released,2025-03-12T10:34:35Z,3,2114225aef9912b5f27ea03d049242a7c4c7ae35;5badec4ef5b557dfd67aa6538c3a4f4f3ebef3b5;62a4f1c83138471f95da2406881d6c1a2e1c66cc
+lundalogik/lime-elements,3486,closed,True,dependabot/npm_and_yarn/shelljs-0.9.1,dependencies;released;javascript,2025-03-11T18:09:20Z,1,690d5709965c9d84428a4830a04ef45573000e2e
+lundalogik/lime-elements,3485,closed,True,table-row-text-overflow,released;🦄✨ yolo,2025-03-11T16:08:50Z,1,cc0758f01e59d896f142bea44e4fc169e7c2b469
+lundalogik/lime-elements,3484,closed,True,dependabot/npm_and_yarn/eslint/js-9.22.0,dependencies;released;javascript,2025-03-10T18:16:35Z,1,252bff55085f406ca25762ffc6f8642bf0949a13
+lundalogik/lime-elements,3483,closed,False,dependabot/npm_and_yarn/lint-55a5686647,dependencies;javascript,2025-03-10T10:54:07Z,1,3fdf9e758f688c433fddaaa13f0e12aef1fada3a
+lundalogik/lime-elements,3482,closed,True,set-columns-without-init,released,2025-03-09T15:35:59Z,1,bf4b92651e4a00bd3bf59255e58200a86fd0aa2f
+lundalogik/lime-elements,3481,closed,False,dependabot/npm_and_yarn/stencil/sass-3.1.9,dependencies;javascript,2025-03-07T18:03:04Z,1,39a3e1e31ba0ed7511da62b7069d648460aaa87b
+lundalogik/lime-elements,3480,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.8.0,dependencies;released;javascript,2025-03-07T18:02:43Z,1,18acc34f32631c03c3b5530cda1a5b799ce6adb6
+lundalogik/lime-elements,3479,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.51.1,dependencies;released;javascript,2025-03-06T18:26:56Z,1,6a06e1dce3ec28d9f380fc9a8803fdc6883589d4
+lundalogik/lime-elements,3478,open,False,upgrade-tabulator,,2025-03-06T17:46:57Z,2,56c08cc7ed9819f290ac4a9ced124032e40330d0;f7320544a5b462f64a195007926713ec76b22d82
+lundalogik/lime-elements,3477,closed,True,action-bar-icon-title,released,2025-03-06T10:53:49Z,5,8d68fbfc1850d8797c91a032e4c4907b9b1fb7ae;0be53427004674a34fe9a396a88cecfbc3ae8579;c06866133512780e881d868ce1c65d2e78d325e4;403bff1ab056f1f2e99d53b9712140c2343c620a;7e39daeed607e499dd13fb350ad7ae83b48ce4f1
+lundalogik/lime-elements,3476,closed,True,markdown-docs-example,docs;released;🦄✨ yolo,2025-03-05T12:55:18Z,1,88ec77c84d9354dea1fd5c18b885a51b36d1a0c6
+lundalogik/lime-elements,3475,closed,True,add-coderabbit-config,released,2025-03-04T14:09:33Z,3,aac53d824a0b4640fdd22ebbafc9b116d09eb428;71755af032f0496124a8f895ba83bc169ceb7a48;5943cc40b59bb9062f836b5c275f552612ec1b48
+lundalogik/lime-elements,3474,closed,True,collapsible-section-add-slot-to-header,released;🦄✨ yolo,2025-03-04T13:45:25Z,1,60f017c35b1ac44a4571efcdab236ebf5fe25e40
+lundalogik/lime-elements,3473,closed,True,update-pr-template,released,2025-03-04T11:47:14Z,1,2c18f207df93f4734e6585e562b3d21c42c8deaa
+lundalogik/lime-elements,3472,closed,False,tmp,,2025-03-04T08:30:18Z,2,fe3453a7ca0c90271e007c205d2759e2e1422e1d;39fd2f8ddbcf6c26485c2d1008c79a8b4731719f
+lundalogik/lime-elements,3471,closed,False,dependabot/npm_and_yarn/lint-75adbf067b,dependencies;javascript,2025-03-03T18:12:14Z,1,4b7dee671c6ee611eae769a3d2f50bba149c68dc
+lundalogik/lime-elements,3470,closed,False,dependabot/npm_and_yarn/stencil/sass-3.1.8,dependencies;javascript,2025-03-03T18:11:07Z,1,755b295e109335293910bb354885171a32523c4a
+lundalogik/lime-elements,3469,closed,False,dependabot/npm_and_yarn/stencil/sass-3.1.5,dependencies;javascript,2025-02-28T18:47:51Z,1,6a3bd715ce780d67f392163b66abf72290d183cb
+lundalogik/lime-elements,3468,open,False,base64-sanitizer-poc,,2025-02-28T12:41:46Z,1,3597cf695460cb98c7d5417b821d9a25cb9458d1
+lundalogik/lime-elements,3467,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.51.0,dependencies;released;javascript,2025-02-27T18:27:17Z,1,4dee2b9d3ec6a4d0b879cf8d01072b845f33c192
+lundalogik/lime-elements,3466,closed,True,markdown-nested-html-tables,released,2025-02-27T15:06:20Z,2,0d1e6d75c55c4594121eeb742919bbe61c21580c;f74c59b003942644d91d6de053c6aba47f5cd450
+lundalogik/lime-elements,3465,closed,False,dependabot/npm_and_yarn/lint-3bc8a16151,dependencies;javascript,2025-02-26T18:19:43Z,1,c29e9457fa2819221b855690409d7095f2cfb65b
+lundalogik/lime-elements,3464,closed,True,inline-images-support,released,2025-02-25T14:41:57Z,2,30f8df1a8c719817cb37261838d1048acaac706e;1278215df0acba3b61a546943efa806c8d09174f
+lundalogik/lime-elements,3463,closed,True,kbd-markdown,visual design;released;🦄✨ yolo,2025-02-25T10:55:21Z,3,caf982a3116d5155f1864726c8fd84a66b7690db;430f12365f058328c5f95e97c46596911c811af2;76354e1f2407f8bca74c638b1ff467fe8363a64d
+lundalogik/lime-elements,3462,closed,False,dependabot/npm_and_yarn/lint-ecac5e7274,dependencies;javascript,2025-02-24T18:13:31Z,1,02f83790f1f3832e76bbaf1371c33c5d848ef080
+lundalogik/lime-elements,3461,closed,True,dependabot/npm_and_yarn/eslint/eslintrc-3.3.0,dependencies;released;javascript,2025-02-24T18:13:25Z,1,e262c585c541cbf8580b1692a9e7f07485472547
+lundalogik/lime-elements,3460,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.50.1,dependencies;released;javascript,2025-02-24T18:13:07Z,1,c6c38eab89d2c76e73315ab590e5aba75bff3ced
+lundalogik/lime-elements,3459,closed,True,dependabot/npm_and_yarn/eslint/js-9.21.0,dependencies;released;javascript,2025-02-24T18:09:31Z,1,c9c0e48a7f7e6cf859ebd640a26f0887a205a91e
+lundalogik/lime-elements,3458,closed,True,conditional-command-visibility,released,2025-02-21T15:00:40Z,2,16116528e06f0382ba54aba282328c2f4c59015f;17aa3b74471b0728a3a678a4522fbfbe0b022a8f
+lundalogik/lime-elements,3457,closed,True,datepicker-leak,bug;released,2025-02-20T18:32:59Z,1,843c4f232207db66a4a82873a12e1ffb29bdd222
+lundalogik/lime-elements,3456,closed,True,dependabot/npm_and_yarn/globals-16.0.0,dependencies;released;javascript,2025-02-20T18:16:42Z,1,b2f8d4245fa5cb8903340e1f69d1b341f62e19dc
+lundalogik/lime-elements,3455,closed,True,revert-3430-mixin-clickable-transitions,released,2025-02-19T11:18:31Z,1,c2b2ba445ad5ef6f6ed136405592b38c9d211aff
+lundalogik/lime-elements,3454,closed,True,info-tile-3d-glow,visual design;released,2025-02-18T11:20:51Z,1,28e3a0fb44832c8486eb7a8c3ad1aaf5d1a57956
+lundalogik/lime-elements,3453,closed,False,dependabot/npm_and_yarn/lint-3099e1b022,dependencies;javascript,2025-02-17T18:56:35Z,1,9c5ed82b4a02b73b646c43651a1aff70755cdba5
+lundalogik/lime-elements,3452,closed,True,dependabot/npm_and_yarn/types/react-dom-19.0.4,dependencies;released;javascript,2025-02-17T18:56:26Z,1,82df4c5fc563a9347f2dc37a6ad32d7befae8a12
+lundalogik/lime-elements,3451,closed,True,dependabot/npm_and_yarn/types/react-19.0.10,dependencies;released;javascript,2025-02-17T18:56:15Z,1,3d8a9d50b072d27c5a8e9dd399b13c82b4d7261e
+lundalogik/lime-elements,3450,closed,True,dependabot/github_actions/SonarSource/sonarqube-scan-action-5.0.0,dependencies;released;github_actions,2025-02-17T18:31:43Z,1,a27f57a26bc83aa3f02748e706461b7294067688
+lundalogik/lime-elements,3449,closed,True,stop-cancel-propagation-on-chip,released,2025-02-17T10:29:02Z,2,9882392ceb02f753c953201212e9ebd0f88fdaf2;cdd8e2b856f76eafbcc742924d2b3ebf1767badb
+lundalogik/lime-elements,3448,closed,False,dependabot/npm_and_yarn/multi-b936a04388,dependencies;javascript,2025-02-15T20:46:11Z,1,25783130e0b455b21aebfa02496d469cbea2adf8
+lundalogik/lime-elements,3447,closed,False,dependabot/npm_and_yarn/lint-6f6fb255c4,dependencies;javascript,2025-02-13T18:43:42Z,1,951b6fc3fa6c3d64edbc032258834ed9872f8a23
+lundalogik/lime-elements,3446,closed,True,fix-sonarqube-issues,,2025-02-13T10:12:29Z,3,7f18ca2bd5bfd8c7788707af2d242e764fa4afa4;55b548158c37f7a643a9d2dbec5faa2e20f55ef4;52dcaa8eb15ab96619ef1ff4ae6022f6484a98f8
+lundalogik/lime-elements,3445,closed,True,fix-lint-warnings,released,2025-02-12T22:29:14Z,10,4445fcfc21b3fe255c4a9fc3921a5a131bb39790;c66c5cbcb79c4762573e9e4708580c46f58900e8;0b482f9fdeaf3a058c986b91dbc951a984381929;b5175c60917490d1b3541e8015b07cf40dfc0577;13b359b9c5751748e8cb6bec634a95d91a9307bf;c7de8463bb465cf5c8b9a6934ed0f7625f293587;9be55069986a7d3c378df3b0b99fd2d44e8c26cf;c65a8f7651d42639f6fab288bfa1bd51baa1febd;42b530b3da3fa2df0ce85d187b45781f0f975c3e;cca74422b1116e1a084d8274fb771399d85161bf
+lundalogik/lime-elements,3444,closed,True,dependabot/npm_and_yarn/globals-15.15.0,dependencies;released;javascript,2025-02-12T18:18:43Z,1,66f21f2d9b6227ab76552a83a6bc05e7a3e8addc
+lundalogik/lime-elements,3443,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.50.0,dependencies;released;javascript,2025-02-12T18:18:35Z,1,3cce2521baeca9d70acfdd9ae7ac529aab3eafca
+lundalogik/lime-elements,3442,closed,True,fix-sonarqube-issues2,released,2025-02-12T14:18:49Z,5,f33f5c16fbbf24efbc2665f8748515c89bb9842d;da64a2e3bba94fc3a0c670ede8fa953e0528f321;4f3eacaf649a74f1fe9c74e37f0fccebb91429dc;fad3f8609520200b25d137f32679329a92fcdf25;cab9753528b80b557dc634089d68f5bdb8f46a38
+lundalogik/lime-elements,3441,closed,True,fix-sonarqube-issues,released,2025-02-12T12:05:25Z,4,5e5fc57a2e68a21e36e3af3fd8d1167984f0f62a;7c461f845d5f36bc586f4bec79a30911d1cdfd40;e1542faabc95163e365d1fe4ce8288b4380b53f0;7c3076099d3f2f2bc54f63c42c4be533f432e0b6
+lundalogik/lime-elements,3440,closed,True,remove-instances-of-keyCode,maintenance;released,2025-02-11T21:24:23Z,2,59e33b14836369423635d8a6d89799fa62c9ea21;e05e240732ede2e90921ccb84193c10f09a87381
+lundalogik/lime-elements,3439,closed,True,dependabot/npm_and_yarn/lint-fea72f3b88,dependencies;released;javascript,2025-02-11T18:49:17Z,3,21f35c1ebb4170d3418a1ae42f34ff60c4bb961a;8b86617e1e1529f84b9f94ae33ffb4673e844f63;b4cd30daa68e7230d4a39bb4ef4dac6cd45b5122
+lundalogik/lime-elements,3438,closed,True,dependabot/npm_and_yarn/eslint/js-9.20.0,dependencies;released;javascript,2025-02-11T18:48:47Z,1,66eb7b782ce4a27e807b256d667fc034cdd7973b
+lundalogik/lime-elements,3437,closed,False,sonarcloud-avoid-deprecated-cache-action,,2025-02-11T15:54:55Z,1,540c123200ff6be95b6fedcf380d724dbf866f2e
+lundalogik/lime-elements,3436,closed,True,fix-sonarcloud-issues,released,2025-02-11T13:01:17Z,9,7f5d719ecb935ee79b14b8503bde04b4cadd6a74;5d0cbdb5b7b84daafa5ef5bb74a95b9691ee8be2;4706e6f66d2b4395852fc6c6fe82180698f774a3;4ad2e70c7d4d5e2dc7acd5c20626ad2112ff7fdb;2e26a2daad12f61c128fd263007afa08b1e0b126;d1806d6980964c84bda99153b3c43cdcaae7d7be;3d0f00a6860585c842229b182800c0031e45fa5d;7a110643ab6e613d8581054f6b3be15f2ee592d0;a94ddcd05ff3ce7ebba3b3eb2bcc675fceeb867a
+lundalogik/lime-elements,3435,closed,True,dependabot/npm_and_yarn/remark-gfm-4.0.1,dependencies;released;javascript,2025-02-10T19:07:47Z,1,0b22a85d81a285ab5b33e12550dfa2a0e5073673
+lundalogik/lime-elements,3434,closed,False,dependabot/npm_and_yarn/lint-dbf67c5ceb,dependencies;javascript,2025-02-10T19:07:35Z,1,88aa94309a32241463a90ad77e783a5a0647e11e
+lundalogik/lime-elements,3433,closed,True,dependabot/npm_and_yarn/prosemirror-tables-1.6.4,dependencies;released;javascript,2025-02-06T18:33:09Z,1,04de55c6c044eeb650a276551816aca9a769f215
+lundalogik/lime-elements,3432,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.7.1,dependencies;released;javascript,2025-02-04T18:40:43Z,1,b9e51c4b67f551629047b311c363be14707c8bcb
+lundalogik/lime-elements,3431,open,False,clean-up-command-factory,,2025-02-04T15:09:59Z,27,1f538bacc8a3da8d6392c7ebdf55f791aea95e78;6db214b590e4cc60a141c10ee9e56fe9bd2d40ca;a44f88f6d70a0a501cbdfe13ba670b1f0c90dbb9;bd687be69a3a6c2d88cb7d58bb894dba941e3277;6765d085c6d77aaefc6993b643cdd0b6d0a84915;bd134e867b27818731350a1fae59ac7f4c7af6bf;5040951ab0a133249f950bf89d17d003fa431da5;9bb44a06c127a4867e6d4d4b217b23442b2ee11d;3c330706acd7c370fdc7b6af94bb6bf5eb254841;b4f5ee8396e0cd73deef214ea96ce81d79b10585;a8ca69fb89f422ccf44244673c6b1d7c67e0e821;0471385738d39f87098de56077b0c2544cf64122;4dbd5ee10c2d13374f4e30d7521a9a95381a590c;9bad3df0fb1f29aba1925eaec62a3be1255d3987;ebfa31d897e88241e60cbce668f4c2ae116b61ea;0bb61a115f3583a1029eb0ab8b77c3c67d8ab47c;b56136d0ee6822247ebedf1b5ad8713ab5b456b3;fa2a72222f6111bd834b1949d7399176842ef3ad;e86b67fb1c870084ccad5532cace12f6f6c71de3;b6c986b3bf2a1a6840af917188842037094c5c9d;f9d1c22060d1dc71bff98bf52d3ec9723788ad0c;224be06135575eac8b7e02fea0857d6114293878;b57ab3c5ae9db22a60665edb46a887ea4b65d8eb;ba703d8717ce5d93ab41dcbcc58778c29a641260;6eed44af962072ebc75bd35ad4446548fea42c76;03987d6365cfcceb8b32876a4befe7a321469f60;2545fc2bd3f6ab7990747af6a5060bf704d5d1e5
+lundalogik/lime-elements,3430,closed,True,mixin-clickable-transitions,released;🦄✨ yolo,2025-02-04T13:01:56Z,1,8944b4ad85dff2c5bb41d5c565bfe726723c9141
+lundalogik/lime-elements,3429,closed,True,table-aggregations-row,bug;released;🦄✨ yolo,2025-02-04T09:01:39Z,3,a3109474bc8d118ef7b7eecde65dd7e9aeb73a52;e7c60e4b34eeaa8c098635aa378c5bd228ca5574;32f2e2ed3ce0c1f8d22294cb02ad933e83955cf2
+lundalogik/lime-elements,3428,closed,True,dependabot/npm_and_yarn/types/html-escaper-3.0.4,dependencies;released;javascript,2025-02-03T18:59:32Z,1,74477c8f8be822b3a9b2ad22aa3fd38c1bff9d1e
+lundalogik/lime-elements,3427,closed,True,dependabot/npm_and_yarn/lint-9dae2f82d5,dependencies;released;javascript,2025-02-03T18:59:12Z,1,5bcac0f1f0f0db8b0ee4de6792b933a6d7f88c56
+lundalogik/lime-elements,3426,closed,False,fix-list-handling,,2025-02-03T10:41:14Z,2,3ef07b23afc225da36ced643fb15d8abcc8a9917;7c2089ff89e7c22d0b62bbe0c68d1e0d688f4d3b
+lundalogik/lime-elements,3425,closed,True,dependabot/npm_and_yarn/prosemirror-tables-1.6.3,dependencies;released;javascript,2025-01-31T18:18:51Z,1,45723367acfbb9d92cd297972b057bbc2fb0608b
+lundalogik/lime-elements,3424,closed,True,limel-select-readonly-state,released,2025-01-31T08:38:36Z,1,2c2b021760a5f78c4722b92644e04707c75f008d
+lundalogik/lime-elements,3423,closed,True,show-native-validation-message,released,2025-01-30T20:22:08Z,2,b56d2c79eb7e6ffba9af234a8a74952e47d48cb7;21c68bb740bd1cecbd1750a5abe148caee8fdf57
+lundalogik/lime-elements,3422,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.49.2,dependencies;released;javascript,2025-01-30T18:08:12Z,1,6204593cbaa658bc6eb119d2682f3340b8d17f6e
+lundalogik/lime-elements,3421,closed,True,header-icon-color,released;🦄✨ yolo,2025-01-30T10:33:45Z,1,75f01bf5ca5f83304e1e2ee32b1be88e559a3d53
+lundalogik/lime-elements,3420,closed,True,dependabot/npm_and_yarn/types/html-escaper-3.0.3,dependencies;released;javascript,2025-01-29T18:10:37Z,1,bbf25f55e5b96c60f120559886474affdfacaf00
+lundalogik/lime-elements,3419,closed,True,limel-card-close-button,released,2025-01-29T13:21:52Z,2,4c1dc9da12c56267ca6ee097d674ec72b5bf4c4e;6aceaf23f5085674f499ae03eead5ec0057248a9
+lundalogik/lime-elements,3417,closed,True,dependabot/npm_and_yarn/lint-48f07e448b,dependencies;released;javascript,2025-01-27T18:23:38Z,1,e5a28095ac114412aa2f5ee0106d60579520d88c
+lundalogik/lime-elements,3416,closed,True,dependabot/github_actions/actions/setup-node-4.2.0,dependencies;released;github_actions,2025-01-27T18:23:22Z,1,e5d6ce13f1f949038a3a9e30c37b2ef28e701434
+lundalogik/lime-elements,3415,closed,True,whitelist,released,2025-01-27T13:30:10Z,2,5a1693875a6be207bd623843b64985b1f33b3574;d40a0473060f20f953b4cca587b39295c5ceb33d
+lundalogik/lime-elements,3414,closed,True,dependabot/npm_and_yarn/eslint/js-9.19.0,dependencies;released;javascript,2025-01-24T18:56:45Z,1,6852c2c81d521e82430941962e43d811bc62573b
+lundalogik/lime-elements,3413,closed,True,dependabot/npm_and_yarn/types/react-19.0.8,dependencies;released;javascript,2025-01-23T18:13:42Z,1,fa46fb92b9645dc6dbabae72bfc43d2d661f9a68
+lundalogik/lime-elements,3412,closed,True,card-height,released,2025-01-22T12:47:55Z,1,a84222a1e032938113154dc1b700329740e82947
+lundalogik/lime-elements,3411,closed,True,card-size,released,2025-01-22T10:51:07Z,1,8159e30e2971ab704dd728a434e22e08324cd4e8
+lundalogik/lime-elements,3410,closed,False,dependabot/npm_and_yarn/multi-c51a9d7786,dependencies;javascript,2025-01-20T18:19:18Z,1,86457f8e6d51251f24d67bcc28f269c687afbe8f
+lundalogik/lime-elements,3409,closed,True,dependabot/npm_and_yarn/lint-9168b1d216,dependencies;released;javascript,2025-01-20T18:19:02Z,1,c738d995fed2ff76316c3349a88fe5f45345c71e
+lundalogik/lime-elements,3408,closed,True,markdown-inline-elements,released,2025-01-20T16:09:38Z,4,5c55a0adfa91e5621f790f4ae909436ab1b72450;41b2b1fae0fe381f5c4bbdc64eaa7bffd43e532a;2fa23c0ca750d6e40443ec7979e94d1ba543c1ee;671138128b3d3e8b358c6f20e2059ff6bb09c28d
+lundalogik/lime-elements,3407,closed,True,text-edittor-padding,released,2025-01-17T15:11:56Z,1,a2dda068bfe32e3383e55dec826869612c06584f
+lundalogik/lime-elements,3405,closed,True,more-responsive-card,released,2025-01-17T10:30:54Z,1,efb8336efac759604163726e4031d015a8cc2667
+lundalogik/lime-elements,3403,closed,True,dependabot/npm_and_yarn/types/react-19.0.7,dependencies;released;javascript,2025-01-16T18:58:55Z,1,13e2fb3438e8d763a784eb46eb049aea0d101887
+lundalogik/lime-elements,3402,closed,True,dependabot/github_actions/wagoid/commitlint-github-action-6.2.1,dependencies;released;github_actions,2025-01-16T18:58:14Z,1,979f972d71ae17c3a344c65bf1ae2922604451a2
+lundalogik/lime-elements,3401,closed,True,luck-tabulator-row-height,released,2025-01-16T14:49:39Z,2,8c3f76845045e342a27428941e70f7392d07a74c;e5dcde1514f59b7d58be1dbaa5a3db1e7edce1a5
+lundalogik/lime-elements,3400,closed,False,dependabot/npm_and_yarn/multi-a990f59da1,dependencies;javascript,2025-01-15T18:42:52Z,1,86f5b3f9ae4e0c22d0bb32bb15c7b2d724f06dc8
+lundalogik/lime-elements,3399,closed,True,dependabot/npm_and_yarn/lint-0edd88179e,dependencies;released;javascript,2025-01-15T18:38:10Z,1,e51bf849644de5f5f01a651df48c7693f50bdae9
+lundalogik/lime-elements,3398,closed,True,react-19,released,2025-01-14T08:06:32Z,6,0eb5e02b108c0ad24543a10bebc9d28d3f862fde;661cb784350c8690c3a2cf0e004bc4fb7b352475;27682ee3bd991ad1ca9502333b6f5029976ed13f;91fe0317527ed515c3db3d649e490a3fe6e5d15c;b095751767d27bde135aa74e5a12d92ca0af9cad;145c00c2ee181e9ae81482175b587fae1f2b57d1
+lundalogik/lime-elements,3397,closed,True,dependabot/npm_and_yarn/lint-21fb0e44f8,dependencies;released;javascript,2025-01-13T18:30:12Z,1,7d66f036143cb0e5d40b65532b168bf2f94cef29
+lundalogik/lime-elements,3396,closed,False,dependabot/npm_and_yarn/multi-83d1fff5e3,dependencies;javascript,2025-01-10T12:51:23Z,1,359d1c1459e93f5aeca3f187a57930c5d49bca67
+lundalogik/lime-elements,3395,closed,True,chart-clickable-items,released,2025-01-10T07:58:30Z,3,466cd3eb133df7659966064dc6459f54b6febd8c;1bd8bfcf125f35c2736e72d2eb87b6217a68b3fb;fce329ea843d7404724e030221796675271a2153
+lundalogik/lime-elements,3394,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.49.1,dependencies;released;javascript,2025-01-09T18:32:34Z,1,a1cf90e4579db0c6a0dea1cc830faf951f00f16b
+lundalogik/lime-elements,3393,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.49.0,dependencies;released;javascript,2025-01-08T18:05:21Z,1,3ff95ddb87878e20ada29481aabd58b2cf8f4fa8
+lundalogik/lime-elements,3392,closed,True,show-pics-list-item,released,2025-01-08T13:58:56Z,3,41a778a9aebd2699725bdae4b759887cfb4e6c06;88fb3676d0a9714fc3fca06b0427a3819f877e10;d7f4aca8094b37f50ff93c83e4b9037de6a1beff
+lundalogik/lime-elements,3391,closed,True,fix/3390-text-editor-required-label,released,2025-01-08T07:12:26Z,1,fa764f3c5a0d2c4283b6a95bb37e87278a8c5a31
+lundalogik/lime-elements,3389,closed,True,tabulator-row-text-size-issues,released,2025-01-07T13:05:43Z,1,6b5aa05e8bb54dc7b7a176bc249e2d226cfdc4a0
+lundalogik/lime-elements,3388,closed,True,dependabot/npm_and_yarn/lint-ed1a13d9b2,dependencies;released;javascript,2025-01-06T18:55:23Z,1,72a2aa4fb5a88b83ce62d13c4f8885f56ca57c5e
+lundalogik/lime-elements,3387,open,False,add-copilot-instructions,,2025-01-05T20:21:54Z,2,7c7f62881c1f80f6436f5f41ed47607880544ea0;ca99ebefce381d8d798b2035fdbb9d37e0a8c85a
+lundalogik/lime-elements,3386,closed,False,dependabot/npm_and_yarn/multi-fefd7ddc58,dependencies;javascript,2024-12-30T18:13:39Z,1,ac3199a1a1cf192c7d01a36cbf67990d02860d03
+lundalogik/lime-elements,3385,closed,True,dependabot/npm_and_yarn/lint-7c217e476c,dependencies;released;javascript,2024-12-30T18:09:23Z,1,b060f7e3262470a7459c33fd4849ebafc2eeed18
+lundalogik/lime-elements,3384,closed,True,dependabot/npm_and_yarn/prosemirror-tables-1.6.2,dependencies;released;javascript,2024-12-24T18:52:44Z,1,6bab31a0ceb6b57f8130055cde7fd412d7a01932
+lundalogik/lime-elements,3383,closed,True,dependabot/npm_and_yarn/lint-472e4dd427,dependencies;released;javascript,2024-12-24T18:52:25Z,1,ce8efe8bdc4a3c8b25993cf02439f2b89515638f
+lundalogik/lime-elements,3382,closed,True,dependabot/npm_and_yarn/jsx-dom-8.1.6,dependencies;released;javascript,2024-12-23T18:27:04Z,1,50df1642ed0631b96cdaa832dace683ca024458a
+lundalogik/lime-elements,3381,closed,True,dependabot/npm_and_yarn/lint-d4fe8e2025,dependencies;released;javascript,2024-12-23T18:26:33Z,1,7766b9bbfd53137b858408019146225aea9aac3b
+lundalogik/lime-elements,3380,closed,False,handle-lists-correctly,,2024-12-23T15:52:44Z,1,623dbee6550de3d7e25750c8cf6d0fc50e5cba9d
+lundalogik/lime-elements,3379,closed,True,make-internal-component-private,released,2024-12-20T10:14:35Z,6,43ac0cd4e5e579397c3032d043e5230bd589d55e;56e381f5437d931f2ac4122194b93ff863227cdd;ffc70041f93e2b990d215791dcf2a76d2d54d88e;9d39a0185d2566077077019fb58da6b3031c742f;52c6a52bc5395e0b2207d47f152260a7d6b5d5ba;0ea37562dc8142bf84909b47128bbebbc5381964
+lundalogik/lime-elements,3378,closed,True,file-viewer-release,released,2024-12-20T09:34:46Z,7,bde1ffdd3d36daf1229130b648de2b79679b0a20;850bae55dfa89cea21b182757becd3398bf12f8e;c065890448259e079f59afd3bb26eb122ad6067f;6e524c22b016d88d3b944f36992aed212a44be66;013749cf964302609a5776314efd6d45c3e30c88;cc752d651e8989a97b7e3816f25686fa017f6926;db2a91d8f9b2f5e0f6a33c2e86d7ea069be97f19
+lundalogik/lime-elements,3377,open,False,update-trigger-examples,,2024-12-19T13:12:40Z,1,a907724d26738d3bf4cce167eb859234b2970bf4
+lundalogik/lime-elements,3376,closed,False,info-tile-undefined,,2024-12-19T10:32:14Z,1,3f4af9ce267a4e9af6fda246eb72508c13a22466
+lundalogik/lime-elements,3375,closed,True,dependabot/npm_and_yarn/globals-15.14.0,dependencies;released;javascript,2024-12-18T18:27:45Z,1,8236771db28be9ed0e606ed143e3bfb61166bdc6
+lundalogik/lime-elements,3374,closed,True,picker-improvements,released,2024-12-18T11:05:35Z,2,c8b21661db416fa0b79e3c3e06f55d42ceb867cb;ff662e8c7b3bd1d16fb8d610b2cc97ded559585a
+lundalogik/lime-elements,3373,closed,True,null-ref,bug;released,2024-12-18T08:34:25Z,1,cde11d12e3f560da9d4ffc95d5ffe4848246a837
+lundalogik/lime-elements,3372,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.48.1,dependencies;released;javascript,2024-12-16T18:33:48Z,1,462b9cb40738874efd4e36a3ec4931aaf1c95709
+lundalogik/lime-elements,3371,closed,False,dependabot/npm_and_yarn/rollup/plugin-node-resolve-16.0.0,dependencies;javascript,2024-12-16T18:33:07Z,1,2dfe0d103b2f5a119e0c64a5465e74fadec44d2b
+lundalogik/lime-elements,3370,closed,True,dependabot/npm_and_yarn/lint-87a7e92478,dependencies;released;javascript,2024-12-16T18:32:57Z,1,e6ce58f0d059b6e8d640b2ee18cf82d9e422bf42
+lundalogik/lime-elements,3369,closed,True,dependabot/github_actions/wagoid/commitlint-github-action-6.2.0,dependencies;released;github_actions,2024-12-16T18:20:52Z,1,d4fe418fc9a1412fefb4b63022d2be7aaee16aee
+lundalogik/lime-elements,3368,closed,True,pairing-on-trigger,released,2024-12-16T14:36:47Z,3,73e80c0edd931c63be31777a84bc7138ffcb4709;b84bd12f1ad447f8a1db29cfbea094908241347a;269e67a9f7cac451d0a56781c4a052a6fdd99fd3
+lundalogik/lime-elements,3367,closed,True,dependabot/npm_and_yarn/lint-148c344423,dependencies;released;javascript,2024-12-12T18:15:53Z,1,2ce76ff9481ec736dbd2105c844afdd3b1288dc7
+lundalogik/lime-elements,3366,closed,True,make-prosemirror-adaptor-delegate-focus,released,2024-12-12T14:12:38Z,1,078b95251b175f220e264b46bee533cd1d52dfb5
+lundalogik/lime-elements,3365,closed,True,spinner-no-branded-by-default,visual design;released;🦄✨ yolo,2024-12-12T09:29:23Z,1,b96026d2f962265b6617d2fac65f71cd73d73261
+lundalogik/lime-elements,3364,closed,True,popover-styles,visual design;released;🦄✨ yolo,2024-12-11T10:46:23Z,2,bbb871c0b4e4775f2c42ecaf94e8e497fa067474;851e14dc7f4475507393d08f24d267458c3d795a
+lundalogik/lime-elements,3363,closed,True,editor-placeholder-focused,released,2024-12-10T12:41:55Z,1,eaf665252323459d40a5fa3b16f95ff80014ad19
+lundalogik/lime-elements,3362,closed,True,dependabot/npm_and_yarn/lint-e8157d32f2,dependencies;released;javascript,2024-12-09T18:18:31Z,1,ab121a321a84df8b5690ba6f32d9d48117fcd522
+lundalogik/lime-elements,3361,open,False,preserve-space-during-transformation,,2024-12-09T15:16:32Z,3,95a5ee54c3046d8d606bb6a6591979701babe4f1;c13c69147f119396721c6eb3fff5fe23d499df8d;e1c05bb17fd418bc4139fbd5fb7c72d694efa1f8
+lundalogik/lime-elements,3360,closed,True,backport-xss-fix,released on @37.63.x,2024-12-09T14:33:35Z,1,953e2235a0add293e9187d816ed069568ea8dc5a
+lundalogik/lime-elements,3359,closed,True,xss-fix,released,2024-12-09T14:07:45Z,3,9bf3d8a05edae20dc7883911cece3488240135bc;a9b3103c74d952fdece1a6df3754fc1e8572216d;0ab0736b35d2405dc59d30158da24594a432da29
+lundalogik/lime-elements,3358,open,False,handle-punctuation-inputs-on-custom-inputs,,2024-12-09T13:31:51Z,3,795f373416c49fbaf1cea6b01051f029bfd64752;cde08a3497d863b20b0d05aa2176daf3bf9a5d0f;672df77e71f04e6c19473a9590255325f1729ab9
+lundalogik/lime-elements,3357,closed,True,dependabot/github_actions/SonarSource/sonarcloud-github-action-4.0.0,dependencies;released;github_actions,2024-12-09T12:02:50Z,1,c55741bb77e6300a06d7d782647deedd63e52b66
+lundalogik/lime-elements,3356,closed,True,fix-admin-bug,released,2024-12-09T11:50:18Z,3,8ab68f76524f3f3abc5c144008e1d16c69ba650e;25df13eb9a1b12dcdfbf41c7260ffd183f89cdfc;bedffba2828ac232c459bf8ee31201ef26a93e10
+lundalogik/lime-elements,3355,closed,True,card-image,released,2024-12-09T11:16:25Z,2,6c7aa0a344f299cd20453f19b291e0aea40d83e5;9118fcf2d54eb5bc72ef1ea8a062e64af37701be
+lundalogik/lime-elements,3353,closed,False,dependabot/npm_and_yarn/types/react-19.0.1,dependencies;javascript,2024-12-06T18:31:12Z,1,b915ede614c9540476c46507401df5f4feadf055
+lundalogik/lime-elements,3352,closed,True,dependabot/npm_and_yarn/types/react-dom-19.0.1,dependencies;released;javascript,2024-12-06T18:31:02Z,1,f90154a91dbf7aac41647a0c0b0ce6b96b8b34ef
+lundalogik/lime-elements,3351,closed,True,stop-trigger-when-outside-of-trigger,bug;released,2024-12-06T12:53:30Z,2,387d1e68c25dda5ecd47e8fb1923ac8378bc15e0;944ffe889d39c2f2c361910a63df2d09d9026396
+lundalogik/lime-elements,3350,closed,True,dependabot/npm_and_yarn/multi-7710106a89,dependencies;released;javascript,2024-12-05T18:33:16Z,1,d297b03f3b71576c36d15c7d4b90504c08e0feeb
+lundalogik/lime-elements,3349,closed,True,dependabot/npm_and_yarn/lint-971bcf9d25,dependencies;released;javascript,2024-12-05T18:32:25Z,1,9959f31500a04d9a325652a510e0bbf58679fbfc
+lundalogik/lime-elements,3347,closed,True,dependabot/npm_and_yarn/prosemirror-tables-1.6.1,dependencies;released;javascript,2024-12-04T18:40:30Z,1,370e3f4a35adfe97c18b1d42f126d67db34d7624
+lundalogik/lime-elements,3346,closed,True,dependabot/npm_and_yarn/lint-206a84b12b,dependencies;released;javascript,2024-12-04T18:40:02Z,1,2ce776ca2fd53bbde482ced67ecd6d90b8e9d7af
+lundalogik/lime-elements,3345,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.6.0,dependencies;released;javascript,2024-12-03T18:42:17Z,1,8c0151cf54494227a577294aaa2b5640c0440d89
+lundalogik/lime-elements,3344,closed,True,dependabot/npm_and_yarn/globals-15.13.0,dependencies;released;javascript,2024-12-03T18:42:01Z,1,ed75947b26c7dd209b4367257fa1ae85c6048e5e
+lundalogik/lime-elements,3342,closed,True,dependabot/npm_and_yarn/eslint/js-9.16.0,dependencies;released;javascript,2024-12-02T19:37:00Z,1,d4528148bc4b42fe3d430a64e1cf7b355d0ae41b
+lundalogik/lime-elements,3341,closed,True,dependabot/npm_and_yarn/lint-b16092cca9,dependencies;released;javascript,2024-12-02T18:59:12Z,4,27bfd5bad98022570802d9328200ba641b5f9c87;738d0844f5efbf81033f7fc2bbb4c044a4b6ce22;79db92a92393dca74d38cc962fe11189884fba44;dc618f06e4009d16ab19a497b298922ee5d365e2
+lundalogik/lime-elements,3340,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.48.0,dependencies;released;javascript,2024-12-02T18:28:21Z,1,a4c0965ecad4b593e9abc44c0ac3287e0ac234ca
+lundalogik/lime-elements,3339,closed,True,list-item-tracking,released,2024-12-02T12:58:22Z,2,7df17a9fcfd0a62fe7d38766a7c9dc005105cb13;8f9af3b9e2a90dd3aad77349b3f56225310816d5
+lundalogik/lime-elements,3337,closed,True,text-editor-transition-padding,visual design;released;🦄✨ yolo,2024-12-02T10:53:17Z,1,48818ad28b4dbadd57645c98ab38d94905cbd4be
+lundalogik/lime-elements,3336,closed,True,fix-workflow,released,2024-12-02T10:16:19Z,1,8b0e0394ef1ee07d8a5887d2b08d834a4a63b5cf
+lundalogik/lime-elements,3335,closed,False,dependabot/npm_and_yarn/lint-a266b83d4b,dependencies;javascript,2024-12-02T09:57:40Z,3,da08cbdd65741dd582b82434b841a51adaec6809;c9c4ea2c057edb94b5d5645dea81a0ddd074e661;fc8821b188a8322052baaae29b6b809514a2d102
+lundalogik/lime-elements,3334,closed,True,backport-text-editor-fix,released on @37.70.x,2024-12-02T09:32:08Z,1,142df99b9398e8126c660930f5d250f12a8e8c4d
+lundalogik/lime-elements,3333,closed,True,lint-warning-cleanup,released,2024-12-02T09:21:08Z,6,e2d2f3dc922ad7800e7d7212fb152ae3aac60d78;9f8e9ab4df3c3c384c81d824e271934041543286;d33c0e30c1e1320c4ad8d606c082317366d918b1;bfa0ee3572111da675542f719284d2495a7358bd;ee1fcb66af023cb7dfc95a9f5acca1bc412e62ce;b24bdca9aa98a5160b7d16af7f753d61661c1163
+lundalogik/lime-elements,3332,closed,True,clicked-item-event-in-list,released,2024-12-02T05:23:10Z,2,dcc5512106d62afce02f80dac5ef7e0833002e76;2c615cab3239928cda979ec1a6b20145eb6826b9
+lundalogik/lime-elements,3331,closed,False,keep-trigger-active,,2024-12-02T00:36:12Z,2,7eccccc9cfa95c625c3cf4a5f706accad98f4cd4;fc8ba47b87b41c335f8e0b8893ba20816760b008
+lundalogik/lime-elements,3330,closed,True,limel-3d-hover-effect-glow,visual design;released;🦄✨ yolo,2024-11-28T15:13:35Z,5,a5b9b6e837d4301f865f029654461f1490377eb9;d3ca4c1be725e937963c2dd07941a929618b8b6e;a764cbada2b51346f5d02e340783972b16d2d689;13f7235b36e51a1ab3b9d3d506337f6e6645c38b;af9b62cd0a69b577055878ab20e78dc871dab2fa
+lundalogik/lime-elements,3329,closed,True,text-editor-delegate-focus,released,2024-11-28T14:04:12Z,2,b269a8a6eb3a2153e5f9ed49f7e57826411afd69;7be4f37075cf2c5cc31663885f4e4be524091d86
+lundalogik/lime-elements,3328,closed,True,markup-html-fix,bug;released,2024-11-28T09:07:38Z,2,37a71a0d524d87696006e8a687639dc3eed90800;13aa926d4f3b2386d155c9f3a90983da1f92a3dc
+lundalogik/lime-elements,3327,closed,False,card-3d-bak,,2024-11-27T11:52:27Z,4,d5c0e8efb6c6667fcae85274684c57cf131ffe48;6585b580bf6631485afc7fcd7ac9f92b8126f8f4;71445a1c239a00646fbc7ddb5cb9a8a923f96d30;6359211523e4a33f5ecc8c89588fea7fd0b63024
+lundalogik/lime-elements,3326,closed,True,backport-markdown-fix,released on @37.63.x,2024-11-26T15:29:37Z,1,b1057eb39a1ad20011fef4d6cc3e68fdff61f42a
+lundalogik/lime-elements,3325,closed,False,dependabot/npm_and_yarn/lint-93720551c7,dependencies;javascript,2024-11-26T15:00:19Z,1,7d21efa88244ca4ea0ed4dde8ba3195f6bc552c6
+lundalogik/lime-elements,3324,closed,False,dependabot/npm_and_yarn/lint-191acf059a,dependencies;javascript,2024-11-26T11:45:46Z,1,a1e8db13a11840a79aa3669301a22bc4af883818
+lundalogik/lime-elements,3322,closed,True,fix/input-email-icon-uses-hardcoded-rgb-coming-from-mdc,released,2024-11-25T20:22:34Z,1,c79e1fdd0af4632e116643f17b48246d51cd6832
+lundalogik/lime-elements,3321,closed,False,dependabot/npm_and_yarn/lint-1506dc6e0f,dependencies;javascript,2024-11-25T19:54:17Z,1,3212c44897a66f76fd62c5b668fe9ecc50ebb30f
+lundalogik/lime-elements,3320,closed,False,dependabot/npm_and_yarn/lint-c95b8c5014,dependencies;javascript,2024-11-25T17:21:40Z,1,d891cc09904fb56761dca26eebd013e25fa56794
+lundalogik/lime-elements,3318,closed,True,text-editor-xss,released,2024-11-25T10:39:33Z,2,d21ae4b65e31a64345deb4db0e5805f595d256d1;a2e0ae4fbecb5b287623736cb5e908caa884094c
+lundalogik/lime-elements,3317,closed,True,text-editor-trigger-popover,released;released on @37.70.x,2024-11-25T09:28:21Z,2,915a0232cf551d06fa03b8934a7966c649684fad;2aea103fdf0f4d95b59eb15604e1bb4a2f860286
+lundalogik/lime-elements,3316,closed,True,update-text-editor-examples,released,2024-11-22T16:08:01Z,1,759fda7b19395233ae5fda19ffc1e8c67d647479
+lundalogik/lime-elements,3312,closed,True,text-editor-comma-bug,,2024-11-22T08:47:58Z,1,e62ddd03c39147bd0154e1a4a7301dbfaaec173b
+lundalogik/lime-elements,3311,closed,True,card-3d,visual design;released;🦄✨ yolo,2024-11-21T15:02:13Z,3,33bc64a2b2ccef4afc79f0dbec26a4da79d53d1e;94ade91ead9cce8c733222efaafdce701901a572;0a5147ba3934bb895cf711a0e40a6e79081fe3f1
+lundalogik/lime-elements,3310,closed,True,trigger-insert-html,released,2024-11-21T14:08:05Z,2,b69c475ffe09a2088807d714e8a20e07aa2b3b1b;4ffb12ae5fccd24e23c6e01084a8c2f07ff187f6
+lundalogik/lime-elements,3309,closed,True,card-more,visual design;released;🦄✨ yolo,2024-11-21T11:07:30Z,6,4f091b191048312469420cbb3f202d37c22d93e3;ac2bed7658002b6913cb6f913d80c2bd87ff3e0b;e89e98fe5dbfdbfb0ad2fffba0190aea622ca816;7bd62ee8bac911f51262df61380f673c44e2dfcd;2840c30a1ddce833cc8db9b4cfb5a9cef37b1b63;1d167ee7ffb2c9f58479692d0cb65141df43b3f2
+lundalogik/lime-elements,3308,closed,True,card,feature;released,2024-11-20T08:05:52Z,1,12182e5db39eb0f13d7f3d306690219cbbbc163b
+lundalogik/lime-elements,3307,closed,True,text-editor-android-bug,released,2024-11-19T13:06:09Z,2,641e9e529d7e277bdc362ba37a3a0bcc01ef33a4;c71688d74d64dd09d339ce390624cc06d25151ea
+lundalogik/lime-elements,3306,closed,False,dependabot/npm_and_yarn/lint-29cfe9f3cb,dependencies;javascript,2024-11-18T18:15:27Z,1,be20ef622b365f61267867d5ed389e63879a00da
+lundalogik/lime-elements,3305,closed,True,prevent-default-keypress-actions,released,2024-11-18T14:37:35Z,2,93e1521038a915e94c763cdfa519550dbea0b728;cbb2b900966338e9ec7c336db6f47e27d5aacf52
+lundalogik/lime-elements,3304,closed,True,set-focus-on-trigger-stop,released,2024-11-18T12:27:52Z,1,9797f0ce82c5190edb2da43fbac229b883a9e362
+lundalogik/lime-elements,3303,closed,True,dependabot/npm_and_yarn/eslint/eslintrc-3.2.0,dependencies;released;javascript,2024-11-15T18:07:17Z,1,854a2c770d6a6c71f9c654338817e273b8b3262e
+lundalogik/lime-elements,3302,closed,False,dependabot/npm_and_yarn/lint-9dfa0c53f4,dependencies;javascript,2024-11-15T18:06:55Z,1,6c0ccb9f6eb08ecf0a7f0e4b2004649ebe127d51
+lundalogik/lime-elements,3301,closed,True,add-tables-plugin-to-text-editor,released,2024-11-14T12:57:47Z,5,acbc3d800c8d8bf8fc9a76f63b5f58d0bb904dd9;1a28d7500f7c630860a801df72b6662691605263;031affb151600d07594041defabea6165a2bccf6;29cabc1e8183250dd5ef9ba4c3ff5c54ca965fcc;429db9d2d1c1f724ace2c1d30b1f24e148300e18
+lundalogik/lime-elements,3300,closed,True,bump-prosemirror-model-version,released,2024-11-14T10:32:57Z,2,a1cccc2bb4567a77bb07842f2882f99f1f3bc4eb;ede6ce93069d73bf7d9b3ee62a7d9fcae94ab763
+lundalogik/lime-elements,3299,open,False,add-badge-count-to-list,,2024-11-13T10:59:06Z,1,c3d7c8c606b47e74f1d15f1d372fe958dabc2c33
+lundalogik/lime-elements,3298,closed,True,backport-input-field-dropdown-fix,released on @37.52.x,2024-11-13T08:52:02Z,2,877ee657566a935b2ba607e851a52ca981b53ec9;476c827cedc3d099761d66a5db90b41f97e2b950
+lundalogik/lime-elements,3297,closed,True,flatpickr-adapter-optional-formatter,released,2024-11-12T14:29:14Z,2,e20bd354921e82c370866d240c0f71d49c563a17;9bdf141d4e204541b53fda51efbd2a7f452ff0d0
+lundalogik/lime-elements,3296,closed,True,fix-disconnected-flatpickr-adapter,released,2024-11-12T07:35:41Z,3,bdfeb1cc17ac102196c7f6b82c43e442018413f8;75c8a86fcc626ef04b4f40ac2d33fc2e41278cb5;f9d9f74dbfe139c6c1d4411fa0d24eaca73a7f50
+lundalogik/lime-elements,3295,closed,True,dependabot/npm_and_yarn/lint-8fcb7ca9e0,dependencies;released;javascript,2024-11-11T18:45:59Z,1,97d2cf571802bb093f6e75577a46dc97787e2a5d
+lundalogik/lime-elements,3294,closed,True,dropdown-bug,released,2024-11-08T11:00:51Z,2,602889a0b5d1a762823931c811b56f51ee6abcdc;710dece91713b6035496a2c990566fdad2ae1345
+lundalogik/lime-elements,3293,closed,True,add-ui-types-as-a-type,released,2024-11-08T10:00:57Z,4,f54092dd281978a3f9b26845e99b1b1988a71b3b;0f503e04b757f09399e14e0f43c6f7b69eabdb48;6b070d1a9ee59d9733587b546c5f47dee56628ca;ccee848e34489fe6716f9201cdc74a12e2b757b9
+lundalogik/lime-elements,3292,closed,True,table-sorting-icon,released,2024-11-08T09:39:30Z,1,f6f0196a65fbba14b6454abf009ae01fb3fc8317
+lundalogik/lime-elements,3291,closed,True,grid-layout-undefined-element,released,2024-11-08T07:30:19Z,1,7d1d493827401022be16bfa4a9097de973aecb78
+lundalogik/lime-elements,3290,closed,True,plug-memory-leak,bug;released;performance,2024-11-07T16:02:15Z,2,59f2699cf1c487472b9be3bf0e639e9a12f5fbe4;7407984a75a76bffe7074d0ba6f646339425dc16
+lundalogik/lime-elements,3289,closed,True,fix-form-new-item-opens-section,released,2024-11-07T11:00:48Z,1,3f0639648b2337c1c89580d4b3ae303d753220c0
+lundalogik/lime-elements,3287,closed,True,better-support-for-nesting-custom-nodes,released,2024-11-06T06:05:18Z,1,8219c0ac28988dbb37b35b57e1d50c9c734088b3
+lundalogik/lime-elements,3286,closed,True,fix-snackbar-tooltip,released,2024-11-05T15:05:53Z,2,9b2e16b12c15df0e1b7b4d16a1e1d5a31a96d72d;428897ebfac8ba7f3f75ccd67f0ba87e9bbdafe2
+lundalogik/lime-elements,3284,closed,True,dependabot/npm_and_yarn/globals-15.12.0,dependencies;released;javascript,2024-11-04T18:55:51Z,1,426dc6a33f616d583b299792f4b3ed0bf8d7d6ae
+lundalogik/lime-elements,3283,closed,True,dependabot/npm_and_yarn/lint-7f5445da6f,dependencies;released;javascript,2024-11-04T18:55:26Z,1,d5b3f9e1c6cf9f2c3cf69229be05bafb18e5f4f2
+lundalogik/lime-elements,3282,closed,True,table-checkbox,released,2024-11-04T09:04:28Z,1,d8ab4df8106e6d0d0668ce2da48f7ff2946df801
+lundalogik/lime-elements,3280,closed,True,fix-snackbar-timeout,released,2024-11-01T07:50:29Z,2,f6c88cb73cb359c01a220daeb8e65b96053b4408;65fcec203db6090d6c6e72077d2560001878857e
+lundalogik/lime-elements,3277,closed,True,readonly-boolean-improvements,visual design;released;🦄✨ yolo,2024-10-31T12:02:08Z,10,d8d691a06055215ac82589e400de72e3e7b3e260;f337ef1ccf6a94cbef73ade9133ce0a893bb7c6d;7f2e110b416eec929149c555ebc1ba8e1b10c30a;ada1f2740bd9ffb8537422b3fdd99ed0a068020c;f74770e22ac76fb97e32e398555e05a74462e85a;3fcbaf11560e336a29f44a89e1d68479e98ae036;167eb39db9aaa3c55c977e1874bcaeee1213d7be;c8bfc28746a6c1561e3f640fe87db7cff2998610;d175363756c7eb00c32997b8ec5b017d4084435f;4ca861ebdc570b392521240404e1a2047cdaec94
+lundalogik/lime-elements,3276,closed,True,better-shadows,released,2024-10-30T13:56:10Z,6,756b923da62f41391493a5c960a450a56af939f7;a5454113d165cfed454c7b94aba22eac475107e1;16fc0a5839c8777484bcb579e3006239fcc34fbf;9bccfb13c3b857e501df2f6ca863a18024a5b2fd;fbc75f9a0aa49a96abfc6efb2778ac0934f837ff;369fceb6e5a422b35e55bd322370bf683408e0a1
+lundalogik/lime-elements,3275,closed,True,fix-resize-observer-webkit-warning,released,2024-10-30T12:06:48Z,3,2c5f8dd3f5507aa70dc5620b1274fb7e1f24db23;94f713e40c454367d6ba528515651ff993c8621e;d4f0ab966a9fe8049eb283d272c79250eba2552e
+lundalogik/lime-elements,3274,closed,True,dependabot/npm_and_yarn/lint-a02fb052bf,dependencies;released;javascript,2024-10-29T18:49:30Z,1,727f4957e6ef8e0276c3fee02a78efbb2f37a654
+lundalogik/lime-elements,3272,closed,True,dependabot/npm_and_yarn/lint-4164ec9327,dependencies;released;javascript,2024-10-29T10:54:49Z,2,15144fba2856711a7a103554eea2e95f5319802b;58ca4a8479888c79bcb22587135d54f2b56c6f2a
+lundalogik/lime-elements,3271,closed,True,dependabot/github_actions/actions/setup-node-4.1.0,dependencies;released;github_actions,2024-10-28T18:57:46Z,1,6e650f14256666273410cf109884c50ac2f07828
+lundalogik/lime-elements,3270,closed,True,dependabot/github_actions/actions/checkout-4.2.2,dependencies;released;github_actions,2024-10-28T18:57:42Z,1,f86aa20a8964369152ced2ee34c92e9e33a7cdc0
+lundalogik/lime-elements,3269,closed,False,dependabot/npm_and_yarn/lint-6e487d57e2,dependencies;javascript,2024-10-28T18:17:37Z,1,7903236e1c2aaf7f3d2c1f589a7ee8a0d7b5d2fb
+lundalogik/lime-elements,3268,closed,True,trigger-plugin,released,2024-10-28T16:00:23Z,7,545aa9c7174a5813e015cbe59ead0b400a1f58d3;29d464a14e60d9a0e59682e2c538777f99fb630e;fce353d306f6b2f2f0818fc65ff3ef9458c095fc;d33c9d2b569e0220289691027309300711425b48;d2d71d9a7a0bdc70dd51ebe1c4280311454f3636;d8ebb50bff54619c9deb0ae87e35c34aeaac8591;c0cd9e78993dc6b97fba3e072b1b82a4eed03ebd
+lundalogik/lime-elements,3267,closed,False,add-trigger-plugin-interface,,2024-10-28T15:52:48Z,3,08ecf7df8a810c75cf032d5bc78aba0e4402f05d;c9599c95c7dd24d099c32b91abb221606177fc9c;2c50190f14df2fd9e43394694f58261b6a5253c9
+lundalogik/lime-elements,3266,closed,True,dialog-footer-hack,visual design;released,2024-10-24T11:41:39Z,2,a525143546ac2638e2fe48faa4806715f27657da;2271153bf8c3f1e5be8d59ab8e4f893f047a3999
+lundalogik/lime-elements,3264,closed,True,dependabot/npm_and_yarn/types/react-18.3.12,dependencies;released;javascript,2024-10-23T18:33:23Z,1,9c49c44d52a2db82a08aa10181129fda930a4c42
+lundalogik/lime-elements,3263,closed,True,fix-incompatible-release-tags-in-api,released,2024-10-23T13:20:20Z,1,7c8f0c4b5a86c0bae68a43f0dab7a2eba211f502
+lundalogik/lime-elements,3262,closed,True,mark-down-image-in-email,released,2024-10-23T13:10:50Z,3,ffc223d60da5032afff1c52652b67082243f65e5;80aebc49db7a234f795ddcfb8ecb730c15a5c9e8;b107d5e936bf80153cc46240015a0d6a91e959dd
+lundalogik/lime-elements,3261,closed,False,dependabot/npm_and_yarn/lint-9ad8561880,dependencies;javascript,2024-10-23T12:56:49Z,1,794c7ab3573109534b3d11184d2ec489fc6bd14d
+lundalogik/lime-elements,3260,closed,True,fix-action-bar-example,released,2024-10-23T10:56:04Z,2,0b04aec673943b802cfaf4b353a3de1cd2189eb8;3d0678f006753ed00d0f42280187af7e8304b6f5
+lundalogik/lime-elements,3258,closed,True,split-button-padding,released,2024-10-22T12:52:29Z,1,84a0d2101682d530a184a9e0f2cb27cb8ba79ce6
+lundalogik/lime-elements,3257,closed,True,fix-picker-multiple-clear-search-on-change,released,2024-10-22T12:50:18Z,2,2ddf86f27192439acef499ab38c5f17feb74edfd;4cf9b30edf8731c5c77650b230aae1bd6932a9aa
+lundalogik/lime-elements,3256,closed,True,fix-picker-ghost-menu,released;released on @37.63.x,2024-10-22T12:15:54Z,3,701914f96e435aaaa3cf303f65b2bd561895fc1d;6e8d1be37aea01d75bbccbe6e2fcc6c23de6b332;09b6680173c8b2eaf484942b39e61d9e581fc09f
+lundalogik/lime-elements,3254,closed,True,split-button-menu-expanded,usability;visual design;released;🦄✨ yolo,2024-10-21T19:51:28Z,2,644fd64953637dd3b399367402409f72bd52a5e8;87694e1eacd4bb44b600aebcf92c3ca831fb61e6
+lundalogik/lime-elements,3253,closed,False,dependabot/npm_and_yarn/lint-86e128a3fb,dependencies;javascript,2024-10-21T18:34:52Z,1,7fdc6266c9fa230937b7dfdb715e7a10c5033194
+lundalogik/lime-elements,3252,closed,True,dependabot/npm_and_yarn/eslint/js-9.13.0,dependencies;released;javascript,2024-10-21T18:33:34Z,1,b035d6901ae2132a0aa6711a40f3b7bf9f634b58
+lundalogik/lime-elements,3251,closed,False,text-editor-secondary-action-bar,,2024-10-21T10:43:48Z,2,33cdfc6d9dea92d52993f1af7a764d224ac31c87;a059020f2b6fcc995e6a1dacd8c237fda4a1a427
+lundalogik/lime-elements,3250,open,False,add-at-button-to-rte-menu,,2024-10-21T09:45:06Z,1,f9f7abedca1434ddfbe9249c2da9dbb52043d919
+lundalogik/lime-elements,3249,closed,False,dependabot/npm_and_yarn/lint-e1f68e2ddf,dependencies;javascript,2024-10-18T18:04:51Z,1,824895c1658fe7caa42d6d5bceb67c2d6bca75da
+lundalogik/lime-elements,3247,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.11,dependencies;released;javascript,2024-10-17T18:33:16Z,1,87dfe9e2e568c9e3483c2be87669b514557566fa
+lundalogik/lime-elements,3246,closed,True,dependabot/npm_and_yarn/lint-160711721a,dependencies;released;javascript,2024-10-17T18:32:27Z,1,e5034dbe6c20e15639b4b31ba4aca16f15ce94d8
+lundalogik/lime-elements,3245,closed,True,teardown-reinitialise-checkbox,released,2024-10-16T14:43:18Z,2,debbb3afb38c91258919311dd4c2c30068613366;daa6ab9873f13f4b704245ceae74515a19f9b1aa
+lundalogik/lime-elements,3244,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.10,dependencies;released;javascript,2024-10-15T18:32:39Z,1,32d24d61931a3c07e55a1a6e21551a44b44313c1
+lundalogik/lime-elements,3243,closed,True,poc-prosemirror-tables,,2024-10-15T13:35:44Z,5,785d6cdb2354b784f3d4d5783adf95e88668fad5;68c3fcf40264c56ae4ffad89f98ee4a8e024efbd;0143feb30662c9dffd9b0209a3ff7d43e7ff033f;66034d1ad1f8eb2be20fb59e49eba66f28754211;cfb31358308208af8bb91271175851c285b85c38
+lundalogik/lime-elements,3242,closed,True,surface-opacity,released,2024-10-15T10:05:15Z,1,9db08c58c7766c89c44cf7bcf74de95d63582751
+lundalogik/lime-elements,3241,closed,True,dependabot/npm_and_yarn/lint-54d3ffe6ab,dependencies;released;javascript,2024-10-14T18:38:04Z,1,39399eba1ea6a13e384c263e36b57a27af93f8f6
+lundalogik/lime-elements,3240,closed,True,chart-grid-based,released,2024-10-14T08:11:20Z,3,cdc75c468c12c597b7fbdacb0b8be9fca261af0c;4566cbefff35c5cae319940cef892cd2a02b8170;0d2d11e1719103d142a3d83784f9c9d82a6a0d19
+lundalogik/lime-elements,3239,closed,True,dependabot/npm_and_yarn/types/react-dom-18.3.1,dependencies;released;javascript,2024-10-11T18:14:43Z,1,3542e24b71325a0dcbcf74484854ec2d305d2f0d
+lundalogik/lime-elements,3237,closed,True,dependabot/npm_and_yarn/globals-15.11.0,dependencies;released;javascript,2024-10-09T18:49:55Z,1,b501deb1e37426306783eb1870cff6c7a3ab540b
+lundalogik/lime-elements,3235,closed,True,truncate-multi-line,released,2024-10-08T13:11:43Z,5,1112b0690fd8433a9e6698b563a5b63f9e3d44fa;636a4711c67901a18e1e600efe49fb9bbea1e503;9f021600c46d728ab02a3fcf6f31b52341e63e5a;44fbf29bf0b32f2afaf9af6b4e52c7dc99863131;94c392f6d860be8414267b17e9ed482a9d794883
+lundalogik/lime-elements,3233,closed,True,german-french-support,released,2024-10-08T10:27:53Z,1,56835410c7164298463cd7f66e80bec030635801
+lundalogik/lime-elements,3232,closed,True,dependabot/github_actions/actions/checkout-4.2.1,dependencies;released;github_actions,2024-10-07T18:48:57Z,1,c3d7cb21f79e00701015dc6f95f20f0e470e397c
+lundalogik/lime-elements,3231,closed,True,dependabot/github_actions/SonarSource/sonarcloud-github-action-3.1.0,dependencies;released;github_actions,2024-10-07T18:48:52Z,1,e4cd1aca2d86f064ffe2df1ff9e92b14471f3cee
+lundalogik/lime-elements,3230,closed,False,dependabot/npm_and_yarn/eslint/js-9.12.0,dependencies;javascript,2024-10-07T18:33:22Z,1,a77df971d0b6c5e4d8eaa484d9536d427162626a
+lundalogik/lime-elements,3229,closed,True,dependabot/npm_and_yarn/lint-a270f9aeba,dependencies;released;javascript,2024-10-07T18:32:53Z,1,6b09cf9c00d9488fd021ca6ee8d817780660ffa0
+lundalogik/lime-elements,3228,closed,False,update-to-jest-29,,2024-10-04T09:17:54Z,3,bff293382b282537601cae223b40f360055dbd12;4bb8452057b49ddb1cb9e83654e14396d1ecd212;0041dd2429c61db5fa037d92d915c359adde0879
+lundalogik/lime-elements,3227,closed,True,update-stencil,released,2024-10-04T07:55:40Z,1,685afec0d9dca186ecf7113444974896ad998dc4
+lundalogik/lime-elements,3225,closed,True,chip-image-format,released,2024-10-03T08:08:37Z,1,adc2e98b4856b4b50d6dac1ec771dc8c8f192744
+lundalogik/lime-elements,3224,closed,True,dependabot/npm_and_yarn/types/react-18.3.11,dependencies;released;javascript,2024-10-02T18:09:08Z,1,7191ad3a490c76eed109e3726a870a6af3e705cb
+lundalogik/lime-elements,3223,closed,False,chart,feature,2024-10-02T08:23:55Z,11,b5a5618c7af78ff1be8d62ff3cd43d5a0cc95ab8;6c2cdd65f2a94d118237aa28fd2e17e972162b18;c2ed16426ec65b508ffd3ffd1c18d7a24f38aa55;914b8fc107283231f574c875cbd8aeae1c3e67bf;6fa82255f270a02b374f16ad5130c6a9cce586ba;02bbb298099b03026a58a0097f06b8ab140ced63;f3f1de90dc1e2c2d81fa20db2b4e5dbce81d197f;33810a208a25328449bae3ca3b8977de7c1cbdb1;aa40bfe36947e61a07cfd4ecb076ffbff16b1af8;e3ad9ac38f5912ec9a7932749d00a10b9e36bde7;e91838490b1fb3f9a4f0f059a5b625fb6451c627
+lundalogik/lime-elements,3222,closed,True,dependabot/npm_and_yarn/lint-0c6cf527c4,dependencies;released;javascript,2024-10-01T18:14:54Z,4,b8898cf4b0c14318ed5e0a33cd6677f9a243a902;3f6c414b496de0e598d41679f4723b8aeffede0a;fd2d6733f2395bcb77d1851f953724ccd1c6dd8e;e607e72aad2b3249ce31a15794b12a103132b7c8
+lundalogik/lime-elements,3221,closed,True,dependabot/npm_and_yarn/globals-15.10.0,dependencies;released;javascript,2024-10-01T18:13:39Z,1,a7e574c2a0ef19dd21e0a6b34378ec8f426ca303
+lundalogik/lime-elements,3220,closed,True,normalize-external-link-prosemirror,released,2024-10-01T12:44:50Z,1,433f0c41a37f99b22b024f090b549eb0aa6d6983
+lundalogik/lime-elements,3219,closed,True,dependabot/github_actions/cycjimmy/semantic-release-action-4.1.1,dependencies;released;github_actions,2024-09-30T18:56:08Z,1,f256f4e51363f9b9478df6019028c1c6d486bbf5
+lundalogik/lime-elements,3218,closed,True,dependabot/github_actions/actions/checkout-4.2.0,dependencies;released;github_actions,2024-09-30T18:56:05Z,1,2c7f15f3e917b56c07b2d03a1706e2567b94d298
+lundalogik/lime-elements,3217,closed,False,dependabot/npm_and_yarn/multi-7c4454fbe4,dependencies;javascript,2024-09-30T18:36:53Z,1,a9fdac8966125bffcf7add5d5b697aae666860b4
+lundalogik/lime-elements,3216,closed,False,dependabot/npm_and_yarn/lint-aa45a07b68,dependencies;javascript,2024-09-30T18:26:37Z,1,6ed64b2982b95c335c826d475958310350ea36bd
+lundalogik/lime-elements,3215,closed,True,dependabot/npm_and_yarn/types/react-18.3.10,dependencies;released;javascript,2024-09-30T18:25:24Z,1,0ea4ced1ea9bef925c39ebbde29141222896aaa4
+lundalogik/lime-elements,3214,closed,False,dependabot/npm_and_yarn/lint-f7ba7effb0,dependencies;javascript,2024-09-30T15:22:27Z,1,8539bfc552714a904e166f56451b6d3c19784af9
+lundalogik/lime-elements,3213,closed,True,dependabot/npm_and_yarn/rehype-stringify-10.0.1,dependencies;released;javascript,2024-09-27T18:51:13Z,1,6b75762994d4e07a7ab8d27cc924febc81dca4fa
+lundalogik/lime-elements,3212,closed,False,dependabot/npm_and_yarn/lint-56b1268f2e,dependencies;javascript,2024-09-27T17:08:31Z,1,7edc433d6052981ac8e980df842374c03d91cd4b
+lundalogik/lime-elements,3211,closed,True,dependabot/npm_and_yarn/rollup-2.79.2,dependencies;released;javascript,2024-09-27T17:02:58Z,1,b70f59c8779a1d1321611f0f2081b51b5b023ffa
+lundalogik/lime-elements,3210,closed,False,fix/3209-render-partial-html,,2024-09-27T08:14:28Z,2,0cfd987734b2b34eb172ed962d12718aee82227e;ddda10d86c917cd34c975cdb6ed64fcf6f53f8ac
+lundalogik/lime-elements,3208,closed,True,dependabot/npm_and_yarn/prosemirror-markdown-1.13.1,dependencies;released;javascript,2024-09-26T18:52:19Z,1,8fcfbee584bdff33911c2b266ee5e7ee501f9519
+lundalogik/lime-elements,3207,closed,False,stencil-4,,2024-09-26T11:17:58Z,3,3f9644205c1e29a61eb0d12bf70387a725c27b8b;e22da7691690dce61f8c52aa83cef30d1094f33e;6ed801737f07359a653ea681fc49cce2881c2e38
+lundalogik/lime-elements,3206,closed,True,markdown-fix-broken-defaults,released,2024-09-26T08:46:40Z,1,3d7fa3f185ac5daf86655ad9aec4e44479768740
+lundalogik/lime-elements,3205,closed,True,dependabot/npm_and_yarn/eslint/js-9.11.1,dependencies;released;javascript,2024-09-25T18:06:54Z,1,497ee7e7ff646acb13fb049dad5262f4abc67d5f
+lundalogik/lime-elements,3204,closed,False,fix-external-links,,2024-09-25T11:16:15Z,2,5699dab0600a2e7bc23009e3052fe59e3030dc0a;5436aad24ab239aecd45939517114f9bd62471fb
+lundalogik/lime-elements,3203,closed,True,dependabot/npm_and_yarn/types/react-18.3.9,dependencies;released;javascript,2024-09-24T18:51:18Z,1,37c2656448b76623c018b41dbb7f21ca5f17af0c
+lundalogik/lime-elements,3202,closed,True,popover-hover-interaction,released,2024-09-24T13:53:03Z,2,b38727173882bc1b23d59321c1ffca0059dee5fd;f1b225a64e357aa04a9d46152a18f83eb992893d
+lundalogik/lime-elements,3201,closed,False,dependabot/npm_and_yarn/lint-88fb6c8bed,dependencies;javascript,2024-09-24T11:35:30Z,1,17badefffe3be322437b04e0e74054e95e62f951
+lundalogik/lime-elements,3200,closed,True,aria-busy-chip,released,2024-09-24T08:53:32Z,1,fa94f64265431dbf19369b58daef94d4b1315bc7
+lundalogik/lime-elements,3199,open,False,dynamic-schema-code-editor,,2024-09-24T08:26:17Z,1,b8ebf82d4f480e802a5497d305ff73ef04be8f4f
+lundalogik/lime-elements,3198,closed,False,dependabot/npm_and_yarn/lint-b6ad3f1a8c,dependencies;javascript,2024-09-23T18:08:56Z,1,aa0a118947fb48c3ae44ede01279260a51675fd5
+lundalogik/lime-elements,3197,closed,False,dependabot/npm_and_yarn/rollup/plugin-node-resolve-15.3.0,dependencies;javascript,2024-09-23T18:07:26Z,1,5a3fbad4a20d42d1d8bebe69c529ed71a229c1f9
+lundalogik/lime-elements,3196,closed,True,chip-set-autocomplete-off,released,2024-09-23T15:16:57Z,1,c77c26d7bc38a6abdf99b0dca66a9d2a24a82e70
+lundalogik/lime-elements,3194,closed,False,aria-busy-chip,,2024-09-23T09:19:35Z,0,
+lundalogik/lime-elements,3193,closed,True,aria-busy-loading-button,released,2024-09-23T08:17:23Z,1,19f5fbbd80b137dece366fdeb1734e58b3915dc1
+lundalogik/lime-elements,3192,closed,False,workflows,,2024-09-20T21:44:30Z,1,d3e5a70aa9b6832b25576c9a5dba4db814d67e27
+lundalogik/lime-elements,3191,closed,False,dependabot/npm_and_yarn/lint-3b944b012f,dependencies,2024-09-20T18:03:58Z,1,428b4acbfe13f1fdb94bd39bf27d186b1d42e87c
+lundalogik/lime-elements,3190,closed,True,dependabot/npm_and_yarn/eslint/js-9.11.0,dependencies;released,2024-09-20T18:02:48Z,1,580c11899faa202d5874aa15117f3ca4d1f753ea
+lundalogik/lime-elements,3189,closed,True,text-editor-jumping-cursor,released,2024-09-20T14:03:03Z,3,cd77c0595afa5617b1d7c266d581b61c6ecf5573;c2a6eda71b918244b5ca246dfe13a6a2f5a81705;673be504863134a6156047ba95ac201c94f3c170
+lundalogik/lime-elements,3187,closed,True,dependabot/npm_and_yarn/types/react-18.3.8,dependencies;released,2024-09-19T18:43:08Z,1,1c3edbdbe14a658caa5dd57727e6db8f54fd2644
+lundalogik/lime-elements,3186,closed,True,dependabot/npm_and_yarn/remark-rehype-11.1.1,dependencies;released,2024-09-19T18:28:01Z,1,91f3dae36c3729560d7c307e75623364c3ba85b4
+lundalogik/lime-elements,3185,closed,True,aria-busy-info-tile,accessibility;released,2024-09-19T13:04:49Z,1,d409cf12fa7e8d5435979ff2cc3174e7754edeb7
+lundalogik/lime-elements,3184,closed,True,portal-refactor,released,2024-09-19T09:49:32Z,7,9f806743a41b3f407487984e7778f973e2782fcf;1ab07c265f2e2ffa5378b37677334e932f1315f2;fa153999540d6a9450393b66433bf612cee38813;f6a9c96b1b891b308bb78373e9ccfe13bc66f0c3;8a90bb69293888e162afcee745365eb7ebb098be;8b38030c9f6d09b26c29df09ca2df59b89346959;89e87964b421016a9f6347253b8463c5b943d38b
+lundalogik/lime-elements,3183,closed,True,form-collapsible-performance,released;performance,2024-09-18T12:28:08Z,2,e53cc5f178f2797f6ded60e6aedaeff6de6061ac;421ddc0a6a5fb30a9584d99a913133a9dec35c70
+lundalogik/lime-elements,3182,closed,True,portal-performance,released;performance,2024-09-18T11:53:23Z,1,fe475b032e01952b2893dcf4ed2511d178c2f013
+lundalogik/lime-elements,3180,closed,True,progress-flow-lockicon,released;🦄✨ yolo,2024-09-18T11:47:35Z,1,ee94be05af2aa41b1f9ee7849f9d442dcb46f6fc
+lundalogik/lime-elements,3176,closed,True,backport-fix-for-table,released on @37.56.x,2024-09-18T08:07:42Z,1,33cb99ac94ab2910beb665270467ff54e46dc3c6
+lundalogik/lime-elements,3175,closed,True,backport-fix-for-table,,2024-09-17T21:09:18Z,1,e5cb4bc4665220a75e5f3b38e4b2eb4d2ec6bae1
+lundalogik/lime-elements,3174,closed,True,dependabot/npm_and_yarn/types/react-18.3.7,dependencies;released,2024-09-17T18:31:11Z,1,80e2075b1bd9b87a1a95efeb3af5b2b9bee010ed
+lundalogik/lime-elements,3173,closed,True,fix-table-checkbox-disappearing,released,2024-09-17T12:10:22Z,2,38bedaa441e89a9c347fdc9eb0972ad1f5d9985d;b64b472a90e232846738ab096bfeb3385e4712d0
+lundalogik/lime-elements,3169,closed,True,dependabot/npm_and_yarn/types/react-18.3.6,dependencies;released,2024-09-16T19:20:18Z,1,0efead0356dafe597bde1290ec3579a7b8ab1536
+lundalogik/lime-elements,3168,closed,False,dependabot/npm_and_yarn/lint-3a681f450c,dependencies,2024-09-16T18:24:30Z,1,27f048915b946c8da5284cd0b093aa06e067a48c
+lundalogik/lime-elements,3167,closed,True,chip-beta,docs;released,2024-09-16T13:08:12Z,2,f7070b9330d20fd395ec54b551cc43de1c255763;cd7797ef368095a2027d31818556e04525e2f3d1
+lundalogik/lime-elements,3165,closed,True,show-validation-error-when-date,released,2024-09-16T09:07:45Z,2,a9733c6be34a8b93efa74a69f2c96e7e38a3eaaa;c78ebb2beaea1e8088d4b96e2cd329c2c28b910f
+lundalogik/lime-elements,3164,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.9,dependencies;released,2024-09-13T18:30:35Z,1,162f073537b6e75343a3f406c138e1153fa1dd30
+lundalogik/lime-elements,3163,closed,True,dependabot/npm_and_yarn/style-to-object-1.0.8,dependencies;released,2024-09-12T18:47:57Z,1,18f25e4f7d5a12011626b76ebff7d526a4af496f
+lundalogik/lime-elements,3162,closed,False,dependabot/npm_and_yarn/lint-299e9192d0,dependencies,2024-09-12T18:40:54Z,1,9e325380f0b232087fa2bb88e8df7a840e11c0bf
+lundalogik/lime-elements,3161,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.5.0,dependencies;released,2024-09-12T18:39:47Z,1,a18f539f66e6316da38920a04ef4600af6f237b0
+lundalogik/lime-elements,3160,closed,True,linear-progress,released,2024-09-12T07:54:36Z,8,253937dce33761e0ba054f8670af81620cf2853d;bdf913047740cd7c04f66193c2ea955f92c256a6;c6e1ba1308129b2c4907cd845f2cca4b4272b893;53d46e4cf07592216a1be2af4185bf40ef2f603f;ef2a7db102a8e15dee22692e0f98879adea082fb;05cf8292f321c605ce9bb0216721566f85d52ac4;8a8dd3bec071fde7d97fc467277876b8da9a2068;8ae7ebe4e5f8114124c94fbc8a32c1e5d7011fdc
+lundalogik/lime-elements,3159,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.8,dependencies;released,2024-09-11T18:58:56Z,1,6c00c2024efa24ab6c7e553f30d0af5fec82b988
+lundalogik/lime-elements,3157,closed,True,add-markdown-component-whitelist,released,2024-09-10T14:11:19Z,2,76d97391f522812430cc6d86fa70a0f2d96eefac;3d18c5e51ee8403c1f2f33f47f1f2c93bac65ca2
+lundalogik/lime-elements,3156,closed,False,dependabot/npm_and_yarn/lint-a3276aaab0,dependencies,2024-09-09T18:20:50Z,1,0aad40df12e376016effb78b77733269e151cf86
+lundalogik/lime-elements,3155,closed,True,dependabot/npm_and_yarn/eslint/js-9.10.0,dependencies;released,2024-09-09T18:19:45Z,1,b2563c91aa64b9c4584100e8e49301fc4431215e
+lundalogik/lime-elements,3154,closed,False,parse-mentions-in-markdown-viewer,,2024-09-09T12:51:44Z,1,7ef1f33ece359117b1af4b8c61a58af0ccdd5cc2
+lundalogik/lime-elements,3153,closed,True,size-rhythm-12px,released,2024-09-09T09:11:44Z,1,7a2b4cdb63caa07b659b49681928a2afaab84cd0
+lundalogik/lime-elements,3152,closed,True,icon-size-rhythms,released,2024-09-09T08:58:39Z,1,da2cbf8f2d7510d9ea67690d55f9505076f01b88
+lundalogik/lime-elements,3151,closed,True,limel-file-input-disabled-state,released,2024-09-05T20:26:24Z,2,dd9ffc9d8dcb33aa2e0dcebf9d00fa607c390cdf;c9dde178fe0fac039316f4b64484cf330a1fd70a
+lundalogik/lime-elements,3150,closed,True,fix-broken-html-in-markdown,released,2024-09-05T10:47:27Z,1,fb00a6fb9dd1b6ab523b3eac044e8ab836824268
+lundalogik/lime-elements,3148,closed,False,dependabot/npm_and_yarn/lint-03b1fdf833,dependencies,2024-09-04T18:11:26Z,1,d3c4245013b621e53f64c551dc6443525a005185
+lundalogik/lime-elements,3146,closed,False,dependabot/npm_and_yarn/lint-817ed656a3,dependencies,2024-09-03T10:18:26Z,1,695cb573ec327d8ef81b73e3842f3156572813f6
+lundalogik/lime-elements,3145,closed,True,spinner-brandcolors,released,2024-09-03T10:06:35Z,1,8abde480111bec7212892264160687b8a8d4f618
+lundalogik/lime-elements,3144,closed,True,fix-snackbar-opening,released,2024-09-03T08:36:44Z,1,43cae28245f3a359372a2678d5b4e687c567f6d9
+lundalogik/lime-elements,3143,closed,False,dependabot/npm_and_yarn/lint-03637590dd,dependencies,2024-09-02T18:47:44Z,1,ca4c5d8ac89a8d06a9da75f1a267154eb764b654
+lundalogik/lime-elements,3142,closed,True,dependabot/npm_and_yarn/types/react-18.3.5,dependencies;released,2024-09-02T18:46:50Z,1,874b340f7876c3fc3eba63f1c9a778887c5623e5
+lundalogik/lime-elements,3141,closed,True,limedock-shadow-padding,released,2024-09-02T09:36:24Z,2,5f5413c27da194b9102be237ca068f8592e0e63d;a5a0ebe5e6530ffd81b6d7f4702d450f881f7ecb
+lundalogik/lime-elements,3139,closed,True,add-mention-marker,released,2024-09-01T23:55:11Z,14,083b4afc6305fdb371a576a476905bf4da5c7159;4ff5aadaf6ed5997701e46237a0dda04cb6ade30;53b0f756539dbc9053350c6afad8c1a620f9149c;150f2039d1ab0e72d5d764df664661af8cc54c30;7e1ac8edef20878becd0f824941744e8ca7ddf98;e39619452e089e8589a88cbbde3c534a2c8313f6;99bc5fa7a9ead0a011e9830f2e04046c98392392;d2ab82db4b69df92ee807587879c96ffe3c477e0;6cb7ac8cf58b7e0c38d5057b4042940e389f3676;dc35a4577105c4f7c172df5176c106e85ccf8ebb;b0caf8caf48341d09a5d851581d7275b906bbb4b;5ac217326402b8c279718325f375a1011fc142af;8998ff08904c91668ad1274fe29e43f65f81de77;e94609349f6fd22270915835c0097dad5dffb5bf
+lundalogik/lime-elements,3138,closed,False,dependabot/npm_and_yarn/lint-9f0a9838d9,dependencies,2024-08-30T18:25:37Z,1,aad507703cb9d935f2d2ac785d693c891a3e5200
+lundalogik/lime-elements,3137,closed,True,dependabot/npm_and_yarn/kompendium-0.15.0,dependencies;released,2024-08-30T18:24:34Z,1,598964f57143c2d2e03b7366b7df51e7e38e50dc
+lundalogik/lime-elements,3136,closed,True,fix-date-picker-invalid-blur,released,2024-08-30T16:04:12Z,2,8447155994de97070f8e11a473cd29c000964930;aef8c78ee353adcbc7de2d31fd3e107caee628ef
+lundalogik/lime-elements,3134,closed,True,dependabot/npm_and_yarn/style-to-object-1.0.7,dependencies;released,2024-08-29T18:25:50Z,1,888f1a58c27755975d5533250101cafe9f64ac9d
+lundalogik/lime-elements,3133,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.4.1,dependencies;released,2024-08-28T18:19:55Z,1,c8a1fa73b568d11be0385893c562a767580f0a8e
+lundalogik/lime-elements,3132,closed,True,allow-msonormal-class,released,2024-08-27T11:57:16Z,1,3fcb6e5ea29f97ffe8b60cb5e40b207037b36c12
+lundalogik/lime-elements,3131,closed,False,dependabot/npm_and_yarn/lint-e5b71d74f1,dependencies,2024-08-26T18:55:23Z,1,0a6b86695b3963b899eff9c10aee03f31c09d5cc
+lundalogik/lime-elements,3130,closed,True,dependabot/npm_and_yarn/eslint/js-9.9.1,dependencies;released,2024-08-26T18:54:30Z,1,e915c8ac20c46014bfbc895ca4cdf675bbfa0a35
+lundalogik/lime-elements,3129,closed,True,fix-form-inside-dialog-styling-issue,released,2024-08-26T14:08:54Z,3,a4a57684bfee8c27d01b5aac9c8c6db13a661aa1;5dfd5bf84641e450523843f545ba0a81e05640e2;9bf112e688eb044f60b29d664e7aa9de195863e1
+lundalogik/lime-elements,3128,open,False,add-popup-plugin,,2024-08-26T08:06:58Z,9,75063977c1c02bea83b644ba406aab800fc3ce48;65f7ffd88a7c1b54a867a919f8959ff5fefe02fb;53a7dcf2556e394a47911906287693ae873bd06c;2a92cf819e6e1897dd75b0b6b90dc8cefeb0ef01;572d87cf31f3aa4a1b02a661beb1383f27e1b994;e7b4f2ec7cb2e3180da6977de8d89d718fddc62a;f7b03b1dd4d2f501292ad78c391d741a9f9a1916;b94a1a828b65fc340337d61f2b113cfe996c18cc;0c32b7c866a0eb8cc096bbe7a5268bbba8c15622
+lundalogik/lime-elements,3127,closed,True,dependabot/npm_and_yarn/jsx-dom-8.1.5,dependencies;released,2024-08-23T18:17:08Z,1,59b6899690614a38adfd517ea0fa4bb5812b8bc1
+lundalogik/lime-elements,3126,closed,False,dependabot/npm_and_yarn/lint-89e990a282,dependencies,2024-08-22T18:57:34Z,1,b586242a0f1c5b6dbba255e8d510a0f3b4f0836f
+lundalogik/lime-elements,3125,closed,True,repo-icon,released,2024-08-22T09:12:08Z,2,fa25ed0ec1f1cc92bb7632cc807e48571e43ebf3;e2e3ab137f3448c81eccc32ed8dcc01d3a073071
+lundalogik/lime-elements,3124,open,False,add-plugin-interface-for-text-editor,,2024-08-21T21:59:18Z,1,a1ef96c1b853547db70a19ea1464b232b1f7943d
+lundalogik/lime-elements,3123,closed,True,dependabot/npm_and_yarn/types/react-18.3.4,dependencies;released,2024-08-21T18:11:16Z,1,b96ab857ad9b379e75b940e601fa2b0e05167e97
+lundalogik/lime-elements,3122,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.7,dependencies;released,2024-08-21T18:11:02Z,1,9c2695bb95abd03ba29ea7dbbca2097704eb7226
+lundalogik/lime-elements,3121,closed,True,text-editor-issues,visual design;released;🦄✨ yolo;released on @37.56.x,2024-08-21T10:23:02Z,3,82ed51d0e5fea44b92bea04f34e0fef6bb428181;2647583aad880b8ef9c54d66d5833f7405f06946;f9a8d8051959ff336aeff0ecf29cef4e60592fe0
+lundalogik/lime-elements,3120,closed,True,text-editor-blur-toolbar,released,2024-08-21T09:07:25Z,1,81e0e8c3f220dc35415222c830cd2bbeac04382b
+lundalogik/lime-elements,3118,closed,True,dependabot/npm_and_yarn/dayjs-1.11.13,dependencies;released,2024-08-20T18:12:44Z,1,fbbbbe7f55f28f7bfe9ce29b0d2cde4e6bf587e4
+lundalogik/lime-elements,3117,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.6,dependencies;released,2024-08-20T18:12:28Z,1,de828aa520a64184a3dcca188ca72085d1fdc658
+lundalogik/lime-elements,3116,closed,True,dependabot/npm_and_yarn/multi-ec30208de6,dependencies;released,2024-08-19T18:41:08Z,1,4075662c4ce8f84735cafb90c9a5fad97b5e4456
+lundalogik/lime-elements,3115,closed,True,dependabot/npm_and_yarn/lint-1ea74dace7,dependencies;released,2024-08-19T18:40:39Z,1,da56d6254308be3e1c7489ff53f949e2cc951c74
+lundalogik/lime-elements,3114,closed,True,dependabot/npm_and_yarn/unified-11.0.5,dependencies;released,2024-08-16T18:30:42Z,1,b2621ae1ad8e4a8ef9e17d28d55e7897abc4a0ee
+lundalogik/lime-elements,3113,closed,True,dependabot/npm_and_yarn/multi-9d19999a5a,dependencies;released,2024-08-16T18:30:25Z,1,5f583939378de7916f323b56bbc38d62761d179f
+lundalogik/lime-elements,3112,closed,True,dependabot/npm_and_yarn/prosemirror-example-setup-1.2.3,dependencies;released;released on @37.56.x,2024-08-16T14:08:00Z,1,d04203b777a304a7e791bc1aa31f86b40ae68b7d
+lundalogik/lime-elements,3111,closed,True,dependabot/npm_and_yarn/replace-in-file-7.2.0,dependencies;released;released on @37.56.x,2024-08-16T14:07:50Z,1,9269f263d2604f642198f1c6e72c1e7971da74b5
+lundalogik/lime-elements,3110,closed,True,fix-docs-publish,released;released on @37.56.x,2024-08-16T14:03:35Z,2,50d657064396e95ce6e271ca5ee9485c174a99f5;f857a8c64af6fc663e1aad603224d860b7912ab0
+lundalogik/lime-elements,3109,closed,True,limel-file-readonly-empty-value,released;released on @37.56.x,2024-08-16T08:25:06Z,4,8f77939a5c28964062bfb5938ac5b0ad92a61d80;fb18636597330d7252cf2a1a5e279cc49e7dac21;f1c50486bb8b6e3e0353828b2b3577b7571cf202;9258981abc72fbf839dbc5cb826ca194a728b388
+lundalogik/lime-elements,3108,closed,True,dependabot/npm_and_yarn/replace-in-file-8.1.0,dependencies;released;released on @37.56.x,2024-08-15T18:36:30Z,1,c82e8129cbb8084a33eade42b46f199a84cd34b8
+lundalogik/lime-elements,3107,closed,True,file-dropzone-drag-and-drop-tips,released,2024-08-15T14:14:53Z,2,792ba85aab00f9971548741b6b94abbcb00e0708;ce50a633da2098efa792ddbf756763350591ac16
+lundalogik/lime-elements,3106,closed,True,dialog-border-radius,released,2024-08-15T11:15:51Z,1,3611440787cff7274e5589fad07b875ee6955ad3
+lundalogik/lime-elements,3105,closed,True,snackbar-create-opened,released,2024-08-15T09:32:52Z,1,21d5e753485dfcdc0b25b61ee0e3c7d7b4ecf178
+lundalogik/lime-elements,3104,closed,True,snackbar-show-not-closing,released,2024-08-15T08:47:45Z,1,9f40ba9a8b5768cba5553e8704fd332f524dcf47
+lundalogik/lime-elements,3103,closed,True,dependabot/npm_and_yarn/prosemirror-markdown-1.13.0,dependencies;released,2024-08-14T18:08:36Z,1,8946987d566cc428c536d211dfe5126ca9f96559
+lundalogik/lime-elements,3102,closed,True,text-editor-readonly-ui-bug,visual design;released,2024-08-14T13:13:57Z,1,4717777ae4b242621b0e4716c7e696dcedd893da
+lundalogik/lime-elements,3101,open,False,enable-portal-dialog-again,,2024-08-14T11:39:49Z,1,349cae7396eaa910c4416ca6340083e1b2efb00e
+lundalogik/lime-elements,3100,closed,True,revert-portal-and-dialog,released,2024-08-14T08:49:02Z,2,ee9e8044a608fa13c131d00084611b8c2a54e23c;c6d5777a82744861362589f1cc284d1d8a82471a
+lundalogik/lime-elements,3099,closed,True,fix-css-var-datepicker,released,2024-08-14T06:59:35Z,1,abdaa41525ca0e9c2ed3d09f6d7b95d4f88431ba
+lundalogik/lime-elements,3098,closed,True,dependabot/npm_and_yarn/stencil/sass-3.0.12,dependencies;released,2024-08-13T18:02:18Z,1,bbc9015e1bf182e9c5a831e2cf85023ff890557f
+lundalogik/lime-elements,3097,closed,True,text-editor-ui,released,2024-08-13T12:14:25Z,2,3c9c64a743e9bea55a3defd69f037392ca91a1a7;40305a1a4dfd9a7d967366aa7c8a87c29d96da31
+lundalogik/lime-elements,3096,closed,False,rework-portal-for-gods,,2024-08-13T08:03:01Z,9,861f9720f27203ba5ab17823878e3683b077a623;5f8c271fc9c67b67692813ed78f9590b62b25578;116087d15dd9f59074f4da76bccbf3973bf721ca;42bd1a97de028d8e3fad0445e69df8e08ef3d517;d7d447b7823b20c7f2f49dbc81f134670836c887;6c6c642e0044c4c0405360a0c5643b18cfad9feb;590e2e4d3011b35843da129f95a8f6915e238808;6efdf9e4cfdaa5591d1d091899f6371fbb97c1d1;33bffcbf61a584f435b584aa155f9037e783ce51
+lundalogik/lime-elements,3095,closed,True,dependabot/npm_and_yarn/lint-37dbd41ab6,dependencies;released,2024-08-12T18:16:38Z,1,9261043de7babda70eddb257223882d0623a0ff9
+lundalogik/lime-elements,3094,closed,True,dependabot/npm_and_yarn/kompendium-0.14.3,dependencies;released,2024-08-09T18:34:57Z,1,4e5923c45421be52272fd01626155c9b97a9b117
+lundalogik/lime-elements,3093,closed,True,rework-dialog,released,2024-08-09T09:38:54Z,2,24c4f7d65ada8d3dcdb95ce6db35579f8e46ee27;bae1995f1feee657e581623cb24b6e5497c075a4
+lundalogik/lime-elements,3092,closed,False,dependabot/npm_and_yarn/multi-b02bd5558e,dependencies,2024-08-08T18:59:16Z,1,4e29fd676cd95e4f4c2b786bd117f0f7f182a5f4
+lundalogik/lime-elements,3091,closed,True,dependabot/npm_and_yarn/globals-15.9.0,dependencies;released,2024-08-08T18:55:06Z,1,35f098e52541ee804ea22e04bfe550a05638432b
+lundalogik/lime-elements,3090,closed,False,dependabot/npm_and_yarn/multi-d309346c07,dependencies,2024-08-08T18:54:55Z,1,3a200f2ff801e77738c41850a9fed275c0a8a496
+lundalogik/lime-elements,3089,closed,True,dependabot/npm_and_yarn/dayjs-1.11.12,dependencies;released,2024-08-07T18:16:45Z,1,edccf0827d43167912d520a0476ab01b21e39f2e
+lundalogik/lime-elements,3088,closed,True,rework-portal,released,2024-08-07T14:31:41Z,9,861f9720f27203ba5ab17823878e3683b077a623;5f8c271fc9c67b67692813ed78f9590b62b25578;116087d15dd9f59074f4da76bccbf3973bf721ca;42bd1a97de028d8e3fad0445e69df8e08ef3d517;d7d447b7823b20c7f2f49dbc81f134670836c887;6c6c642e0044c4c0405360a0c5643b18cfad9feb;590e2e4d3011b35843da129f95a8f6915e238808;6efdf9e4cfdaa5591d1d091899f6371fbb97c1d1;33bffcbf61a584f435b584aa155f9037e783ce51
+lundalogik/lime-elements,3087,closed,True,dependabot/npm_and_yarn/prosemirror-schema-basic-1.2.3,dependencies;released,2024-08-06T18:01:11Z,1,8152fa15831c2e1e63e7df531256bfd1400b9277
+lundalogik/lime-elements,3085,closed,True,dependabot/npm_and_yarn/lint-7954a73ad2,dependencies;released,2024-08-05T18:45:58Z,1,fb6a8da5a2c82e0d49580af3849f207631bcccef
+lundalogik/lime-elements,3084,closed,True,snackbar-rework,released,2024-08-05T11:33:15Z,3,ba25369eebadc07c9332c60a84240d7347f2d2bb;74967a306fc82fac05b6c32a6db2dcfed47aa78c;8c37e317e4b1d56f66ed240ef0fb577dbc06c4f7
+lundalogik/lime-elements,3083,closed,False,dependabot/npm_and_yarn/multi-e66c312ea6,dependencies,2024-08-05T07:43:47Z,1,642db11e063f145037f02ab7d1d7a1355be73444
+lundalogik/lime-elements,3082,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.5,dependencies;released,2024-08-02T19:00:45Z,1,3bd078a0693b61ca920f34c7af6e3a1b71644de5
+lundalogik/lime-elements,3081,closed,False,dependabot/npm_and_yarn/microsoft/api-extractor-7.47.4,dependencies,2024-07-31T18:13:54Z,1,4a84131110869e64106ec160b72fef5369e91294
+lundalogik/lime-elements,3080,closed,True,dependabot/npm_and_yarn/lint-c597fa88a8,dependencies;released,2024-07-31T18:10:42Z,1,5e2ef18989447ab38959af4699988c76f03eab94
+lundalogik/lime-elements,3079,closed,True,rename-function,maintenance;released,2024-07-30T12:37:53Z,1,cd1e512e72eb856d715f66f7c78c02aa448c481b
+lundalogik/lime-elements,3078,closed,True,fix-select-bug,bug;released,2024-07-30T11:55:14Z,1,94179a82ed7d81a015801c31c985a33ec4a2ed05
+lundalogik/lime-elements,3077,closed,True,dependabot/npm_and_yarn/lint-46aeed227a,dependencies;released,2024-07-29T18:46:24Z,6,a7573b1b89deaadfa66a9c03b1bc1a8e6d1e8099;452e48eee064b547dc2027c9915e998d47addd30;36013bf9ce75e22c69e5ca2b9efc7d05dfee985f;289f449f75e8427b75aa9398454fdefdf5f47c81;65d7b6c506bfe2375061814699c217fdd38fcc47;e4243af6cda561dee3db1943031c90e1398289c8
+lundalogik/lime-elements,3076,open,False,button-dark-mode-hover,,2024-07-29T13:28:30Z,1,0de36ec162f123ce72b4ec9d207a195f9b73b465
+lundalogik/lime-elements,3075,closed,False,dependabot/npm_and_yarn/lint-6f32d9ee5d,dependencies,2024-07-29T09:16:03Z,1,40888b7124777e1ddcdeafed80f617ca6e829370
+lundalogik/lime-elements,3074,closed,False,dependabot/npm_and_yarn/lint-36ffc90229,dependencies,2024-07-23T18:11:50Z,1,2faadbd7227187db517551bdbf8801d6ce1ba584
+lundalogik/lime-elements,3073,closed,False,dependabot/npm_and_yarn/lint-c8ee6e470d,dependencies,2024-07-22T18:49:46Z,1,c3ee55e8e54cdb0fb37783987326500b8d624084
+lundalogik/lime-elements,3072,closed,True,split-button-loading-state,released,2024-07-22T10:07:55Z,2,c0f1631669fcf6efc2c1ff3482f1a8275eb6fce5;b2431db6febaf150e91c9734f1846b2d041070e6
+lundalogik/lime-elements,3071,closed,True,button-loading-state,released,2024-07-19T14:47:05Z,2,585e816cdfe89007b262d5269ebd0f2d86243c65;ec3cb2bea7e1a75e7d68cc4a6289378d442d309e
+lundalogik/lime-elements,3069,closed,False,dependabot/npm_and_yarn/lint-198bd7ed4d,dependencies,2024-07-17T12:06:53Z,1,e64977fde79ccf18a69d0749f9baaece418a77b4
+lundalogik/lime-elements,3068,closed,True,text-editor-readonly-state,released,2024-07-17T09:57:38Z,1,ed3b227a139fb261a6d5c5faffae855a438daf1c
+lundalogik/lime-elements,3067,closed,True,fix-table-sorting,released,2024-07-16T12:28:10Z,2,07f5cd9eac0801e466ba08c0447e27d4ee2dcfbb;47262ebb60514f7ce2c9ae49bfae234a2b3b4348
+lundalogik/lime-elements,3066,closed,False,dependabot/npm_and_yarn/lint-988e1bd51c,dependencies,2024-07-15T18:51:05Z,1,75653c72158c8b79e08c77454c6c94b6c47e10c8
+lundalogik/lime-elements,3065,closed,True,limel-select-multiple-items-avoid-top-scrolling,released,2024-07-15T12:49:48Z,2,79d78513bff6e8b7ef41e1c6db9988f5b5d33d97;dbacd808513fb42b5509416f6f5409361151b147
+lundalogik/lime-elements,3064,closed,True,date-picker-overflow-problem,released,2024-07-15T09:03:51Z,1,2fc8ee5a9eb459e79f68dc78ed208d1173935b7a
+lundalogik/lime-elements,3063,closed,True,add-docs-and-design-guide-for-text-editor,released,2024-07-12T09:16:55Z,3,ae8db2183e40b9b6f050d2b628a413bafbd95a7e;fb01e34192dc54e7e3342fbfad8f59379e1b6da8;e60594fc7efc4c4a258fdbefefc40cc75f5a2601
+lundalogik/lime-elements,3062,closed,False,dependabot/npm_and_yarn/lint-0224cb2551,dependencies,2024-07-08T18:05:19Z,1,26784095d94631fc1862f8d42cb923347ce99a82
+lundalogik/lime-elements,3061,closed,True,fix-inconsistent-link-behaviour,released,2024-07-04T12:38:40Z,3,7ce376884ba364e27e7336cbb6a4fa0267875935;78d3df522527a82eefb882b23899650becbe85ed;f611453dcc4de0c4fbf9cb9d8c983128465d41cf
+lundalogik/lime-elements,3060,closed,True,add-missing-translations,released,2024-07-04T12:07:16Z,1,450cbe158c00a69ba301750136dada8cc872ccdd
+lundalogik/lime-elements,3059,closed,True,fix-link-popover-in-form,released,2024-07-04T09:16:30Z,1,3615f2a27ff26a8e9d556292ffa486ef7cc44c45
+lundalogik/lime-elements,3058,closed,False,dependabot/npm_and_yarn/lint-e47ed979d5,dependencies,2024-07-01T18:37:02Z,1,46d6ec738236d5af660fd88f02b7bc5f3835b22f
+lundalogik/lime-elements,3056,closed,True,make-quotes-toggle,released,2024-07-01T12:05:58Z,2,adcabd231668d8eb3326b256b6216807715bf4f4;5a3e27ac864cbef693a1347b1fae99237a1f88a4
+lundalogik/lime-elements,3054,closed,True,text-editor-the-whole-text-becomes-link-text,released,2024-07-01T08:11:24Z,2,56d074bdc98d66489ed514b9557d6e19545899ec;2b67acb5b08173c9cc2618ccab69b353d7d2d08f
+lundalogik/lime-elements,3053,closed,False,dependabot/npm_and_yarn/lint-c77a8b9238,dependencies,2024-06-28T18:20:27Z,1,a1bf00ee90d6638eda545986886e92d6adbcd79a
+lundalogik/lime-elements,3051,closed,False,add-limeobject-link-text-editor,,2024-06-26T12:56:31Z,1,01550c0bafb4ad3c10093a634de145f17efa36ce
+lundalogik/lime-elements,3050,closed,True,fix-table-update-data,released,2024-06-26T11:45:09Z,4,356e7936bbc0441269c326c7f82228bf34a45bda;e88aeb66d3abfc0cca626af97cf1ed2e6b28e004;3472118224e917a01a34aa163c846da0578236df;d0a6542303bd39daf872d190d435f0487ad08f04
+lundalogik/lime-elements,3048,closed,False,dependabot/npm_and_yarn/lint-ad941f3dc5,dependencies,2024-06-24T18:38:12Z,1,cef531c77784dfac35e867a9e43c08dd8ae25674
+lundalogik/lime-elements,3046,closed,True,apply-correct-sorting-in-table,released;layouts,2024-06-24T09:23:40Z,1,a0a826485c40696d0f9b3639908db1244c2a1448
+lundalogik/lime-elements,3045,closed,True,fix-date-picker-closing-on-input-click,released;released on @37.52.x,2024-06-20T13:58:59Z,3,672421424012d2469ed05d98860fd36046694af6;52abc300ea68fb4344a1ab0f124cbc6005e845d4;9a722c000c92e2afd8eff8b22eea57df6af34d09
+lundalogik/lime-elements,3044,closed,True,table-init-options,released,2024-06-20T13:24:30Z,1,9453a4b576cd2ae85602d922db036bd3695bf1ca
+lundalogik/lime-elements,3043,closed,True,fix-input-field-keypress-action,released,2024-06-20T10:47:16Z,1,d65bd0674d67fc0172b2219a54fcc50abc608711
+lundalogik/lime-elements,3042,closed,True,list-layout-issues,released;layouts,2024-06-20T08:51:45Z,2,b98305e90844f0364c35a875744fbf9b1de68127;7be2bbe3dc3fd1f8ac61e2611de272a10060e146
+lundalogik/lime-elements,3041,closed,True,date-picker-formatter,released,2024-06-20T08:32:40Z,4,0d2450d0ad52f0ea2a4a305563c4456544743c75;94f292963bdcb2fd12a19831fa795da6e8401e0c;eb70fd09c870c73d40e050d41f1bdd4d8b53fe8d;d6c42cc9ee6b6105b7992e196e11b19e36b8a870
+lundalogik/lime-elements,3040,closed,False,dependabot/npm_and_yarn/lint-91e6cd0a8e,dependencies,2024-06-19T10:11:10Z,1,5c8d3b3f6b4f030294e07450d87c749701dc2ddb
+lundalogik/lime-elements,3039,closed,True,list-primary-component,released,2024-06-19T10:03:23Z,1,cf0de0735aa08a913d3eb24ec90793d02bc8675d
+lundalogik/lime-elements,3038,closed,False,dependabot/npm_and_yarn/lint-71fb8cb7db,dependencies,2024-06-17T18:10:33Z,1,ea013117794e51aeafe3ff80d18f933845b4c0ef
+lundalogik/lime-elements,3037,closed,True,portal-animations,released,2024-06-14T07:14:00Z,4,3b6255e8153651f75b832da8864200f6b81a4bc1;bd5acfdaeb09713611ec1b7d2344a120eeca3307;1d98fa8ea18bbb6dde756ebbe8da3064207fe873;cd8bc63107c20185a69308210b6217e5c6984b37
+lundalogik/lime-elements,3036,closed,True,table-update-sorting,released;layouts,2024-06-13T13:35:43Z,2,043370544c21bdc2e8f85fb791f982eee1be98db;d43a1bdd7cfaf65e7817e9d2e19e70296e47ad1b
+lundalogik/lime-elements,3035,closed,True,brand-color,released,2024-06-13T09:55:47Z,5,d2e2f6197a5c6309dc0ca11536c93e528f55f110;a19eb6f0e43e03d1bb57c04f39222512f6aaa285;286e60fbc98c4a7b87b906709deb125eba045cd8;2e2cc0692b8027d27e5afce39be99782ebe3a5fb;46c848112124f5e6f2ca42a691a623d8c0ab2041
+lundalogik/lime-elements,3034,closed,True,table-row-min-height,visual design;released;🦄✨ yolo,2024-06-13T08:59:08Z,1,0937661687aade857675438a598135d8cb1c0314
+lundalogik/lime-elements,3033,closed,True,text-editor-reorganize-controls,usability;released,2024-06-11T11:38:33Z,1,05922e761c2fa71595b99f8138d760880e91ea0a
+lundalogik/lime-elements,3032,closed,True,text-editor-max-height,released,2024-06-11T10:35:11Z,1,76d9e0d9984259bbd7af328bd34447a682c9c380
+lundalogik/lime-elements,3031,closed,True,text-editor-UI-stuff,released,2024-06-11T10:07:17Z,3,75e8cbc881bddd85e786ea853aef29e34848f5fb;0fbc899e99c788a2a44d24d6ea3de6a4ce46c3c6;cb2040c95e56f48f95b4cb1f2933a009a011196e
+lundalogik/lime-elements,3030,closed,True,text-editor-link-component-validation-2,released,2024-06-11T09:46:03Z,3,449f6a0b993e6c9a8112a0d0962123a8ab62bded;40b392e2dbf573ffa8d5cec26183fc1f015127ab;884b3f4d982d31385bb706f372f966bf700cf1bb
+lundalogik/lime-elements,3029,closed,False,dependabot/npm_and_yarn/lint-cb601cc405,dependencies,2024-06-11T08:34:48Z,1,a1a1f0c8f9b13867b274068471ca86fb35931dd7
+lundalogik/lime-elements,3028,closed,True,dependabot/npm_and_yarn/braces-3.0.3,dependencies;released,2024-06-11T08:32:53Z,1,3889c79621c3ff5d0f0c12017cebed19153adf72
+lundalogik/lime-elements,3027,closed,True,fix-input-field-native-validation,released,2024-06-10T21:13:59Z,1,18ccd49bcfe7f59094290a2d2e2856138c3aaff5
+lundalogik/lime-elements,3026,closed,False,dependabot/npm_and_yarn/lint-db6acb1065,dependencies,2024-06-10T18:25:40Z,1,08c006db7f70893a7fd9022ae64d65193fa81388
+lundalogik/lime-elements,3025,closed,True,make-rte-beta,released,2024-06-10T13:21:16Z,1,3117ceed1657523f3fdb8e74db1d7ec159689eaf
+lundalogik/lime-elements,3024,closed,True,improve-forced-line-breaks,released,2024-06-09T11:53:31Z,2,94b79b9bb352e300ca21f2947d1e350df61f8bac;894d9e003253ce202298e106572095a7b5ce70b8
+lundalogik/lime-elements,3023,closed,True,link-menu-no-menu-surface,released,2024-06-07T13:12:20Z,8,b3351d87f2db1c7b2d4773ed4a591eb701bc1361;fd8fea72cba8395b4e27aa8c8c3ff724d7f2c56d;35f28e6f829ac81d3ae96563ae015e2832a6b704;634458781692866acfc96590ec46e89cb7c19a92;2da6dbac7aa4ec89a7e14d5304ce83743ecf30fd;b4196db1a00ba535d968281b9ec7380742da961e;18f4051d4771c3e47f637c92be0602738bc8a38f;f58a85d3892cab512401379052b4b9276513c05c
+lundalogik/lime-elements,3022,closed,True,location-of-link-popover-in-text-editor,released,2024-06-07T10:39:50Z,2,417aa7b445afbead7efa81bbd0704b0d1ae51a04;8b0ca84a4d8294997060e2585498111c039b199c
+lundalogik/lime-elements,3021,closed,True,stop-tracking-components-fi,released,2024-06-07T06:45:16Z,2,a37bbb35545435e171655e4328c05423db582f4c;6e5bbc9c0955770c68071e8a3106a77d3bc5a8ca
+lundalogik/lime-elements,3020,closed,False,dependabot/npm_and_yarn/lint-5b2a7bb11d,dependencies,2024-06-05T13:13:53Z,1,94867219cbc7c06dccdca5b0b928992f123296a2
+lundalogik/lime-elements,3019,closed,True,text-editor-link-component-validation,released,2024-06-05T09:19:38Z,2,fd4a1b800392a04593beaf707987d520b3dc7e11;637a2a5d3e2020c2a0924d12e67d9c00c0f46e7a
+lundalogik/lime-elements,3018,closed,True,banner-mobile-view,released,2024-06-05T08:48:49Z,1,15a3d63fd3e5751e5d51f67c9387eb6b4f27c4bc
+lundalogik/lime-elements,3017,closed,False,rte-links-handle-keyboard-nav,,2024-06-04T21:03:41Z,1,e8de751e3ff06f23026d27973e8de08703ef9176
+lundalogik/lime-elements,3016,closed,True,text-editor-readonly,released,2024-06-04T12:01:08Z,1,d7212d131de51d759bfec9aa348cd7adcd201fe1
+lundalogik/lime-elements,3014,closed,True,prosemirror-disconnect-editor,released,2024-06-04T09:04:17Z,3,a0d6a75bcad7287cbcb798db862b035215df02b0;dd0869a11c11835399a30699b2b45b2816734639;3f2c61168e7ab1efb676df45b5201e9bf45c5af3
+lundalogik/lime-elements,3013,closed,False,dependabot/npm_and_yarn/lint-29c97500ce,dependencies,2024-06-03T18:21:42Z,1,9bb5a461cc27c4f3c7452d7dab8205668f536ede
+lundalogik/lime-elements,3012,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.46.2,dependencies;released,2024-06-03T18:21:39Z,1,9de8b368a6f8dd524efe73b57e958cf45537cb96
+lundalogik/lime-elements,3011,closed,False,adrian-hacking-from-the-phone,,2024-06-01T15:13:35Z,2,9f9a60e88616243722020ca32a3ce9ce451a3a51;ea148c659794ac3704534bf78f8a0724b97885b7
+lundalogik/lime-elements,3009,closed,True,text-editor-quality-improvements,released,2024-05-31T06:57:16Z,3,48742ff939957b8dfd806bf920e5681832b97179;dc09bc385c2239b5b684ac022171ccc1b95ec919;843d63ce70b65152d7accdb9e44ffbd9204ada8b
+lundalogik/lime-elements,3008,closed,True,visualize-dirty-state-in-text-editor-form-example,released,2024-05-30T10:17:23Z,1,4303ab5df863a5667f7e3cd0e9ac26df43dd82ae
+lundalogik/lime-elements,3007,closed,False,dependabot/npm_and_yarn/lint-c77584e859,dependencies,2024-05-29T09:53:08Z,1,7c8f46f2582a309cce996cfcb6176af2501a9bc0
+lundalogik/lime-elements,3006,closed,False,add-underline-support-to-text-editor,,2024-05-29T08:38:49Z,1,f35aba6f6ee17caaf72b496fedf56535cd7ec57c
+lundalogik/lime-elements,3005,closed,True,rte-block-inline-images,released,2024-05-28T20:44:58Z,2,64fedea85fb96b0eae2bf6aa9976d81ba6175344;387a73337fcd479150a76075a28dbd0424e8c751
+lundalogik/lime-elements,3004,closed,True,sass-migration,maintenance;released,2024-05-28T14:54:35Z,1,7a2d8bd4e3d8c559f340af18f04c109c27c3fa3a
+lundalogik/lime-elements,3003,closed,False,dependabot/npm_and_yarn/lint-00d4b5fe97,dependencies,2024-05-28T10:51:55Z,1,bf7319c8a2374e8a6a48f26e2ff6c1771f3784f9
+lundalogik/lime-elements,3002,closed,False,fix-text-editor-typing-fast-bug,,2024-05-28T09:04:59Z,2,a7ef661f110dc2eb78ce36857c816287aed81ec2;3ebe4c60b583def52890067d471b21b12868be35
+lundalogik/lime-elements,3001,closed,True,fix-clear-all-button,released,2024-05-27T13:07:08Z,1,950570e3ce5b2acd0ff1b703dd4c225f93b19cb9
+lundalogik/lime-elements,3000,closed,True,convert-menu-handling-to-plugins,released,2024-05-27T11:52:44Z,2,cf7e773a7d6d57ffac022e6e34df5f62fa9afcd2;bcccb507053e72251ea8879d42b9d57b0ff1751b
+lundalogik/lime-elements,2999,closed,True,fix-text-editor-gets-dirty,released,2024-05-27T08:47:52Z,2,2397402e9b4f38b58b3a18cd82adcd6b1516f6bd;2ed5c19e14ed0c10af4e6ad73ad0afd1abff10c8
+lundalogik/lime-elements,2998,closed,True,add-menu-toggle-functions,released,2024-05-27T08:47:29Z,3,f06adbf76371090ae0311deee659a6fcfe6331b1;5abfe98fffea14a61b28c604a63a53849ad152d8;e7a2ba855516af4570abe085bcc0db6d7417fb70
+lundalogik/lime-elements,2997,closed,True,fix-number-input,released,2024-05-24T16:07:10Z,2,d7516e0e77e4a7b6183d1c161952d7b43a97936d;056495717bda860685218e0dd1b1e4fb9e38eabb
+lundalogik/lime-elements,2996,closed,True,chip-ui-stuff,usability;visual design;released,2024-05-22T12:28:19Z,4,347ea71c5bb7572765d59defc4bc9cc77dc6006b;59780c8d01ba65d5d317b75f47d3f2283a5a57d6;d8a5b0508b1e7d778f2e00c2a9aaa61c1f258460;63bf8588eee6c86cf1a4fee90458425ac50bb8d5
+lundalogik/lime-elements,2995,closed,True,delegate-focus,usability;released,2024-05-22T11:46:22Z,4,e779b4fd768a03f28940e7b657f75bd57f6daba6;4bd1e7ad984bf861599fd46331cceca806eb97ec;02384c103f16eefa5c84372ac0ac89ede7a395a0;f1aab0ef89d66e89f48b57ffd38424dcc62da860
+lundalogik/lime-elements,2994,closed,True,rte-links,released,2024-05-22T11:04:20Z,6,d98138d14d8ce6de3adbdc0afa6d35261c4c49c1;f4aabc1a12db36dc084929bf0fc06644cdc0d2b1;96701d681a9cf5311c26cf2413aa5419d5743f31;365bb41c113a39edf2eb115ec635bf5deee3b9f5;13b15038efc6d684634db160d69666b281edf678;2d2be93e0eb50c34368314949d2cf38afc4802a8
+lundalogik/lime-elements,2993,closed,True,use-is-selected,released,2024-05-21T13:09:48Z,6,f8427a876c6592ad4b74b2e92ea7911b433adc0a;361ac546185680a27a21ee9f8eb4a31d74543164;3dbd048cb0263e0ccaa402fc72684cbdf6d0ddf8;1f4d77c3743c76be9a4ea01005d485d58b9fa8c2;4f2d765c29af13d040e268aab7bc359a484f6fca;562c5b847b4654b88c5c145bc69786fbd08904b5
+lundalogik/lime-elements,2992,closed,True,fix-button-focus,released,2024-05-21T10:06:35Z,1,4437ef22602cd14f4a75b9c62f352be0b4becc37
+lundalogik/lime-elements,2991,closed,True,menu-items-chips,released,2024-05-21T08:41:50Z,5,ebddab348130467b222ba010848e3d3780cbacbb;bdaee29f10b7c944da554ff56503288f0b29f7dd;85a4fd000e29a3bbbc72caaac9bbce6846e3faa2;84de0abc91977bbc4e640a0656364b61029a123c;aa99d540bc37f2ae97b0ddd919e45971ac191b43
+lundalogik/lime-elements,2990,closed,False,dependabot/npm_and_yarn/lint-6619b318d5,dependencies,2024-05-20T18:51:23Z,1,d35cab480793614aa8f58ce1d2ae573ccafceae1
+lundalogik/lime-elements,2989,closed,True,refactor-prosemirror-adaptor,released,2024-05-20T08:52:06Z,5,2dc4f707d923dc653a5b2645c5daf085f2731402;2256f87318ae48a251c631cedcf6127864ca76b1;500245811e9888f8f907bce4ecee78541248c216;e0108b7ceafd07ef9602bedb2a25fe1576cdf651;048e106bb6b1b1df7e722bd3fe1246912c3d095b
+lundalogik/lime-elements,2988,closed,False,dependabot/npm_and_yarn/lint-198d793149,dependencies,2024-05-20T08:23:47Z,1,cebe5395a3911aa21faab027c5182241610335e7
+lundalogik/lime-elements,2987,closed,False,dependabot/npm_and_yarn/multi-7b3c3fb1ab,dependencies,2024-05-20T08:22:24Z,1,44c2d013ea7ad12e4e6bcf2cd206ceb21f790bd2
+lundalogik/lime-elements,2986,closed,True,snackbar-dismissible,released,2024-05-20T08:08:12Z,5,efcfdd81b59312cd744fe87afde1dffbb2ba34d1;955e0aac69bfae2acac4a8d53084f75f80632f91;6a2695e0a8720a9fc2e316e3c5c46983e074612b;eb3f649fea43ac1000c5025f434bb5bb8dd37248;e8fa487d95230724debf8e9b1be11c8316fc0c62
+lundalogik/lime-elements,2985,closed,False,add-translations-for-menu,,2024-05-17T16:51:30Z,3,ef9c129fd568e06b1cf858bdd69b5a7967b18f9f;0f5dd314d2379a100afb217c52655ae12f5ce665;fcddc3ddbe129a0c1758c0a897eb8730b031ef5d
+lundalogik/lime-elements,2984,closed,True,chip-menu,released,2024-05-17T14:31:40Z,5,de899be508fd8026d8c94d14942342999d667e0a;cc545a7c82ede896c139e4ed893ac07e014b19e5;9716cfd8f543749f76f7588a53371f1fd447d157;5cbfb617c45e75b61f1b9c69fec43210d7da4ef1;baa71cc1b5e5e8606952b6f519ecdc6d5b43a90b
+lundalogik/lime-elements,2983,closed,True,add-tests-text-editor,released,2024-05-17T13:36:28Z,3,7339e1e39c8fc360fe3f4336432834226534ebb2;4181efe30a6245796197fb8254a8f21a83224305;384265e99fb9225be90e47909beed7d9d6925343
+lundalogik/lime-elements,2982,closed,True,dock-memory-leak,released,2024-05-17T12:12:17Z,2,3c98f5599d24c2e6c0c3ca4fd03bc271c0e7e56f;d3e99bb76ca8c9b67d3e014f331f129c90aece37
+lundalogik/lime-elements,2981,closed,True,2980-fix-list-radio,released,2024-05-17T12:10:59Z,1,1eb30f24fedab7dbd43f682c359282044124ede9
+lundalogik/lime-elements,2979,closed,True,fix-text-editor-disabled-invalid,released,2024-05-17T11:32:27Z,2,47cb755460330e751d772840e58915c52badc246;25105b58ee35506854b1ca31f079747ab006fbd3
+lundalogik/lime-elements,2977,closed,True,text-editor-click-anywhere,released,2024-05-15T15:23:54Z,1,6fb7a4c9f609fdeb6b33d399e18daa00b3fc7574
+lundalogik/lime-elements,2976,closed,True,chip-set-counter,released,2024-05-14T13:34:29Z,2,f2ce77a7da2cce77e04a9c930c9eb147ff4203bc;d3eff7393ae1c79d27ede3df3a6044f35e8791cf
+lundalogik/lime-elements,2975,closed,False,dependabot/npm_and_yarn/lint-ef732492f7,dependencies,2024-05-13T18:48:25Z,1,30ea7f28b11a2e4c93a6829f4ad4084e3dbab983
+lundalogik/lime-elements,2974,closed,True,text-editor-resize,released,2024-05-13T14:24:20Z,2,ec1086973a1ee8cad0c2f6290eac65ade5b3ac84;be42887f8cdf0a2c1d54842230bb43f7bdef12c9
+lundalogik/lime-elements,2973,closed,True,date-picker-disabled-trailing-icon,released,2024-05-13T09:21:07Z,2,ee38235a638f52f084b83eca958e57defbef26b9;44bd88104a425a1409d89a2c09fa75fa634a23b5
+lundalogik/lime-elements,2972,closed,True,fix-link-in-dialog-docs,released,2024-05-10T10:04:54Z,1,8b5518c4a4efaf1730c5a3c1a7f3ff39aefe2929
+lundalogik/lime-elements,2971,closed,True,dock-open-direction,released,2024-05-07T14:36:39Z,2,b8077a058af14623fc79ec23eec0bb5788cb37c7;75126f2299f22aac086703e644940b707cee2fae
+lundalogik/lime-elements,2970,closed,False,dependabot/npm_and_yarn/lint-9b60a1bd02,dependencies,2024-05-06T18:35:52Z,1,bd03c1c1d352cfb74c57835ec3bae56cfc9ed99f
+lundalogik/lime-elements,2969,closed,True,text-editor-correct-tab-order,released,2024-05-03T13:27:49Z,1,2816f3fc8cb5d8ec21988567d442c4db4eee1a17
+lundalogik/lime-elements,2968,closed,True,text-editor-hide-helper-line-when-not-needed,released,2024-05-03T13:10:44Z,2,f6c7e837ec26c7b571f17485be2590d8f20a4e64;d6e33e2ea5b386a31e975b02296f2474c234398c
+lundalogik/lime-elements,2967,closed,False,dependabot/npm_and_yarn/lint-c4d19d6a7e,dependencies,2024-05-03T13:03:40Z,1,9d325a8e398451463560718dee024a053b583117
+lundalogik/lime-elements,2966,closed,True,text-editor-outline-colors,visual design;released,2024-05-03T12:53:14Z,1,3f52834f699c760f8b7df64334aee6e491aeecec
+lundalogik/lime-elements,2965,closed,False,text-editor-handle-focus,,2024-05-03T12:01:28Z,1,f8dc20bcf386d6e242d0f7321f8a74f327e41b28
+lundalogik/lime-elements,2964,closed,True,action-bar-selected-item,released,2024-05-03T11:30:54Z,2,0ff858ba16c627262c7428c3c688e8185cb3f188;0625c70262e8b4810344335ad81547cd0fe985f0
+lundalogik/lime-elements,2963,closed,True,text-editor-opacity-focus,released,2024-05-03T09:24:17Z,2,a04de7b00861c21ac5c7fa97119c4812fbb6bf9a;4945b35b65bfe42b59add8677b3d7fa0b5bf9199
+lundalogik/lime-elements,2962,closed,True,text-editor-notch,released,2024-05-03T06:30:45Z,1,0173020ea23c68bb217f8b4d1664ea4f64a9369f
+lundalogik/lime-elements,2961,closed,True,text-editor-label-accesibility,accessibility;released,2024-05-02T15:01:59Z,1,58ca8e78dbd239d18b9d07f5efd126946fe58f30
+lundalogik/lime-elements,2960,closed,True,text-editor-disabled,released,2024-05-02T14:40:49Z,2,9e2bc674924b170e7b5e3e15049b1836557fb8dc;4180337187594ac958d66a05c18bef36abbe4e62
+lundalogik/lime-elements,2959,closed,True,text-editor-required,released,2024-05-02T14:01:55Z,1,a6c562899f4e1e735a0e9fc3459701bc7fdaa1e2
+lundalogik/lime-elements,2958,closed,True,clean-up-old-menu,released,2024-05-02T12:33:51Z,1,eee54fb9e2f5d633bdfbb2a86b5e32795366be27
+lundalogik/lime-elements,2957,closed,True,text-editor-placeholder,released,2024-05-02T11:27:28Z,2,b34f73645174ca6cab5058aa18dc69d6b2de0b73;f02dff9df533bfa8b33a13303172b12addab923c
+lundalogik/lime-elements,2956,closed,True,text-editor-invalid-prop,released,2024-05-02T10:55:08Z,2,84df2920d29c77489ff655b428d4958c3832048f;1a417f2352d0eceb34e300c019ff5156bbe5bc99
+lundalogik/lime-elements,2955,closed,True,text-editor-helepr-text,released,2024-05-02T10:17:56Z,2,ee8ed165042fccbb1a0b5cb08dd903f01a82dcf2;ce84142b6f2a6bd3ece6215129b9333c5992e713
+lundalogik/lime-elements,2954,closed,True,fix,released,2024-05-02T09:19:22Z,1,7bd52df02ebaf5b23d2ed4ccb5badaed8a80e0a2
+lundalogik/lime-elements,2953,closed,True,fix-broken-menu,released,2024-05-02T08:53:47Z,1,064aaba2fae9ba0e6d2860c25f7f932615952145
+lundalogik/lime-elements,2952,closed,True,add-new-icons,released,2024-05-02T08:15:39Z,1,9e0d526736e14a3af8eaa8dfb99dee1fff6634af
+lundalogik/lime-elements,2951,closed,True,circular-progress,released,2024-05-01T21:13:06Z,1,e5e13cc90c88cb9db965209d4e0438dd5bd33ef2
+lundalogik/lime-elements,2950,closed,True,text-editor-height-100,released,2024-04-30T11:37:44Z,2,661cc37f1c28107ab746842402eea099149351ea;8d7e88ecaee425f035b00659903f198fbb0f2c20
+lundalogik/lime-elements,2949,closed,True,refactor-prosemirror-adapter,maintenance;released,2024-04-30T10:13:39Z,2,7c5e909b61435ae5e6de6465f22cd6e69cb2410f;d1ef30cfd64194fe6af6e676160d744c555d11f3
+lundalogik/lime-elements,2948,closed,True,clean-up-tests--list,bug;released,2024-04-30T09:25:32Z,1,7b95ad612439d981d173a4581797747f0a36396f
+lundalogik/lime-elements,2947,closed,True,clean-up-tests--menu,bug;released,2024-04-30T09:24:26Z,1,10d571fe645a49f81b9b36725776f6ecb53a7cda
+lundalogik/lime-elements,2946,closed,True,clean-up-tests--file-viewer,maintenance;released,2024-04-30T08:54:03Z,1,f84f0de31290344aa62762419f333ef82ca445e3
+lundalogik/lime-elements,2945,closed,True,clean-up-tests--table,maintenance;released,2024-04-30T08:48:00Z,1,5bdaec382b975351d57906851776580c929761e7
+lundalogik/lime-elements,2944,closed,False,dependabot/npm_and_yarn/multi-abc31c0df2,dependencies,2024-04-29T18:45:28Z,1,f60cf4cffa69a667d7f6075fc6689c406300cdf7
+lundalogik/lime-elements,2943,closed,False,dependabot/npm_and_yarn/multi-95b68e01f9,dependencies,2024-04-29T18:45:19Z,1,9d49144c7dc25f6efa0156e5ea6df65bf049210d
+lundalogik/lime-elements,2942,closed,False,dependabot/npm_and_yarn/lint-1f53e1f707,dependencies,2024-04-29T18:41:30Z,1,65a1e883a89b9db56ffdb8b5f44d05e8234466af
+lundalogik/lime-elements,2941,closed,True,dependabot/npm_and_yarn/dayjs-1.11.11,dependencies;released,2024-04-29T18:41:21Z,1,099a919ec2ac901c56d3bca52ec96c2a58a8671d
+lundalogik/lime-elements,2940,closed,True,text-editor-menu-types,released,2024-04-29T15:21:38Z,12,cbe123d9754234f092e9b519e927ff44041bad4d;e9cf689c6e94ec15784a4940d98e04edf257e90b;1f1279b06841369244642bc4393ddf6cf2065de3;b9093490caba98ef4b7152af92ad4764c7b4ec41;fce1f82b0d73006626a0a90ffbcfb99a9a067dfc;2f4ac905267742b630ab9b7b7add1cd1421f5007;4958a813ca82251a9dc4688b14c0536c7f467171;b71b710edd76203d3f4d5ae7b0d689c3286badd3;2780a0bca5aa65e67b08d87700fe1570ba3532e0;1695d1d39e697ea279eac582461349207cf43378;17c4c602c8dfdf8765a16f93e77b4e4a2f540d25;9993c983f152a18bfa0cfded28237ebcab945df5
+lundalogik/lime-elements,2939,closed,True,markdown-inline-images,released,2024-04-29T14:36:53Z,1,167c335cf37b7819bae362ec035062212aef47ca
+lundalogik/lime-elements,2937,closed,True,new-editor-menu,released,2024-04-26T11:37:11Z,2,7650142286d4a3a415f4ab1873db7ca40f4e3416;5d14e3711e77ba056ab4c4625be13ac9d270cf14
+lundalogik/lime-elements,2935,closed,True,text-editor-height,released,2024-04-25T14:45:46Z,3,088862d99140ec85967271f25e3019c62506043b;9f7e817aff5b5ae7594fc896ab2b84d715f17f8a;a30c4cd8860df2d2f199bf99ef55b3178ec5cc1e
+lundalogik/lime-elements,2934,closed,True,text-editor-improve-readonly-empty-value,released,2024-04-25T14:04:05Z,2,7ede9875a0ee1c1440e79a805e0f7f07f8d6e33e;82d05c968efb22c8919a28d1e33e002378daf58e
+lundalogik/lime-elements,2933,closed,True,make-text-editor-work-in-webclient,released,2024-04-25T14:01:08Z,3,a31a912f4d503955c93fb23453e02e964755f55c;a111eb4efede025ea4e4d3e519350872ab5f3894;855cb1ec36474abb7b876acaa84901c3c851c313
+lundalogik/lime-elements,2932,closed,True,example-value-tweak,released,2024-04-25T08:50:31Z,1,f089cd3b17501cf8a4a698a984c4940f940205cc
+lundalogik/lime-elements,2931,closed,False,dependabot/npm_and_yarn/lint-d3931a42c4,dependencies,2024-04-25T08:42:39Z,1,d5a6dc661b817640ed98376e438365ea3fbe5dd8
+lundalogik/lime-elements,2930,closed,True,update-lint,released,2024-04-25T08:37:53Z,2,9b0b9c80d3fa91f3066f1233fac1cf49381069b0;6f6b73f63a925a55c20ffdd3823de776c3c1d16c
+lundalogik/lime-elements,2929,closed,True,text-editor-more-props,released,2024-04-24T14:47:42Z,2,694184141d13a88d6bedc5c1102bcaa65698a433;6c60475de05bf512703f67b007e79dbfad2ff464
+lundalogik/lime-elements,2928,closed,True,text-editor-props,released,2024-04-23T15:01:03Z,4,30890cc0645496100150e5554f389221db22af3e;4fb3f14a90a0eb4e0000ab10134ed3a876971e99;1a59cf1440173a35dadfc6498c45456974d4b323;c2f557a622316ca3f22a92dda7d7b1a3d82f71cc
+lundalogik/lime-elements,2927,closed,True,text-editor-docs,released,2024-04-23T13:29:49Z,2,9ee2766522ca6854e650b796b97f5a692633cedb;bb30ba284bbceec25629e796f1bb64c7b52c747f
+lundalogik/lime-elements,2926,closed,True,text-editor-emit-value-as-markdown,released,2024-04-23T12:55:23Z,7,d00fbca879ec241a83edc2c540edd49f8f3a149c;3b29ef67bbe4c7fe058e661e144a6df11e633be5;7a7af7ac1c5fc1d972406f33abe4bf240d841a94;c179791b87d7577b08e27642ec823d8a48b64378;e57c980331b8e86ddf226e2a43b5e9180bffd00c;361423fc02dd3529ff0e26580e2314140d13eedc;7e8df3208aa90edf5697a3db46e3e625379985b5
+lundalogik/lime-elements,2925,closed,False,dependabot/npm_and_yarn/lint-10a42def30,dependencies,2024-04-23T07:20:36Z,1,c42dbdeb2e26bb2f397768c54bb51873c9dd9166
+lundalogik/lime-elements,2924,closed,False,dependabot/npm_and_yarn/lint-0cc8a3397d,dependencies,2024-04-22T18:50:13Z,1,41f40723a61ad45b9a6491cf5c1f5111dc8099a9
+lundalogik/lime-elements,2923,closed,True,action-bar-improvements,released;🦄✨ yolo,2024-04-22T14:51:13Z,1,8c63884bf74a51e6bfdbc7e80424774073a55371
+lundalogik/lime-elements,2922,closed,True,retain-image-size-in-markdown,released,2024-04-22T13:42:29Z,1,c7f2b62f6ead896b3fd8bfa3025c0091bdbffda8
+lundalogik/lime-elements,2921,closed,False,dependabot/npm_and_yarn/lint-56bcb68c67,dependencies,2024-04-22T13:06:06Z,1,334e93b8b4e978ca0dfd6a56d67a4a623141e3c2
+lundalogik/lime-elements,2920,closed,False,dependabot/npm_and_yarn/multi-b2e976bf50,dependencies,2024-04-22T08:28:56Z,1,59fdc01919f137c8e648998e459dfa43c16ada18
+lundalogik/lime-elements,2919,closed,False,add-clear-component-to-text-editor,,2024-04-18T15:00:56Z,1,de184c8e530a0ed228b1f05eb7b54f9b5fc482c3
+lundalogik/lime-elements,2918,closed,True,text-editor-change-value,released,2024-04-17T20:23:54Z,1,1e357d6fefeda0102300011aad2af7400aa4ac29
+lundalogik/lime-elements,2917,closed,False,export-file-icon-helpers,,2024-04-17T11:00:52Z,2,b4d9ddb6d054a85be01347e3940b74792fe57f99;2be7f3a75e2d1b95701ff2b39ec45f21eea8a312
+lundalogik/lime-elements,2916,closed,True,dependabot/npm_and_yarn/types/react-18.2.79,dependencies;released;released on @dev,2024-04-16T18:18:36Z,1,54550fabba20fef2a4246432685251104d878c0d
+lundalogik/lime-elements,2915,closed,True,publish-release-to-s3,released;released on @dev,2024-04-16T13:03:40Z,1,793a6ca3710076ac87a9e4c10155924f8fbbbc9e
+lundalogik/lime-elements,2914,closed,True,select-with-separators,released,2024-04-16T13:03:05Z,2,d32683366a3f4f4243b56d15a88086a2dc4db69b;6bc5202dda95f9f5cc2a0c38bbdf630e22c74dbe
+lundalogik/lime-elements,2913,closed,False,dependabot/npm_and_yarn/lint-4fb8f05e2f,dependencies,2024-04-16T13:02:02Z,1,67b4d32e5e10969a546c5c367ba93419978ab17d
+lundalogik/lime-elements,2912,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.2.2,dependencies;released,2024-04-15T18:08:21Z,1,55e6a1562d2aeae451818c38cddc850ffe85e02f
+lundalogik/lime-elements,2911,closed,True,dependabot/npm_and_yarn/types/react-18.2.77,dependencies;released,2024-04-12T18:15:57Z,1,1e3390e627a9205910baa28260b53d42e4646cc6
+lundalogik/lime-elements,2910,closed,True,fix-incorrect-test-file-name,released,2024-04-12T13:17:39Z,1,1bc40af7922cad64f062b50b8f116f3c2f6f7f2f
+lundalogik/lime-elements,2909,closed,True,text-editor-item-height,released,2024-04-12T09:35:34Z,1,dca51529aaf875757067ce482a357f1a982e390f
+lundalogik/lime-elements,2908,closed,True,fix-images-in-markdown,released,2024-04-12T09:15:46Z,2,f08462e87bb5419247c5913c3136480c2ba76e15;520ba09581b866caaa9402ecb167db9a2c601cf8
+lundalogik/lime-elements,2907,closed,False,text-editor-add-placeholder,,2024-04-12T07:48:24Z,5,c2cfe51d46128add9dbd87cbfc4678f48bc33a6b;14b30ceff0dfd85dd2a56939ddf35069485d74fe;e1e63214c5a453b5ffb961ab14e698ba7b26c681;b153d100b524f3c11ab90b83ead8180fc941868c;0ef43aff33b9618199ddf96420d6f1b6935d919b
+lundalogik/lime-elements,2906,closed,True,text-editor-as-form-component,released,2024-04-11T23:15:40Z,5,c2cfe51d46128add9dbd87cbfc4678f48bc33a6b;14b30ceff0dfd85dd2a56939ddf35069485d74fe;e1e63214c5a453b5ffb961ab14e698ba7b26c681;b153d100b524f3c11ab90b83ead8180fc941868c;5b598249be2c8f8d1837c28097bea6d018301538
+lundalogik/lime-elements,2905,closed,True,add-text-editor-menu-prop,released,2024-04-11T23:14:10Z,2,88fabdea7ec4bfa59bf78a34d57f589e915c2bae;a635911ace9a00b9ef5e6fe7ad50b879075abf6b
+lundalogik/lime-elements,2904,closed,True,text-editor-get-rid-of-dropdowns,released,2024-04-11T23:13:11Z,2,2312d997df42c545e8db55e71900a5ea1c8a9d14;edd331ea6201fcb481a486648518a9c560628fcb
+lundalogik/lime-elements,2903,closed,True,dependabot/npm_and_yarn/types/react-dom-18.2.25,dependencies;released,2024-04-11T18:10:39Z,1,956ec0b86077817c637178d7e47836ad112f6253
+lundalogik/lime-elements,2902,closed,True,typography-improvements,released,2024-04-11T12:46:37Z,5,1c5a29ebb19ec05c0b4dc327418a4de9fc006753;c64bba33a36be1ddc2240de24aa1e71b78713a6d;3b6cb029328d50e113b0c401a7acefd9a981c03c;0f2a9ea5b5b6820b893734bb3e3ebac147d29e21;3df8fdcf02bf408b1a96e2476abd6c6d825315ea
+lundalogik/lime-elements,2901,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.43.1,dependencies;released,2024-04-10T18:22:03Z,1,75ee5f29b02584e9f18ec8fc3722165a59e5bba4
+lundalogik/lime-elements,2900,closed,True,text-editor-support-lists,released,2024-04-10T14:09:38Z,1,84363a9dcfdc469b73c63e0a278a136988534035
+lundalogik/lime-elements,2899,closed,True,fix-tooltip,released,2024-04-10T13:06:47Z,6,760c3e8616de18f07923c16f4c842907cea8ed13;5c7e78f08ea6596b75db613166cc904b22682ee9;be5e062f68f40583f21281787fe58180bd019953;4e82b66fb9e59afbcf33a5cd3070adca6f1213df;74f0a861d00a7e221f321c67ccd473130aaaa266;902d78fa2686d6b7a534937fde4b4e8fb8260281
+lundalogik/lime-elements,2897,closed,False,add-text-editor-menu-options,,2024-04-10T12:55:50Z,3,2f2809e4f38db7451f0ad2e5ae52168b54cbc9b9;bd5539aa29f90e9c4719c51e4dc5a36e15d36a54;3cf4b4ad1aacf495c11998686d3ade1f7b14a949
+lundalogik/lime-elements,2896,closed,False,make-text-editor-form-component,,2024-04-09T20:51:50Z,6,e01465252725fa48fd75b396815f68adae939141;a2c2f41751d8da6a7ba80b187ee0ef957c28df8d;b45c8416464635b07635cb02c2634c9ed3e761d9;90464952049d83a4101858cfc3a4aac041a4090d;df698da5f6c2e592a89e4f6db7c06af15d6a55d7;11420a86f55e803992db899ccd9f26ec898faf08
+lundalogik/lime-elements,2895,closed,True,dependabot/npm_and_yarn/types/react-18.2.75,dependencies;released,2024-04-09T18:12:17Z,1,ee60b2d97546821ca626d6071b3f85885e5f263f
+lundalogik/lime-elements,2894,closed,True,add-missing-import-in-example,released,2024-04-09T08:54:48Z,1,93d2cf74353c12a27e73bafe7825fb28b36dd37f
+lundalogik/lime-elements,2892,closed,False,dependabot/npm_and_yarn/lint-c43ce699ec,dependencies,2024-04-08T18:14:47Z,1,f5ce6bd3c2c930ce97df69679177da47e85d63a3
+lundalogik/lime-elements,2891,closed,True,type-fix,released,2024-04-08T09:46:27Z,1,a3014baae4ca0499e9d9b1e24eb518f62be14dff
+lundalogik/lime-elements,2890,closed,True,dependabot/npm_and_yarn/types/react-dom-18.2.24,dependencies;released,2024-04-04T18:25:34Z,1,4d956802d9a7e5ef8cf7807355c48b1128b4eef3
+lundalogik/lime-elements,2888,closed,True,tooltip-focus,released,2024-04-04T13:28:53Z,2,8616ffb259daf9579135902db77bfa8701994f9b;406694d4cda35a8dccd477e93db13494ede9037b
+lundalogik/lime-elements,2887,closed,True,menu-accesibility,released,2024-04-04T12:42:31Z,3,e56ef798709594f692844ff7f9a6964312402dbf;c18561cab9fc1f1b7607c30722ed894a2d1a5f09;e81ff5852f95ca21cd431b0f449a9fd7d269a8a5
+lundalogik/lime-elements,2886,closed,True,select-secondary-text,released,2024-04-04T11:54:18Z,2,7f03bd7c35e12e0586232aa0f531949a629aa08d;7a40b89e1920d4abceeb7bdb14cbf106a82141ea
+lundalogik/lime-elements,2885,closed,True,image-in-chip,released,2024-04-04T09:08:24Z,3,564fd463835011580fc60c23a8614504201968a6;4aea81db950542ba3b4eb91fb47aba84aee53d77;b6f8c06e46f64969f4c18980d0417ad7e6426334
+lundalogik/lime-elements,2884,open,False,fix-schema-path,,2024-04-04T07:06:21Z,1,0a7c6f469eb3de2d0ae308cebd85ea6811c8fb22
+lundalogik/lime-elements,2883,closed,True,dependabot/npm_and_yarn/lint-c058ac3759,dependencies;released,2024-04-03T18:11:25Z,1,074b9d69b421c6166f15fc47fb16bb1d5594b5a4
+lundalogik/lime-elements,2882,closed,True,add-tests-for-icon,released,2024-04-03T13:47:47Z,2,3817b14706f5f6ddf86ef70c79f5eb07cd5105d2;671d0e10612e45a77afc0fad9ccef4f04577ee60
+lundalogik/lime-elements,2881,closed,True,move-test-assets,released,2024-04-03T13:45:07Z,1,93120c3051b7e178ce95b76241673eceeefc2742
+lundalogik/lime-elements,2880,closed,True,INPUT-ARIA-CONTROLS,released,2024-04-03T12:17:19Z,2,df1000b48e7f194e8ab8069684c3c8c3a5090035;c6ab203c589dcb4fa56e7b4620c14dd2be487a31
+lundalogik/lime-elements,2879,closed,True,fix-input-field-number,released,2024-04-03T09:25:55Z,2,afb697de4e94fc107fd8a47d89bbcf120cc8baa1;16c0e8189ba27626a67fd01fdf03f4bef7f80e1a
+lundalogik/lime-elements,2878,closed,True,color-picker-delegate-focus,released,2024-04-03T09:11:16Z,2,8bf598989a12d582a5ab7f3224a232eadd1f335d;0978316cdc203ba4cca15f95cb03381b0dfc4d35
+lundalogik/lime-elements,2877,closed,True,dependabot/npm_and_yarn/types/react-18.2.74,dependencies;released,2024-04-02T18:52:01Z,1,f866eccd3f4d62d5b55dc786ffefbeb0e9ef930b
+lundalogik/lime-elements,2876,closed,True,dependabot/npm_and_yarn/lint-2a2999fdc6,dependencies;released,2024-04-02T18:51:26Z,1,b6df9427d2b67f5fde0a7aba2c2c84a659ff402d
+lundalogik/lime-elements,2875,closed,False,image-support,,2024-04-02T13:27:40Z,12,c3a2f6c7be794950dfb821605dbe5072ae56419a;1456e0193ab3999e2c72f4a18ee90a577fd337d5;feffef90bf72de281c287fe1559d63b381e2f563;6ddf538a0f50e3eff39d66969ab064f38f0e845c;71fc381f1c50a10b086031ad6c657458ea2d1e39;2b55bcf676cb689d5f09244c7dc2d8d788aaa94a;f7a4fe801e815e09c61dba6a479ebc6b1fcd6dc7;76da3c9d8ec97bec959d2f1e399231c4909311b5;015275ce6c95506802cb101a83a07c64ccfd19c2;2ad3705e516c12789b712a7b0e6c12e99bb662f7;3ae56290b50e50ec73be30d60b7861e75b147311;01b954639009dabbbfb0d250e8bb7dba423d9c44
+lundalogik/lime-elements,2873,closed,False,dependabot/npm_and_yarn/tabulator-tables-and-types/tabulator-tables-6.2.0,dependencies,2024-04-02T12:33:30Z,1,aa55263dc4e4ec5fab279cff0c333e2d9971fa94
+lundalogik/lime-elements,2872,closed,False,dependabot/npm_and_yarn/tabulator-tables-6.2.0,dependencies,2024-03-29T18:42:59Z,1,0ac8c937a1991665ae4fc73cbeda5bd138e2ff1d
+lundalogik/lime-elements,2871,closed,True,dependabot/npm_and_yarn/types/react-dom-18.2.23,dependencies;released,2024-03-28T18:21:55Z,1,ee65f1b08078465303e7542f4d2d3b3a1c99abbc
+lundalogik/lime-elements,2870,closed,True,dependabot/npm_and_yarn/lint-368edea54f,dependencies;released,2024-03-28T18:21:26Z,1,b710ab6d3dea94b0acd2798c316efe1c4fc88066
+lundalogik/lime-elements,2869,closed,True,fix-input-field-debouncing,released,2024-03-28T15:27:28Z,8,49d12568e24685e4a8ab6ddbfecb2780d6a75249;ac5e98904dcf480fd0d793a773de13588562e14c;427eff653d0e70f53fe02a3b89ee91a220cad122;529daf49039bc21c3fc086a9dd20444ab0619a93;fc92c21f320c2e001d652c136a48d1c5721210cd;5fc926be12562eab7cefc3145a74d479825e2c4a;f9522aabc78704072061789915d9b43dcd14ad35;a3a88ee6131f956ad1e4112dc82de227e5d1123b
+lundalogik/lime-elements,2868,closed,True,dependabot/npm_and_yarn/types/react-18.2.73,dependencies;released,2024-03-27T18:22:03Z,1,92bda18b1f9bd84e3cb3ddff8e24e7e226ba354b
+lundalogik/lime-elements,2867,closed,True,specify-node-version-explicitly,released,2024-03-27T14:12:50Z,2,ad9d2db64b65a77783c4df86324ba46d5c803644;d4f8f7323c3d896fa5e727eff79a10cb3e2e4f53
+lundalogik/lime-elements,2866,closed,True,dependabot/npm_and_yarn/types/react-18.2.72,dependencies;released,2024-03-27T08:27:05Z,1,5b04de58ed16152d600258ad2fe3cc6ed5214f97
+lundalogik/lime-elements,2865,closed,True,dependabot/npm_and_yarn/kompendium-0.14.2,dependencies;released,2024-03-27T08:26:03Z,1,b14887269e78c5d7b7393c51a8ea6ec8864fd4d5
+lundalogik/lime-elements,2864,closed,True,dependabot/npm_and_yarn/stencil/sass-3.0.11,dependencies;released,2024-03-26T19:00:16Z,1,9cd0e793ed89cb08b1e8c12839a6b69ace7ad876
+lundalogik/lime-elements,2863,closed,True,dependabot/npm_and_yarn/lint-eb3e2c410b,dependencies;released,2024-03-26T18:59:45Z,1,cc75e99912dded6bfc7af9961344914d7edd8b3c
+lundalogik/lime-elements,2862,closed,True,dependabot/npm_and_yarn/jsx-dom-8.1.4,dependencies;released,2024-03-25T18:36:24Z,1,249aad6c4d766fed4db4feaee59d250776385273
+lundalogik/lime-elements,2861,closed,False,dependabot/npm_and_yarn/tabulator-tables-6.1.0,dependencies,2024-03-25T18:36:00Z,1,5c4677df5797fb7c352884c5322f7041275e3f2b
+lundalogik/lime-elements,2860,closed,True,dependabot/npm_and_yarn/types/react-18.2.70,dependencies;released,2024-03-25T18:35:31Z,1,2b50b97d5446e02ccf01a3ba86992335eeb459f4
+lundalogik/lime-elements,2859,closed,True,dependabot/npm_and_yarn/types/react-18.2.68,dependencies;released,2024-03-22T18:09:10Z,1,23a909ff1fd2da947b13971d8a1072fe849569a7
+lundalogik/lime-elements,2858,closed,False,dependabot/npm_and_yarn/tabulator-tables-6.0.1,dependencies,2024-03-20T07:06:53Z,1,c9434ee2859e002530faea327d939864ee9d86c9
+lundalogik/lime-elements,2857,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.43.0,dependencies;released,2024-03-19T18:16:21Z,1,ec9968482a942de45323c5db9d998e5790fbfa5b
+lundalogik/lime-elements,2856,closed,False,dependabot/npm_and_yarn/tabulator-tables-6.0.0,dependencies,2024-03-19T18:14:13Z,1,7c08e50390f96d753c2ea7f8a9a86716851c08b4
+lundalogik/lime-elements,2855,closed,True,dependabot/npm_and_yarn/lint-67e8b467d1,dependencies;released,2024-03-19T18:13:21Z,1,9d7c4f5b3bdff30475dfe05de4200e57ca953022
+lundalogik/lime-elements,2854,closed,True,markdown-support-text-color,released,2024-03-19T16:03:05Z,3,4be6adfe26990cbc6a2c0f73cc4ed83db5415869;bdb0b283638e7e8d73342ce9778d1a1bb7d01938;fb5c3cc9bb96f3c06d79408e9c92b34d36c29492
+lundalogik/lime-elements,2853,closed,True,readonly-boolean-2,,2024-03-19T09:43:54Z,13,12eea11fdf574460efde449fdcba3cee1f4c5118;12ef6776b6e3d8b1006d90f494b3802b50a18f35;5dba67aa4eba089b7b706aa47607029ad83bae88;7f5d5dac3e51a4e544a90325d1cc8a7271f1fc07;e79d688906800a9d299016cbb8ba921517f3eb2b;ca9586f1526c6be834b88e4ae98fb813850204d6;2772052a2c0c8ac96e3a7efa90129a1c5e6ba8a3;cc42437a8c21ff9e60fa86f940011d4ce5f90d81;055a5006361279989495db177ec9e7249e43956b;c8208209df90fe84f067d179ba7d8556f81a5935;ef70fe8f2f34c6cddff8ff37d47b7c7736f99e19;4acef8ba1e5df8df25d68bb4b0b8476246d42dcf;bc895e20bdc592e497d6de86744a4aaf7be96be0
+lundalogik/lime-elements,2852,closed,True,dependabot/npm_and_yarn/jsx-dom-8.1.3,dependencies;released,2024-03-18T18:41:01Z,1,feb57f4b3867fe676c818c61e405ce18728b3e51
+lundalogik/lime-elements,2851,closed,True,dependabot/npm_and_yarn/types/react-18.2.67,dependencies;released,2024-03-18T18:40:50Z,1,969a6bfa591f338a89538dbeba0dac9bd22914bd
+lundalogik/lime-elements,2850,closed,True,dependabot/npm_and_yarn/lint-90f3c8afb7,dependencies;released,2024-03-18T18:40:31Z,1,3c22626b434c37d5aa88660ebbe9b469570fd5e4
+lundalogik/lime-elements,2849,closed,True,dependabot/npm_and_yarn/types/react-18.2.66,dependencies;released,2024-03-14T18:48:58Z,1,b1f49248f0861c333a84a30d5fa783738e2319dd
+lundalogik/lime-elements,2848,closed,True,menu-home-breadcrumb,released,2024-03-14T15:02:30Z,2,7a1ca535bfed440f433be6305b196ac1121dda38;feb9fa8d5dcab7c19f8f1e681b30714b4efebf1c
+lundalogik/lime-elements,2847,closed,True,dropzone-improvements,released,2024-03-14T11:18:44Z,1,ba759257321ddc90991fe53e648a99a67dff50c8
+lundalogik/lime-elements,2846,closed,True,chip-can-grow,released,2024-03-14T11:17:08Z,2,36a89585a609500b4e0a84b040e87a1095df3105;7f3e74907aacad0361f636497693d648944e56c2
+lundalogik/lime-elements,2845,closed,True,picker-search-less-loading,released,2024-03-14T11:00:36Z,3,0594b42bc8dd1bb5d25f38e193cda344703c89f7;a4f960078ac43c8a622f026bd81c8bcb649fc6e9;8e05d570e8bdb1767d1e8e4d9414fcc64105115c
+lundalogik/lime-elements,2844,closed,True,menu-search-less-loading,released,2024-03-14T09:58:50Z,3,9d9547bb457fb9e9f9f88fdb38e48dc923b7eaf0;632f0a1454a42bf037f8bd0d40310c940072faeb;f925631ada875b4dfa9f29f1b7e2810e6b1497b9
+lundalogik/lime-elements,2843,closed,True,add-text-editor-2,released,2024-03-14T08:02:54Z,1,27b6f67f7df51db473365d8e07349cd206bfac51
+lundalogik/lime-elements,2842,closed,True,fix-tab-bar-resize,bug;released,2024-03-14T07:53:24Z,1,c8955d10836c04aa7f77a67ae2704df6d5b7027b
+lundalogik/lime-elements,2841,closed,True,dependabot/npm_and_yarn/types/react-dom-18.2.22,dependencies;released,2024-03-13T18:19:23Z,1,cc6f57f4013b809b020a42fa5355d3a84bd1f9f6
+lundalogik/lime-elements,2840,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.1.0,dependencies;released,2024-03-12T18:14:44Z,1,51dfa03048b4a51d49d640890360b3704a57b415
+lundalogik/lime-elements,2839,closed,True,dependabot/npm_and_yarn/types/react-18.2.65,dependencies;released,2024-03-12T18:14:15Z,1,b36a0cd1936e83ed4582f545026a4c5d2fa67c6f
+lundalogik/lime-elements,2838,open,False,support-autocomplete-in-code-editor,,2024-03-12T09:43:32Z,1,2ca4069309704e55075e404fa739b0d3bc7aa195
+lundalogik/lime-elements,2837,closed,True,dependabot/npm_and_yarn/lint-759ba08314,dependencies;released,2024-03-11T18:58:28Z,1,e9fad132f091b6f8acd947df3e48bd53dfc0be4b
+lundalogik/lime-elements,2836,closed,True,once-again-disable-highlight-on-disable,released,2024-03-09T11:47:56Z,1,6bfd2231a591ef8bcd8509004aa29e1b62b01622
+lundalogik/lime-elements,2835,closed,True,dropzone-examples,released,2024-03-08T11:15:08Z,1,0a3c97a79366e4d8170ccb01479c6858f4fe6c9e
+lundalogik/lime-elements,2834,closed,True,dependabot/npm_and_yarn/types/react-18.2.64,dependencies;released,2024-03-07T18:11:05Z,1,86f6cb410a12e329549df3a03b5e5f459ef9d11a
+lundalogik/lime-elements,2833,closed,True,dependabot/npm_and_yarn/types/react-dom-18.2.21,dependencies;released,2024-03-07T18:10:32Z,1,575b47bb2210ff233fc9fbd53350fdec2483158c
+lundalogik/lime-elements,2832,closed,False,add-text-editor,,2024-03-07T09:11:37Z,6,5a8d6daabc1c553d371e1d3735b2e6151281d50f;80d91fe83a8a5b90770352c8adf408d3b004eb71;b6b00b88c92835c6bc36f1a2db4cc92eb987efb8;c9aba14d028423b0ecaca472afec76dd2efb70b7;c5bf91518ec9cc014606570df0404b08eb6b2661;6a33d90c2faebe0a5eebfbc7a74c91f0a8eac5a4
+lundalogik/lime-elements,2831,closed,True,prevent-dropzone-highlight-on-disable,released,2024-03-06T15:21:33Z,1,4595dcc5c650c04c0fe21181da4dbf008b0c7841
+lundalogik/lime-elements,2830,closed,True,fix-searcher-type,released,2024-03-06T14:47:43Z,1,6ee224c033434d3761f35dcc94fd06cf3c8fa863
+lundalogik/lime-elements,2829,closed,True,picker-interfaces,released,2024-03-06T12:48:34Z,2,6c50a10687494e67667ddc9d413824aa45b8d34d;0f767d9c931de47984e5800cb2e7cffcd26a5f6b
+lundalogik/lime-elements,2828,closed,True,dependabot/npm_and_yarn/types/react-dom-18.2.20,dependencies;released,2024-03-05T18:26:13Z,1,4445d33df9499a078b6868ea77d18cbe6d14c0f4
+lundalogik/lime-elements,2827,closed,True,dependabot/npm_and_yarn/types/react-18.2.63,dependencies;released,2024-03-05T18:25:52Z,1,d2515bb1bf97ab2f7a3e2ecf2d805994a94011f0
+lundalogik/lime-elements,2826,closed,True,fix-dev-build,released,2024-03-05T13:45:17Z,1,0d3c5907fad2afd9c3a56e7bb94bc662a7921fac
+lundalogik/lime-elements,2825,closed,True,placeholder-darkmode,released,2024-03-05T13:05:56Z,2,04540393521eb860779eb433a72f7c3a893de38f;94f9f7e7ebcab2d23e6783b2d555b2fa31e1f3c2
+lundalogik/lime-elements,2824,closed,True,dependabot/npm_and_yarn/types/react-18.2.62,dependencies;released,2024-03-04T18:35:09Z,1,f0455f608b4b1574f66267f3303f4b47546e0906
+lundalogik/lime-elements,2823,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.42.3,dependencies;released,2024-03-04T18:34:45Z,1,4ef769442ea8108b4d7cf70a6fb9cce6f753c724
+lundalogik/lime-elements,2822,closed,True,dependabot/npm_and_yarn/lint-c1a24a59e5,dependencies;released,2024-03-04T18:34:06Z,1,8f55625509a2910b0844003ec9b4792707857c6c
+lundalogik/lime-elements,2821,closed,True,fix-list-deselect-inconsistency,released,2024-03-04T14:42:27Z,2,0d35dd59336d581304eea944ce0982ae388361a1;19c0356b2b9316f123e5a53f743039ba218716ea
+lundalogik/lime-elements,2820,closed,True,refactor-file-for-new-dropzone,released,2024-03-04T12:14:00Z,2,df73152accdfd947747a4e8737c9549909c5f384;3b61080c9a12515ff874276e2dd0ebf2e083b3b6
+lundalogik/lime-elements,2819,closed,True,file-input,released,2024-03-04T12:13:18Z,1,b481cae9eab947cb63f12c6c1bfc80b390bc8b2f
+lundalogik/lime-elements,2818,closed,True,limel-chip-no-percentages,released,2024-03-04T10:30:47Z,2,b506c814d0420324e56902ef49639b89d0dbcd18;1aea8080d786c0d26f717eb8bc7567d0a36ae03f
+lundalogik/lime-elements,2817,closed,False,check-support-for-crypto,,2024-03-04T09:42:19Z,1,ed317dbea60b37e5242acb165550c30eeb6c4743
+lundalogik/lime-elements,2816,closed,True,api-extractor-tweaks,released,2024-03-01T20:45:23Z,1,f7930f11699ced7bb1af4ae50ccca58973dbc2b1
+lundalogik/lime-elements,2815,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.42.1,dependencies;released,2024-03-01T18:29:20Z,1,056ef0b57ba747dee01f39bd651ee6a5082d281f
+lundalogik/lime-elements,2814,closed,True,fix-imports,released,2024-03-01T16:21:47Z,7,3381732299a4922834673f577bc554122c614ad3;527fbed28998024b5c7b46fc5eeb3c21d5ad74a9;b8b83db8db2685779a6d2fd7439cb585b0e9320f;a54cf26f8ceaad82784c80bb00d468ca95fb249f;eda466d2b36d96de7b2188d18a4025eff5d79648;f3a14f060e3a7d36b8024e2be9d915c4c03ac34b;d7e1198310c3b9dae56836676618f3813ff9364b
+lundalogik/lime-elements,2812,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.42.0,dependencies;released,2024-02-29T18:30:23Z,1,a2aa42e5f362b47034918e4e37e99cbf34ec3ea9
+lundalogik/lime-elements,2811,closed,True,dependabot/npm_and_yarn/types/react-18.2.61,dependencies;released,2024-02-29T18:29:38Z,1,afe1e8b43c563c6ced44723652528484e74b9dd5
+lundalogik/lime-elements,2810,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.0.3,dependencies;released,2024-02-28T18:11:13Z,1,eb72420abdea8c2dbade5916b1175247780a0e19
+lundalogik/lime-elements,2809,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.41.1,dependencies;released,2024-02-28T18:11:01Z,1,6f63c49bc3e14ba0bbbea630eeb38ef9b0ea802b
+lundalogik/lime-elements,2808,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.0.0,dependencies;released,2024-02-27T18:59:12Z,1,2be42fcf82dbc912ab076204846bc291b8f5e746
+lundalogik/lime-elements,2807,closed,True,dependabot/npm_and_yarn/types/react-18.2.60,dependencies;released,2024-02-27T18:58:19Z,1,dc7c8c38702a32411ba44537e680c5d7eae2f7a3
+lundalogik/lime-elements,2806,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.41.0,dependencies;released,2024-02-26T18:31:59Z,1,2eac9432d28ed8750079990dc3590e336b557a67
+lundalogik/lime-elements,2805,closed,True,dependabot/npm_and_yarn/stencil/sass-3.0.10,dependencies;released,2024-02-26T18:30:10Z,1,2958694f1a7b256941a0b6eea389e827ac2e643a
+lundalogik/lime-elements,2804,closed,True,dependabot/npm_and_yarn/lint-777abcf99e,dependencies;released,2024-02-26T18:29:37Z,1,2971720c873ce7fd3a15e9d9df826462947b646d
+lundalogik/lime-elements,2803,closed,True,ivalid-chip,released,2024-02-26T15:32:55Z,1,416c72af84a7b46f7c415fb33d0c6e34154074ac
+lundalogik/lime-elements,2802,closed,True,file-drop-zone,released,2024-02-25T17:23:09Z,6,d07bb783ef544785d97763dd84bc4985bfbd67d8;e26407240fbe267009ddd75be2cf558809a62000;834f57b4ed267b667e8065d1929d4443053fd767;cf02e41d79dc7b4cba34457adafbd3899824e402;8b3a828b8a9c993e107fc9661b458da40db5cea5;272e0ad2fa8d8dba4852c39f948a200b6c041e5b
+lundalogik/lime-elements,2801,closed,True,feat/form-generic-schema,released,2024-02-24T07:25:29Z,4,48e9908f9cfc0afc043d7e8f61b53b04786ac96e;c49c2e013936543bd53602a307fcc114317d0a93;2a6af94b6212cb35f12b27aa36dc81fd288a00c2;080e487ab908695430a3bb79d7747687960a9104
+lundalogik/lime-elements,2800,closed,True,dependabot/npm_and_yarn/types/react-18.2.58,dependencies;released,2024-02-23T18:16:03Z,1,d1115c1d4eb4bccdc9e5ea065d5be5948029da53
+lundalogik/lime-elements,2799,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.40.6,dependencies;released,2024-02-22T18:26:53Z,1,0f967003e56898f5adbbe01a260946a98020923c
+lundalogik/lime-elements,2798,closed,True,bugfix-for-limel-file,released,2024-02-22T10:14:52Z,1,7e14f1955f3caf7355ab36db6e73cc028873b816
+lundalogik/lime-elements,2797,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.40.5,dependencies;released,2024-02-21T18:08:45Z,1,14bc1cf09ff1f7d6c027ae15e770221fee9d8625
+lundalogik/lime-elements,2796,closed,True,chip-loading,released,2024-02-21T16:23:13Z,2,f893d68367771992e63b2421a55a08af3d72abec;0076477feb5036ddd7fd1ff4ae0563d05aeab66b
+lundalogik/lime-elements,2795,closed,True,feat/form-expose-schema-interface,feature;released,2024-02-21T14:52:27Z,1,ecbe3b7716a2fcdab77ab346750d58415681f6bf
+lundalogik/lime-elements,2794,closed,True,chip-set-input-type-readonly,released,2024-02-21T14:13:38Z,1,330dedfbd87efd58dadfd112adb8ad18c4e20404
+lundalogik/lime-elements,2792,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.40.3,dependencies;released,2024-02-20T18:40:58Z,1,5a5de3eaed84ca98e04fec45688e3a7e7ff296ab
+lundalogik/lime-elements,2791,closed,True,dependabot/npm_and_yarn/types/react-18.2.57,dependencies;released,2024-02-20T18:38:50Z,1,d450b81aa5be4665e93db151b9f5f671102ed647
+lundalogik/lime-elements,2790,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.40.2,dependencies;released,2024-02-19T18:09:25Z,1,70a35ea3769e463c3ff007c54f123d81abd92a21
+lundalogik/lime-elements,2789,closed,True,dependabot/npm_and_yarn/types/react-18.2.56,dependencies;released,2024-02-19T18:08:37Z,1,e9af73a7de0973c31f456f1bd0d013f3e9b41e09
+lundalogik/lime-elements,2788,closed,True,dependabot/npm_and_yarn/lint-f065ba949e,dependencies;released,2024-02-19T18:08:25Z,1,04699069e614aa7719407c139d2f3531cd9f9db2
+lundalogik/lime-elements,2787,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-18.6.2,dependencies;released,2024-02-14T18:25:30Z,1,1e08ba9153c477d3f9d19a6396988c26598aba57
+lundalogik/lime-elements,2786,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-18.6.1,dependencies;released,2024-02-13T18:46:48Z,1,bc8d6ccd7b40ced5f98f01323fc79ecdfd6f1737
+lundalogik/lime-elements,2785,closed,True,dependabot/npm_and_yarn/lint-694d828ae5,dependencies;released,2024-02-13T18:46:29Z,1,cc8fa37cbf8b057abc2e70194782787298c82acc
+lundalogik/lime-elements,2784,closed,True,picker-value-as-object,released,2024-02-13T10:07:31Z,2,cc7747ede6a9262b33589a735c4e99a6d122555d;cccb9415ba5d5fbbcce630e0c5d3c7e1be3f2253
+lundalogik/lime-elements,2783,closed,True,dependabot/npm_and_yarn/lint-32c0269c1d,dependencies;released,2024-02-12T18:06:41Z,1,0b933f5456e527407806edc2e2b51beceb1151e5
+lundalogik/lime-elements,2782,closed,True,fix-limel-config,released,2024-02-12T13:44:17Z,4,c100d541a3e4a7b14423d4c60dfac7f61f19bd9b;8f76fd2dc828360e0efd69b9af027b38f7488878;cf312729423a7b0e5f4f7371eee5d0dbf59d1adc;f4bcdc99a91713f14a4174ad24312f7c72b292be
+lundalogik/lime-elements,2780,closed,True,chip-improvements,released,2024-02-09T15:27:52Z,3,e6022e3631a4c9ab834ec8a7faf0cec281382ecc;ff0934c744c6017e269c3680891f8b21c4fbd351;de79a686e0eb00c90f5e4acfde6a685656bfd1ff
+lundalogik/lime-elements,2779,closed,True,dialog-android-bug,released,2024-02-09T09:29:06Z,1,455c4a49ebfa9220cc7c2f577b171733a0e9a959
+lundalogik/lime-elements,2778,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.40.1,dependencies;released,2024-02-08T18:44:58Z,1,f4831a13ea6d2844ff405a2fb09c3aa1bc96de55
+lundalogik/lime-elements,2777,closed,True,chip-set-plus-limel-chip,released,2024-02-08T14:42:17Z,4,c5ea2cb7c642b017fd30b7de2cc975de9bb3aa20;2ac58eb974e59fc67dd01bb2d77e5ddca6a6c53d;d6a05b422e621ad411a2cfce0d81c29b113eeef4;c71e1bd56b13e0794a8178162e1a44833349b61c
+lundalogik/lime-elements,2776,closed,True,smaller-input-elements,released,2024-02-08T12:32:19Z,5,4ba92953179fc9ae9c58131318c8050f54f1bfc1;4210e2156c73814c7929c480a1adbe68001ffc37;56a53f5b405d3f512d462484d782cc6681ceee9c;d92cc04dd2fd0b1183b0ea03750e48999f213e7b;4d4f7700f1cd6aa46fd91e5d19065abb6952df29
+lundalogik/lime-elements,2775,closed,True,dependabot/npm_and_yarn/types/react-dom-18.2.19,dependencies;released,2024-02-07T18:11:03Z,1,786e31b7888f8936433daf9eefb433380721a473
+lundalogik/lime-elements,2774,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.40.0,dependencies;released,2024-02-07T18:10:47Z,1,7d5e43aae0e282a17f5559dbb1b865f23a5fd653
+lundalogik/lime-elements,2773,closed,False,icon-size-and-badge,,2024-02-07T15:16:50Z,2,cd8f6e2e937d1edfb0ba3afd74c3c96d7b5ab192;3e6bea53962a6c0a72e404b8ca174d87b7c527bf
+lundalogik/lime-elements,2771,closed,True,disabled-no-pointer-events,released,2024-02-07T09:32:39Z,7,6c416ebba780f13e6d21caaf5e3105f5387185bc;0c767511448fe5cd1479bb6e7d9b83fdfddeb815;e07346635807e0a3a918d5dd1e17199e1f463ca8;931068631460d85bbebc58f48a4155f812ae9dcb;0eb488a5521f8203298208490fa8b8a1f73da2ac;05ce5f3981c65196e3049659b87b855e58722f3e;6472a30e5795556aed697456370fdd429b59851f
+lundalogik/lime-elements,2770,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.39.5,dependencies;released,2024-02-06T18:18:19Z,1,36ace687f0e7618510f1c1eef89d00c08695667e
+lundalogik/lime-elements,2769,closed,True,dependabot/npm_and_yarn/types/react-18.2.55,dependencies;released,2024-02-06T18:17:32Z,1,028bd9437331d24bc4eafd5561c9fb1e49e9ed37
+lundalogik/lime-elements,2768,closed,True,breadcrumbs-tooltip,released,2024-02-06T13:28:31Z,1,1bb2a13c33b32b466e7c669e2e78579e42f154f9
+lundalogik/lime-elements,2767,closed,True,dependabot/npm_and_yarn/lint-58fabadad7,dependencies;released,2024-02-05T18:22:58Z,1,ac88aa3cbeafd7ccfeb77cd52e99ca6c9a5c1e06
+lundalogik/lime-elements,2765,closed,True,broaden-examples-exception,released,2024-02-05T15:03:09Z,2,8f1bb439499316679f2605e21dd83f210f0f7dca;fd864777eb8f3b9724239fdf728ac32b3cf10f1f
+lundalogik/lime-elements,2764,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-18.6.0,dependencies;released,2024-02-05T13:37:26Z,1,ecd5b0081798c533f0dda6b0aeb3997b992e25c8
+lundalogik/lime-elements,2763,closed,True,dependabot/npm_and_yarn/lint-e079615f92,dependencies,2024-02-05T13:28:12Z,1,c2224f54c06fdf30dbf99e8aa3fe2f691b5aaaf3
+lundalogik/lime-elements,2762,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.39.4,dependencies;released,2024-02-05T13:25:55Z,1,4478828517ba2199e05ba84cd0e22b773ae37041
+lundalogik/lime-elements,2761,closed,True,dependabot/npm_and_yarn/types/react-18.2.53,dependencies;released,2024-02-05T13:25:31Z,1,65f68e75058708d3ff98cc2715f9b7df73101d29
+lundalogik/lime-elements,2760,closed,True,dependabot/npm_and_yarn/lint-e079615f92,dependencies;released,2024-02-05T13:25:14Z,1,3726a9c24205426be6edf0de1549b5ba60902a11
+lundalogik/lime-elements,2759,closed,True,backport-icon-fix,released;released on @next,2024-02-02T14:04:35Z,1,d60ec231b335cb06c181159a9f26d0f57f299999
+lundalogik/lime-elements,2757,closed,True,dependabot/npm_and_yarn/types/react-18.2.51,dependencies;released;released on @next,2024-02-01T18:36:04Z,1,3ff33ec2d986f8b881d136d50ee152d2b74bfd57
+lundalogik/lime-elements,2756,closed,True,form-array-item-gap,released;released on @next;🦄✨ yolo,2024-02-01T10:36:45Z,1,2ca510842134f764e1691b113e07b71336fe0972
+lundalogik/lime-elements,2755,closed,True,helper-line-in-switch-and-checkbox,released;released on @next,2024-02-01T10:07:50Z,2,91b526912aff2de235126eca9e76b7eb7e398a7d;7fd166f89a51ccf5566e6e3b4070e9cf3a45bd80
+lundalogik/lime-elements,2753,closed,True,fix-icon-bug,released;released on @next,2024-01-31T14:37:52Z,1,53d4035c8c866a4ee0e979c1d9315c8a94bdbf49
+lundalogik/lime-elements,2751,closed,True,readonly-disabled-docs,released;released on @next,2024-01-31T10:01:52Z,2,e02c5e65d6331ffa3b27c8c295be58060e28295f;a6ed2c514a62e20d1035b4f685983d014c762b5d
+lundalogik/lime-elements,2750,closed,True,limel-picker-empty-icon,released;released on @next,2024-01-31T08:06:19Z,1,fbbc0fa2dc88f5f57af3f9264fe23bbfc3eddf80
+lundalogik/lime-elements,2748,closed,True,fix-leak-in-breadcrumbs,released;released on @next,2024-01-30T16:43:37Z,2,200abeeec071edd65c5c5cb2e56d9ce39c41514e;c9ff0952583c0595741c335497aa7b8f9994f75b
+lundalogik/lime-elements,2747,closed,True,readonly-boolean,usability;released;🦄✨ yolo,2024-01-30T14:27:41Z,6,9499fa1f10494c76b933761dda9662b6243c5c72;6fc7e3a167058cb335d91d0a0a88733343c81e26;ee38fd2ab34f83053f03d427b8436074333c3adb;310b79b0d4ae03f9ed13fb0a200229521bbdc944;58a629d81a35780ee96844ccad6fb82c238621dd;e7841ff411fea1602bcc56fae81312fa3614f549
+lundalogik/lime-elements,2746,closed,True,restrict-imports,released;released on @next,2024-01-30T11:24:46Z,6,86dd5eb974ae888b7e4bf70c4a935357641b5094;f1c34a81988b07e5538270af05dd80917716ea77;9511898827c3a94034710d2927bf83f14fed2f31;676583c6266f10e5825a908884693ab27d40b462;ddc4d26c4581b8ef7ec6e84295e75538b93c739c;4351ffa6db0f768daf016e9aa4a2925a4e9bbc06
+lundalogik/lime-elements,2745,closed,True,dependabot/npm_and_yarn/stencil/sass-3.0.9,dependencies;released;released on @next,2024-01-29T18:05:41Z,1,b7b0a4830cb5b83dec4e9ba1161f2c048d9082ec
+lundalogik/lime-elements,2744,closed,True,dependabot/npm_and_yarn/lint-d2e4c24728,dependencies;released;released on @next,2024-01-29T18:05:14Z,1,395f563d6d5ad6b3d26420cf83806fedb86695e5
+lundalogik/lime-elements,2743,closed,True,icon-badge-header,released;released on @next;🦄✨ yolo,2024-01-29T13:50:57Z,2,a1b54c314a52ee1115caccf9e4c397c19d41eeb8;8b301659e5bcdba5ef8724a987dd31cfd3eba5c2
+lundalogik/lime-elements,2740,closed,True,dependabot/npm_and_yarn/lint-ed4e47c40c,dependencies;released;released on @next,2024-01-26T18:15:34Z,1,7f5a37e0c4969adbe6503f2648d6ab95bb7c84d6
+lundalogik/lime-elements,2739,closed,True,icon-badge,released;released on @next;🦄✨ yolo,2024-01-26T15:46:19Z,3,1fab4f882d00e53c5728fbb5b1811dd161154a12;9726b8f50a4d27fb297fda2e6d496a3f109a5c26;f34b2474258375bc5dec62fd38d4427ef7be4693
+lundalogik/lime-elements,2738,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-18.6.0,dependencies;released;released on @next,2024-01-25T18:26:10Z,1,c302c2881f86181c2d532c336447ccecefa71305
+lundalogik/lime-elements,2737,closed,True,dependabot/npm_and_yarn/lint-603c58c538,dependencies;released;released on @next,2024-01-25T18:25:44Z,1,1766e6f971c12db88b2639a5c4ecdfa8766065f2
+lundalogik/lime-elements,2734,closed,True,generic-action-bar-items,activityfeed;released;released on @next,2024-01-23T15:06:13Z,1,3c04ad39bcbc7210f5a1b6cad589d607d7104f01
+lundalogik/lime-elements,2733,closed,False,text-editor,,2024-01-23T14:01:49Z,2,4643006c559dcbcf4acc90da7982c3a7f528ace8;2b502bd1f5f3121f07f7be87aa3a3595f56eccbb
+lundalogik/lime-elements,2731,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-18.5.0,dependencies;released;released on @next,2024-01-22T18:46:59Z,1,402ed12aaaad132dddc190ebafb19ea2902eec1d
+lundalogik/lime-elements,2730,closed,True,dependabot/npm_and_yarn/lint-52a54e8561,dependencies;released;released on @next,2024-01-22T18:45:34Z,1,83d3761bd416362eabe9b67dcfbfd07862942281
+lundalogik/lime-elements,2729,closed,True,header-props,released;released on @next;🦄✨ yolo,2024-01-22T13:45:20Z,2,e28ee446e1c138d39d2e13a4c590f3833f4f1f4b;9db431df20fa26aca452fcf340bede9fbe001e17
+lundalogik/lime-elements,2728,closed,True,header-improvements,released;released on @next,2024-01-19T13:47:00Z,3,57e24ea897b18706ace5df99dc44006540d9e0bd;ae94c97a109441b3dbf7a2e7770656740d38cd40;06b65b26bfd1f8dd6d5ac89ca48743ce223e8773
+lundalogik/lime-elements,2726,closed,True,fix-broken-types-again,released;released on @next,2024-01-18T14:13:39Z,1,afc56d9be17ed3a579dd9f32a3450b7845b7841d
+lundalogik/lime-elements,2725,closed,True,dependabot/npm_and_yarn/lint-b0cbfab62e,dependencies;released;released on @next,2024-01-17T18:24:03Z,1,0c17e5c54a18c378bfc1dadab0c7a1b0bc7f8ade
+lundalogik/lime-elements,2723,closed,True,fix/2721-menu-keyboard-navigation,released;released on @next,2024-01-16T14:37:17Z,3,3567d6ac926fbddf3c5746026cbcb36429f6c375;3e5a274746b70d54f3ae0c8ce30dfdc7569cbed8;c7ba1ad65f78bdd2fa7168de3194c23fd79d54ec
+lundalogik/lime-elements,2722,closed,True,markdown-table-no-styles,released;released on @next,2024-01-16T13:20:14Z,1,b2fe4f9f3327bd7370d93b9c9ff0b0a4157b9f58
+lundalogik/lime-elements,2720,closed,True,docs/add-composite-example-to-markdown,docs;released;released on @next,2024-01-16T10:42:53Z,1,1eedeb64bb7eb412c8fb81cb8719cc11368c2fd7
+lundalogik/lime-elements,2719,closed,True,action-bar-aria-roles,released;released on @next,2024-01-16T09:40:41Z,1,fab8d4e7e8acc4ccb1d90a81c6fe52c425af3e3e
+lundalogik/lime-elements,2718,closed,True,dependabot/npm_and_yarn/lint-52531e5082,dependencies;released;released on @next,2024-01-15T18:42:21Z,1,6b3307ab21a672a26842cfece7a4cdbee62ff345
+lundalogik/lime-elements,2717,closed,True,remove-unused-deps,released;released on @next,2024-01-15T15:44:07Z,4,1ba448f64838963dbcf1322ac39afafc42d5d7db;c0978d9dbfe443df880005a41975db0f4ca173ac;d7e1c9958e1712da957b494b340c4ac5b9dee715;809b5dbca4ac40fdf4eb16d2cfd57ae931b48a60
+lundalogik/lime-elements,2716,closed,True,dependabot/npm_and_yarn/types/react-18.2.48,dependencies;released;released on @next;javascript,2024-01-15T11:59:00Z,1,9f0024a00e35f76ff095a51717952398f7aca794
+lundalogik/lime-elements,2715,closed,True,dependabot/github_actions/SonarSource/sonarcloud-github-action-1.9,dependencies;released;released on @next;github_actions,2024-01-15T11:58:56Z,1,df66855722b3d5c84046aa44e5ba98549cc5861c
+lundalogik/lime-elements,2714,closed,True,dependabot/github_actions/hmarr/auto-approve-action-3.2.1,dependencies;released;released on @next;github_actions,2024-01-15T11:58:52Z,1,da81f9225ff54b052a9e05f78331baf47790a8ed
+lundalogik/lime-elements,2713,closed,True,dependabot/github_actions/actions/setup-node-4,dependencies;released;released on @next;github_actions,2024-01-15T11:58:46Z,1,07d57ba82587f282986fcada0a236e61a7629edb
+lundalogik/lime-elements,2712,closed,True,dependabot/github_actions/actions/github-script-7,dependencies;released;released on @next;github_actions,2024-01-15T11:58:41Z,1,1155a0fd4240cf1532f3ebb497bcbbd724852dcc
+lundalogik/lime-elements,2711,closed,True,dependabot/npm_and_yarn/lint-6795d1f2c7,dependencies;released;released on @next;javascript,2024-01-15T11:58:41Z,2,44c335210c4071f7e69c8a5801e271260f1fb1c5;1b5c65d3f1d69f89377c92bced46ce3713a0106a
+lundalogik/lime-elements,2710,closed,True,dependabot/github_actions/cycjimmy/semantic-release-action-4,dependencies;released;released on @next;github_actions,2024-01-15T11:58:36Z,1,a4bd64d6762dc3f66c0e5a67f1c27750b21be468
+lundalogik/lime-elements,2709,closed,False,dependabot/npm_and_yarn/lint-a905d9d0de,dependencies,2024-01-12T18:10:14Z,1,af61e9d4a5bbe4a18fa53e354e2b806d76ad12bd
+lundalogik/lime-elements,2708,closed,True,fix/2660-show-empty-message-when-no-search-hits,released;released on @next,2024-01-12T14:46:00Z,1,786a78605f66a192d3273d1c7be5a61c96f4acce
+lundalogik/lime-elements,2707,closed,True,feat-chip,released;released on @next,2024-01-12T12:21:05Z,1,aed36c80ac5b098beb24507b7fdd35c247109b01
+lundalogik/lime-elements,2706,closed,True,fix/menu-issues-with-search-and-navigating,released;released on @next,2024-01-12T10:13:59Z,2,c7363de65a361e6f24d9caa88ff7e5b022999586;8f157f7bce2f29fba952b534c7dadbdb0fe289bd
+lundalogik/lime-elements,2701,closed,True,dependabot/npm_and_yarn/remark-rehype-11.1.0,dependencies;released;released on @next,2024-01-11T18:42:18Z,1,fb11c6f60f3181639b2fd78cd2b10208bcd0602d
+lundalogik/lime-elements,2700,closed,True,dependabot/npm_and_yarn/lint-93600b504c,dependencies;released;released on @next,2024-01-10T18:49:05Z,1,43c3c5b8757728701690a0d33a1dcbe0b29c720d
+lundalogik/lime-elements,2699,closed,True,dependabot/npm_and_yarn/lint-2bd13816b7,dependencies;released;released on @next,2024-01-09T18:37:05Z,1,dc90a7ebef9005c2226fdaaef2c4046332f34fb5
+lundalogik/lime-elements,2698,closed,True,markdown-code,released;released on @next;released on @37.1.x,2024-01-09T09:21:45Z,2,9871974a7581596d780a89c17ee40b542e697e72;d663c8d24d7b784f479205928d7d22b32145fa37
+lundalogik/lime-elements,2697,closed,True,dependabot/npm_and_yarn/kompendium-0.14.1,dependencies;released;released on @next;released on @37.1.x,2024-01-08T18:26:32Z,1,0fcb5a8caf7336f9e7ad1c12ac070f303c7aba50
+lundalogik/lime-elements,2696,closed,True,dependabot/npm_and_yarn/types/react-18.2.47,dependencies;released;released on @next;released on @37.1.x,2024-01-08T18:25:59Z,1,d6069a551464aca2670d64ee334dcd9f0b790583
+lundalogik/lime-elements,2695,closed,True,dependabot/npm_and_yarn/lint-61afffbee9,dependencies;released;released on @next;released on @37.1.x,2024-01-08T18:25:35Z,1,d33b9f680de977e795c223665f888146c15d2f3f
+lundalogik/lime-elements,2694,closed,True,popover-aria,released;released on @next,2024-01-05T10:43:52Z,1,5477a29507fea041b73bb07f45c0b7a12d525b60
+lundalogik/lime-elements,2693,closed,True,split-button-color,released;released on @next;released on @37.1.x,2024-01-05T10:02:09Z,1,300c5db4cd0600fd2fdf6a86d4f32fca23515968
+lundalogik/lime-elements,2692,closed,True,action-bar-icon,released;released on @next;released on @37.1.x,2024-01-05T09:18:18Z,1,54541163f1f89ff88c63c7889ecf0a9bac0cc807
+lundalogik/lime-elements,2691,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-18.4.4,dependencies;released;released on @next;released on @37.1.x,2024-01-04T18:24:24Z,1,de0aff12954483d254a63616bb30fa96d902a21e
+lundalogik/lime-elements,2690,closed,True,help-overflow,released;released on @next;released on @37.1.x,2024-01-04T15:48:41Z,1,3d736d2c4eef419fec458cea82f8b11e53de1b7b
+lundalogik/lime-elements,2688,closed,True,more-icon-interface,released;released on @next;released on @37.1.x,2024-01-04T14:50:23Z,4,3e97bd705b49d24a013194a726325f3c25c43c78;e30c400bed947de03eafdc745c05159d5f892ffb;61713cf7e2ea7c27ab944733acaf1aed5488fdc7;b34746ce48e232b0769da4066621866bcac6e18b
+lundalogik/lime-elements,2687,open,False,search-icon-in-picker,,2024-01-04T14:40:25Z,3,b789225d7acebf2af3f7c628c47e0198e595864c;4723fb88e67b113f6a750e902b28d2104a31d72d;ec75a91c028796f12c1c4fbabec79def60f56ea1
+lundalogik/lime-elements,2685,closed,True,dependabot/npm_and_yarn/kompendium-0.14.0,dependencies;released;released on @next;released on @37.1.x,2024-01-04T11:39:58Z,1,8e8daff0646d426d73b362bdbb41eaf72c9c85d0
+lundalogik/lime-elements,2683,open,False,chipset-refactor,on-hold,2024-01-04T10:57:19Z,1,4e2c5d578b0e695c75bc1456e6996cf093b384e0
+lundalogik/lime-elements,2682,closed,True,dependabot/npm_and_yarn/kompendium-0.13.1,dependencies;released;released on @next;released on @37.1.x,2024-01-03T18:22:28Z,1,eae408a8c665190ed9511dccddfb6cff92781484
+lundalogik/lime-elements,2681,closed,True,dependabot/npm_and_yarn/lint-118d0e9a22,dependencies;released;released on @next;released on @37.1.x,2024-01-03T18:21:55Z,1,1ec21fa5c5584bc2b70d6b9d0ad92c02a1d9bf3a
+lundalogik/lime-elements,2680,closed,True,dependabot/npm_and_yarn/lint-aba9cad337,dependencies;released;released on @next;released on @37.1.x,2024-01-02T18:31:12Z,1,999be3386a7594c7bc81d838e6ff33f2b2231b0e
+lundalogik/lime-elements,2679,closed,True,trigger-visualiser-menu,released;released on @next;released on @37.1.x,2024-01-02T15:33:45Z,4,8e67f5fae67434414e2e23872b1febc06abcebba;411786a4b40eeae18e5a71d98a5699cefa7cb9ee;cad1adc2a4c833bdeded7b7ca4a82f9f7c4493c6;e6abc309b3cb8cd08531e9e54d91461381176d9e
+lundalogik/lime-elements,2678,closed,True,docs-size,released;released on @next;released on @37.1.x,2024-01-02T10:51:05Z,1,aa1866c891587ad16d568910c74b87d208172b3d
+lundalogik/lime-elements,2677,closed,True,docs-intro,released;released on @next;released on @37.1.x,2024-01-02T10:35:23Z,3,74c6b68f0457260b715526e14d5ff7de7a90568a;07401099eee5458da27139ae10ed3c5d9b8a5f3e;fc6b256c4f503209e84b9e662d5715e4ea733ff4
+lundalogik/lime-elements,2676,closed,True,dependabot/npm_and_yarn/lint-796ca573eb,dependencies;released;released on @next;released on @37.1.x,2024-01-01T18:48:45Z,1,52f156d8be47a3aed072770e74dbab0cb7ae25c7

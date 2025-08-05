@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+chatwoot/chatwoot-react-native-widget,55,open,False,develop,,2025-07-27T17:46:38Z,9,5d9b9cf05f2788520c146d0e410c031535a3e647;c284194679e61cf9828eea9f0d042960a0a4ab41;a855b541225f55bb2c89fd065e476c7bc458d28f;292999dbfcd8b22742e7e2a996554b38605874ad;a645e199e6bb943bb08a65f7ab60f25e893fc444;cba21b4662ed36ab1949b67fbd26d06684f6709d;a1d1f410bbfcd456eb078851171bde1d028dc442;d3cdc42c0bcace9f0089680390a8d15e6f2a5925;d3eb46ab0572e99266e25f623da086ba4bda2fda
+chatwoot/chatwoot-react-native-widget,54,closed,True,feat/loader,,2025-07-07T06:26:24Z,1,6ae4517b3901f02163128dd54648a2cda2b12abb
+chatwoot/chatwoot-react-native-widget,53,open,False,backhandler-fix,,2025-06-30T19:32:57Z,1,97c1728bd2f99f5f6373937299ea492697315073
+chatwoot/chatwoot-react-native-widget,45,closed,True,fix/default-props,,2024-09-27T05:36:01Z,1,2bcd40041cec5eeb9eeed08d5363812fd21dc4f8
+chatwoot/chatwoot-react-native-widget,43,closed,True,feat/update-example,,2024-09-04T08:15:13Z,5,88faac8697e7f983a6f4920d5b6d620b5876dfd4;d8d0c7ae06ca53793ce907e3e35fcf961f15608d;aa4271cb18cabe3082396ea68569d47b24e5e9d0;6b2e2196d4d535f3d9fe7119f23abb4428d910cd;1af0a73224f1ec8f9b7fcd8a1bc80fc72296b567
+chatwoot/chatwoot-react-native-widget,40,closed,False,develop,,2024-05-10T17:08:24Z,1,7482169799c9c7f8e0273509112679828f24e440
+chatwoot/chatwoot-react-native-widget,39,closed,True,react-native-0-72,,2024-04-25T16:31:53Z,1,39ac3ed466c7bfc85868b93f48f6387cf285f335

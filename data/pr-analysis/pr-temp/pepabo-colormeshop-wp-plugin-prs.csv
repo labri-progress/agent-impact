@@ -1,0 +1,14 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+pepabo/colormeshop-wp-plugin,183,closed,True,add-claude-md,,2025-07-04T06:08:46Z,3,ad8b27e94dd2fedd00daa6d917b0d241d9d33c8c;a2a5531bbe9c1d12b86bfb818e8f81aa1137787d;35a05b7c2934347eae72ce482e5964b5a2dc9c56
+pepabo/colormeshop-wp-plugin,182,open,False,dependabot/composer/yoast/phpunit-polyfills-3.0.0,dependencies,2024-09-09T20:21:29Z,1,f9bdb40221f90894fc1927e8f6de50fab69bf2b5
+pepabo/colormeshop-wp-plugin,181,open,False,dependabot/composer/psr/container-2.0.2,dependencies,2024-08-22T20:14:35Z,1,b3ff4c95d920f611b261cb1fb496f481815691af
+pepabo/colormeshop-wp-plugin,180,open,False,dependabot/composer/wp-coding-standards/wpcs-3.1.0,dependencies,2024-08-22T20:14:26Z,1,dfb873145fe753d22fe8159d9c735ca021c781be
+pepabo/colormeshop-wp-plugin,179,open,False,dependabot/composer/guzzlehttp/guzzle-7.9.2,dependencies,2024-08-22T20:14:21Z,1,087f7829fca42df6e1a851855086de66d259d5aa
+pepabo/colormeshop-wp-plugin,178,closed,False,dependabot/composer/yoast/phpunit-polyfills-2.0.1,dependencies,2024-08-22T20:14:16Z,1,f9ad6cfd729d82c63c6d3e54244b5dc075b5e393
+pepabo/colormeshop-wp-plugin,177,open,False,dependabot/composer/phpcompatibility/phpcompatibility-wp-2.1.5,dependencies,2024-08-22T20:14:12Z,1,2a09624fe72bd3b5bd1abecf9005d661c665c703
+pepabo/colormeshop-wp-plugin,176,closed,True,v3.0.1,,2024-08-19T02:28:19Z,1,d06e60312940fb3dfc1155daed9a9d86fcb38a89
+pepabo/colormeshop-wp-plugin,175,closed,True,catch-ApiException,,2024-08-13T10:06:46Z,4,ac6a2cc5a3cc32fb48a984ae1b73692a3b72be11;5bd93d1cc3f9c480434dd7dde506e70ff9b06b0a;01afa53cda56ec8abdfce05dc5d6c820db8a5b1c;df0190d8166bd06c502ebe5c5e9703641025d274
+pepabo/colormeshop-wp-plugin,174,closed,True,add-env,,2024-08-07T07:52:01Z,1,1dedfd6c43e63897d0d504cb11a16c10a5163357
+pepabo/colormeshop-wp-plugin,173,closed,True,v3.0.0,,2024-01-29T10:31:35Z,1,e62de166e23f1ed2d49bb67024d13b50330feda2
+pepabo/colormeshop-wp-plugin,172,closed,True,milkcaramel-patch-1,,2024-01-29T10:17:47Z,1,479e5246ed8b1b4e6a75f4e5e1c8472ca29e639e
+pepabo/colormeshop-wp-plugin,171,closed,True,composer-update,,2024-01-16T06:32:20Z,6,d4a1f9e7cfb233fd5e38a419121d84c5ebed0878;34d444a7be2b91ed2abdf9c21f6514ad63f4ad3e;1727c76ea740d20273930b0adc035dc28be1b3b9;95c768cc0e29105c70b59972686cc9dd64e7363c;906a59e527f6c4edfd08488b7f111e3bf4707f8d;0a1c1470f44e707d8cfd608c3b0fe00a78338633

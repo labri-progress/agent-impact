@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+yulin0629/github-copilot-tutorial,1,closed,False,copilot/fix-ad5578df-e155-4caf-9173-61bd1857a043,,2025-07-11T07:22:56Z,4,b0f4a58aa6004328561cecaf088e6da4552b4ff3;c0464176f446dfa3c8e1fa4c4cf517658d2625f7;084b120de316d4f1ed0e52a5f3b7d53666744436;2c7294f56ff5f4d3c94fd3cbb56d6a4789c7ecb2

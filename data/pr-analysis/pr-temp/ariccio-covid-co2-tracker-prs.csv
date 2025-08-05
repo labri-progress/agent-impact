@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+ariccio/covid-co2-tracker,19,open,False,copilot/fix-18,,2025-07-29T01:45:09Z,3,65568597c2d7615ff989d56c595676c6644ab501;09e83015988424c819ad0fb3ed36785698d17a76;47ff4b9e71b84c16b8057ec0f1c1b3a2e192500d
+ariccio/covid-co2-tracker,17,closed,True,bismuth/periodic-20901-native-client-utils,,2025-05-21T20:41:20Z,1,c3e2904eb075eb83a5d76c15b03c5613227ac98b
+ariccio/covid-co2-tracker,16,open,False,bismuth/periodic-20901-shared-client-code,,2025-05-21T20:32:41Z,1,75c16585de4f67617169c32424113b346bb9db8a
