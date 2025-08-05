@@ -2,19 +2,21 @@
 #
 # Orchestrates the daily developer activity analysis pipeline.
 #
-# This script selects projects from a manifest, clones/updates them into
-# category-specific directories, and then runs the analysis.
+# This script selects projects from a manifest, clones/updates them, runs an
+# analysis, and optionally generates visualizations.
 #
 # Usage:
 #   ./run_daily_activity_pipeline.sh [options] <input_manifest.csv> <output_directory>
 #
 # Options:
-#   -n, --sample-size <N>  Select N adopters and N non-adopters for the analysis.
-#   --tools <names>        Comma-separated list of tool names to analyze (e.g., "Claude Code,Copilot").
-#   --update-repos         Update existing repositories to their latest version.
-#   --no-analysis          Only run the project selection and cloning steps.
-#   --analysis-only        Only run the analysis step, skipping selection and cloning.
-#   --help                 Show this help message.
+#   -n, --sample-size <N>    Select N adopters and N non-adopters for the analysis.
+#   --tools <names>          Comma-separated list of tool names to analyze.
+#   --update-repos           Update existing repositories to their latest version.
+#   --no-analysis            Only run the project selection and cloning steps.
+#   --analysis-only          Only run the analysis step, skipping selection and cloning.
+#   --no-visualizations      Run the full pipeline but skip the final visualization step.
+#   --only-visualizations    Only run the final visualization step.
+#   --help                   Show this help message.
 
 set -e
 
@@ -29,6 +31,8 @@ TOOLS="Claude Code" # Default tool
 UPDATE_REPOS=false
 NO_ANALYSIS=false
 ANALYSIS_ONLY=false
+NO_VISUALIZATIONS=false
+ONLY_VISUALIZATIONS=false
 
 # --- Helper Functions ---
 show_help() {
@@ -41,13 +45,25 @@ show_help() {
     echo "  output_directory    The base directory for all pipeline outputs."
     echo ""
     echo "Options:"
-    echo "  -n, --sample-size <N>  Select N adopters and N non-adopters."
-    echo "  --tools <names>        Comma-separated list of tool names to analyze."
-    echo "  --update-repos         Update existing repositories to their latest version."
-    echo "  --no-analysis          Only run the selection and cloning steps."
-    echo "  --analysis-only        Only run the analysis step, skipping selection and cloning."
-    echo "  --help                 Display this help message and exit."
+    echo "  -n, --sample-size <N>    Select N adopters and N non-adopters."
+    echo "  --tools <names>          Comma-separated list of tool names to analyze."
+    echo "  --update-repos           Update existing repositories to their latest version."
+    echo "  --no-analysis            Only run the selection and cloning steps."
+    echo "  --analysis-only          Only run the analysis step, skipping selection and cloning."
+    echo "  --no-visualizations      Run the full pipeline but skip the final visualization step."
+    echo "  --only-visualizations    Only run the final visualization step."
+    echo "  --help                   Display this help message and exit."
 }
+
+run_visualizations() {
+    echo "-------------------------------------------"
+    echo "Step 4: Generating daily activity visualizations..."
+    VISUALIZATION_SCRIPT="productivity/generate_daily_activity_visualizations.py"
+
+    python3 "$VISUALIZATION_SCRIPT" "$OUTPUT_DIR"
+    echo "Step 4 complete. Visualizations are in '$OUTPUT_DIR/daily_activity'."
+}
+
 
 # --- Argument Parsing ---
 while [[ $# -gt 0 ]]; do
@@ -70,6 +86,14 @@ while [[ $# -gt 0 ]]; do
             ;;
         --analysis-only)
             ANALYSIS_ONLY=true
+            shift
+            ;;
+        --no-visualizations)
+            NO_VISUALIZATIONS=true
+            shift
+            ;;
+        --only-visualizations)
+            ONLY_VISUALIZATIONS=true
             shift
             ;;
         --help)
@@ -98,18 +122,33 @@ while [[ $# -gt 0 ]]; do
 done
 
 # --- Argument Validation ---
-if [ -z "$INPUT_MANIFEST" ] || [ -z "$OUTPUT_DIR" ]; then
-    echo "Error: Missing required arguments."
-    show_help
-    exit 1
+if [ "$ONLY_VISUALIZATIONS" = false ]; then
+    if [ -z "$INPUT_MANIFEST" ] || [ -z "$OUTPUT_DIR" ]; then
+        echo "Error: Missing required arguments."
+        show_help
+        exit 1
+    fi
+elif [ -z "$OUTPUT_DIR" ]; then
+     echo "Error: Missing required argument <output_directory> for --only-visualizations."
+     show_help
+     exit 1
 fi
+
 
 # --- Pipeline Configuration ---
 SELECTED_PROJECTS_DIR="$OUTPUT_DIR/selected_projects"
 SELECTED_REPOS_CSV="$SELECTED_PROJECTS_DIR/selected_repos.csv"
-CLONED_REPOS_CSV="$SELECTED_PROJECTS_DIR/cloned_repos.csv" # New manifest for successful clones
+CLONED_REPOS_CSV="$SELECTED_PROJECTS_DIR/cloned_repos.csv"
 
 # --- Pipeline Execution ---
+
+if [ "$ONLY_VISUALIZATIONS" = true ]; then
+    echo "Starting Daily Activity Visualization Step Only..."
+    run_visualizations
+    echo "✅ Visualizations generated successfully."
+    exit 0
+fi
+
 echo "Starting Daily Activity Analysis Pipeline..."
 echo "Output directory:   $OUTPUT_DIR"
 echo "-------------------------------------------"
@@ -117,7 +156,7 @@ echo "-------------------------------------------"
 if [ "$ANALYSIS_ONLY" = false ]; then
     # --- Step 1: Select Projects ---
     echo "Step 1: Selecting projects from manifest..."
-    SELECT_SCRIPT="productivity/select_projects.py"
+ SELECT_SCRIPT="productivity/select_projects.py"
 
     # Convert comma-separated string to space-separated for the python script
     IFS=',' read -r -a tool_array <<< "$TOOLS"
@@ -133,7 +172,7 @@ if [ "$ANALYSIS_ONLY" = false ]; then
     # --- Step 2: Clone Repositories ---
     echo "-------------------------------------------"
     echo "Step 2: Cloning repositories and generating clean manifest..."
-    CLONE_SCRIPT="productivity/clone_repos.py"
+ CLONE_SCRIPT="productivity/clone_repos.py"
     CLONE_OPTIONS=""
     if [ "$UPDATE_REPOS" = true ]; then
         CLONE_OPTIONS="--update"
@@ -157,7 +196,7 @@ fi
 if [ "$NO_ANALYSIS" = false ]; then
     echo "-------------------------------------------"
     echo "Step 3: Running daily activity analysis on successful clones..."
-    ANALYSIS_SCRIPT="productivity/run_daily_activity_analysis.py"
+ ANALYSIS_SCRIPT="productivity/run_daily_activity_analysis.py"
 
     # The analysis script now uses the manifest of successfully cloned repos
     python3 "$ANALYSIS_SCRIPT" \
@@ -170,9 +209,16 @@ if [ "$NO_ANALYSIS" = false ]; then
         --max-workers "$MAX_WORKERS" \
         --main-branch-only
 
-    echo "-------------------------------------------"
-    echo "✅ Daily Activity Analysis Pipeline finished successfully."
-    echo "Results are in '$OUTPUT_DIR'."
+    # --- Step 4: Generate Visualizations ---
+    if [ "$NO_VISUALIZATIONS" = false ]; then
+        run_visualizations
+        echo "-------------------------------------------"
+        echo "✅ Daily Activity Analysis Pipeline finished successfully."
+        echo "Results are in '$OUTPUT_DIR'."
+    else
+        echo "-------------------------------------------"
+        echo "✅ Daily Activity Analysis finished. Skipping visualizations as requested."
+    fi
 else
     echo "-------------------------------------------"
     echo "✅ Project selection and cloning finished. Skipping analysis as requested."
