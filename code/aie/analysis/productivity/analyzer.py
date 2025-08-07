@@ -28,7 +28,7 @@ class GitProductivityAnalyzer:
             include_merges=False, 
             start_date=start_date, 
             end_date=end_date,
-            filter_orphan_commits=True
+            filter_orphan_commits=False
         )
 
         all_changes = []
