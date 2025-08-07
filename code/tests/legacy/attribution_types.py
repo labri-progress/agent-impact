@@ -1,7 +1,7 @@
 # tests/util/attribution_types.py
 from typing import List, Dict, NamedTuple
 
-from tests.util.churn_types import FileChange, Commit as BaseCommit
+from tests.legacy.churn_types import FileChange, Commit as BaseCommit
 
 # --- Data Classes for Scenarios ---
 

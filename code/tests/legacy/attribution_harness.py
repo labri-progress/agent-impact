@@ -8,8 +8,8 @@ from datetime import timedelta
 from tests.util.git_builder import GitRepoBuilder
 from aie.analysis.productivity.analyzer import GitProductivityAnalyzer
 from aie.git.repository import GitRepository
-from tests.util.attribution_types import AttributionScenario
-from tests.util.churn_types import START_DATE, END_DATE
+from tests.legacy.attribution_types import AttributionScenario
+from tests.legacy.churn_types import START_DATE, END_DATE
 
 def run_attribution_test_scenario(scenario: AttributionScenario, repo_path: str):
     """

@@ -4,13 +4,19 @@ import re
 from typing import List, Dict, Tuple
 from collections import defaultdict
 
-from tests.util.churn_types import ChurnScenario, Commit as ChurnCommit, FileChange as ChurnFileChange, ALICE, BOB
-from tests.util.attribution_types import (
+from tests.legacy.churn_types import (
+    ChurnScenario,
+    Commit as ChurnCommit,
+    FileChange as ChurnFileChange,
+    ALICE,
+    BOB,
+)
+from tests.legacy.attribution_types import (
     AttributionScenario,
     Commit as AttributionCommit,
     AttributionExpectation,
 )
-from tests.util.daily_activity_types import DailyActivityScenario, Commit, FileChange
+from tests.legacy.daily_activity_types import DailyActivityScenario, Commit, FileChange
 
 
 class ScenarioParser:

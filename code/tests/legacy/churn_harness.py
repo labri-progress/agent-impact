@@ -10,7 +10,7 @@ from tests.util.git_builder import GitRepoBuilder
 from aie.analysis.productivity.analyzer import GitProductivityAnalyzer
 from aie.git.repository import GitRepository
 from aie.analysis.productivity.churn import ChurnAnalyzer
-from tests.util.churn_types import (
+from tests.legacy.churn_types import (
     ChurnScenario,
     START_DATE,
     END_DATE,

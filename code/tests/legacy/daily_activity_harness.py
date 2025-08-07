@@ -9,7 +9,7 @@ from typing import List, Dict, Any
 from aie.git.repository import GitRepository
 from aie.analysis.productivity.daily_analyzer import DailyActivityAnalyzer
 from tests.util.git_builder import GitRepoBuilder
-from tests.util.daily_activity_types import DailyActivityScenario
+from tests.legacy.daily_activity_types import DailyActivityScenario
 from aie.io import csv as csv_utils
 
 def run_daily_activity_test_scenario(scenario: DailyActivityScenario, repo_path: str):

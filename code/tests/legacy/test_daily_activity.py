@@ -2,8 +2,8 @@ import pytest
 import os
 import shutil
 import tempfile
-from tests.util.legacy_scenario_parser import ScenarioParser
-from tests.util.daily_activity_harness import run_daily_activity_test_scenario
+from tests.legacy.legacy_scenario_parser import ScenarioParser
+from tests.legacy.daily_activity_harness import run_daily_activity_test_scenario
 
 # --- Test Setup ---
 
