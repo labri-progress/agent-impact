@@ -3,11 +3,14 @@ aider,AI,aider
 Claude,AI,claude
 Copilot,AI,copilot
 openhands,AI,openhands
+openhands-agent,AI,openhands
 devin-ai-integration,AI,devin
 google-labs-jules,AI,jules
 copilot-swe-agent,AI,copilot-swe
 cline,AI,cline
+Cline Evaluation,AI,cline
 junie,AI,junie
+jetbrains-junie,AI,junie
 gru-agent,AI,gru
 cursor,AI,cursor
 gemini-code-assist,AI,gemini
@@ -24,3 +27,5 @@ gemini-cli,AI,gemini
 chatgpt@chatgpt.com,AI,chatgpt
 chatgpt@openai.com,AI,chatgpt
 chatGPT@no-reply.com,AI,chatgpt
+roomote-agent,AI,roo
+roomote,AI,roo
