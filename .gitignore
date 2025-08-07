@@ -1,0 +1,6 @@
+# Pycache files
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+# Cached build files
+*.egg-info/
