@@ -81,7 +81,8 @@ class GitRepository:
         # print(f"    - filter_orphan_commits: {filter_orphan_commits}")
 
         main_branch = self.get_main_branch_name()
-        main_commits_output = self.run_command(['rev-list', f'origin/{main_branch}', '--'])
+        is_remote = len(self.run_command(["remote"]).strip()) > 0
+        main_commits_output = self.run_command(['rev-list', f'origin/{main_branch}' if is_remote else main_branch, '--'])
         main_commits = set(main_commits_output.strip().split('\n')) if main_commits_output else set()
 
         log_command = [
