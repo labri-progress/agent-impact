@@ -1,6 +1,4 @@
 import datetime
-import pytz
-from collections import defaultdict
 from typing import List, Dict
 
 from .dataclasses import ChurnMetrics, LineChange
@@ -25,6 +23,8 @@ class ChurnAnalyzer:
         """
         additions = [c for c in changes if c.change_type == 'added']
         deletions = [c for c in changes if c.change_type == 'deleted']
+
+        my_email = None if len(additions) == 0 else additions[0].author_email
 
         # --- Match additions to deletions to determine survival time ---
         # This improved algorithm correctly handles the "closest predecessor" principle.
@@ -83,13 +83,21 @@ class ChurnAnalyzer:
             ])
             
             churn_ratio = lines_churned / lines_added_in_period if lines_added_in_period > 0 else 0.0
+            lines_deleted_in_period = len(
+                [
+                    c
+                    for c in deletions
+                    if start_date <= c.timestamp <= end_date
+                    and c.author_email == my_email
+                ]
+            )
 
             all_metrics[period_days] = ChurnMetrics(
                 lines_added=lines_added_in_period,
                 lines_deleted=lines_deleted_in_period,
                 lines_churned=lines_churned,
                 lines_stable=lines_stable,
-                churn_ratio=churn_ratio
+                churn_ratio=churn_ratio,
             )
 
         return all_metrics
