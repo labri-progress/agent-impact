@@ -24,6 +24,7 @@ class ChurnAnalyzer:
         additions = [c for c in changes if c.change_type == 'added']
         deletions = [c for c in changes if c.change_type == 'deleted']
 
+        my_name = None if len(additions) == 0 else additions[0].author
         my_email = None if len(additions) == 0 else additions[0].author_email
 
         # --- Match additions to deletions to determine survival time ---
@@ -88,7 +89,7 @@ class ChurnAnalyzer:
                     c
                     for c in deletions
                     if start_date <= c.timestamp <= end_date
-                    and c.author_email == my_email
+                    and c.author_email == my_email and c.author == my_name
                 ]
             )
 
