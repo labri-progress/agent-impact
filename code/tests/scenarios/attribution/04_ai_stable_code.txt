@@ -14,7 +14,7 @@ stable_ai_code
 # --- COMMIT 2 ---
 message: 'feat: unrelated change'
 author: "Alice <human@example.com>"
-days_offset: 30
+days_offset: 50
 metadata:
   category: human
 --- file: unrelated_file.txt ---
