@@ -27,6 +27,7 @@ SHALLOW_SINCE="2024-08-01"
 MAX_WORKERS=$(nproc 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)
 UPDATE_REPOS=false
 ANALYSIS_ONLY=false
+ENSURE_CLONES=false
 CLONED_MANIFEST_PATH=""
 
 # --- Helper Functions ---
@@ -42,6 +43,7 @@ show_help() {
     echo "Options:"
     echo "  --analysis-only          Skip cloning, requires --cloned-manifest."
     echo "  --cloned-manifest <path> Path to a manifest of already-cloned repos."
+    echo "  --ensure-clones          Verify and clone missing repos before analysis."
     echo "  --update-repos           Update existing repositories to their latest version."
     echo "  --shallow-since <DATE>   Shallow clone since a date (default: 2024-08-01)."
     echo "  --max-workers <N>        Number of parallel workers (default: system core count)."
@@ -58,6 +60,10 @@ while [[ $# -gt 0 ]]; do
         --cloned-manifest)
             CLONED_MANIFEST_PATH="$2"
             shift 2
+            ;;
+        --ensure-clones)
+            ENSURE_CLONES=true
+            shift
             ;;
         --update-repos)
             UPDATE_REPOS=true
@@ -152,9 +158,30 @@ fi
 
 echo "-------------------------------------------"
 
-# --- Step 2: Run Classification Analysis ---
-echo "Step 2: Running adoption classification analysis..."
-ANALYSIS_SCRIPT="productivity/run_adoption_classification.py"
+# --- Step 2: (Optional) Ensure All Repositories Are Cloned ---
+if [ "$ENSURE_CLONES" = true ]; then
+    echo "Step 2: --ensure-clones enabled. Verifying all repositories are present..."
+    ENSURE_SCRIPT="adoption/ensure_repos_cloned.py"
+    ENSURED_CLONED_MANIFEST="$OUTPUT_DIR/ensured_clones.csv"
+
+    python3 "$ENSURE_SCRIPT" \
+        "$ANALYSIS_INPUT_MANIFEST" \
+        "$ENSURED_CLONED_MANIFEST" \
+        --clones-dir "$CLONE_DIR" \
+        --max-workers "$MAX_WORKERS"
+    
+    ANALYSIS_INPUT_MANIFEST="$ENSURED_CLONED_MANIFEST"
+    echo "Step 2 complete. Verified manifest is at: $ANALYSIS_INPUT_MANIFEST"
+    echo "-------------------------------------------"
+else
+    echo "Step 2: --ensure-clones not specified. Skipping verification."
+    echo "-------------------------------------------"
+fi
+
+
+# --- Step 3: Run Classification Analysis ---
+echo "Step 3: Running adoption classification analysis..."
+ANALYSIS_SCRIPT="adoption/run_adoption_classification.py"
 
 if [ ! -s "$ANALYSIS_INPUT_MANIFEST" ]; then
     echo "Warning: Input manifest for analysis is empty."
@@ -170,7 +197,7 @@ else
         --max-workers "$MAX_WORKERS"
 fi
 
-echo "Step 2 complete."
+echo "Step 3 complete."
 echo "-------------------------------------------"
 echo "✅ AI Adoption Classification Pipeline finished successfully."
 echo "Final results are in '$FINAL_OUTPUT_CSV'."
