@@ -4,7 +4,7 @@ This document summarizes the key architectural patterns, workflows, and conventi
 
 ## Project Overview
 
-This repository appears to be a data analysis toolkit for software engineering research. The top-level directories (`1-adoption`, `2-productivity`, `3-quality`) suggest a focus on measuring different facets of software development. The scripts are primarily command-line tools designed to gather data from a large number of Git repositories and produce CSV files for further analysis.
+This repository appears to be a data analysis toolkit for software engineering research. The top-level directories (`adoption`, `productivity`, `quality`) suggest a focus on measuring different facets of software development. The scripts are primarily command-line tools designed to gather data from a large number of Git repositories and produce CSV files for further analysis.
 
 ## Core Toolkit: The `aie` Package
 
@@ -48,9 +48,9 @@ The project uses a robust, scenario-based testing strategy to ensure the accurac
 
 ## Key Workflows & Scripts
 
-### 1-Adoption Workflow
+### Adoption Workflow
 
-The scripts in `1-adoption` have been refactored into a sequential data processing pipeline orchestrated by the `run_pipeline.sh` script. This script manages the entire workflow, passing an enriched CSV file from one step to the next.
+The scripts in `adoption` have been refactored into a sequential data processing pipeline orchestrated by the `run_pipeline.sh` script. This script manages the entire workflow, passing an enriched CSV file from one step to the next.
 
 The pipeline consists of the following automated steps:
 
@@ -66,9 +66,21 @@ The pipeline consists of the following automated steps:
 
 6.  **`create-comparison-report.py`**: The final step, which takes the enriched data from step 4 and a separate, richer CSV of repository metrics (e.g., stars, forks). It produces a detailed PDF report (`comparison_report.pdf`) that statistically compares projects that adopt the target tools vs. those that do not, analyzing differences in popularity, activity, and maturity. It also generates a summary CSV of all statistical results.
 
-### 2-Productivity Workflow
+### Adoption Classification Workflow
 
-The `2-productivity/run_productivity_pipeline.py` script orchestrates a productivity analysis. For each repository, it:
+Separate from the main adoption pipeline, the `run_adoption_classification_pipeline.sh` script provides a focused workflow for classifying repositories into detailed AI adoption levels. It combines file-based metrics with a deep analysis of commit history to generate a final classification for each project.
+
+The pipeline is orchestrated as follows:
+
+1.  **Prepare Initial Manifest**: The pipeline starts with a manifest of repositories. This can be generated via the main adoption workflow or provided directly. In `--analysis-only` mode, it merges a file-metrics manifest with a pre-existing clone manifest. In standard mode, it runs `productivity/clone_repos.py` to perform an initial clone or update of the repositories.
+
+2.  **Ensure Clones (Optional)**: A key feature of this pipeline is its robustness. If the `--ensure-clones` flag is provided, the pipeline executes the `adoption/ensure_repos_cloned.py` script. This script iterates through the manifest, checks if each repository has a valid local clone, and clones any that are missing. This guarantees that the analysis step has all the data it needs, even if the initial cloning step was incomplete. This step is crucial for making the pipeline resilient to failures and for running analysis on manifests that have not been fully pre-processed.
+
+3.  **Run Classification Analysis**: The final step runs `adoption/run_adoption_classification.py`. This script analyzes the commit history of each cloned repository, identifies AI-authored commits using pattern matching, and combines this data with the file-based metrics from the manifest to assign a final adoption level (e.g., "Pervasive", "Commit-Driven", "Experimental"). The script was recently improved to robustly handle repositories that were newly cloned in Step 2 and may be missing file-based metrics.
+
+### Productivity Workflow
+
+The `productivity/run_productivity_pipeline.py` script orchestrates a productivity analysis. For each repository, it:
 1.  Clones the repository.
 2.  Classifies commits into categories (e.g., AI, bot, human).
 3.  Analyzes the commit history to calculate productivity metrics.
