@@ -1,5 +1,7 @@
 # Gemini Project Context
 
+> _This document was last updated on August 9, 2025._
+
 This document summarizes the key architectural patterns, workflows, and conventions of the `agent-impact` repository.
 
 ## Project Overview

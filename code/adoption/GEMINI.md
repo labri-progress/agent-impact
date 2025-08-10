@@ -1,5 +1,7 @@
 # `adoption` Package Documentation
 
+> _This document was last updated on August 9, 2025._
+
 This document provides a detailed overview of the scripts within the `adoption` directory. These tools are designed to measure the adoption of specific development tools and practices across a large number of software projects.
 
 ## Overview

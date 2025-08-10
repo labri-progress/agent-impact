@@ -1,5 +1,7 @@
 # Testing Strategy Documentation
 
+> _This document was last updated on August 9, 2025._
+
 This document provides a detailed overview of the scenario-based testing strategy used in the `agent-impact` repository.
 
 ## Overview

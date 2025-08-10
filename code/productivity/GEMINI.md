@@ -1,5 +1,7 @@
 # `productivity` Package Documentation
 
+> _This document was last updated on August 9, 2025._
+
 This document provides a detailed overview of the scripts within the `productivity` directory. These tools are designed to analyze developer productivity across software projects, with a focus on metrics like code churn, daily activity, and commit classifications.
 
 ## Overview

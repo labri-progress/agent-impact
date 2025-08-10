@@ -1,5 +1,7 @@
 # `aie` Package Documentation
 
+> _This document was last updated on August 9, 2025._
+
 This document provides a detailed overview of the `aie` package, which serves as the core, reusable toolkit for all data analysis in the `agent-impact` repository.
 
 ## Overview
