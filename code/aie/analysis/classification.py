@@ -106,6 +106,11 @@ def classify_commit_worker(commit: Dict) -> Tuple[str, str, str]:
     if bot_match:
         # print(f"  [WORKER-DEBUG] -> Classified {commit_hash[:7]} as BOT: {bot_match}")
         return (commit_hash, bot_match[0], bot_match[1])
+    
+    heuristic_ai_match = guess_ai_commit_match(commit)
+    if heuristic_ai_match:
+        # print(f"  [WORKER-DEBUG] -> Classified {commit_hash[:7]} as AI-heuristic: {heuristic_ai_match}")
+        return (commit_hash, heuristic_ai_match[0], heuristic_ai_match[1])
 
     # Default if no patterns match
     return (commit_hash, "human", "")
@@ -171,3 +176,11 @@ def classify_repository_commits(repo_path: str, ai_patterns_data: list, bot_patt
     # --- END DEBUG ---
 
     return final_results
+
+
+def guess_ai_commit_match(commit: Dict) -> tuple[str, str] | None:
+    #TODO: implement
+    message = commit.get("message", "")
+    if len(message) > 1000 or "🤖" in message:
+        return ("AI", "message")
+    return None
