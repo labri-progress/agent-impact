@@ -22,9 +22,7 @@ class DiffProcessor:
             parent_hash = commit_data['parents'][0] if commit_data['parents'] else None
             
             # The get_raw_diff_tree method now centralizes the diff command logic.
-            # Note: The 'detect_renames' flag is not currently supported by get_raw_diff_tree.
-            # This would require an enhancement to GitRepository if needed.
-            diff_output = repo.get_raw_diff_tree(commit_data['hash'], parent_hash)
+            diff_output = repo.get_raw_diff_tree(commit_data['hash'], parent_hash, detect_renames=detect_renames)
             
             return self._parse_diff_text(diff_output, commit_data, category)
 

@@ -375,7 +375,7 @@ class GitRepository:
             branch_name = self.get_main_branch_name()
         self.run_command(['pull', remote_name, branch_name])
 
-    def get_raw_diff_tree(self, commit_hash: str, parent_hash: Optional[str] = None) -> str:
+    def get_raw_diff_tree(self, commit_hash: str, parent_hash: Optional[str] = None, detect_renames: bool = False) -> str:
         """
         Gets the raw diff-tree output for a commit.
 
@@ -386,7 +386,9 @@ class GitRepository:
         Returns:
             The raw string output of the git diff-tree command.
         """
-        command = ['diff-tree', '--patch', '--no-commit-id', '-r']
+        command = ["diff-tree", "--patch", "--no-commit-id", "-r"]
+        if detect_renames:
+            command.append("--find-renames")
         if parent_hash:
             command.extend([parent_hash, commit_hash])
         else:
