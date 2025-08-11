@@ -63,6 +63,7 @@ class DiffProcessor:
             a_path, b_path, old_path = None, None, None
             is_binary, is_new, is_deleted, is_renamed = False, False, False, False
 
+            i = 0
             for line in lines[:10]:  # Check more lines for rename info
                 if line.startswith('--- a/'):
                     a_path = line[6:]
@@ -72,6 +73,8 @@ class DiffProcessor:
                     is_binary = True
                 elif line.startswith('new file mode'):
                     is_new = True
+                    parts = lines[i - 1].split(" ")
+                    a_path, b_path = parts[-2][2:], parts[-1][2:]
                 elif line.startswith('deleted file mode'):
                     is_deleted = True
                 elif line.startswith('rename from'):
@@ -79,7 +82,7 @@ class DiffProcessor:
                     old_path = line[12:]
                 elif line.startswith('rename to'):
                     b_path = line[10:]
-
+                i += 1
             if is_renamed:
                 status = FileChangeStatus.RENAMED
                 file_path = b_path
