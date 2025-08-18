@@ -20,6 +20,7 @@ class LineChange:
     timestamp: datetime.datetime
     file_path: str
     line_number: int
+    src_line_number: int
     content_hash: str
     change_type: str  # 'added' or 'deleted'
     author: str

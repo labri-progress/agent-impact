@@ -341,7 +341,7 @@ class DiffProcessor:
                 src_ln, match_content = del_hunk
                 # print("MATCHED: ", content, "WITH:", match_content)
                 dst_lc = self._create_line_change(
-                    commit_data, file_path, dest_ln, content, category, "moved"
+                    commit_data, file_path, dest_ln, content, category, "moved", src_ln=src_ln
                 )
                 changes.append(dst_lc)
 
@@ -359,7 +359,7 @@ class DiffProcessor:
         return changes
 
 
-    def _create_line_change(self, commit_data: dict, path: str, line_num: int, content: str, category: str, change_type: str) -> LineChange:
+    def _create_line_change(self, commit_data: dict, path: str, line_num: int, content: str, category: str, change_type: str, src_ln: int = 0) -> LineChange:
         """Factory method to create a LineChange object."""
         return LineChange(
             commit_hash=commit_data['hash'],
@@ -370,5 +370,6 @@ class DiffProcessor:
             change_type=change_type,
             author=commit_data['author'],
             author_email=commit_data['email'],
-            category=category
+            category=category,
+            src_line_number=src_ln
         )

@@ -52,17 +52,29 @@ class ProcessorHarness(ScenarioHarness):
         for result in diff_results:
             added_lines = [lc for lc in result.line_changes if lc.change_type == 'added']
             removed_lines = [lc for lc in result.line_changes if lc.change_type == 'deleted']
+            moved_lines = [
+                lc for lc in result.line_changes if lc.change_type == "moved"
+            ]
             
-            aggregated_results.append({
-                "file_path": result.file_path,
-                "added_lines": len(added_lines),
-                "removed_lines": len(removed_lines),
-                "is_new_file": result.status == FileChangeStatus.ADDED,
-                "is_deleted_file": result.status == FileChangeStatus.DELETED,
-                "is_renamed_file": result.status == FileChangeStatus.RENAMED,
-                "added_line_numbers": sorted([lc.line_number for lc in added_lines]),
-                "removed_line_numbers": sorted([lc.line_number for lc in removed_lines]),
-            })
+            aggregated_results.append(
+                {
+                    "file_path": result.file_path,
+                    "added_lines": len(added_lines) + len(moved_lines),
+                    "removed_lines": len(removed_lines) + len(moved_lines),
+                    "moved_lines": len(moved_lines),
+                    "is_new_file": result.status == FileChangeStatus.ADDED,
+                    "is_deleted_file": result.status == FileChangeStatus.DELETED,
+                    "is_renamed_file": result.status == FileChangeStatus.RENAMED,
+                    "added_line_numbers": sorted(
+                        [lc.line_number for lc in added_lines]
+                        + [lc.line_number for lc in moved_lines]
+                    ),
+                    "removed_line_numbers": sorted(
+                        [lc.line_number for lc in removed_lines]
+                        + [lc.src_line_number for lc in moved_lines]
+                    ),
+                }
+            )
             
         return aggregated_results
 

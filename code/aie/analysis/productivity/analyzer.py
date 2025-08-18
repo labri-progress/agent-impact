@@ -51,6 +51,7 @@ class GitProductivityAnalyzer:
         # Separate additions and deletions for attribution logic
         additions = [c for c in all_changes if c.change_type == 'added']
         deletions = [c for c in all_changes if c.change_type == 'deleted']
+        changes = [c for c in all_changes if c.change_type == "changed"]
 
         # Group additions by author
         additions_by_author = defaultdict(list)
@@ -58,13 +59,19 @@ class GitProductivityAnalyzer:
             author_key = f"{c.author} <{c.author_email}>"
             additions_by_author[author_key].append(c)
 
+        # Group changes by author
+        changes_by_author = defaultdict(list)
+        for c in changes:
+            author_key = f"{c.author} <{c.author_email}>"
+            changes_by_author[author_key].append(c)
+
         # --- Correctly handle attribution ---
         # For each author, their churn is calculated based on THEIR additions
         # and ALL deletions that occurred in the repository.
         metrics = []
         for author, author_additions in additions_by_author.items():
             # The churn analyzer needs all deletions to correctly attribute churn
-            changes_for_author = author_additions + deletions
+            changes_for_author = author_additions + deletions + changes_by_author[author]
             
             churn_metrics_by_period = self.churn_analyzer.calculate_churn_metrics(
                 changes=changes_for_author,
