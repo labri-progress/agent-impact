@@ -155,6 +155,7 @@ class GitRepository:
     def get_commit_stats(self, include_merges: bool = False, start_date: Optional[datetime] = None, end_date: Optional[datetime] = None, all_branches: bool = True, filter_orphan_commits: bool = False) -> List[Dict]:
         """
         Gets commit statistics, including lines added and removed.
+        Does everything of get_commits_info but with added lines and removed.
         """
         log_command = [
             'log', '--pretty=format:"%H|%P|%an|%ae|%ad"', '--shortstat', '--date=iso']

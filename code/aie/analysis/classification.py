@@ -6,6 +6,7 @@ import os
 from aie.git.repository import GitRepository
 from aie.analysis.filters import CommitFilter
 from aie.utils.parallel import run_parallel
+from aie.analysis.ai_commit_heuristics import guess_ai_commit_match
 
 # --- Globals for worker processes ---
 # These are initialized in the main process and inherited by workers.
@@ -137,7 +138,7 @@ def classify_repository_commits(repo_path: str, ai_patterns_data: list, bot_patt
     compiled_bot_patterns, bot_group_mapping = compile_patterns_with_names(
         bot_patterns_data)
 
-    all_commits = repo.get_commit_info(
+    all_commits = repo.get_commit_stats(
         all_branches=not main_branch_only, include_merges=False)
 
     # print(
@@ -178,9 +179,3 @@ def classify_repository_commits(repo_path: str, ai_patterns_data: list, bot_patt
     return final_results
 
 
-def guess_ai_commit_match(commit: Dict) -> tuple[str, str] | None:
-    #TODO: implement
-    message = commit.get("message", "")
-    if len(message) > 1000 or "🤖" in message:
-        return ("AI", "message")
-    return None
