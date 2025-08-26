@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-sbalci/jjstatsplot,11,closed,True,codex/prepare-vignettes-for-jjstatsplot,codex,2025-05-26T09:08:43Z,1,71bc6b38f0de07f43d8caf093ca4877ef6435a23
-sbalci/jjstatsplot,10,closed,True,codex/replace-'parameteric'-with-'parametric',codex,2025-05-21T10:40:22Z,1,b5bd1543538d4b3b6a3ce1c9fa4bac055d68d41a

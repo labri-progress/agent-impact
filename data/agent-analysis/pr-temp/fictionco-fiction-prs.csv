@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-fictionco/fiction,301,closed,True,add-claude-github-actions-1751540810256,,2025-07-03T11:07:08Z,2,7fad3b6f23d1bb6d807415ffdc89781eb0c30629;d1a6ab3593b33e21b48f3ac7ddaa0abf9df7a705
-fictionco/fiction,298,closed,True,dev,,2024-06-01T12:05:41Z,1,a6df54f60d331c9981f903b6769bac49f43c30f2

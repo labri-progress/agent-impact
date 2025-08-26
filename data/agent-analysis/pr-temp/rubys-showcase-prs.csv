@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-rubys/showcase,2,open,False,upgrade-rails-ruby-tailwind,,2025-08-01T19:14:34Z,3,8df6c207b102f19ab5c2ba92bfa4355f6dad2327;955af658bdc8c05f658c9a2ffd3027ac1e0cd9a5;5738869f3faea414046c4f6725d47671e28ba5ed

@@ -1,7 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-kako-jun/diffx,10,closed,True,feature/unix-diff-compatible-directory-comparison,,2025-07-12T09:32:15Z,4,bf20947dd1708d8c2668c04f0bf84df6090ee8c2;da0fe2d76549e0e1e55a5c280b9732b6b803d96e;ad8eb611c5625035380488ddcaa72204894b4913;8068430413b132f0eb64a19939b73d03d93426aa
-kako-jun/diffx,8,closed,True,feature/enhance-verbose-output,,2025-07-12T09:14:36Z,2,bf20947dd1708d8c2668c04f0bf84df6090ee8c2;da0fe2d76549e0e1e55a5c280b9732b6b803d96e
-kako-jun/diffx,6,closed,True,feature/replace-debug-with-verbose,,2025-07-12T05:30:46Z,2,4620e8ffdfa44c37a9c518100492c4b54b9cae0b;a455efe94b060b16947f40ea3fae0358bcd9a44f
-kako-jun/diffx,4,closed,True,feature/document-consistency-issue,,2025-07-11T17:15:19Z,6,51a9f4322468d23e2d687b8569864ece23629911;cba3717080be4af48658a07067bab6f543d6582f;39eed3e5addbffc95740c8891b443e7cc10ce9ca;c2933262d4e2c2d6742d7c3f2b6f6ed5921e9d63;d286bc9e22e74aa7d8dad927b25aa89555d19c29;d9eb4e148092f20e5508aee908af9b6e3e8f350d
-kako-jun/diffx,2,closed,True,feature/remove-optimize-flag,,2025-07-11T16:28:01Z,6,0265b36c8eb95442c1f4f39c3a553c1dbc0c1bda;890ab0f441a1d4cf0a8b8aa178db41de5432e860;d00eebc36115500b571ccad2c4e4c8ccd3d14795;a0409aa32b37d5b542e855ee1c178d1ea5af8d4b;9a03631e0a12f55213c05c0bd74e4d2674d5a3fc;9d77b30162079fef1b5f9c4a17b90810e59edf97
-kako-jun/diffx,1,closed,True,feature/test-github-flow,,2025-07-11T15:39:37Z,2,c93b7bb69f30670de946e15cf8b0bf836f2f5f39;8c9202050faac358b85ec23cedaf92f82bb770a7

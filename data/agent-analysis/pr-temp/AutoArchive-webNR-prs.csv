@@ -1,6 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-AutoArchive/webNR,5,closed,True,dependabot/npm_and_yarn/next-15.2.4,dependencies;javascript,2025-06-13T17:32:44Z,1,e07aeae95a6e139e941d0f1dee0d5e6869f62686
-AutoArchive/webNR,4,closed,True,dependabot/npm_and_yarn/tar-fs-2.1.3,dependencies;javascript,2025-06-03T07:52:56Z,1,9ae70549f1b567f84aed2a482d22e6f6aebe9106
-AutoArchive/webNR,3,closed,True,dependabot/npm_and_yarn/next-15.2.4,dependencies;javascript,2025-05-15T17:04:25Z,1,6f205716ec91a94b432cf8191496b8a677ebf7a3
-AutoArchive/webNR,2,closed,False,dependabot/npm_and_yarn/tar-fs-2.1.2,dependencies;javascript,2025-03-28T23:56:20Z,1,dcd3fb0a8916d5b92a1269bd5074ebd4e0ab7d7e
-AutoArchive/webNR,1,closed,False,dependabot/npm_and_yarn/next-15.2.3,dependencies;javascript,2025-03-21T17:47:32Z,1,08d70fdc22610bb26951a36a3a66dd9e3521e8c6

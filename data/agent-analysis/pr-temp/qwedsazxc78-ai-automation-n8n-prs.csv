@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-qwedsazxc78/ai-automation-n8n,1,closed,True,claude-code,,2025-07-20T09:02:52Z,5,6d08a4fe7d7d3a95596643b6ca0f8b3c33bc7075;e525a9a99403d027e1cdeffae6fc2881ec803f9d;a87039ec21e6202c270d1a13827a2eab7a1e8947;2db27f37c44510de1775b08fc6895f767c6ef30e;e10e7749eb02bfc740d5d8ed1e9f5b4fc18a5b64

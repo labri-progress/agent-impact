@@ -1,5 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-phil65/LLMling,4,closed,False,dependabot/github_actions/astral-sh/ruff-action-3,dependencies,2024-12-23T23:04:42Z,1,fa7f72b47f933becf1e8ab8d7684e5b5dc4215bc
-phil65/LLMling,3,closed,False,dependabot/github_actions/astral-sh/setup-uv-5,dependencies,2024-12-23T23:04:40Z,1,8c57f08599a16fcd44097c9c25cc681ec711e3cf
-phil65/LLMling,2,closed,False,dependabot/github_actions/astral-sh/ruff-action-2,dependencies,2024-11-25T22:28:01Z,1,92cbd862edd081588be674f91f3598e89ddd25c7
-phil65/LLMling,1,closed,False,dependabot/github_actions/astral-sh/setup-uv-4,dependencies,2024-11-23T23:28:12Z,1,e144999ff8c61982282265b2221c0318040cbeec

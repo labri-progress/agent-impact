@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-yysun/apprun,151,closed,True,copilot/fix-31a64500-6270-4be6-b5cb-ca919116af57,,2025-07-26T12:42:22Z,2,f26a615d5edc29d43c25df7f0a099db274055aa2;9f75eaa6c76f7ac3b4c179f0f4820c79be1b0f5d
-yysun/apprun,150,closed,True,copilot/fix-2fcffbc1-323a-4348-bb19-ac8f64d7b805,,2025-07-24T19:33:38Z,3,8c245f044597869a237c6ded9f433b0e826c072c;02c889f1af973dbc2a01732583beece55de49cc9;ee755bdc354b8f0a53a3f18c88db4be0907eaafb
-yysun/apprun,148,closed,True,copilot/fix-7e43f4f8-e565-4b01-8e21-b17d2a6e8928,,2025-07-20T17:44:27Z,1,e7855b6ecc36d36f9166bf7b5b424833957d70e3

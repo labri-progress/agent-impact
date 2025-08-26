@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-kirxkirx/vast,17,closed,True,feat/comet_finder,,2025-01-16T17:40:06Z,2,ec42cada6e619a53e44705565b8e1541b31cd9ce;74690658cf59cb025d273b6e71a9202e7fa041f2
-kirxkirx/vast,16,closed,True,master,,2024-10-30T20:23:45Z,2,1f94d20f510a53386ae887310e9c19ee9f182fd1;e474d39e8efecd7529112b8a6eafd28d854aa913
-kirxkirx/vast,15,closed,True,master,,2024-10-25T19:47:23Z,1,f6aada84ec40834833e9e1f88186a2c0a918ec96

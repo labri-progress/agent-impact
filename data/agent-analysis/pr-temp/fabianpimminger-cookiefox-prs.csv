@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-fabianpimminger/cookiefox,8,closed,False,main,,2024-02-09T17:45:00Z,4,2d3ae179baa9be81145a14fa9acac465ee184c71;56dd28acbf993c609583d61a4def93dfec6c30ad;8c269d49b13891a82c910910da62a08d18d34d47;bbc320e03cd4b32f618548c6012d23fd035d39b8

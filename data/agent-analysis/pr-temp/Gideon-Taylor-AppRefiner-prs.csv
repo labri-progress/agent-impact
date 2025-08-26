@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Gideon-Taylor/AppRefiner,13,closed,True,preserve_folding,,2025-05-17T13:36:37Z,2,44377f18e82aeab54a1cac60c1f6fc1bd56107f5;fa4151ebe53e75110d87b8e605e9dac2a7444c73

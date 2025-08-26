@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-lsoft/FreeAIr,31,closed,False,add-chinese-readme-2,,2025-07-29T04:57:50Z,1,ce758b04cf0a5edb05b09034262d8316da5aaee1
-lsoft/FreeAIr,30,closed,True,main,,2025-07-27T00:44:48Z,4,594313013c4254d0225bffce04f38dd7ccf7d115;9ccd3d5b743642c7ddfc9bf69ae19bdacca48d01;504d157ed12bb8cd9b62b2a44cf8ea1a67c8d952;95a5fe319bb782b66a10a5eb77613e4d8ba8824e

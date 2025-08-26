@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-ntppool/monitor,7,closed,True,additional-debian-accepted-dependencies,,2025-07-24T21:14:27Z,1,896b16d50d7bf1ff925374fc9a09ec6f786b425f
-ntppool/monitor,6,closed,True,rv64,,2025-07-10T09:31:09Z,1,caa8a1e1dbfaca39b42f9933ec44ae647c2a8f83

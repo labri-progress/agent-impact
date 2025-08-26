@@ -1,6 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Kentico/community-portal,9,closed,True,hotfix/spelling,,2024-10-17T21:33:11Z,1,13020aafb9dfb41dbeba642b9befbfbaa74a4e6a
-Kentico/community-portal,8,closed,True,feature/question-submit-confirmation,,2024-08-21T20:40:29Z,1,dfa0f6ad58168600de0b07ed4747b94e92fa9bb0
-Kentico/community-portal,5,closed,True,fix/member-join-date-formatting,,2024-05-15T21:45:25Z,2,2983633055e8f20a2e496f0418b66313cdacd391;bfabc3d1b2de76636460c4ec1c5a7f799f3983f5
-Kentico/community-portal,4,closed,True,fix/ci,,2024-02-14T14:54:16Z,2,0d2d3b2ad1eb88116bc9909a5e8047ef132a3fc3;79eb78fdbfc8202d213f48e0179015a0c7e6932d
-Kentico/community-portal,3,closed,True,fix/add-request-localization-middleware,,2024-02-09T20:37:19Z,7,8c40aa0334732f72782bc16f2df745b814b29e5d;7429fc1cf2a8747bedda2e976cc7dae60a5c8e6c;a9135af7a8367dcffcc209dd79db9645436236a8;e60dcb87b47150e32366584d438a57641ff67fa8;aaee0f5c1880d2d4c88159defe77a039b1278502;3893e7770e9201c40678adb9f0dd229a11771ac9;d8ceb3fe728b2880cbd040700124cdce30a2424f

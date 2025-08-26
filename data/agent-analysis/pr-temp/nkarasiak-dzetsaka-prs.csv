@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-nkarasiak/dzetsaka,42,closed,True,master,,2025-07-15T13:11:34Z,2,0a6c57ec2b9de3f5dcf894188fc67b08aff2bbf8;27848bfe310c4d83e40c16635a02ace8f81e1c80

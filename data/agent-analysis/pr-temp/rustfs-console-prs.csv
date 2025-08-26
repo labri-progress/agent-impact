@@ -1,9 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-rustfs/console,11,closed,True,fix/hardcoded-titles-and-language-switcher,,2025-07-29T15:29:42Z,1,0f5dd40b9d0fa41af6d0ed8a8cbcd031664b7773
-rustfs/console,10,closed,True,main,,2025-07-24T18:04:03Z,5,20a652243bf87c15f78bc7f2d192ba9f7705f155;19bd931a2c009487bcb42e9886d923dd21682a48;ce01ea30c8f3a0259180d92adef38db63a214016;d154025d344a3e013bf742e165a4560d88e57838;e04e18a63bec852cab8d2548b1c243acfe85d5c5
-rustfs/console,9,closed,True,fix/i18n-synchronization-and-translations,,2025-07-23T19:30:57Z,1,aaa20f63124fa450f641b93f856883501b2a3eaf
-rustfs/console,8,closed,True,fix/copy-btn,,2025-07-21T12:50:31Z,1,bc686b898bf64a3b41472ee9d54e02f6493a0c8f
-rustfs/console,7,closed,True,fix/bucket-policy-404,,2025-07-20T10:57:27Z,1,9eee7c9159b90eca20ac0a7923da88becf474c82
-rustfs/console,4,closed,True,feat/resume,,2025-07-15T07:57:50Z,3,ebc5ccd5eca1bbbc8a6b07d5ae13c0b3321994d8;d81f857c0b16c2d629ef23c38ff9ea3527755649;0162a54d7615fd6391bfc3e4f886cc1a1143a9e3
-rustfs/console,2,closed,True,base-route,,2025-07-10T15:20:33Z,3,6630b51b34616d957adc8f0ec8da939ec47cd1d7;69132b03eea9515679066e98a24bc921a098fb8b;35449cb33350fd199c0f0e47a4d035cdf1eabf6a
-rustfs/console,1,closed,True,fix/server,,2025-07-09T02:32:59Z,3,79172275f7bd61de09501def8ab1691c22b2050e;c3039c7269e1f7ca380e3b45afbac8dda565b8da;3af9615d1090592eae7d4a601330c864ebc3754a

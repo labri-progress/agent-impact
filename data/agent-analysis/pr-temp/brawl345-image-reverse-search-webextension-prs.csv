@@ -1,8 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-brawl345/image-reverse-search-webextension,85,closed,False,master,,2025-07-14T15:17:41Z,1,af648d740c55e074afe1a4f9be929e4cc85462e2
-brawl345/image-reverse-search-webextension,81,closed,False,dependabot/npm_and_yarn/esbuild-0.25.0,dependencies,2025-02-12T01:36:40Z,1,57dd92ade83c958a8337daa58884b5388b7b8c50
-brawl345/image-reverse-search-webextension,79,closed,False,dependabot/npm_and_yarn/vite-5.4.14,dependencies,2025-01-22T06:41:24Z,1,ce86d9a44fac9660e0bf60d7a4930ae6e1c7bbe8
-brawl345/image-reverse-search-webextension,77,closed,True,dependabot/npm_and_yarn/vite-5.4.7,dependencies,2024-09-24T04:16:21Z,1,7b97efd29456a44a2c4c0c8a0c4a7244942b3807
-brawl345/image-reverse-search-webextension,76,closed,True,dependabot/npm_and_yarn/rollup-4.22.4,dependencies,2024-09-24T03:53:57Z,1,eddc42fdaf001024ebc1cc323c126559f3f7a2ee
-brawl345/image-reverse-search-webextension,75,closed,False,dependabot/npm_and_yarn/vite-5.4.6,dependencies,2024-09-17T18:53:21Z,1,dd2ae4243c2c662772872d678d33d3dacaa69ef8
-brawl345/image-reverse-search-webextension,74,closed,True,dependabot/npm_and_yarn/svelte-4.2.19,dependencies,2024-08-30T17:40:43Z,1,a36ee78480bf7784e0af7ec842007fe69d27577c

@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-CatMuse/HiNote,37,open,False,master,,2025-04-07T08:17:09Z,2,9fc3cd62df2c4cf35770a8d74c6f091b3e71c4e5;6b5bd160ea6cbf3d162bb290178c217d466aaf2c

@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-LadislavSopko/cvm,6,closed,True,issues-07-2025,,2025-07-28T13:38:21Z,5,34529d12e1c9970611142a4b4e6a34c0e59a6c6d;7fb19c717d13a2276401a8a1e150b19e07c9b41d;5af837c81b6b75aa9b149476a37ebe0bb1528b00;e16105ef0e95edd3bb7d777d9e3664f0a5d88e6d;1c1dd8305f6e4099094eb0006bc1824aef488fa9

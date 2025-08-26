@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Viir/bots,89,closed,False,dependabot/nuget/explore/2019-08-09.simple-bot-framework/dotnet-windows-bot-interface/System.Drawing.Common-4.7.2,dependencies;.NET,2025-05-26T06:48:34Z,1,1b0ea997467278fcdb0eebeb555652e6300b2028

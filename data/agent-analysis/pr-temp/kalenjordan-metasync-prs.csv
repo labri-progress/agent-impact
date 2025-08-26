@@ -1,8 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-kalenjordan/metasync,7,closed,True,codex/check-.cursor/rules-for-outdated-entries,codex,2025-05-21T17:36:21Z,1,5a3a7c3aade54a1c10c7f5ccd707849d4c93284c
-kalenjordan/metasync,6,closed,True,codex/refactor-private-methods-to-startsection/endsection,codex,2025-05-21T17:35:15Z,1,e918579b038ee144260d8d952e3b34d4fdd9d9f3
-kalenjordan/metasync,5,closed,True,codex/change-metaobject-to-metaobjects-in-definitions-command,codex,2025-05-21T16:32:47Z,1,2016f5a26484af053bdfe18369ef11964553a4db
-kalenjordan/metasync,4,closed,False,master,,2025-05-19T21:16:29Z,1,4b3722fc346d1128c2a792dcac29a535ed3163a0
-kalenjordan/metasync,3,closed,True,codex/add-more-examples-to-readme,codex,2025-05-18T16:36:18Z,1,ef5a74934fd81b4aafcc28f4793223deb95992e2
-kalenjordan/metasync,2,closed,True,codex/normalize-graphql-file-names,codex,2025-05-18T16:36:13Z,1,2ba50621a38e88bb3a250c995d31d89a922c2137
-kalenjordan/metasync,1,closed,True,codex/update-readme-with-current-commands-and-options,codex,2025-05-18T16:13:53Z,1,70a54336ee749556af57782e7f84df5efd929657

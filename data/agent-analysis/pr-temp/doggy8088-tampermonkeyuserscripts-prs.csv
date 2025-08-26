@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-doggy8088/tampermonkeyuserscripts,15,closed,True,main,,2024-11-18T12:22:14Z,4,d15a5edfdb7cf08e74f4ad2035e9e32ce373dea2;eaff1a124bdaf37347ba16f6673702887d53c344;a3d650abe3ae6a6359f88ec8b30ff733f29de817;e8446e7c99ae85deb1a8c28a6a0ef3587fe8f6ed
-doggy8088/tampermonkeyuserscripts,14,closed,True,fix/Language-Switcher-Mac-AltS-issue,,2024-02-27T10:56:07Z,1,f72df71cb417b017dfd26e61839a6defc3df41fc

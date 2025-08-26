@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-eindex/logseq-memos-sync,34,open,False,dependabot/npm_and_yarn/axios-1.11.0,dependencies;javascript,2025-07-23T17:08:06Z,1,3f1a31ddf0a9488df0734a2d54a9bbcd7f04da4c
-eindex/logseq-memos-sync,33,open,False,dependabot/npm_and_yarn/form-data-4.0.4,dependencies;javascript,2025-07-22T12:18:54Z,1,ebb0297d78872be36e8e7838f118a4c2e0d085e8
-eindex/logseq-memos-sync,32,closed,True,fix-sync-issues,released,2025-07-04T19:26:50Z,5,6612ecd019336bc71d23e796929dcd93d9463c91;18462f3f2e43c61a88a749eb08da8286d7b3af94;907f26483ffa6fb4068404585dfe1f8483a5cf89;39f9d2e28a59cf8cbfed4e0eece8db52bb61471c;8bb87abf661a9ca4501ead69e0adf1dbc49b2083

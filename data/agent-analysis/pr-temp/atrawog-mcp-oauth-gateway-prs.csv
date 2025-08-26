@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-atrawog/mcp-oauth-gateway,1,closed,True,add-claude-github-actions-1750719529528,,2025-06-23T23:00:28Z,2,7d1992530fa02061ef19988dce4e0b6a57adb502;3769a5aff90e8de59919604c2c84faa78692f614

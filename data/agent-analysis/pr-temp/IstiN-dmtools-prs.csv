@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-IstiN/dmtools,3,open,False,pr-review-comment-by-ai,,2025-03-28T14:50:19Z,2,e11dc0580203bdc01b094355cf75ca1fe25e8672;c93cbd28480ef5691717826a7769b647d3bc4c63
-IstiN/dmtools,2,closed,False,feature/PRESALE_EXCEL,,2024-07-04T04:26:02Z,3,4b118d49f7fd583536d1974a7f73a773b2c56223;d83a895dc1ca2a2fadc039020bac11f751eca835;12ca9c08c77c2e1f1b2b72e09acd004b632da3e9
-IstiN/dmtools,1,closed,True,feature/JAR_BUILDER,,2024-06-11T18:01:42Z,1,3f03c60c935f016aa965540c24239a3e487bb5cd

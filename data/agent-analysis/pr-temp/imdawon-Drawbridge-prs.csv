@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-imdawon/Drawbridge,6,closed,True,outbound,,2024-07-06T23:16:50Z,6,77cac1a2757fa1d8f721eacc56ec0ee6b302ccc9;a453b545e405aa338be923f24e4eddb76efd8cb7;49b549025f2cceaf14e3a71684a4c7315fd31c4e;c2810c10a1605864a9df7225c321362e2b74b869;bdb9b4de8e504a936ad48130cce26f75827a1263;b959f2159a29167f3e290740f9f61d0f37bf6e20
-imdawon/Drawbridge,4,closed,True,improve-events,,2024-04-16T03:28:01Z,1,4d357a9337348659c88e028a8c08d233c78e973f

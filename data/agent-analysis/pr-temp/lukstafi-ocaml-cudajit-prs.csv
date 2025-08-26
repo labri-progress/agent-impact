@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-lukstafi/ocaml-cudajit,7,closed,True,win-test,,2025-04-07T09:54:52Z,1,19cf8099af5186452ab381b6f08e31ed5c76265a

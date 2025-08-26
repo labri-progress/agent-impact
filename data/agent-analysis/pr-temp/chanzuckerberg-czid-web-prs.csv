@@ -1,6 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-chanzuckerberg/czid-web,3400,open,False,feature/update-npm-version,,2025-06-23T16:05:46Z,1,e61ebc07de353fb5fc25cde6495ad2a2e334a4b0
-chanzuckerberg/czid-web,3399,closed,False,feature/update-npm-version,,2025-06-23T15:41:14Z,2,15c08745c3249a60cee45b2f062391ef9a4dfd2d;40f64990606086d3da3ed8481c3918002c4ea596
-chanzuckerberg/czid-web,3398,open,False,feature/update-country-count,,2025-06-23T13:51:31Z,1,15c08745c3249a60cee45b2f062391ef9a4dfd2d
-chanzuckerberg/czid-web,3397,open,False,feature/mysql8-update,,2025-06-10T13:16:43Z,1,03b6f8caa43c38685efb325c63171e6db36033b5
-chanzuckerberg/czid-web,3396,closed,False,bot/14741ba5b81f454e8d8cf8e0670ce3f6,,2025-05-28T17:51:33Z,2,af30880c92fc4cc33c4ef333761d7d72bec7c92b;1fd2691e02a8a8616fea721b98d512884ad136b0

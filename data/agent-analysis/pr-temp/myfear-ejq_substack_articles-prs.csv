@@ -1,5 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-myfear/ejq_substack_articles,4,closed,True,fix1,,2025-06-18T17:44:12Z,1,62b74a649678b0e6b025740b4473ac103e0e2cf9
-myfear/ejq_substack_articles,3,closed,True,codex/update-readme.md-with-project-descriptions,codex,2025-06-11T04:01:12Z,1,b430a7a9a47d1e3bbd189469af803bad681267a1
-myfear/ejq_substack_articles,2,closed,True,codex/delete-security-jpa-quickstart2-list-item,codex,2025-06-06T11:44:17Z,1,34d0b098fdb538f2bbce15d3378bbfe4708000ce
-myfear/ejq_substack_articles,1,closed,True,patch-1,,2025-06-05T12:00:20Z,1,535a606d38e16240942de9307764cf1287754cd2
