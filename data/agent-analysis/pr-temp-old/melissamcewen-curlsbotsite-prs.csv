@@ -1,0 +1,5 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+melissamcewen/curlsbotsite,9,open,False,dependabot/npm_and_yarn/form-data-4.0.4,dependencies;javascript,2025-07-22T07:16:05Z,1,429592f7d05955724075f7dc6e30c6b48fdd7293
+melissamcewen/curlsbotsite,8,open,False,dependabot/npm_and_yarn/estree-util-value-to-estree-3.3.3,dependencies;javascript,2025-04-08T02:04:28Z,1,41f819833bd8002df0a13dbd1e591a4ca25a7d18
+melissamcewen/curlsbotsite,7,closed,False,dependabot/npm_and_yarn/next-15.2.4,dependencies;javascript,2025-03-25T23:06:33Z,1,cb0e5ccee9b7862619bb3183554e5aa088d2ad3b
+melissamcewen/curlsbotsite,6,closed,False,dependabot/npm_and_yarn/next-15.2.3,dependencies;javascript,2025-03-21T18:05:35Z,1,dd75d262ab8f60845232904221d9085c5700abe6

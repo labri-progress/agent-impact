@@ -1,0 +1,16 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+pattty847/Trade-Suite-v2,17,closed,True,codex/update-documentation-for-core-architecture-refactor,codex,2025-06-19T04:32:16Z,1,3cdae24e322f60cd6b55c0a74f1e9ee6c686135b
+pattty847/Trade-Suite-v2,16,closed,True,codex/investigate-potential-conflicts-in-watch_trades,codex,2025-06-18T23:08:06Z,1,653af30f94367c49d84c74b6d11e66a1360b978a
+pattty847/Trade-Suite-v2,15,closed,True,codex/design-autonomous-agent-framework-for-tradesuite,codex,2025-06-17T22:04:15Z,1,a50aa02dd189f95d7965639edff757e7fc4dc495
+pattty847/Trade-Suite-v2,14,closed,True,codex/update-migration-plan-for-pyside-6,codex,2025-06-13T22:33:42Z,1,ff82ef1e31f80a1658940c990f0d702eae365208
+pattty847/Trade-Suite-v2,13,closed,True,u2doan-codex/create-migration-document-for-frontend-refactor,codex,2025-06-06T05:24:00Z,2,91d773be649db0ad79a5779df82b0da40f29c859;cd462444f43562ed93440fa3fe27756352e3d9dd
+pattty847/Trade-Suite-v2,12,closed,True,codex/create-migration-document-for-frontend-refactor,codex,2025-06-05T19:17:50Z,1,6dec07967812304ea00b1f2176efa408801effcc
+pattty847/Trade-Suite-v2,11,closed,True,codex/analyze-and-propose-pytest-tests-for-data_source.py,codex,2025-06-05T16:27:57Z,1,aacc0e51dd30c70f0d097e13245f7838769a765d
+pattty847/Trade-Suite-v2,10,closed,True,codex/modify-stop_event-instantiation-in-subscribe,codex,2025-06-05T03:59:36Z,2,f7b038cc86bc3d427716e4d9dbee72cef5149dfb;726c04f03b8d94df64fe6b2fdabf895e29f64ad8
+pattty847/Trade-Suite-v2,9,closed,True,h8aunk-codex/refactor-data_source.py-into-modular-components,codex,2025-06-05T01:35:48Z,1,8122321c0e3f56af83fdf46454817acb3e282ae1
+pattty847/Trade-Suite-v2,8,closed,True,codex/refactor-data_source.py-into-modular-components,codex,2025-06-05T01:17:05Z,1,b8b6ffc94d57bc0f3136ab32f8d65decdcec493e
+pattty847/Trade-Suite-v2,7,closed,True,codex/execute-plans-in-docs_refactor.md,codex,2025-06-05T00:29:05Z,1,7b6bc5d407b2e2db269b52b27a63feec9558c7ff
+pattty847/Trade-Suite-v2,6,closed,True,codex/implement-easy-fixes-from-partial_code_review.md,codex,2025-06-04T22:35:31Z,1,b1b6bd8c3546f2f359771244b9306eb4a6cdc72d
+pattty847/Trade-Suite-v2,5,closed,True,codex/address-issues-in-task_manager.py,codex,2025-06-04T20:38:48Z,1,74a2cb252a5d57fdf105ff58a598a191fcd0f472
+pattty847/Trade-Suite-v2,4,closed,True,codex/perform-scoped-code-review-and-audit,codex,2025-06-04T20:02:53Z,1,aded9d54bd4ff2372785214468af3462b2f64658
+pattty847/Trade-Suite-v2,1,closed,True,test-branch,,2024-01-15T21:28:20Z,1,3ecb19d1f4175c3456f8a3c0128a888a3175c598

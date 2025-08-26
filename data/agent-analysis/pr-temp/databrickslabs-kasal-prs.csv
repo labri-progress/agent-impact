@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+databrickslabs/kasal,1,closed,False,test2,,2025-05-29T22:17:13Z,1,9fb16ca0cfc9aa8405cfb3f17a1da59bf201370c

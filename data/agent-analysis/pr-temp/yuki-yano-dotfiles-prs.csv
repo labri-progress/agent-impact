@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+yuki-yano/dotfiles,2,closed,True,add-claude-config,,2025-06-26T00:56:14Z,3,a4115ff3b8fea3f790562db20739c99ec727b199;907084b9cc7adfd7545f80b15f11f1909c4c8317;e78553939cb146886ac6ffebe7b080f12077d69f

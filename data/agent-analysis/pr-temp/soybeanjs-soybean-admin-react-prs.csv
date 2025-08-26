@@ -1,0 +1,15 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+soybeanjs/soybean-admin-react,61,closed,True,master,,2025-07-18T13:28:25Z,1,42ef7388d41465dcb1adf318b6f0d96dea11ae24
+soybeanjs/soybean-admin-react,58,closed,True,master,,2025-07-03T07:56:28Z,1,1b5c8f97aa2b5622fe40d457f71f40258c8bc951
+soybeanjs/soybean-admin-react,56,closed,True,chore/update-welcome-doc-link,,2025-06-19T06:45:09Z,1,ef403653b39a6213703790532757814eaae0477e
+soybeanjs/soybean-admin-react,54,closed,True,fix/env-type-error,,2025-06-12T08:49:48Z,1,ff13f47e791256705ab8bf0f3b6104f9729d83ee
+soybeanjs/soybean-admin-react,53,closed,True,optimize/tab-closing-logic,,2025-06-10T06:26:45Z,1,4eaa5c8cbe2c645c19e153339c510703f6f54541
+soybeanjs/soybean-admin-react,46,closed,False,master,,2025-04-24T13:54:09Z,1,91b77b4fedbb0d41ab1c0317ff8c0f4f14984720
+soybeanjs/soybean-admin-react,43,closed,True,master,,2025-04-17T02:55:38Z,1,b760c8285486609c98b48edd7a1d283d91a9537c
+soybeanjs/soybean-admin-react,38,closed,True,master,,2025-03-21T09:38:26Z,1,bdb1bcd70bc149356e4521753de4687092a9ef01
+soybeanjs/soybean-admin-react,36,closed,True,master,,2025-03-14T08:11:18Z,1,54ea9238d25f4dc16afde791b2e496b8c8a2e090
+soybeanjs/soybean-admin-react,34,closed,False,master,,2025-02-23T06:27:57Z,1,95c7df559e040dd38a655c621ae75fffcf5f46e9
+soybeanjs/soybean-admin-react,28,closed,True,master,,2025-01-15T07:48:31Z,1,df3b7c89e6f723449bf30cabbf7f7ad3edf28560
+soybeanjs/soybean-admin-react,27,closed,False,编辑器控制台打印输出Server代理URL地址,,2025-01-15T03:44:07Z,2,341977aeff9de5488ea0c00203b5743ebc9d52c5;23333170db5fddafd60743e60cd60a648f6a0b92
+soybeanjs/soybean-admin-react,19,closed,False,master,,2024-11-04T06:59:09Z,0,
+soybeanjs/soybean-admin-react,2,closed,True,master,,2024-08-15T06:13:56Z,1,cc2d4700cf2f92c71212f1f364ccf42419d46948

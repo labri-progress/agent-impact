@@ -1,0 +1,92 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+tangcent/easy-yapi,1262,closed,True,release/v2.8.3,release,2025-07-18T00:21:20Z,1,518a11e8ce66fd782f8bc6cd6ed174b468184aa8
+tangcent/easy-yapi,1261,closed,True,bugfix/issue-1257,type: bug,2025-07-16T23:16:03Z,1,ab20205f3b2c4a5555ed35a462c8836f551c963a
+tangcent/easy-yapi,1260,closed,False,fix/issue-1527,type: bug,2025-07-16T23:08:21Z,1,fb114349041a0b8ea3c680b14396840320719f5b
+tangcent/easy-yapi,1258,closed,True,fix/1255-inner-class-api-export,type: new feature,2025-07-07T14:05:12Z,1,17a942317ae76ccbdd8454166b449b9554fac1b2
+tangcent/easy-yapi,1252,closed,True,release/v2.8.2,release,2025-06-22T14:31:06Z,1,dd94ad698a3b320558179447d537a9316973a3aa
+tangcent/easy-yapi,1251,closed,True,fix/compatibility-issues,type: chore,2025-06-22T13:38:13Z,1,332ef2ace75554f1793d598369e7393c1026dac8
+tangcent/easy-yapi,1250,closed,False,release/v2.8.2,type: chore;release,2025-06-22T11:56:39Z,2,332ef2ace75554f1793d598369e7393c1026dac8;f771215bf5f4d8fb780365b8a3f4c6cf4e498366
+tangcent/easy-yapi,1249,closed,True,fix/compatibility-issues,type: bug,2025-06-22T09:34:13Z,1,c3c455815cc2b5eef44104187a4d0944036669fc
+tangcent/easy-yapi,1248,closed,True,bugfix/issue-1245,type: enhancement,2025-06-22T00:37:05Z,1,0f14732409a13e61edb065b266ca74d47079f481
+tangcent/easy-yapi,1247,closed,False,temp/issue-1245,type: chore,2025-06-17T10:43:37Z,1,e439d81c93b50ad8d7da13bde030e16ed0515672
+tangcent/easy-yapi,1243,closed,True,build/cicd,type: chore,2025-04-25T13:20:13Z,1,99d0def4dbbc7d151d05092757a9f5b1e3e67fc2
+tangcent/easy-yapi,1242,closed,True,release/v2.8.1,release,2025-04-17T00:06:46Z,1,32a4a0f99f1af8e11f0b2ba16b5970f0b9fe1c78
+tangcent/easy-yapi,1241,closed,True,feature/rule,type: new feature,2025-04-15T12:23:00Z,1,c88e59c66adf80f58b37724689985ce0cdf17367
+tangcent/easy-yapi,1239,closed,True,build/pr,type: chore,2025-04-14T14:14:12Z,1,85313925948f00d0756b01d03852beb978652b8a
+tangcent/easy-yapi,1237,closed,True,build/cicd,type: chore,2025-04-14T13:59:24Z,1,89ce9b7be50882f285931a9b2a17c3591cd942f7
+tangcent/easy-yapi,1236,closed,True,feature/settings,type: enhancement,2025-04-14T13:55:23Z,1,6940f89f7d38e480f694d69f66ac4909e7c6b117
+tangcent/easy-yapi,1235,closed,True,feature/log,type: new feature,2025-04-13T08:12:47Z,1,9fcfb49a050444d1cef1d289a7af8748db902caf
+tangcent/easy-yapi,1234,closed,False,feature/log,type: new feature,2025-04-13T08:12:05Z,1,9fcfb49a050444d1cef1d289a7af8748db902caf
+tangcent/easy-yapi,1233,closed,True,feature/yapi,type: enhancement,2025-04-10T13:46:27Z,1,a9b73f439c39c977032dd7db98ee5e4d188031f1
+tangcent/easy-yapi,1232,closed,True,build/ci,type: chore,2025-04-10T12:40:05Z,1,4ccf512b7da4e02324df02099ccf3cd997cb5ae3
+tangcent/easy-yapi,1231,closed,True,feature/log,type: enhancement,2025-04-10T06:57:19Z,1,a54dda58510f3dcaac4d1be4b5feb0996f55f700
+tangcent/easy-yapi,1229,closed,True,feature/config,type: new feature,2025-04-09T13:27:06Z,1,d8955083331fc7562b1509eaf01e0f625e3a4c17
+tangcent/easy-yapi,1226,closed,True,build/ci,type: chore,2025-04-09T01:42:13Z,1,f21568d5143b75dc65f0b1f8a735ee2820ad72d0
+tangcent/easy-yapi,1224,closed,True,feature/yapi,type: new feature,2025-04-08T13:39:55Z,1,d658c04f294f7c5d2f05b9d695ae119e87b755ba
+tangcent/easy-yapi,1222,closed,True,build/workflow,type: chore,2025-03-31T08:02:50Z,1,55b4e9b46286c2a44d31a14e65c3f719cb02054a
+tangcent/easy-yapi,1221,closed,True,release/v2.8.0,release,2025-03-31T07:49:29Z,1,9fa890ded42084d36e92b76dd97a7404fed73cf6
+tangcent/easy-yapi,1220,closed,True,feature/markdown,type: new feature,2025-03-27T03:55:05Z,1,d0904886d259ca37924d41e26be9d24125ac30c9
+tangcent/easy-yapi,1219,closed,True,build/workflow,type: chore,2025-03-26T14:22:09Z,1,4b11f1e50ac5ddef50257e73d351f219255b1ca3
+tangcent/easy-yapi,1218,closed,True,feature/markdown,type: bug,2025-03-26T03:28:22Z,1,d570db036afa2bfbad859b9bc75b6e1fe3200d98
+tangcent/easy-yapi,1217,closed,True,release/v2.7.9,release,2025-03-23T12:33:35Z,1,4137a9abdbefb74a3fd3f411d0801b3ad75420c7
+tangcent/easy-yapi,1216,closed,True,feat/markdown,type: new feature,2025-03-22T13:03:41Z,1,7a0234e7c5af0ab7ff7b8ac58b18bbbb1bdb14d0
+tangcent/easy-yapi,1215,closed,True,chore/build,type: chore,2025-03-20T01:50:10Z,1,38707122ebc322e665a4823db92d0f65de1bacd6
+tangcent/easy-yapi,1214,closed,True,feat/ai,type: amend,2025-03-20T01:03:46Z,1,963320880a2bb22a097cb5dd1aa79353d4b4a391
+tangcent/easy-yapi,1213,closed,True,build/ci,type: amend,2025-03-19T13:44:11Z,1,3c62b0ac916d2193871b8ae30801362ce26d8cf5
+tangcent/easy-yapi,1212,closed,True,feat/ai,type: new feature,2025-03-19T13:42:52Z,1,1848095c4570c51aaebbf96cc9527f7abb2b6741
+tangcent/easy-yapi,1211,closed,True,release/v2.7.8,release,2025-03-18T06:13:06Z,1,b1b1b0910d87306242ee2f58aa890c21a3c82d62
+tangcent/easy-yapi,1210,closed,True,chore/doc,type: doc,2025-03-18T02:25:48Z,1,bf01a04525e2f1dde1e564a5e71da191bed754a7
+tangcent/easy-yapi,1209,closed,True,feat/ai,type: amend,2025-03-18T01:53:51Z,1,7fa7b55fa86a178a0470831850b1fb849219f0a8
+tangcent/easy-yapi,1208,closed,True,feat/spi,type: amend,2025-03-17T13:41:20Z,1,efd20340410dca787e33428cab46adc488d4788e
+tangcent/easy-yapi,1207,closed,True,feat/ai,type: new feature,2025-03-17T05:45:56Z,1,0534998b8f22eea349a58a2614abb01bce869b90
+tangcent/easy-yapi,1206,closed,True,feat/rule,type: amend,2025-03-17T02:10:14Z,1,9ab0a4443e415885c12e8239bee446d52f4b23b9
+tangcent/easy-yapi,1205,closed,True,feat/ai,type: new feature,2025-03-16T03:11:03Z,1,469fa900a861971e8e5e3b5638a0196ac814fe17
+tangcent/easy-yapi,1204,closed,True,fix/cache,type: bug,2025-03-15T13:25:51Z,1,a91abfdceed3bc227239d440c5e037f02e24da47
+tangcent/easy-yapi,1202,closed,True,release/v2.7.7,release,2025-03-12T10:55:00Z,1,13119424baaa9da165e5daff66bdcd21dc119da3
+tangcent/easy-yapi,1201,closed,True,feat/mdoc,type: bug,2025-03-12T02:31:49Z,1,914a5756cb26eb2511b6e5751f61d0cc4d2adc7d
+tangcent/easy-yapi,1199,closed,True,release/v2.7.6,release,2025-03-09T01:04:51Z,1,7c0c1be74b2fcc310071b88e1a5f49b11bf017b5
+tangcent/easy-yapi,1198,closed,True,feat/ui,type: new feature,2025-03-08T02:48:17Z,1,7f5385fa81bf90169ec5d3b527e17621f2507c5e
+tangcent/easy-yapi,1197,closed,True,feat/ui,type: enhancement,2025-03-07T08:03:10Z,1,3119c271b2295a2938244038eb053e29c2ec1355
+tangcent/easy-yapi,1195,closed,True,build/cicd,type: chore,2025-03-03T01:18:45Z,1,631a89a22ce6604feff338c7de1f47b4723becc1
+tangcent/easy-yapi,1194,closed,True,build/cicd,type: chore,2025-03-03T00:19:57Z,1,835ea92213cbb93ec80d877c466ead7e8b386c65
+tangcent/easy-yapi,1193,closed,True,build/cicd,type: chore,2025-03-01T12:13:55Z,1,b7a556db7562bce90138c18e7bf3ad77e944af4e
+tangcent/easy-yapi,1192,closed,True,release/v2.7.5,release,2025-03-01T03:33:42Z,1,1ee01501aa1de94aa9f671ef00df89f1f0658126
+tangcent/easy-yapi,1191,closed,True,feature/ui,type: new feature,2025-02-28T11:32:56Z,1,20be6809348541c345b5c5dab0ad1af66f908f93
+tangcent/easy-yapi,1189,closed,True,chore/polish,type: amend,2025-02-18T00:40:11Z,1,de36f8d130d33250c9477dfff4ef39075c7d82b3
+tangcent/easy-yapi,1188,closed,False,release/v2.7.5,release,2025-02-18T00:24:50Z,1,552ee0ddc699a6492570a2217bea38442739ed1d
+tangcent/easy-yapi,1187,closed,True,feature/spring-annotation,,2025-02-15T12:21:19Z,1,6e8e0d8f91ee0678391acf777d5e2dbd68dc57ba
+tangcent/easy-yapi,1185,closed,True,fix/1184,,2025-01-20T08:52:29Z,1,477e2d9d29edfa82fc6e96f741d1b775f77cf156
+tangcent/easy-yapi,1183,closed,True,release/v2.7.4,release,2025-01-01T12:07:54Z,1,dd3dbe27dce26da8d4dad1e64ab93dc9f9112efd
+tangcent/easy-yapi,1181,closed,True,feature/ui,,2024-12-31T00:36:48Z,1,ffc8365230912cd61c84cddf517a8acaec1f6daf
+tangcent/easy-yapi,1180,closed,True,feature/log,type: chore,2024-12-29T14:22:31Z,1,060d54b1072f24656c06f574ecf8bc130e2765ce
+tangcent/easy-yapi,1179,closed,True,chore/test,type: test,2024-12-15T12:56:35Z,1,4657508c44b5649190cbb34ec12171d0fad192db
+tangcent/easy-yapi,1178,closed,True,refactor/logs,type: chore,2024-12-15T11:37:37Z,1,a04d36d839245221db578989d6a518654e7d3dc3
+tangcent/easy-yapi,1176,closed,True,feature/script,type: bug,2024-11-30T12:12:12Z,1,da1d48bd4c400eba19136b303ec598c552ece717
+tangcent/easy-yapi,1171,closed,True,release/v2.7.3,release,2024-10-25T00:10:54Z,1,819636956407626343471cecfe5fa14749fbdaac
+tangcent/easy-yapi,1170,closed,True,feature/yapi-update,type: new feature,2024-10-12T00:40:18Z,1,74c3c506d97fd981c7c4400194f709abd79d32c9
+tangcent/easy-yapi,1169,closed,True,feature/content-type,,2024-10-09T00:28:51Z,1,5e9c24c9ed3498eb12916133cc81f7af64013383
+tangcent/easy-yapi,1166,closed,True,build/upgrade,type: chore,2024-09-24T00:59:56Z,1,32f3608a29630e8e845fe91e3314876728bbe2be
+tangcent/easy-yapi,1162,closed,True,feature/jackson,type: new feature,2024-09-07T14:18:35Z,1,fda1564664eca000fc4b225f3dade1fe1e61b1e3
+tangcent/easy-yapi,1155,closed,True,feature/script,type: new feature,2024-08-11T23:09:43Z,1,444d24b2c7f59abaac124450c558574ee23a2e16
+tangcent/easy-yapi,1148,closed,True,chore/doc,type: chore,2024-06-30T23:20:47Z,1,df17b8c3761ebb3e878b0449ff5ba44b78ec8f9f
+tangcent/easy-yapi,1147,closed,True,release/v2.7.2,release,2024-06-30T11:21:00Z,1,f8edbfdcb3aeee75cf8ae4b3fe41cf3094cf3c7c
+tangcent/easy-yapi,1146,closed,True,fix/compatibility,type: amend,2024-06-30T07:49:16Z,1,a3bbb1f8175f3637217ddef49b4313bcf8343922
+tangcent/easy-yapi,1145,closed,True,feature/http,type: chore,2024-06-29T14:11:37Z,1,ed18af2289b297f4f8baf0a99e09c9f6790b6039
+tangcent/easy-yapi,1144,closed,True,bugfix/postman,type: bug,2024-06-29T01:59:17Z,1,d1dc14132ca1d7b8661cadf2191f7b3b55e55f55
+tangcent/easy-yapi,1142,closed,True,feature/markdown,type: test,2024-05-17T00:37:59Z,1,8353b72c24a0ca0d252c80db3559415d1a4193fd
+tangcent/easy-yapi,1138,closed,True,release/v2.7.1,release,2024-05-12T10:10:39Z,1,db39e3f09977656f31c619556d0bf6bdfc8361ad
+tangcent/easy-yapi,1137,closed,True,feature/config,type: bug,2024-05-12T01:10:19Z,1,c85eef80d4ec1beb043017de65da2a329a8a8563
+tangcent/easy-yapi,1136,closed,True,chore/doc,type: doc,2024-05-10T14:14:33Z,1,394d02637ba84ac83c529ca268eaa7c7f2c4fe8e
+tangcent/easy-yapi,1132,closed,True,feature/https,type: new feature,2024-04-28T01:25:38Z,1,e0fa630aae281bc4e605372e1f0b0a3bffab04cb
+tangcent/easy-yapi,1129,closed,True,release/v2.7.0,release,2024-04-15T13:45:03Z,1,57358b4bd1291840539ec80112f3589730c3a318
+tangcent/easy-yapi,1128,closed,True,feature/rule,type: new feature,2024-04-14T13:01:01Z,1,489cd80b44645246c34e970f09d8cd296e59bd9d
+tangcent/easy-yapi,1127,closed,True,feat/swagger,type: new feature,2024-04-13T13:58:40Z,1,66fe71a0fd523335b8098abad43efe20da270e41
+tangcent/easy-yapi,1123,closed,True,bugfix/1121,type: bug,2024-04-11T13:46:56Z,1,fc90d84b0de64e667f7812d7a04aa4d91c9544cb
+tangcent/easy-yapi,1119,closed,True,feature/json,type: enhancement,2024-03-31T14:14:18Z,1,b6b3076d6e74082377699e7ef9027eaa6bc1d52e
+tangcent/easy-yapi,1118,closed,True,chore/doc,type: chore,2024-03-31T02:10:37Z,1,76706a70b1e9d717431639dc80dc307fa825a75a
+tangcent/easy-yapi,1117,closed,True,fix/compatibility,type: chore,2024-03-31T00:56:07Z,1,6c8e0949cab4a55c5d10aa784f8a1e4b80039daf
+tangcent/easy-yapi,1116,closed,True,release/v2.6.9,release,2024-03-31T00:16:35Z,2,76706a70b1e9d717431639dc80dc307fa825a75a;66b0dadf6ba5e0f24431c51e0dc5f9b74c8bbb6b
+tangcent/easy-yapi,1115,closed,True,feature/config,type: bug,2024-03-29T00:15:20Z,1,d283a788ed57fd24829e15224d7f3a9340fd8e9e
+tangcent/easy-yapi,1112,closed,True,bugfix/1108,type: bug,2024-03-24T10:10:39Z,1,ed7cc145ed0aa10f08cd5bce4af67d6230448c79
+tangcent/easy-yapi,1111,closed,True,feature/config,type: bug,2024-03-17T23:10:27Z,1,e63ebd21670258a0dd5c5d1ff3c90ff66b0d6e21
+tangcent/easy-yapi,1107,closed,True,feature/config,type: enhancement,2024-03-10T07:39:08Z,1,1986241288f49caabd1600b04e128ea56c8def49

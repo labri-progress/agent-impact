@@ -1,0 +1,5 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+v2er-app/ios,14,open,False,feature/adaptive-colors-for-key-views,size/XL,2025-07-12T12:34:17Z,6,ede47058fccdbbe60b05ee91be9c5a6f28e386cb;4813bca638b02ab125dc540ef56de52ed6cb8273;3578e026da91bdf9c2f8d6d5a496889841b6dce7;a3ed3cc0013dc6fa370678b9a21f7875de55a153;49a66c179689e1be93535c6f535a6c6333b58165;7634d239e69b7e0d52e616ae3db964f7da408429
+v2er-app/ios,13,closed,False,feature/adaptive-colors-for-key-views,size/XL,2025-07-12T12:21:52Z,2,ede47058fccdbbe60b05ee91be9c5a6f28e386cb;4813bca638b02ab125dc540ef56de52ed6cb8273
+v2er-app/ios,12,closed,True,feature/add-github-actions,size/XL,2025-07-12T06:07:20Z,3,0de215630914941aaba331173a8b80b88fb72f52;dab1d3da7a9ffcf8f58b8fe34aa446182f2715c2;36d08e518e1f09b2f9e8a6b2cf25064406fa0c58
+v2er-app/ios,11,closed,True,feature/add-claude-documentation,,2025-07-12T05:55:10Z,4,7dbcea76622bea763bcbbc4ff1dd7a62b508e5dd;8e432125f412be25a51147716c05019709b924ec;10a92fdb7d5656977a7a22e4c65253ee009bf4ad;f74a4fd7b5691eea3b0ce4f77fbeefcb50166846

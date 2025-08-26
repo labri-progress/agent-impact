@@ -1,0 +1,3 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+bitsofchris/openaugi-obsidian-plugin,4,closed,True,fix/folder-creation-on-keystroke,,2025-07-28T12:01:39Z,1,8a999a475c7865294fe3117f2147ac9762bf65e4
+bitsofchris/openaugi-obsidian-plugin,3,closed,True,custom-prompts,,2025-07-26T14:31:04Z,3,6085173752c1b73a28bd73dcf6765d2ec89499e6;ec004dd25f9243f78b193144fa1d7dcb13ad9694;b8fd1bac19afd84d684aa2f9e28371d0411a73fe

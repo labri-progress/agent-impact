@@ -1,0 +1,13 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+robinkarlberg/transfer.zip-web,40,closed,True,codex/integrate-brand-profile-with-transferrequest,codex,2025-07-14T15:51:06Z,2,683b32e253aa0c267696ba15ae7d877ca499b3ae;f4ffc9395d5eec122ae4ba4c5d1faf0ff1d75de6
+robinkarlberg/transfer.zip-web,39,closed,True,codex/add-functionality-for-brand-profiles,codex,2025-07-13T16:10:02Z,2,9e5745cb8b3b1fcf8fb63d78e45f2e6ee84d5ca0;fb0c5979ad99236da007d145c9781d2798203e33
+robinkarlberg/transfer.zip-web,38,closed,True,codex/remove-and-add-dbconnect-calls,codex,2025-07-10T15:47:23Z,1,0e767f14851cca61228fcf099cb08dace73606a9
+robinkarlberg/transfer.zip-web,37,closed,True,codex/identify-and-fix-business-logic-bugs,codex,2025-07-05T14:36:04Z,2,20e1a774b0fa5ce5d518f3addb4b7e26e273acd9;0e98c18337795af6179194b17317381295942a6a
+robinkarlberg/transfer.zip-web,36,closed,True,codex/migrate-tools-to-next/-and-add-download-calculator,codex,2025-07-05T09:27:57Z,2,424a13cb5c1b8424af08b66a880bd7aefffbed74;503c852068c4d52ba000f8df820bb6fd8e596c76
+robinkarlberg/transfer.zip-web,35,closed,True,codex/complete-email-sending-with-@react-email/components,codex,2025-07-04T22:19:30Z,3,93a0d34a25a6e3f203de95338d19a570c95aa77c;1758f08f19eff1537459d09c6ad7dfe9017d953e;34a9a57177fa6132fda40c7916f4d8e5b0cb2397
+robinkarlberg/transfer.zip-web,34,closed,False,codex/animate-transfersidebar-with-framer-motion,codex,2025-07-04T21:49:03Z,1,a6b2278fa46b15518de67675f8d0ed0dafbcdc00
+robinkarlberg/transfer.zip-web,33,closed,True,codex/fix-cookie-issue-on-stripe-return,codex,2025-07-04T21:07:39Z,1,63f2242201ffd64ff4ecd6e234d51e47fe7389fc
+robinkarlberg/transfer.zip-web,23,closed,False,test,,2024-08-02T18:48:59Z,3,53e11816ee27246d6c7fdc02d68e4e35efd1f88b;d899af47745260e758a34dc39aa63b8f4c8e471a;81626eca97ddf852dc22d94094adf1a96cc6334a
+robinkarlberg/transfer.zip-web,22,closed,True,dev-1,bug;good first issue,2024-07-31T20:21:58Z,3,a8ff063bf4facf1c0769338154ba32887f32ab26;b36a64847f4a3d7507cafe13fb679b8ff2ce1dbf;f5946eae3ab2f3407817f73866969b107b7a810e
+robinkarlberg/transfer.zip-web,19,closed,True,dev,,2024-02-11T14:40:59Z,2,87b346dcbbe61978313de06415ac3c23213ac6c6;e163942ad054d725db9473eba74d34acdc895b39
+robinkarlberg/transfer.zip-web,18,closed,True,dev,,2024-02-11T14:32:43Z,1,873429e8d62be8d88c504df72643761dbe726bc4

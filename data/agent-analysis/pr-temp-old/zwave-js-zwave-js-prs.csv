@@ -1,0 +1,809 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+zwave-js/zwave-js,8031,closed,True,dependabot/npm_and_yarn/chokidar-4.0.3,dependencies;javascript,2025-08-01T02:46:32Z,1,8a2769cf8aca2a826386f05979c2d51b33657850
+zwave-js/zwave-js,8030,closed,True,dependabot/npm_and_yarn/dprint/typescript-0.95.9,dependencies;javascript,2025-08-01T02:45:47Z,1,ee0626a11444581c157be2c2b85a459ba147a116
+zwave-js/zwave-js,8029,closed,True,dependabot/npm_and_yarn/eslint-plugin-unicorn-60.0.0,dependencies;javascript,2025-08-01T02:43:59Z,1,48ae6f573736d3bcf690fe767d26b46da850855b
+zwave-js/zwave-js,8028,closed,True,dependabot/npm_and_yarn/types/node-20.19.9,dependencies;javascript,2025-08-01T02:41:00Z,1,49b38bcb6be7590e4bf9514091fd5fa13ff19585
+zwave-js/zwave-js,8027,closed,True,dependabot/npm_and_yarn/husky-9.1.7,dependencies;javascript,2025-08-01T02:40:20Z,1,9b547645e1cb2c4ff48f78693f786e70e27fb7e3
+zwave-js/zwave-js,8026,closed,True,dependabot/npm_and_yarn/typescript-eslint-8.38.0,dependencies;javascript,2025-08-01T02:39:52Z,1,b6896b7576bd1b4d8b431c86dc9a1a2b5f0ad765
+zwave-js/zwave-js,8025,closed,True,dependabot/github_actions/actions/ai-inference-1.2.3,dependencies;github_actions,2025-08-01T02:18:56Z,1,a05456baa33aed9431c8ec18130988a91166f396
+zwave-js/zwave-js,8024,closed,True,copilot/fix-8023,config ⚙,2025-07-31T12:26:41Z,5,d97fd1016ec2b6297c0a3051fec926ffab26d406;a9f43fd318f04132e13a434735d88c782e7004f3;d616aee4ee0b2d76d469fd0bd4bf42367956784d;4946e064f9853f9f4597c97af5a51b57523255e0;619b050ae59825af619e147dbcf11db2b8b027d7
+zwave-js/zwave-js,8021,open,False,master,,2025-07-30T15:35:54Z,2,17ab6d63b35bb37dfac3a6ee56e6349477943a52;ccc9a7d9790294e83f3272948dd1f57bb8116b32
+zwave-js/zwave-js,8020,closed,False,copilot/fix-6501,config ⚙,2025-07-30T12:20:52Z,3,21dceb6b5bdc814f64175450fd21ea107527544f;33c20ec3025abfd04fa61186ac0fc06175a05061;674efb738682cc6dc8f23aa0e5f3178b682034f0
+zwave-js/zwave-js,8019,closed,True,copilot/fix-6504,config ⚙,2025-07-30T12:01:07Z,5,e1aae917601bce8f760e523eb89ff800c08ad809;928b3ab85e9dfef2dde3941a8b58c5d8eb8f72d6;2727d5c188e52ccd29346ddb3128ff10d8e942fc;111e8b6466f0fb94fa3be0cea60c7db8a70d5d3f;39fb60f37363e52ab3bf05bae6cc5af729e9e63f
+zwave-js/zwave-js,8018,open,False,copilot/fix-6781,config ⚙,2025-07-30T12:00:28Z,4,7fd881c867375d9346556c0df6c1003436f4e971;480bd9d30c47f7ead4d6fa9c7c25fd4337d45a85;7b5b9b486dba5a2da680a7204a271cfe98cfd948;def5337f9df742e7aa61deaf0840802edc6c3415
+zwave-js/zwave-js,8017,open,False,copilot/fix-7390,config ⚙,2025-07-30T11:56:12Z,3,3c1646ed2d8b1dbaec3d4070e8f585cb820ee108;13083cbabdcb30e2e8a51c475a86d53d36bb21dc;e55077117a954e407d14a0282564c0c23184a5f7
+zwave-js/zwave-js,8015,closed,True,update-devcontainer,,2025-07-26T19:42:51Z,1,bc5a7017bded6a89096ac29cf90c1d0ce370fc15
+zwave-js/zwave-js,8014,closed,True,error-on-incompatible-nvm-restore,,2025-07-26T19:15:07Z,1,7f6ba106311937b3ff409e40003ea904c50f7366
+zwave-js/zwave-js,8013,closed,True,ZWA045,config ⚙,2025-07-26T18:35:45Z,3,199eae207b5c475ef7f7740309365443ffa0db91;c13357901a222afe37afe5550bdfd8581e2b536e;8ef5b5de713a8341635d93641bc04380b6cf0d33
+zwave-js/zwave-js,8011,open,False,EcoDim-07-Rotary,config ⚙,2025-07-26T15:47:17Z,1,f29017ba9262153bcaecc51e501a279a31e03d20
+zwave-js/zwave-js,8010,closed,True,shelly-wave-plug,config ⚙,2025-07-26T12:25:01Z,1,14782cc8d2eb3f79e46a35dcc2ba5a37f1e0d5b2
+zwave-js/zwave-js,8008,open,False,add_zooz_zen75,config ⚙,2025-07-24T17:07:15Z,1,7852ccdfd7c3c923788cf7bff757ca3e38cf0f83
+zwave-js/zwave-js,8006,closed,True,tjj/shelly_typo_fix,config ⚙,2025-07-23T21:59:50Z,1,c73fc6e76a45990f09964d9f57ea8a3784f3891b
+zwave-js/zwave-js,8005,open,False,2-1_Updates,config ⚙,2025-07-23T19:49:14Z,7,581a57a26b7b2b9daabd6c83e5402802a1e9deae;4fa27471970659ac0ea8b9bf6a9a515fe0f0c362;a5cd9ea99159c4ad9e008df1b5567e672d82e535;5914ba96d77879cfcea8a1e748838c935d622375;a7ba04ae31bc068694873687295cf9f1688503b5;53860cd941b3435b5d678968ff38effe74bdb589;bbc625dafb968190f1fbbbeba80fb2a0b5cbfa3b
+zwave-js/zwave-js,8004,open,False,fast-slow-device-classes,,2025-07-23T19:14:09Z,4,c7bd0c7ef6bee10d5a512b6929b514fda9d4a193;5a58dc26640469d21fb6cdb8bbdfa9a30091d534;6eac1d6828d586e8858d3747cdf3f2ea5ae3fa93;a8914669de397f9e01f8fd53250ffc5fdd665b34
+zwave-js/zwave-js,8002,open,False,docs/update-typed-docs,,2025-07-23T09:25:17Z,1,2efe9615dea9b497f6e5ea1d6a45b393b89cedbb
+zwave-js/zwave-js,8000,closed,True,zwa2-binary-light,,2025-07-22T19:49:59Z,3,edc7799b0baba9fafa1185f69c335c834aeec13b;6038de256c91ebf6748cdfaa58077cbc59af35af;567e691a1d839783865c9c368e2c7845b8c6c485
+zwave-js/zwave-js,7998,open,False,patch-1,config ⚙,2025-07-22T07:52:46Z,1,85707d65e20c3d5075e2e92a301c86269d160c3a
+zwave-js/zwave-js,7997,closed,True,dependabot/npm_and_yarn/form-data-4.0.4,dependencies;javascript,2025-07-21T23:18:45Z,1,905b186cfae211809636d91fdd103e33f1d54337
+zwave-js/zwave-js,7995,closed,True,copilot-agent-setup,,2025-07-21T15:30:18Z,2,1458b08a0cc744163217b01302f1f45962658a94;d28e8f196f87f888a48863a885cb08c10fe600cb
+zwave-js/zwave-js,7994,closed,True,copilot/fix-7993,config ⚙,2025-07-21T14:24:48Z,7,abf25573b81b1210bd7483be82336db7cfc39c33;55481d3e8ca343aad2f06a93b9e67cdc18fb1591;040a6c90c5866a1b0994ebb32d774eff00a40f82;533d8f89d62e1d63934420de8221dd0e978004ac;724a8ae5a8006f5a5dbb531eb516825f99dd995f;3c55eb28d69967901f902f64ac45983a299d6e8b;b0b3f636c43a37ee8ccc4a12a9017ab7667baecd
+zwave-js/zwave-js,7992,closed,True,copilot/fix-7991,config ⚙,2025-07-21T09:28:59Z,7,ff609a8c334cdea23f39614dc9d21dc2ddf89507;edaad97c2d05c40b5d3c406cb13bd4c3942355e8;3dc7ffe8a8b4bf0649f3113a2aac80123bece5f5;95ddef21853e3977b5e74b0cbfe9f26917c6df04;00688a907f739b6cf1a613e61eb7a3a26f2f4ebc;80ff5b7d121669311c1d139451a3a262a53455ad;4893463a8c6e8122fc912592a7196a28917cb321
+zwave-js/zwave-js,7989,open,False,copilot/fix-7974,config ⚙,2025-07-20T22:06:57Z,6,4d03a9080afff1609fd3858d58d44b45884e39a3;55c18eed9b9dd55eea3a70e1d00ce30dfd4d385b;7cc16ba71c6c35fce3fd5a1ac06b94c03a9f693c;e75f798dd399e48cc13c12051dee23804a455ccc;83ef40134de9c7822c338e5ad1436bd9215ede63;ea5c1c3037707d14c3d96c7a9dd0dda8a8ce506c
+zwave-js/zwave-js,7988,open,False,message-rate,,2025-07-20T14:10:24Z,3,46c2e06c5ad522c12b4f135e63147e80b78852ef;bfa18d8c07fd6c9e22dc2124adbf8ae96c29a0e7;f1e69db59fc81896bb46c7df7b7d2239268b0cf3
+zwave-js/zwave-js,7984,closed,True,battery-event,,2025-07-16T16:31:52Z,4,d4f924dee6f51de0f38732aed0c0b27aec773014;1ea952e1fbbc9ee525d8ae1f63b5256e98bf8b23;c24bad6537fe85f234eeeb034cb554ca20a6d1bd;422a44e753838e4d831c6d651bad8cda0d9b536c
+zwave-js/zwave-js,7980,closed,True,rework-indicator-values,,2025-07-16T11:35:23Z,5,3956f6deb042e57e1c9f45c2bfd46306d61e9b48;6d8711deb152a9f85a3736ba015ea1400e6d9f1c;194a254309885e4148275f1e4fa48435bda537be;dd2daf14a24c946ee8e182a65ed5f398b5470131;ebe7368e7705980a9f793fb1157168959d04801b
+zwave-js/zwave-js,7975,open,False,zooz-fixes,config ⚙,2025-07-14T19:40:51Z,1,ab7de9a9aeb606d24c140ac4a6d89c607bbd2fb2
+zwave-js/zwave-js,7971,open,False,config/aeotec-water-sensors,config ⚙,2025-07-13T11:54:29Z,3,2782fbe24439b4175b9c149cf6c9a9168ec4abb9;2bbc077c2b25fad0d8ba97608a8469c1a74b92d7;5d9e1bfee37fbde11e23ef61bfd394ec2cb5f4cd
+zwave-js/zwave-js,7969,closed,True,config/shelly-qnpl-0a112eu,config ⚙,2025-07-11T14:10:26Z,1,c9f3b8447ebd0a11cb39a3529f640d02123048c2
+zwave-js/zwave-js,7968,closed,True,zwa-2-label,config ⚙,2025-07-11T13:17:15Z,1,07cdeaaa40109f68660079194a162d37011bdf32
+zwave-js/zwave-js,7965,closed,True,eu-powerlevels,,2025-07-10T18:19:07Z,1,b35a6bffa75848d00be79eaa5a9e18273e3238b5
+zwave-js/zwave-js,7963,closed,True,supervised-set-query-immediately,,2025-07-08T12:57:11Z,3,1c50216a6f3e5bba297b5a456d75b7086865864e;f6333cc810cd93c89980d0a929cafd5f461b1d4d;6984fca52c2a1fdf23162d76aabf34b7c387a021
+zwave-js/zwave-js,7962,closed,True,master,config ⚙,2025-07-05T13:03:17Z,5,15512c2b0e98797c408a48261fc6e2ed089b43d6;672c121be6118b170e6b939bf32c9fc28d3d3f48;9a7cc0858abb8858757c5535bba4c10e70c5a2b8;65b6809f21abcc25e343671f49eca46f1d4af612;ed0b365fe81b9a7673ed089b1c533411a9a29076
+zwave-js/zwave-js,7961,closed,False,master,config ⚙,2025-07-05T12:34:13Z,1,15512c2b0e98797c408a48261fc6e2ed089b43d6
+zwave-js/zwave-js,7960,closed,False,patch-1,config ⚙,2025-07-05T12:20:00Z,1,2201ba8e6fc3944fa1ec5878ba01be6a3545c4ec
+zwave-js/zwave-js,7959,closed,True,versioned-config-hash,,2025-07-03T14:03:16Z,4,00e7e9ebffc90a505b8b4dd0c68822c4f5c5e02e;fa6b434d04ba74e7f5739469ce0134a37be24d16;424837f304a5e297661677863c56af511bdd9893;da5de237f8ce490838ab200e74cd34c7936af2e2
+zwave-js/zwave-js,7957,closed,True,AlCalzone-patch-2,config ⚙,2025-07-02T12:36:08Z,1,6fda5af199ddcb1652fe2fed02f1448f3cd33d8b
+zwave-js/zwave-js,7955,closed,True,dependabot/npm_and_yarn/types/node-20.19.2,dependencies;javascript,2025-07-01T10:21:40Z,1,11802af6139cd7c5b471d9b3323e17784aff5998
+zwave-js/zwave-js,7954,open,False,switch-to-tsgo-preview,,2025-07-01T10:05:46Z,3,127b74145902b298fe0136540938cc4d0a5d16d9;0165d590923d7af60769b7acc3db446673e749fe;6948b187b545c158f6a5ac5dc2c288cd662ff5b7
+zwave-js/zwave-js,7953,open,False,dependabot/npm_and_yarn/vitest-3.2.4,help wanted;dependencies;javascript,2025-07-01T09:41:04Z,2,3b36260cad222d0b8d94c2808fc623d1a2f2cefe;02c64cfa4b1581eaf313f52c7a5a08b2d02921d0
+zwave-js/zwave-js,7952,closed,True,dependabot/npm_and_yarn/ts-morph-26.0.0,dependencies;javascript,2025-07-01T09:29:59Z,2,446278c0192104a7811003524c04b462419d7e90;08b40a9de5849561292763ea44f51321cdca8f40
+zwave-js/zwave-js,7951,closed,True,config-import-param-labels,,2025-07-01T09:21:09Z,1,20ffacae45f439cb5a90be53155ace4b49012f86
+zwave-js/zwave-js,7950,closed,True,dependabot/npm_and_yarn/eslint-9.30.0,dependencies;javascript,2025-07-01T09:20:28Z,1,f0274e08cd4f7280b8e33b2e92ef09960d5c4a62
+zwave-js/zwave-js,7949,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.52.8,dependencies;javascript,2025-07-01T08:22:53Z,1,9ac2477e09407e4e9affd60b8c0095749c05d8af
+zwave-js/zwave-js,7948,closed,True,dependabot/npm_and_yarn/sinon-21.0.0,dependencies;javascript,2025-07-01T08:11:43Z,1,1e4e0670ae911fd130c568b2e4d532c399af094f
+zwave-js/zwave-js,7947,closed,True,dependabot/npm_and_yarn/dprint/markdown-0.19.0,dependencies;javascript,2025-07-01T08:11:07Z,1,9e5a41d4190fd2358710d9639e7435e4ec13495a
+zwave-js/zwave-js,7946,closed,True,dependabot/npm_and_yarn/eslint-plugin-jsonc-2.20.1,dependencies;javascript,2025-07-01T08:04:16Z,1,c109a5eade4130a67e7f230dbcbc5aa30df677b0
+zwave-js/zwave-js,7945,closed,True,dependabot/npm_and_yarn/commitlint/cli-19.8.1,dependencies;javascript,2025-07-01T07:57:55Z,1,fc614f2e79f11775ab9a9821aa72fe96d574558b
+zwave-js/zwave-js,7944,closed,True,dependabot/npm_and_yarn/tsx-4.20.3,dependencies;javascript,2025-07-01T07:11:34Z,1,7e798b7759bb018f7790a3a72a029bf93e99d376
+zwave-js/zwave-js,7943,closed,True,dependabot/npm_and_yarn/monorepo-utils/workspaces-to-typescript-project-references-2.11.0,dependencies;javascript,2025-07-01T06:37:47Z,1,ceedde03255e10123b7cd53043f0cbb81592a655
+zwave-js/zwave-js,7942,closed,True,dependabot/npm_and_yarn/execa-9.6.0,dependencies;javascript,2025-07-01T06:12:46Z,1,ee513af46ee55d8981fa105dbc0a3e773672887e
+zwave-js/zwave-js,7941,closed,True,dependabot/npm_and_yarn/dprint/typescript-0.95.8,dependencies;javascript,2025-07-01T06:12:33Z,1,ea23310313db91735f633ac8d1f3ec6326067f6e
+zwave-js/zwave-js,7940,closed,True,dependabot/npm_and_yarn/dprint-0.50.1,dependencies;javascript,2025-07-01T05:54:40Z,1,90462c7804cf36a4e2a4f38664cd3002600ec6bc
+zwave-js/zwave-js,7939,closed,True,dependabot/npm_and_yarn/tsconfig/node20-20.1.6,dependencies;javascript,2025-07-01T05:47:59Z,1,9d7906e942da0bb476c01b6d4bd9608dd904ef03
+zwave-js/zwave-js,7938,closed,True,dependabot/npm_and_yarn/esbuild-plugins-node-modules-polyfill-1.7.1,dependencies;javascript,2025-07-01T05:45:04Z,1,9826232716cf6a9ba643891527f71a6666adbbf1
+zwave-js/zwave-js,7937,closed,True,dependabot/npm_and_yarn/yargs-18.0.0,dependencies;javascript,2025-07-01T05:43:21Z,1,759e6d7d0a44fed014330573ed52f8d81f804f05
+zwave-js/zwave-js,7936,closed,True,fix-rebuild-routes-progress,,2025-06-30T19:27:51Z,1,080908191119f8d1de8890d16459d53b8ae2a316
+zwave-js/zwave-js,7935,closed,True,fix-join-with-s2,,2025-06-30T10:40:32Z,1,1e1c28d70b08d04d60a800f735c6413cce1a88bd
+zwave-js/zwave-js,7934,closed,True,quoting-fix,config ⚙,2025-06-30T08:34:06Z,1,2c003bfd341de4d39212b6942574820e32838b05
+zwave-js/zwave-js,7928,closed,True,dzpa-metadata,config ⚙,2025-06-28T17:55:52Z,2,7581753846c87633996c7283059617186858b481;027c02e2b703c5ab1779fe27fb1d60fd8ac05b07
+zwave-js/zwave-js,7925,closed,True,docs/update-typed-docs,,2025-06-27T11:53:47Z,1,ff2e1b3087d6485496d679cd4710da5321110605
+zwave-js/zwave-js,7924,closed,True,fine-tuning,,2025-06-27T11:18:59Z,1,8344594383fc99f26ab31621d4c01993274eae93
+zwave-js/zwave-js,7923,closed,True,review-fine-tuning,,2025-06-27T11:00:48Z,1,30135d98ab31c06fb3bbf9f2d4a5ec094f488bdc
+zwave-js/zwave-js,7922,closed,True,copilot-pr-review,,2025-06-27T09:36:40Z,2,353aa0f87f5afc1a2fcf69300b0de2a02ac8f8d8;a3c5d186104d497b05544deb9d3f775e2be13df0
+zwave-js/zwave-js,7921,closed,True,ai-config,,2025-06-27T07:42:18Z,2,70b042151487d41076f018970786fb0fc08efcb6;b87c457e5b42f7ed945c314ea389c789d2dfba1f
+zwave-js/zwave-js,7920,closed,True,master,config ⚙,2025-06-26T22:48:21Z,7,cdbefc1dd45755f55ece3895354aaceba9274fc5;8c140abf5f8bf34c55e9f54b908b37d85e702a19;68d8217b709ed14a36675f6f34a57498c1617adf;78b7a8d6bb0480ce5121cfafafb453d987668473;f239b649bf642efc43fb8b821ea527fc316c6bcf;7c6f8a716dfeb0fd5a940487032a19bc889a73c3;0433f4dfedea2ddf137f16fedcc26e4a83be9108
+zwave-js/zwave-js,7918,closed,True,abort-waiting-in-inclusion-exclusion-tasks,,2025-06-26T13:45:35Z,2,72ad4f1df16d1b3f63dc0d83487347e5b1fda7d8;839fce86e19cf66c4ac50ad43d0103de52099f3d
+zwave-js/zwave-js,7917,closed,True,waitfor-cleanup,,2025-06-26T13:19:27Z,1,df7d4b6da0deea0cd9f49131af007d7d25441a5a
+zwave-js/zwave-js,7916,closed,True,better-wait-for,,2025-06-26T12:45:33Z,1,2d9757f58a0964c3b22639029134d3cdacb96c7f
+zwave-js/zwave-js,7915,closed,True,replace-failed-task,,2025-06-26T12:10:45Z,1,38f6692322356e3796812cc8420ca66859ea8de1
+zwave-js/zwave-js,7913,closed,True,exclusion-task,,2025-06-26T08:17:33Z,1,fa47caa1c9d8a9ca716caadbc11d29c0c84ff8d4
+zwave-js/zwave-js,7912,closed,True,import-config-1750923849,config ⚙;config draft 🤖,2025-06-26T07:44:11Z,4,218a1749a52b3f49545caec68d1ebb8fa7c790de;5db6fcae0a21288a96ae4af67c6eb2ded743d0c2;ad9b6594dbcd6f8a76953e289b984628947ec12e;c716e1e302485294f4dc92840324b6edf01c9816
+zwave-js/zwave-js,7911,closed,True,update-monopack,,2025-06-26T07:41:51Z,1,223f6266b0ab77265ad8e8eba49608a7e9a88fcf
+zwave-js/zwave-js,7910,closed,True,remove-failed-smartstart,,2025-06-26T07:36:18Z,1,164ce64a8f8c9bc77e81e6dbd272fdd44ad0a6f0
+zwave-js/zwave-js,7906,closed,True,z-stick-10,config ⚙,2025-06-25T07:24:48Z,1,ee3cfba9f66a2807afa0b713f121d05a09f193ab
+zwave-js/zwave-js,7904,closed,True,add-remove-tasks,,2025-06-24T13:24:23Z,8,67f0c328b675f49187c05688bffb9e5eeb477d01;a8465092820587273d958ae53038a58e3f2706ef;4805187fd798942bc43fc19c7ecb913d6720b52c;de919268cf76214f5d8e7d3989580b47a83f2158;b4bb42c7ef51232c7c698b30fa13986b6e3b0113;a80f33d3ba2e2d0f6fe39e643ca7790b7767147b;597e1fd831380d0985d4b72c606af618f44ec655;8c1560033fb81ec33544df908549ed1724403ceb
+zwave-js/zwave-js,7903,closed,True,do-not-ping-too-hard,,2025-06-24T10:15:27Z,1,7b0960c3977b481c3a6f0386c8ff4a829559e222
+zwave-js/zwave-js,7900,closed,True,fix-lr-statistics,,2025-06-24T08:43:25Z,1,2cc9ace7b17573ebd19049eaf3de410913068e00
+zwave-js/zwave-js,7899,closed,True,copilot-fmt,,2025-06-24T08:41:25Z,1,62b7fdcae9acfc9fe26f2eeb72be897346475fc9
+zwave-js/zwave-js,7898,closed,True,copilot-instructions,,2025-06-24T07:47:46Z,1,91689fb81828005ebc9b08b3db678ea2edbf9d4c
+zwave-js/zwave-js,7896,open,False,zme_proprietary,,2025-06-23T13:47:05Z,1,8c3b9fc75941c8c59bdea97374761cf04578bfe4
+zwave-js/zwave-js,7894,closed,True,n4012,config ⚙,2025-06-20T14:24:15Z,1,bcff2a45f582e481fe7620b790dfb1091a7f5d8e
+zwave-js/zwave-js,7893,closed,True,ai-config-cleanup,config ⚙,2025-06-18T21:26:20Z,32,22e0b8bc3fdb64573779b9cfaaed2996ea294de0;11563ed057c0ac72985f09ab73f72c0584130489;2e6873d79fa1f20fddf31b47e41af91d9fe6c27b;c176fac5c9f2537f3f795fff220982d68de6dc6a;17ad744c55c3aec7b64563ce08ccfcf75b72d990;39a7d502623312840e0cac9d94c52cfec40d576a;e25956c05e8aee40c91045097b087f0fe08cae3a;f95d6278d59889f5eccff0ea01665b787a7a8001;1212cf9a55c1b5cd25ac9f3cc3dcdd3cdfd84cd0;a2189adcc365186a690740c770027db5c994e6a4;edc4aad6402595a6f30b7f1bee24409abae225da;0cff338dec8e01ec5e14f6c61f2f504c0c338f7f;c1c943258ab02c334df0187b0942de341eda8239;15e1ee8b902b2552a0c9739ac246c23f84e94501;92e4661c9bd328007d1dd374ca4142871cbedf3c;f8d5f04e85bf80df6bf53f0cf8e3b426cbd987ca;3967f662cef2590febd8a26e46b37a2de45b851c;104ae053b617887415a8bba9e741ca837d707536;280f1768ee66975450e921b194e991cfbdefe905;b0ced6076afa73ddd7d6558c616b1e65570b27f9;1771863639b050abd06bc94a4c60cf6b60477c19;153fdeed7b6b43cfa57f955d5067948d8a11da81;75013748035b243c3016fcb47f538608c0c6d90e;eb8775948206d78938fd19e59759e92210491624;68eb9c0a93abc7985f42f53b393c12c357d8b565;5262d2969a96255e82aeb4d4050791fd4eb4897e;80cee019414d4bc18b315162aaa4f0d44a22e4ff;f39d3d07ca9b25c65bdce3891109af631b5856aa;e3e97cd60b9b76a1d701d3536561377f42cd9878;49407bbce51cb8a68aea70e5cdf09aad5f4ab1e9;426805bf54886377e1f0749998f673b2c3708aff;9b19f53464a2d138fb6a67b8b6da37c1ac62c2a7
+zwave-js/zwave-js,7892,closed,True,otw-zip,,2025-06-18T17:27:19Z,1,93bcb0ae984a539b5e472191accd19a3a97f6fc2
+zwave-js/zwave-js,7891,closed,True,newWave,config ⚙,2025-06-18T12:55:02Z,9,f106f46a0d21636ba236a9ef1d87a60046254542;5fb56aaba8b9bd323e5e3b5ed10d792774c3ad01;0fd894c8ed6198951cd84eb66bde811a4fbd5c10;c4ab1b6926ad22cd6cea51093cabac0f330ff03d;217bbbabd13230ea997b8690f931b9b78b2986a1;5e638020acc217e74d19778fec1be0bbf2e33942;4139c1255f6d7b9dee067031be1ffd5eb9309b15;b922c3405b81dd4b0a362230220373e8a5a97614;a4ab086aa0eb0ae2f77e8b4cc95bb2109df87cf4
+zwave-js/zwave-js,7890,closed,True,fix-yrd226-user-count,config ⚙,2025-06-18T12:13:31Z,1,21a7faebe28efe4e126989a18a28d899b170c46d
+zwave-js/zwave-js,7889,closed,True,parse-zniffer,,2025-06-17T09:01:08Z,2,bec4d3c79b4b911ea982c1d639df19824b05874f;275dc6cb80a2c284a383a54bb9ae1169bb0a780a
+zwave-js/zwave-js,7887,closed,True,fix-zniffer-timestamp,,2025-06-16T08:54:51Z,1,ea28762083ea908d848b4b4c6ad5e782c2ceb370
+zwave-js/zwave-js,7886,closed,True,node-ready-docs,,2025-06-13T14:52:33Z,1,953b27899aa82ddaeb3c9e495d4751de196a2cbf
+zwave-js/zwave-js,7885,closed,True,no-log-entry,,2025-06-13T14:41:43Z,1,7fdc452624b65f7b0fb794e08db324ead259933b
+zwave-js/zwave-js,7883,closed,True,master,,2025-06-13T14:10:20Z,17,28ab1d8909a674516dbc499d4897e5785080cd8c;8398041e615d80b023af9d15845bc9b3499dd10e;4f26820fe8fd0835301580310ab46bc9622b9a27;d95b51011789634baa1160650cab656d1fe22e6b;e5c3dc0575526376bddf8f3b22a3f5d3e29ba3bb;24e33d64d9ca2bc0c64ff268f88ac99259712d03;c2e3c7408190f836f065b361b7c63762cbc82199;08ca94d7e13d5d90a10a238c60544df0d6d8c51f;1452f512990b65f27e7628542cc5eb66c2e57eea;a629ff570ea5da68d0e05d9f0a91a2bf56b9de8e;d21112675d47e26e483d609f9475110c79017197;0b0a3c38c2c170d863074c027cb2d7cef872d0f2;a8b045e7e3f928a7d7abcc86e41a5d38890bf1ac;1d2b167d17588434395a761651ba827ab0d6e747;6acb0c40b95ee4911204ddf231c2dd20da4d090b;7ecf46bcda1b88fd70c92b0e52a7a29841f37b32;5ddf0cd6b659d055346734c3734e5259b2700f73
+zwave-js/zwave-js,7882,closed,True,docs-s2-lowsecurity-reason,,2025-06-12T20:41:10Z,1,81bf8bf0c3431e1cf18ad5f893ae2216e5bf435b
+zwave-js/zwave-js,7881,closed,True,registry-docs,,2025-06-12T19:39:26Z,2,4473ad8059ce67bf4408761a749a5158dd11ec65;c06dbe1848b320938f62e0f1ef619b743ec3f431
+zwave-js/zwave-js,7880,closed,True,doc-configmanager,,2025-06-12T13:17:04Z,1,a16f1023f653815fcc1433550573b7af0a51fb4d
+zwave-js/zwave-js,7879,closed,True,detect-invalid-config-filename,,2025-06-12T13:04:18Z,1,68b33318399f6d04902e1df16fe29c1dfa888954
+zwave-js/zwave-js,7878,closed,True,docs-secondary-controller,,2025-06-12T12:35:38Z,1,2fe65a5faba69d26915494db529bd3c9bf13e046
+zwave-js/zwave-js,7873,closed,True,more-ai-config-cleanup,,2025-06-10T11:53:19Z,36,8505a029fd2dbd631a445b939e646957058ab3c4;09a2555d5fcce4cb30ede173ad4360c54e46209e;c830593c8f177ae635702a0652225245f8ffc697;a53c3c348f0bfff6d71f09bd0cee4be27c07c430;1459b0371993007ede1e29a0d6a107f0acf28583;9a40ebc4f09a0397f03ef2e4ac5769be7b93a64a;12746319a03f4d9eb0000e2cfcd38eb699972a02;bcb2f15528c1ad24ea36a2c75b7c5cfcb1cb2b73;df73c2d911e9446f8f958fa8ad780c03aea15dbb;055710ff994e1dce987394f589b79bf18fc34d8e;28877bebf58393443dceb9a47f596c497b81a7b1;1bd8d938d260f006977a0a01fedc03387c3e5a94;4bf60464b74d949a4e30139e8d40c3d70b9a0bc0;b287b4b480c15fed29e90a8a9181dce8efd2439f;7844d104a26e94b53e977c62d922e803e5a5ce68;78eea467ec8f270da839b82b5ec6f282d96679c1;2ea2a5d024de941c2c49eeaeceb2bb3f604ac849;872c2fc064f7297bc678ab352106246462ab9f90;eb18acb351514982967aeb2ed7f989c0de0cc011;78e3f524f293b49e6b3f2ae57a1b83d756d1962e;6e80c696ec53327e6640c94e5393f17462c9b6da;e86bae033c22ab71a56fb9e00d1540a1a8f46578;82e5f0e4a767dc86c0d20d08fcf6346e4a74b38f;16a385ad58d0c8190fe94711fcb35f128aac2705;ae31ad92658702dc1511ad2189eb60b857c519e9;0ff71968c9f7802cdf37088608a27f6ba06205c0;fc0b3543843c2cbbd594e92cb8ce39ff85d35b53;6652af7e156b824e69a5123d2e267af0ddef2281;407e982144e2457c8ae574594fa54199d1b7acbe;bf3e9c076a82fac88b496119f18c5db5084ac8cb;2a707405622db7810995aaa40597c5032e458d82;229f5e184388484eccf8d38786da0b6c7f2b00f9;95d917cb94f0c3d6e7d96d46f2c3810c1e15d559;e553a7682d47de61952622133b9d51be62e4743c;b74975a589f7481295925db3349326a0f28480be;9f47e2a9102af5e753a578d37750ad2b87d98c79
+zwave-js/zwave-js,7872,closed,True,ai-config-instructions,,2025-06-10T07:57:28Z,1,eab5d45a3b3d6f41c816ab2744b8cb262fe96e39
+zwave-js/zwave-js,7871,closed,True,ai-config-cleanup,,2025-06-06T16:01:07Z,18,1d7a8117f4474d859ff61ac8bf7b7d733d97141b;703e69d59c1e58755c0707b1bb5f766d9d8b2f60;b0ea938cc7de7e26b21e9a447a871e375a04af3d;29e96343a682154cde81a99730fea99def0aaba0;636fe4b6a3faa29f0e8af2a22ac710d1247932f6;92672ed370a79c1d65536df18517c6303800071e;1b549843120351f8fb9080fb5f6b11d1f2830966;1c83f8dc67af3fe4f5d7be2eea8a0b8cf7b9c9d7;4b53dbf9b9d60874ebf4a95b86868b7320843266;4d98cf9ad8f918d08cd918c6995f77333ecfb18e;a6cf9e33daabdc8773850643d94b61997ad7429c;77099fbff9ffbce89cd7e5399bde78735a36b87b;a3859a4c135f7459111e2fc2de5e27a6e60eee7d;9bdb2f22c69d0ed22d3c2185b66822c723f2c209;4c88ef7cc86118c54ea29e1442320811e1a521c8;d4ef541e9b0ace55dd288d5c2279fa6ed940f240;d27ede7ed49744a465eecd9ce61d5bd6772719d4;12b9663bc15f60765894a5f921509c563f92d52e
+zwave-js/zwave-js,7870,closed,True,patch-1,config ⚙,2025-06-04T06:48:08Z,2,59ea9a7a93a94ded57c99bad5b5c332c01b794c5;c23dfbe2e71db3f6dd07fd90523dc4d145952c3f
+zwave-js/zwave-js,7869,closed,True,mh4a36,config ⚙,2025-06-03T17:41:23Z,1,cd1090de152f10803be875ad1bafe37a78273bcf
+zwave-js/zwave-js,7868,closed,True,dependabot/npm_and_yarn/pathe-2.0.3,dependencies;javascript,2025-06-03T10:18:37Z,1,915136db03f1f4a897aacd861eee90f709d3797e
+zwave-js/zwave-js,7867,closed,True,dependabot/npm_and_yarn/turbo-2.5.4,dependencies;javascript,2025-06-03T10:18:22Z,1,a4f4992625ea0a8f1072fe47a4e86a7bb2385631
+zwave-js/zwave-js,7866,closed,True,dependabot/npm_and_yarn/piscina-5.0.0,dependencies;javascript,2025-06-03T10:18:04Z,1,1a917138be0e91e0044171c4b9607b1ae8bed99f
+zwave-js/zwave-js,7865,closed,True,dependabot/npm_and_yarn/actions/github-6.0.1,dependencies;javascript,2025-06-03T10:17:51Z,1,cfe8295de41255b23aa07bb90d86a27e6d325105
+zwave-js/zwave-js,7864,closed,True,dependabot/npm_and_yarn/sinon-20.0.0,dependencies;javascript,2025-06-03T10:17:38Z,1,3a0ce2f567fb4a441d8b0d4a65285dd4f1a46918
+zwave-js/zwave-js,7862,closed,True,auto-powerlevel-v2,,2025-06-02T07:11:36Z,5,5d73dcd441219222cc38bc6013772925ad5b9481;2c59ed183c015a1dfb3c7cdccb89418abf5be596;366615bcad6e2badcf4104e16a419a94b2eb74ff;dbd8126e5bd501f4ebcbbcec85a69db244490171;665b169d459e5509856a7ae9af9da52ef034e80e
+zwave-js/zwave-js,7861,closed,True,dependabot/npm_and_yarn/tsx-4.19.4,dependencies;javascript,2025-06-01T02:40:02Z,1,5347dcb842a04bab95bfe87d0f03f8a6049b7d25
+zwave-js/zwave-js,7860,closed,True,dependabot/npm_and_yarn/types/node-20.17.57,dependencies;javascript,2025-06-01T02:38:42Z,1,ae85ab162853c76ad3d366c9433620b375132580
+zwave-js/zwave-js,7859,closed,True,dependabot/npm_and_yarn/eslint-9.28.0,dependencies;javascript,2025-06-01T02:35:22Z,1,1afbe08174aba754f7466b4e7f78f002e7ef487a
+zwave-js/zwave-js,7858,closed,True,dependabot/npm_and_yarn/ky-1.8.1,dependencies;javascript,2025-06-01T02:35:07Z,1,3603e682e3d24abc0f14cb115d4a31cfdf7980b8
+zwave-js/zwave-js,7857,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.8.1,dependencies;javascript,2025-06-01T02:34:52Z,1,e931d0b3780f601e8e48acdc12442b411d86d298
+zwave-js/zwave-js,7856,closed,True,dependabot/npm_and_yarn/dprint/typescript-0.95.5,dependencies;javascript,2025-06-01T02:34:37Z,1,70fb0cc8c5a89f3efd35a9742f5e522cd41ad16e
+zwave-js/zwave-js,7853,closed,True,auto-powerlevel,,2025-05-28T14:01:28Z,1,16a774cd14634b3dfa33597061e7ee88c6480609
+zwave-js/zwave-js,7851,closed,True,reopen-serial-port,,2025-05-26T12:43:12Z,1,6dd2b73771da54fe42fd4700abe1b3005d883be2
+zwave-js/zwave-js,7848,open,False,Matsuo3rd-fgd212-scene-activation-cc-fix,config ⚙,2025-05-23T16:32:37Z,1,f4b1c60a74bb0b06caf7e56eea474bbbe951e3a7
+zwave-js/zwave-js,7846,closed,True,workaround-nvm-7.23.0,,2025-05-20T08:03:08Z,3,1de14ed0580d6415a78293a08f22da2b86802c40;6fbd4a8a942f86cdb8597667edef216547342ff7;3a306566b38afb04bfa15492910770a4d9843b40
+zwave-js/zwave-js,7842,closed,True,default-is-not-eu,,2025-05-19T12:27:38Z,1,5fa6da2d8ab223a6172f91a64bab7829e4bc85b8
+zwave-js/zwave-js,7840,closed,True,otw-update-service,,2025-05-19T10:06:22Z,2,78a37bd4a5c43f73af8f53c050b0d1bd04c4c689;26ebd5c9b9571ac44d007cba07ed8c628f806d1d
+zwave-js/zwave-js,7839,closed,True,fix-ota-device-id-check,,2025-05-19T09:52:46Z,1,5698073a205632481af10015901c5f3d52e0f0f2
+zwave-js/zwave-js,7838,closed,True,simonio,config ⚙,2025-05-16T09:27:09Z,15,e1d976f64efad01e8e8f3e34b6e7bb198e203133;883317b3a5aae9140dbfb521373b5bc1229c448a;9f84656c7450cd68590266e07071e4634b292569;0fa7cf18f542c167c5918d2068f50097b72d04be;8e7cf2d3c5ca22baf88860ef7291b63cdfaedd20;fd8ba4906349597f841c32e5eb7757b6a4bb4666;8c09388b89eed7f2d7b88d3edea9741a663a4c91;38696b85a62e35e1a2303da5dacee183713f641a;1617d4b303f4405d6aef552fd6cd1228bba4e354;4c7b402a570e82e9a7e87b79ea6d7f1314e87391;b576f1b868c224a93bf53e7a668126b7a43bf93e;b7ca76acf4063bcb14f6acacb1cf3e14f982a30f;f55d4d9e69192beda441bfebda24e18f0c8202b8;c04578b81261a45dd1534b2d35e8ec5e1995c341;61bac74d57828373786f50ca543bc0a593de6a20
+zwave-js/zwave-js,7837,closed,True,waddle-waddle-waddle,,2025-05-16T09:05:59Z,2,d70c38763d58a9b8e20d0ad0698e1803f24b3a7d;6f0a2a5792a555d5add74e64fafa9ba92d1b40db
+zwave-js/zwave-js,7836,closed,False,import-config-1747379667,config ⚙;config draft 🤖,2025-05-16T07:14:28Z,1,b7ca76acf4063bcb14f6acacb1cf3e14f982a30f
+zwave-js/zwave-js,7835,closed,False,import-config-1747379578,config ⚙;config draft 🤖,2025-05-16T07:12:59Z,1,b576f1b868c224a93bf53e7a668126b7a43bf93e
+zwave-js/zwave-js,7834,closed,False,import-config-1747379531,config ⚙;config draft 🤖,2025-05-16T07:12:13Z,1,4c7b402a570e82e9a7e87b79ea6d7f1314e87391
+zwave-js/zwave-js,7833,closed,False,import-config-1747379521,config ⚙;config draft 🤖,2025-05-16T07:12:03Z,1,1617d4b303f4405d6aef552fd6cd1228bba4e354
+zwave-js/zwave-js,7832,closed,False,import-config-1747379512,config ⚙;config draft 🤖,2025-05-16T07:11:53Z,1,38696b85a62e35e1a2303da5dacee183713f641a
+zwave-js/zwave-js,7831,closed,False,import-config-1747379501,config ⚙;config draft 🤖,2025-05-16T07:11:42Z,1,8c09388b89eed7f2d7b88d3edea9741a663a4c91
+zwave-js/zwave-js,7830,closed,False,import-config-1747379489,config ⚙;config draft 🤖,2025-05-16T07:11:30Z,1,fd8ba4906349597f841c32e5eb7757b6a4bb4666
+zwave-js/zwave-js,7829,closed,False,import-config-1747379478,config ⚙;config draft 🤖,2025-05-16T07:11:20Z,1,8e7cf2d3c5ca22baf88860ef7291b63cdfaedd20
+zwave-js/zwave-js,7828,closed,False,import-config-1747379466,config ⚙;config draft 🤖,2025-05-16T07:11:08Z,1,0fa7cf18f542c167c5918d2068f50097b72d04be
+zwave-js/zwave-js,7827,closed,False,import-config-1747379444,config ⚙;config draft 🤖,2025-05-16T07:10:46Z,1,9f84656c7450cd68590266e07071e4634b292569
+zwave-js/zwave-js,7826,closed,False,import-config-1747379443,config ⚙;config draft 🤖,2025-05-16T07:10:45Z,1,883317b3a5aae9140dbfb521373b5bc1229c448a
+zwave-js/zwave-js,7825,closed,False,import-config-1747379431,config ⚙;config draft 🤖,2025-05-16T07:10:33Z,1,e1d976f64efad01e8e8f3e34b6e7bb198e203133
+zwave-js/zwave-js,7823,closed,True,dependabot/npm_and_yarn/undici-5.29.0,dependencies;javascript,2025-05-15T16:31:50Z,1,34fd8a3ce243f5898378880c19b06db6d2ea13a8
+zwave-js/zwave-js,7821,closed,True,disable-ccs,,2025-05-15T10:42:02Z,1,c8465ebe7da5ea29d2fb1076d7fe326c5f47cb6b
+zwave-js/zwave-js,7820,closed,True,fix-trigger,,2025-05-15T08:44:36Z,1,b5d5c97e19f98adc154585df1f616d7556e9760e
+zwave-js/zwave-js,7819,closed,True,retry-noack,,2025-05-15T08:04:21Z,1,618e42872c64b6ccbc83c98e20628dd22f5d53b7
+zwave-js/zwave-js,7817,closed,True,import-config-1730279874,config ⚙,2025-05-13T12:35:37Z,1,bb1af3aed882e7f197cc9eaebccd9c89c81b81cc
+zwave-js/zwave-js,7816,closed,True,remember-awake,,2025-05-13T12:21:21Z,3,db65916a01ce8ed164770356f687f78e5f5443d8;8e3dc95abc646ff69ee19834ebfd5a219fc43261;d6e41a9cf236d62af03de1437c53e6a62fe0377d
+zwave-js/zwave-js,7814,closed,True,enbrighten-59337,config ⚙,2025-05-13T11:44:18Z,5,ff2feaa7fa8e35212a51621ddb76030bdabdc2a4;b82e2ce8a7d76361d3e921a8ee2b6bd8f908aaa2;e727046a9caa064f24f6fea86ffa24c6a533dba6;d3cbd37b7b511a82bd1f220039c0a579a008e1fe;7d9d8091527e49737ea255dec997f3c61a28d306
+zwave-js/zwave-js,7812,closed,True,docs/update-typed-docs,,2025-05-12T09:53:07Z,1,f1ea78283bdf9ab42fe376acdc9f3ab08440ccb0
+zwave-js/zwave-js,7808,closed,True,trim-tx-report,,2025-05-12T08:05:19Z,1,29799b1659713e26f114b8cf86436faf2a33f470
+zwave-js/zwave-js,7807,open,False,master,config ⚙,2025-05-12T02:34:59Z,10,f49b30608ffaabe1f25d132cbe2603d72c4421c7;a30e72545ebbdd29ba234c6870533e3bafa32521;60c6a0cbb2dc419d897d9d076ef2344f3d76e63e;eb0e1d7d5ec869401975d2039a303462343ddb2a;5bae4fde38b38fed536148cfc8025078a1750120;c77795466a0c0cbbb1f0319c2ea6e946d7ce0950;f2d6af69e12509ca57e0757d67f688cc39b3e37a;cd3736c83931e895808781e36c5709d748b22a76;e817c6d539c8e46f89a813f87cbfd8d4d7527afc;de39775d965835681b8c411d5774959d7d0a7c90
+zwave-js/zwave-js,7805,closed,True,pe653-config,config ⚙,2025-05-11T13:06:06Z,1,01c23d530e644fe696dce1ee0140e233e4a826cf
+zwave-js/zwave-js,7802,closed,True,no-watchdog,,2025-05-09T12:47:14Z,1,6c59510eb463571dc21a7688d8f9e4dd07a23349
+zwave-js/zwave-js,7800,closed,True,local-timespans,,2025-05-09T12:03:57Z,1,e5ab466e0b20143463d61fac19c94d6193f43a23
+zwave-js/zwave-js,7799,closed,True,door-lock-capabilities,,2025-05-09T11:41:52Z,1,35ae056ce7a360bdc0ff0d4db4fcf7990f43f71f
+zwave-js/zwave-js,7798,closed,True,bump-eslint,,2025-05-08T11:05:20Z,1,fe8980c424d7c937c0c4fa3944be2d42713e1a25
+zwave-js/zwave-js,7796,closed,True,2024B-3-notifications,,2025-05-08T09:27:54Z,1,a456e442e0eb90926a54524ec3305f9ecddc6310
+zwave-js/zwave-js,7795,closed,True,fix-7793,,2025-05-08T08:55:38Z,2,d2c57a254470de3bb68f722b5b79f8218dc6a13a;ceaa8ab9e00c10988c2295e79e5fe908506d663b
+zwave-js/zwave-js,7794,closed,True,zse70,config ⚙,2025-05-07T19:37:25Z,1,7a33190289d55c58bcafabd71e53ed9a9da9a8ea
+zwave-js/zwave-js,7791,closed,True,fix-cc-bundle,,2025-05-07T09:04:43Z,1,2d030e7881504338e19016c2dbe5c0ddb95eb5b2
+zwave-js/zwave-js,7787,closed,True,nvm-reload-driver,,2025-05-05T09:16:58Z,7,6ec740097a01ea09127b27ee075dd1b75c36f577;e364b2d879b280d5e0d98b942b2cbe9d384320d8;3f8c5df49dd740769425c1fe2a5c13626e86c62a;dc9e1ea11290de2a2e312b372f39a2e343def3ef;dec4a8ff658253c47044d0f3e35b514155db00d5;92735f589bca25c82d324154c83391d35b3ac4fd;a1ffb08fb102d5dbcc1a1a9c66e3c4f941f25491
+zwave-js/zwave-js,7785,closed,False,add-ezlo,config ⚙,2025-05-03T19:23:39Z,10,323caafb1de861d61930ec82a457b4a5ebdeb962;4a4a6c46750267964ab0c7a26fd93c431a2301cb;8a9f3c77df85b36ed522cd9bd56a68ed120476d6;59adb84dacf197fb9170a7aef502d826323aec6c;df2d318679a03bb75ebfefe1aae8b57f6fb2903e;264f6518d777f7ecd276f05bcb670a544bb95c72;c22c2e33fbf8d8c296d4fb8ef084a9ce6500aad3;28b6d5fda364a4ae994576542a07bba55fe30170;015493489ee1a4d3fa4354c72d7752cd39cca94c;96a09d982685dc41869cb19640153f3421cc61b7
+zwave-js/zwave-js,7784,closed,False,add-ezlo,config ⚙,2025-05-03T17:48:20Z,6,323caafb1de861d61930ec82a457b4a5ebdeb962;4a4a6c46750267964ab0c7a26fd93c431a2301cb;8a9f3c77df85b36ed522cd9bd56a68ed120476d6;59adb84dacf197fb9170a7aef502d826323aec6c;df2d318679a03bb75ebfefe1aae8b57f6fb2903e;264f6518d777f7ecd276f05bcb670a544bb95c72
+zwave-js/zwave-js,7783,closed,False,add-ezlo,config ⚙,2025-05-03T17:17:46Z,1,323caafb1de861d61930ec82a457b4a5ebdeb962
+zwave-js/zwave-js,7781,closed,True,dependabot/npm_and_yarn/vite-5.4.19,dependencies;javascript,2025-05-01T03:01:05Z,1,2e1f49a7885dd54a904822ffbb50d4e9b8c36d3f
+zwave-js/zwave-js,7780,closed,True,dependabot/npm_and_yarn/types/node-20.17.32,dependencies;javascript,2025-05-01T02:59:41Z,1,f616ffa94a5ee75c0372dff567a9136b9173aa87
+zwave-js/zwave-js,7779,closed,True,dependabot/npm_and_yarn/lint-staged-15.5.1,dependencies;javascript,2025-05-01T02:56:12Z,1,2c7af1b7b0e54db5dc91f8bd18a633c3951fa29e
+zwave-js/zwave-js,7776,closed,True,fix-controller-name-after-migration,,2025-04-30T11:44:20Z,1,bc9980075837953061daa6dec01ea919babc5764
+zwave-js/zwave-js,7775,open,False,config-zxt800-multilevel-sensor-fix,config ⚙,2025-04-30T04:18:30Z,1,ff3802a1038201cd857236aadb0ec82b5b282de7
+zwave-js/zwave-js,7773,closed,True,add-fingerprint-1745954533,config ⚙,2025-04-29T19:22:15Z,1,ddfd7519dd44883c39e2af9ce7df00d0325104d6
+zwave-js/zwave-js,7772,closed,True,sideeffects,,2025-04-29T12:46:12Z,1,39c9338d25884911f0e924be7badfd08cb7b7675
+zwave-js/zwave-js,7771,closed,True,refactor-runtime-imports,,2025-04-29T11:48:11Z,2,1898da823d54f9c6013627b674d7d9becca73070;99bd1f7358d06ac3c6da9cfc3d40ca03cb6b672b
+zwave-js/zwave-js,7770,closed,True,fix-no-forbidden-imports,,2025-04-29T10:13:12Z,1,bbd7964657db85a51002d1b0e7e99b7e3b47cbbf
+zwave-js/zwave-js,7769,closed,True,revert-7766-avoid-controller-lockup-on-retransmit,,2025-04-29T08:37:27Z,1,d20870aaa86a291723f90a973614df56f0302e0a
+zwave-js/zwave-js,7768,closed,True,bwccc,,2025-04-28T10:07:54Z,1,443f8e389ea55c7eb7ed5a080f92501e11b8b761
+zwave-js/zwave-js,7767,closed,True,import-config-1730279854,config ⚙,2025-04-27T13:44:20Z,3,3e2c19ee8ca04e1012a16a9daa6cbb5a5bd84adf;a3180078f6ef28e383107bf518f0d3f0a70eed7b;3d618c176b39b1f9f07a458edef40f2e1812628a
+zwave-js/zwave-js,7766,closed,True,avoid-controller-lockup-on-retransmit,,2025-04-26T21:09:36Z,1,df2bb2b102fad34b0a5aa6497235729a1549cab4
+zwave-js/zwave-js,7765,closed,True,mcohome-thermostat,config ⚙,2025-04-26T21:04:26Z,10,08c8c0122a6c811cde345b6b26442aab3bceb174;c9112a26701e0f0a3e35aec331bc549e8b0fcf5c;29d6e6b90cdcc13dbba890a872a7a5bc98d9bf98;06e21b1b8bb0cc89456f8f1a5ba87e163a773fad;f1b657c4d7d86ed7072598a31f6010df99993c84;970fc25cfc76e01ea8704e867042368526d4aa1c;2bc6099b1546b05e8400c967962e6396e31a89ba;1d9fe587ac34e5afab5a3eceb3fb2c87ce768113;5851b5e6d784218c79f78ef0d0ec507201c256e8;b7b85b22ae9ee84bb8bdb0ecaaff7cdff83e58e7
+zwave-js/zwave-js,7763,closed,True,import-config-1741773020,config ⚙,2025-04-26T18:57:23Z,1,c271000f82e1e60a5cf80874af3e78230e92a6bc
+zwave-js/zwave-js,7762,closed,True,work-around-bundler-issue,,2025-04-26T18:48:33Z,1,122c3731ee18409fb85498ebed03968f06268fab
+zwave-js/zwave-js,7761,closed,True,import-config-1723808641,config ⚙,2025-04-26T18:35:15Z,2,ebec59cbf022b52a1601cd95b89c6037977a610c;2266a3968030ce275751886a85121200052620fc
+zwave-js/zwave-js,7758,closed,True,eliminate-safe,,2025-04-25T19:55:59Z,2,9caa2e45a68e593e9a0155852d2918429f2168d0;71ee1c8575fdfbdc44921acf54f8ef6c93de5ac9
+zwave-js/zwave-js,7757,closed,True,master,config ⚙,2025-04-25T15:38:52Z,7,c899c02601016aff5bb1f4b24634e1c1fdcb0acb;2aec4e357342bae55d5969a1249b33467e34963e;81e59db0312aecc68796cd94d69ae7cc3ca5fe14;ab7923ec53d18d0793b55d4f127592f7498114cf;030c88b369eb93e487d87a3be92b487c4e7b6ae1;b52a387de6c62e61021cdf5191bcadb7cad40f38;a3e57e24199bdf229d90dac6a0ab6f862f68ffd9
+zwave-js/zwave-js,7755,closed,True,purge-old-values,,2025-04-25T08:32:42Z,1,8bae07722525354ac615ee78f0cf926345a1bf3c
+zwave-js/zwave-js,7754,closed,True,add-fingerprint-1745567257,config ⚙,2025-04-25T07:47:39Z,1,6e84f27cf48948ecc8c2683c890939cb8a8ed3b1
+zwave-js/zwave-js,7753,closed,False,enbrighten-58446,config ⚙,2025-04-24T20:02:03Z,1,c271000f82e1e60a5cf80874af3e78230e92a6bc
+zwave-js/zwave-js,7750,closed,True,docs/update-typed-docs,,2025-04-24T11:41:56Z,1,fb81e9dd26e13041e155b97c15ee6c5009553479
+zwave-js/zwave-js,7749,closed,True,battery-temperature-scale,,2025-04-24T11:02:59Z,1,bfe7321d621bdb8acefaf770446c336618705263
+zwave-js/zwave-js,7748,closed,True,reduce-keepalive-timeout,,2025-04-24T08:02:45Z,2,0700181345e433b56f27d421e90d60ae4bc66fb5;e5d4b8eceacb36ab3242176b372acd381c043666
+zwave-js/zwave-js,7746,closed,True,partial-nvm-migration,,2025-04-23T11:49:42Z,1,4a628d0821e0802c15387ef88a783b5f73c5371c
+zwave-js/zwave-js,7744,closed,True,controller-proprietary-2,,2025-04-22T12:40:46Z,4,4c896ec4f9769260577c5a6a479ada1d991c4b6c;1517976553e5c57a6d3e80c3390da62f0084c088;b3500c558f7ebc9dec8bf933bfdf7e3553ae7dea;c60d25f7aa821f8628f2d96423a9d191e37b04e2
+zwave-js/zwave-js,7743,closed,True,fix-retry-queuefail,,2025-04-22T08:35:34Z,1,124133c6c11452becc06f5189b31a9597d404c80
+zwave-js/zwave-js,7735,closed,False,dependabot/npm_and_yarn/vite-5.4.18,dependencies;javascript,2025-04-14T08:38:44Z,1,563bc38a1b52f9fa6a9d7dbe25fcd3b570257369
+zwave-js/zwave-js,7733,closed,True,master,config ⚙,2025-04-13T12:35:19Z,4,6aa590b5e6318f5f4247f0451f0768751019ce0f;1621bc4435169ea37fef792d22150c7f71fb2ad6;47b2cb915bbf59b48bbc2c8f85795208c0fc26ba;c424d7467b02ed1f3e1a69f822c197a6ab2d2718
+zwave-js/zwave-js,7732,closed,True,no-ack-await-callback,,2025-04-12T21:07:39Z,1,05415ac7e2258e922a15325e1ee06624cbcbd026
+zwave-js/zwave-js,7731,closed,True,VZW31-SN,config ⚙,2025-04-12T17:13:51Z,5,3019c9ecff39d5fb39473ec46d70a4e461291858;ba7a6bebe15351810197b5782819785d92a76ec9;e8191b5667f692391d3936f947572fe1eb1b0b56;5f30e2f80c877c28d6e35f83be4dd4a5669600df;1b5cc7dbf5c6d36de522f7d1661ed950adb082c2
+zwave-js/zwave-js,7730,closed,True,nc-config,config ⚙,2025-04-11T07:14:57Z,1,9f79e4103e805f88d176a338750d6be48bf17e26
+zwave-js/zwave-js,7729,closed,True,multichannelv1-removeendpoints,,2025-04-10T02:29:24Z,3,a8a193e48ebe1b701c89ba68db1ecb4e31a76402;55d1474e2292e150e87fe70c510c7dbebefdb2ad;a69d1746a211079ff83e1d664f1ef353047e07c9
+zwave-js/zwave-js,7728,closed,True,multichannel-interview-compat,,2025-04-10T02:18:48Z,1,45f8babb1f15fdf00c53d63a0cd2be973cfa6730
+zwave-js/zwave-js,7726,closed,True,multichannelv1-endpoint,,2025-04-09T02:50:42Z,4,e6bb7a11330b0b78274f5ca68b4a6a9256027a5c;b8b864bff20792276f8f51f09956339ccf996b41;e89d79ad3b534336706518721b206b909f844900;e18be2af913d8caf7f0ab91c3bf81836835360ae
+zwave-js/zwave-js,7723,closed,False,dependabot/npm_and_yarn/vite-5.4.17,dependencies;javascript,2025-04-07T09:32:57Z,1,f33db1164b6d563f911fb24b01f202a4c628c12b
+zwave-js/zwave-js,7722,closed,True,fix-host-bindings-clone,,2025-04-07T08:14:26Z,1,42660a183ffe3e9a5237b32f4fa6982fcbc7f897
+zwave-js/zwave-js,7721,closed,True,manuf-prop-send-receive-payload,,2025-04-05T21:31:21Z,4,17c8bbba823abaa6c395c81a00c539d9db2bb4b8;6b8f409d5057de1246e82dd4a6fffe64116fea41;78c85da832eaf271125a3cd12c12338bd6be4635;22d8ab61a326b14d5a38ccb3784e0bd2bcfd7f6d
+zwave-js/zwave-js,7716,closed,True,fix-overlapping-writes,,2025-04-02T08:11:11Z,1,efa4a13fc2dab544e6e591fa4313da4f1ac4486f
+zwave-js/zwave-js,7713,closed,True,master,config ⚙,2025-04-01T08:57:02Z,2,f7a18261a7ef5b416909d4b12df2a9d25dea1272;c9f4655a835aaafb9485b5d78bdb097ac0265839
+zwave-js/zwave-js,7711,closed,True,dependabot/npm_and_yarn/axios-1.8.4,dependencies;javascript,2025-04-01T02:14:57Z,1,d9ce8ce38f77e61bb04bf796ef2442f185e1f42f
+zwave-js/zwave-js,7710,closed,False,dependabot/npm_and_yarn/vite-5.4.16,dependencies;javascript,2025-04-01T02:14:56Z,1,0ef2ac402855788ab63942901bacbd277e2af618
+zwave-js/zwave-js,7709,closed,True,dependabot/npm_and_yarn/lint-staged-15.5.0,dependencies;javascript,2025-04-01T02:14:07Z,1,31bce2cbbe60870777079237d9699c0407e0ab03
+zwave-js/zwave-js,7708,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.52.2,dependencies;javascript,2025-04-01T02:13:24Z,1,316a33a099a79d3fd012096887d004b073e84eff
+zwave-js/zwave-js,7707,closed,True,dependabot/npm_and_yarn/turbo-2.4.4,dependencies;javascript,2025-04-01T02:08:18Z,1,32d94b5ccb437b972534a7dee74e77c5bd4e30b5
+zwave-js/zwave-js,7706,closed,True,dependabot/npm_and_yarn/tsconfig/node20-20.1.5,dependencies;javascript,2025-04-01T02:08:00Z,1,9d087eea1966d7d7f8b6452ca403c0d760ff6fd2
+zwave-js/zwave-js,7705,closed,True,dependabot/npm_and_yarn/p-queue-8.1.0,dependencies;javascript,2025-04-01T02:07:47Z,1,56879f2caf1fb12622c8313294d93b12c7c9c9ed
+zwave-js/zwave-js,7703,open,False,rcp,,2025-03-31T11:33:17Z,12,089d8d3f22c59b7b76c9c45e0b5660208ccdc1b1;0903c0ffb397445155d39caf037d0d41d4c68704;ac1d75804639336964ef48c8e22a9b24aa4770c2;bb7db8cc73d6284a37f749316440e1281e73857f;9ce9396920eec57ce1de1817846d782a8a6c6036;12c339405ed03dc21900771f4a3dccaa537a67be;28b9ffd8e0c65600c1447ca569c33d3fda976550;45ad5f587833ba4537cdefadb6af37e57ff4a0aa;eb60d3d6b8f1f3f8948f9804f4cab709908de08a;921813f45c7d7712abebf4d6d6dc1e1d3fdd4158;6e55f6977c84da0bc8e41d8733aa4d7e81cce307;d50a240a1232df48c839e2814b25b638acd2404f
+zwave-js/zwave-js,7697,closed,True,cleanup-500-series-controller-files,config ⚙,2025-03-26T07:45:47Z,1,f597b33deb78c5ec640cbe549d027137ff2447c3
+zwave-js/zwave-js,7695,closed,True,fix-retry-after-can,,2025-03-25T13:03:20Z,1,2d87a90c7ec375a693790d2e24b6f229b969538a
+zwave-js/zwave-js,7694,closed,True,cache-creation-error-message,,2025-03-24T19:02:11Z,1,e087e97e8ac3f38ae655a6a660f5d8d70e3b861f
+zwave-js/zwave-js,7687,closed,True,fix-esbuild-bundle,,2025-03-21T08:05:10Z,1,1c8ee1e3062cdc486f2a30c21b7d5eb885d1720a
+zwave-js/zwave-js,7686,closed,True,patch-1,config ⚙,2025-03-19T19:25:19Z,2,53b20e5d511361270da85e5ef9076a99a811c3e7;4a8090ac002e87a44201df5046644014df98eb77
+zwave-js/zwave-js,7682,closed,True,get-supported-notification-events,,2025-03-14T12:08:45Z,2,0fa6f241646544722fd8ce419e646e5b793e6c29;75b79aebc0010d14aa6059755017f3f073ac7646
+zwave-js/zwave-js,7681,closed,True,more-node-refactor,,2025-03-13T14:03:20Z,1,437840f33963261b428ed6d432ef22892904bc4d
+zwave-js/zwave-js,7680,closed,True,remove-debugger,,2025-03-13T12:43:01Z,1,66e26f363182b086298fb1358d57b3d8cf7edf0b
+zwave-js/zwave-js,7679,closed,True,node-mixins,,2025-03-13T12:35:29Z,5,0e0a8d516d93de64cfd08b3013734c521e118d8c;9dc1020a7f38f11f915c8caf71b1e0ca2cdedb14;0f433a8ebe8b1192db3624ecb3fa28b3ff802c7b;63f6ee616033f552969b72b99c95d38f3be663b1;14ca54aa13f85a6cff0ce2dc65db54cd858caf7e
+zwave-js/zwave-js,7678,closed,True,patch-1,,2025-03-12T19:38:27Z,1,0739d21f7aceb6725676f356661692e07a358f6e
+zwave-js/zwave-js,7677,closed,True,alarm_schedule,config ⚙,2025-03-12T17:56:31Z,4,c1629f689c95f394f344f868102897ad3f75d944;8a5b0598ee35c3a391a1816c615130e901c5ad3e;4569456aaf36ee99322e4f0ebd3d08753af9d3ea;cb6db894aac788e924cbb71633d9ede662e3675b
+zwave-js/zwave-js,7675,closed,True,docs/update-typed-docs,,2025-03-12T10:39:45Z,1,8a7ec8e95132fa0614fe0dfb54ea3bc6071fe10b
+zwave-js/zwave-js,7674,closed,False,dependabot/npm_and_yarn/axios-1.8.3,dependencies;javascript,2025-03-12T10:37:48Z,1,7b7664a046c88544519e2f24e148faed70b61789
+zwave-js/zwave-js,7673,closed,True,import-config-1741773020,config ⚙;config draft 🤖,2025-03-12T09:50:21Z,5,7d7d995bc6a2538d3114f9213d7163bba0cdc9d4;81006bd913196dbe249eb6cdc595eadf906c692d;66741fb0903f9b83c5eafb776c1f6ae76ea5e0d2;61a9054133fa76026607ce51ea9c5838ea912b28;96df3a0d7aaf8c539fda2999126c813e21cc805c
+zwave-js/zwave-js,7672,closed,True,pr-7492,config ⚙,2025-03-12T09:27:11Z,17,f04f1d454a888f0ecdccb6191ef9193bf5f6df4e;6b2e009f62fbde7d8cff18471f96067d1aae97e4;abde45de8274a61bcc5202939e71a6d325f61bb3;46141b5b0ca4cf0f2f1d4f586d621734e72372bf;0b726c1360c8cb5de269e406f638af1c2cf52ab2;8aee2c684a42636a37c054b4cf7f3316f870806e;2b14e47bcada793a4a6365cbce16eab4d3bdf635;e2c2e53d187349449bfb1c3d74d5c3d92f3345fb;616ceca1d0dcf12ce3f91ed724cba3cf876c5258;8f510a264ed090d908732a1b7293c519193a5168;4a805913b09695d31b0428b1871e9e2ab5096d62;ef9b0e9e6a6c9795a28abd6a61e73d064fac9e2e;5458150551f931f611c394899ac8054dab9b2b98;ac932260e1e1881ba3a4286d4adfe16890d8dae2;ea083e36e11c4612afdcd7b0b5f022ac5207062b;ddddba5a5b90d8cebaf9de3e40a91f4f50b1996b;5e548e19dc129252ea5702ac4c3596fba8d02b10
+zwave-js/zwave-js,7670,closed,True,config-yale-ydm3109a,config ⚙,2025-03-12T03:35:22Z,3,65dfd45865add50077179fc3fb43e094e29952d7;3b4495519b03c5b6771f2193150d2b6777c3978a;c1072f28b96d69298746171748cde34ae0af5ad2
+zwave-js/zwave-js,7669,closed,True,node-manufacturer-fallback,,2025-03-11T21:09:21Z,1,c76f2e33474049801e27de55ad49122b7fda8a9a
+zwave-js/zwave-js,7668,closed,True,patch-2,config ⚙,2025-03-11T12:22:01Z,1,8ee8614318eccf87f6c92164715a746da027e59e
+zwave-js/zwave-js,7667,closed,True,eulr-firmware-updates,,2025-03-10T10:31:45Z,1,e22551eebf9798fb4a065e98f59e68b07bcaed06
+zwave-js/zwave-js,7666,closed,True,docs/update-typed-docs,,2025-03-10T09:01:14Z,1,b9334c32398b2dc753b0f13ba0b8ccf4d4e3fc2e
+zwave-js/zwave-js,7665,closed,True,new-zniffer,,2025-03-07T12:43:12Z,1,4d48c765987be8ec53cb2e0041fe9c9b1764a987
+zwave-js/zwave-js,7663,closed,True,controller-proprietary,,2025-03-07T11:21:48Z,5,e28e87733e0ec9a6d3ac744c37a1a00b23905a3b;a40e043384b426290bfea100128e1e1822479b6c;83efc3a0bd075a57b09f47ea9c7c8ad372d5ea7b;46a9fa69690aa9645c3deff58aa25bd3300197a6;8fbfecd55d108f9991d937491c35e134dcaef980
+zwave-js/zwave-js,7662,closed,True,driver.firmwareUpdateOTW,breaking,2025-03-06T10:58:56Z,1,370b1b0aa5e2487bd15192949be7fa898e673ff7
+zwave-js/zwave-js,7661,closed,True,harden-cli-detection,,2025-03-06T09:27:05Z,1,ff22c879cf645f7c403d5b04bae29b69bd0f307f
+zwave-js/zwave-js,7660,closed,True,patch-25,config ⚙,2025-03-06T04:04:04Z,1,e0907b4fc83b450131e9de58de52f28f8e483566
+zwave-js/zwave-js,7659,closed,True,patch-24,config ⚙,2025-03-06T03:22:54Z,2,60a01516bec95857192382363b9598016366d65a;0a5a6fd5509040bf3775fff923370a1c47d15854
+zwave-js/zwave-js,7658,closed,True,docs/update-typed-docs,,2025-03-05T15:47:25Z,1,9245c3e74a6c11071dc073fb7c5d37a10dd0a643
+zwave-js/zwave-js,7653,closed,True,ts-5.8,,2025-03-03T10:01:33Z,3,bb5e3d2daefb830614d9ed8aad2471f25d7627fe;49fd6da68fb12c0a218be8797ea4171c2c271b4a;dfbc4cdcfa151afeb91a0768ba59ada7c56b7866
+zwave-js/zwave-js,7651,closed,True,zen72,config ⚙,2025-03-01T16:20:10Z,3,fe88ba08cba5dfe0984c463957d88907463f666f;9338d753b5e0e21661f420362a412d9350ae0723;6f22652e40d63d6ed9ab33cbb6ea8831c7d3290e
+zwave-js/zwave-js,7650,closed,True,dependabot/npm_and_yarn/dprint/json-0.20.0,dependencies;javascript,2025-03-01T03:14:22Z,1,af13e4c619d057854af5f4ec78ce6ec413066856
+zwave-js/zwave-js,7649,closed,True,dependabot/npm_and_yarn/esbuild-plugins-node-modules-polyfill-1.7.0,dependencies;javascript,2025-03-01T03:14:08Z,1,47f34f57471e93de7d6fd063cc30f3256f047fa1
+zwave-js/zwave-js,7648,closed,True,dependabot/npm_and_yarn/dprint/typescript-0.94.0,dependencies;javascript,2025-03-01T03:07:57Z,1,91c53c7fd0717c55649d030cc5be073f3d269791
+zwave-js/zwave-js,7647,closed,True,dependabot/npm_and_yarn/dprint/markdown-0.18.0,dependencies;javascript,2025-03-01T03:07:43Z,1,ded8f84439e642fb94fb43e33951f07dbe9b2376
+zwave-js/zwave-js,7646,closed,True,dependabot/npm_and_yarn/ts-morph-25.0.1,dependencies;javascript,2025-03-01T03:07:27Z,1,ee73284e5377193b50ff8c9399d9d1f44b9caa3b
+zwave-js/zwave-js,7645,closed,True,dependabot/npm_and_yarn/piscina-4.8.0,dependencies;javascript,2025-03-01T03:07:13Z,1,6d12953571cb3807cfdbf809a9c77ffb72c32f25
+zwave-js/zwave-js,7644,closed,True,rework-docs-generation,,2025-02-28T13:40:44Z,10,aa3090f22b41819e9f406bfddd580ccb56d9f7fd;314ed698f6dd10cb124920a652a478893129186e;5c9c6b9bee3046f69d382cfeaad9ea74ff657290;a7889b1e7c7438f62ba60860e7543556060d81ca;a2a0e2963857770772608e6c9c3029b621f6dc52;543c664a501fa7ce16b7409894db611cc13b1f51;c0feb16e1c6e9bb8b59fc95dab7485226cfc2db6;69734e67137fc9882d8f0026572e176cfb5384e8;384daa7e21540fba59c21fbe547d730a2891ee24;64fe31cae5302979ba5b04fc5a8a88802d37425e
+zwave-js/zwave-js,7643,closed,True,dependabot/npm_and_yarn/octokit/plugin-paginate-rest-9.2.2,dependencies;javascript,2025-02-27T14:22:49Z,1,96f14632041748d6bec60590e4c72f1988f7e91a
+zwave-js/zwave-js,7642,closed,True,dependabot/npm_and_yarn/octokit/request-8.4.1,dependencies;javascript,2025-02-27T14:22:17Z,1,96a87311eeaaa328d2e48106eee3b5e0cdf30691
+zwave-js/zwave-js,7641,closed,True,NewDev,config ⚙,2025-02-27T14:17:08Z,11,d5840b4df797fb2b5e73f8571917854ff34c0102;9e2fb7b0e95d1a840d0fc205842ee19029ab856e;88445edb2faf3bc4ce16a8b4a383207cb8ffebf0;eeb79e26c454852408e25d054bc1a376a55262df;b21b9f3b455654a1be0bac1166e9cf4ddc23aa82;7752bcd4a519b4e782462935c7539194556c9628;af8f2bcc69d9c9d7e59707dff27d44db9e95080e;3e7faf4df00099b5e2728066233de044f198ba7d;778715670fc5b98171ebc5497420f3cf92326f9d;beeda08f08e6a2bfe63d70f37c89eaf5a9f30ddb;c72819cfb2e7b3352b2339e10171c2b05a9a84f2
+zwave-js/zwave-js,7640,closed,True,fix-multi-stage-fw-update,,2025-02-27T12:30:29Z,2,92af479c593209876cd0bd3ce128c211511e9185;6768e53d8a58dc67e17da910211e08803b0925c2
+zwave-js/zwave-js,7637,closed,True,namron-endpoints,config ⚙,2025-02-26T12:00:37Z,1,60dd289dd240e7ba07cdd346c636e107272eebac
+zwave-js/zwave-js,7635,closed,True,try-examples,,2025-02-25T14:04:26Z,2,dca598e78e78d58088dac14fa943afca2bee439b;a63754a35d9fd85b7e21f2fdd56d2cac7a023aff
+zwave-js/zwave-js,7631,closed,True,fix-bindings-browser-build,,2025-02-23T20:55:36Z,3,5168e1ecdad87dd575b1bd3c7ce9bd27161af2f7;68ce73ae8afc38aedab2acde24ffb8bf5a68cd4b;a55a5e3d71f2d08e32b28bbb15ab0989aeec4130
+zwave-js/zwave-js,7629,closed,True,update-zen32-config,config ⚙,2025-02-21T22:12:48Z,4,703431a46a586ceb24d45a9daf525552c986ab9b;f01f99a2782bb99f5de0d50b2c4aeaddeb10457a;925b5ff80124d19503ae772d3c125c4af0a4e6c5;93f6fbd77d9fad1644918ade5683893da6723408
+zwave-js/zwave-js,7628,closed,True,end-device-cli,breaking,2025-02-19T21:57:54Z,7,946d1694f95378e9b3dc79e990d9a451e8046840;8c132cdeb1495eb76baca83625c87a256ae8837a;decb904bdba5806a7ca5906b9619fe198b19101a;39d31604e5d01f6cf7261b9d298b331cd669c0d6;d9a75a7d3bbd57dcdbd394c922c49b9eb5ce627e;39228f23285a89b96e17c91b5aa3b7c2cd8e735a;c7e149ccb4d3e3d65153c4080fa67dd01a5f0565
+zwave-js/zwave-js,7627,closed,True,migrate-firmware-update-cc,,2025-02-19T11:50:29Z,1,695c14cf0d4e5f34ce78321ca7845758c77286a0
+zwave-js/zwave-js,7625,closed,True,more-examples,,2025-02-19T11:07:29Z,3,c29471a1e3c3c3220ad05b54b5e87d1412600c38;c1e2e67d0ab0a18f1275a0ae3bb4e1771cf3e34b;791e5fa84300fad8415d4ca672cb56b871654b7d
+zwave-js/zwave-js,7624,closed,True,example-basic-blink,,2025-02-19T10:04:06Z,1,89de4f7eeec99e5af5ef11308777b191fd8a66d4
+zwave-js/zwave-js,7623,closed,True,getting-started,,2025-02-19T09:11:14Z,1,a57c085453c3531adf37746932d38b16cf47b3f9
+zwave-js/zwave-js,7621,closed,True,fix-proxy-inclusion-out-of-order,,2025-02-18T09:06:27Z,2,a4431c578df7112f598fe64cb2bf78f71d9c8c36;93a043db3644463a07b8949a88ffe975e3d60477
+zwave-js/zwave-js,7620,closed,True,fix-fw-update-cc,,2025-02-17T09:36:01Z,1,758922e4470cd2d51c9fd7b2da3fff8e3e6174b9
+zwave-js/zwave-js,7619,closed,True,discard-mpan-plus-mgrp,,2025-02-17T08:52:05Z,1,bce074ab90cc391b966acaf08fef3800ae23e97c
+zwave-js/zwave-js,7618,closed,True,dependabot/npm_and_yarn/octokit/request-error-5.1.1,dependencies;javascript,2025-02-15T00:29:52Z,1,e3a119167a229c5e767ce8b799d255be54547561
+zwave-js/zwave-js,7617,closed,True,fix-setpoint-interview,,2025-02-14T13:40:03Z,1,a28d2d3dd96057985bc33e4b9490ca0a2b4895ca
+zwave-js/zwave-js,7616,closed,True,fix-indicator-v4,,2025-02-14T13:36:25Z,1,36d5adada66ba9b40511817ae7befe3829205773
+zwave-js/zwave-js,7610,closed,True,dependabot/npm_and_yarn/vitest-2.1.9,dependencies;javascript,2025-02-12T00:27:34Z,1,1560290422b8e7f55c22dee6e844aeab30ab5c65
+zwave-js/zwave-js,7609,closed,True,dependabot/npm_and_yarn/esbuild-0.25.0,dependencies;javascript,2025-02-12T00:22:57Z,1,25a216964a98e1bacee9cd9ab15f49ae95033c71
+zwave-js/zwave-js,7608,open,False,s2v2,,2025-02-11T13:04:07Z,11,5ca145625d6d357f3722cfd1992f93a115cb0eda;60870b3d22bdc2e1e5d746438107dbfc5611e1c4;617af6daef820efeaf6e929b0785546939a9ad31;f9d72a631250169047fb6119af0ff14dd8f57964;3889eb0f4cbe889f7b65977581ae396282ab43a6;b90344775b5d0941c027d3a3d5325092c8d01f42;4333b2dbfc6a7e2483213bc0510e22dcad9c6861;994162bcb9097ed267e7ed9eccf1df7c6514b556;01f6c5ac6d380e8abd9968d581268462428c8958;ff8aa112bbdf34f8d91d90de8b3842d956821cfa;45348c1e4ad01f6ffb64bf227ab53f44c7c37e8d
+zwave-js/zwave-js,7607,closed,True,fix-snippets,,2025-02-11T10:24:37Z,1,8c8ed0612fa8e2fdc1235a32e5e8a5a9cccc6ca7
+zwave-js/zwave-js,7603,closed,True,zse70_motion_sensitivity,config ⚙,2025-02-08T23:35:16Z,1,2d3d59822c1d51ff3d08a7d07c363d559ed97e32
+zwave-js/zwave-js,7600,closed,True,n4002,config ⚙,2025-02-06T19:50:57Z,5,f9a2efeb801cb7c1ec5dd4d352c239693ac9d1ac;17aaed74e42846ab125413a45690721b03933578;29776f5cd60f3e27f2e876ef4030cf10ee58793f;19e2ff5fc9e07384fc5178954eed9b6acfdf31e4;57685b7efeba87ac2337993d03846764c5b02796
+zwave-js/zwave-js,7599,closed,True,firmwareid,,2025-02-06T11:48:36Z,1,232339a488a58d40044013c00167ce995ba524f2
+zwave-js/zwave-js,7592,closed,True,bindings-browser,,2025-02-01T13:46:01Z,4,ec0267dd9385033094af41aa94410eb745139d3a;e292641cc392522abf2a28ac6feae19f354d3d70;d20628e2c45714cbb6835a03b87fd287f9a3a384;63f329781fc88d59027a157149bd02eb8c398f82
+zwave-js/zwave-js,7591,closed,True,dependabot/npm_and_yarn/turbo-2.4.0,dependencies;javascript,2025-02-01T04:03:54Z,1,475c07d9fe2bef98e15770dfb4714ef6e7995e54
+zwave-js/zwave-js,7590,closed,True,dependabot/npm_and_yarn/serialport-13.0.0,dependencies;javascript,2025-02-01T04:00:45Z,1,4b2dac4cdbafe2a8b2573774b19831b56cc14f63
+zwave-js/zwave-js,7589,closed,True,dependabot/npm_and_yarn/typescript-eslint-8.22.0,dependencies;javascript,2025-02-01T04:00:27Z,1,50b88aeffac60cbf107e3a92e77c43ada9a30b7f
+zwave-js/zwave-js,7588,closed,True,patch-1,config ⚙,2025-02-01T02:10:24Z,4,81410024711e4f965466ec9ca3730c35a6f399e2;fc30d9f09b77330ef71f2559041e99a77e0d7b05;3994dd63401edd46602fd26ca1437812959d918f;4dc8adfe8903c4a9cddb78f80933c29fffcc0938
+zwave-js/zwave-js,7587,closed,True,browser-logging,breaking,2025-01-31T22:09:40Z,2,6860c26e8ffb4e6d7266841f8e3d6922c0c77ab0;7c5d063e36d69cdedb10e3d495d748f2fca54216
+zwave-js/zwave-js,7586,closed,True,fix-web-bundle,,2025-01-31T12:06:48Z,5,9679943d4df8cd23a390e6ce54a62b21eefeb757;3359170ba41a650396ee1eab35809f812b03dcfb;fc31b5c4070348aa4401204da0055a33f9963236;5d1fee6c41e9498edfabd166d9b3e7710ce8adeb;f7c21caa6bd1435ac37281ea92477b053148c4e8
+zwave-js/zwave-js,7585,closed,True,portable-logging,,2025-01-30T16:41:03Z,3,5c6ac954803085f8622f75b0bde3dc63b720b7aa;08d8ee0df51a7e61a3932c3489d50a13fbff786e;fbf2f61c6e70319266997fc541d5c413cd34da95
+zwave-js/zwave-js,7584,closed,True,no-deep-strict-equal,,2025-01-30T08:44:31Z,2,83189110e11da02950cffd523fdfcd77b004d29b;d6ca46708cbb7be3a53abdba10b7ef28d39008cd
+zwave-js/zwave-js,7583,closed,True,nvm-tree-shaking,,2025-01-29T22:07:40Z,1,da28b1a748c6226895aea39dd03a58b3d0766d42
+zwave-js/zwave-js,7582,closed,True,log-tree-shaking,,2025-01-29T22:02:07Z,2,b903b9535d11b2b35e7c07eb7655d03cf9a93b71;845e7361dc510b554afb253e9da31682390ee7d8
+zwave-js/zwave-js,7581,closed,True,v15,breaking,2025-01-29T13:44:58Z,15,490731a9eca3dc82394a7036a69da65001a95daa;6e6626bde2040d33503caa72b420b8538e1e0014;f2c151c553c876db96dc76635a87cc41293cc3cc;a242ed438cef0f1c18a45f29fd92ab8c57d425f5;e2f58ff6759aeeead0fe5f76397aff916ac0a994;a09a79394ab9aaf5905814705c67cfa73e329c79;004cef684b881e70cac32ca12722242b6d94fa83;c50305c3002952325cee8a0cb0cb7e2ce53ce696;4a41f59a80732f95af7f391cdc28489d5a8e55eb;f5b980b29897d528c477b8c1619a80b5c517f332;ca93d08c08c60ebda24226afdd144951684557a5;df5e7c4df2ba32b6264d3567de01b625a50668b8;f4691c0ffddbe2b52ae07c767ece26baacbcce69;bd9fac5bcc122a4294bfc37c5ad0381ea42b1b74;7bd35bcaec8c22ef8a495530930b3568b830ebd2
+zwave-js/zwave-js,7580,closed,True,remove-deprecated,,2025-01-29T13:02:37Z,7,217bdcdf9d9034bb1e3afca9680028a2712d1f7b;c26c7f46e8aef549e0bb96cbe16913cd8aaf4077;0fb705bdc316f9fee937ea2a1e57570c96aff7e5;61d5ea1f6a05ba1550e70310cd098e000d5afdc9;0ebeeeaafadf1e9e739cdd359ae91c293cfc8984;a1cc29c572cd914cd43957c9c55fa74953540beb;e348d5e5a9ce813ea4d512433e1f073ba6452406
+zwave-js/zwave-js,7577,closed,True,tree-shaking,,2025-01-28T13:59:43Z,1,651184f5a362d8c65130399ef0855ea310a291cb
+zwave-js/zwave-js,7575,closed,False,enbrighten-58436-params,config ⚙,2025-01-25T21:23:12Z,1,22305559d89c09ff950b09ad4901237f25017359
+zwave-js/zwave-js,7572,open,False,patch-3,config ⚙;😥 abandoned,2025-01-25T13:40:28Z,3,e886a59c0cf0e048a80f898a5ddf3afaff215943;1971fc36e0b2c7c9c21e4e2a1630eb2f2c7c3bc7;fbefdd5a7b0a4d9edf71a7bd6fb9bba1771ba0ab
+zwave-js/zwave-js,7571,closed,False,patch-2,config ⚙,2025-01-24T16:18:08Z,1,84bf15f974e7a5cfdb1a361973d880800d98f200
+zwave-js/zwave-js,7569,closed,True,dependabot/npm_and_yarn/undici-5.28.5,dependencies;javascript,2025-01-22T04:12:46Z,1,38d53dbd9300729af82ca37a9ff473222b0e3198
+zwave-js/zwave-js,7568,closed,True,dependabot/npm_and_yarn/vite-5.4.14,dependencies;javascript,2025-01-22T04:07:59Z,1,9f5a0866657547103a07e97a1cffbd23758ebe4a
+zwave-js/zwave-js,7565,closed,True,patch-22,config ⚙,2025-01-20T07:39:28Z,7,c8ac87070ba76809baf2722a42776e3dd8355d81;3c3f8460456e52cbe1168ec492b4bf7a5878cfc8;4146729f10a909e1ee76c98f1471b53cc05610d7;c0f35bd1b74d1fee6023a4bd83f21d90e3a1060b;b4f78e18074438ce17c49b8f69c36f520a319bd2;ffa7918c6d540eec486e6083c7e440fdc5ee5694;27b6c42271c549199ce502e59da77e9cfa7d4542
+zwave-js/zwave-js,7564,closed,False,patch-1,config ⚙,2025-01-19T01:30:18Z,1,16b09a9cf28aa5696ae212a55cbeed2c2a8b50c7
+zwave-js/zwave-js,7563,closed,False,fix-Z-TRV-V01,config ⚙,2025-01-18T10:03:48Z,1,b79ebda01d1c95fc8e7c61b71667f43a136d2ae1
+zwave-js/zwave-js,7561,closed,True,fibaro-fix-2,config ⚙,2025-01-17T19:04:47Z,1,ddfde7d90fed557cc367a001bebf7fc5e628e272
+zwave-js/zwave-js,7560,closed,True,fix-digest-algorithm,,2025-01-15T13:32:31Z,1,ca9c666d5abdcb25cd4ad95954d59f72016a3256
+zwave-js/zwave-js,7558,closed,True,fibaro-fix,config ⚙,2025-01-15T08:33:32Z,2,21f9b12ce2a57db58c91b86b23f6186409b1b77e;d7f5b78949adff1d13fd5085f8ea8b4f448e730f
+zwave-js/zwave-js,7555,closed,True,dependabot/npm_and_yarn/types/json-logic-js-2.0.8,dependencies;javascript,2025-01-14T16:18:49Z,1,e5a81040f7431ba374c0f97bb6b2c51dc6a9a240
+zwave-js/zwave-js,7554,closed,True,dependabot/npm_and_yarn/vitest-2.1.8,dependencies;javascript,2025-01-14T16:18:30Z,1,3093d7fa37af5fc1c1c7519298e08dea71d5f1f0
+zwave-js/zwave-js,7553,closed,True,dependabot/npm_and_yarn/serialport/stream-13.0.0,dependencies;javascript,2025-01-14T16:18:13Z,1,23a6c44871f90e439bb2cc52b98f9ce31dfc26a4
+zwave-js/zwave-js,7552,closed,True,update-execa,,2025-01-14T13:47:38Z,2,ae2bf0d5b007e45c50e8c102e92234c6a04cd504;f4d360de4f6a7783a36c345d151de569fda46872
+zwave-js/zwave-js,7551,closed,True,upgrade-pathe,,2025-01-14T13:29:58Z,1,3791ebf803c173b4a709fcb711604e7000ef72a2
+zwave-js/zwave-js,7550,closed,True,upgrade-eslint,,2025-01-14T13:27:29Z,2,dec6489159e2a54378aba0fcc9009e9f01f3400f;8cdf90912fa6edd2e996b3de03dc31a0b710f137
+zwave-js/zwave-js,7549,closed,True,update-deps,,2025-01-14T13:04:18Z,2,c9a5bd7ddee7cf36a7cfc3f8dd39f2719abfdd6b;28eedfb429c963ed2b470d99df2ef5831c956667
+zwave-js/zwave-js,7547,closed,True,xl624-lifeline,config ⚙,2025-01-13T11:47:15Z,1,195d88d50ad674d4af57a5aa20c08437fe29b3a6
+zwave-js/zwave-js,7545,open,False,feat/intermatic-pe653,😥 abandoned,2025-01-12T18:21:25Z,5,4895707327afe0d468f888f6c89c9da69843150e;5afcf3a9d4b62fdea48ddfb70a8c5abd1c365795;369f3b2f2caff5b8260c43cda56f5b8646a063ac;1d19ca1b9c32332c91a575efc65658f30ced71a0;419fcb234c887d02746bb2d6442504377700aa6c
+zwave-js/zwave-js,7544,closed,True,minimote-scene-activation,config ⚙,2025-01-12T07:55:11Z,5,31f7ba1e1a99aa09e89493e9bc95fb52214bf834;0c76e3d45311913708962c7a9b287218df7b80eb;4efacb8e8980726af27ab8e3066699698f155f2a;ec2e7386169315854525f6ce5e4e6c0f40e29468;fde9827905b5e0c2a4b8a413b4504e6bf6c0cc7f
+zwave-js/zwave-js,7542,closed,True,zen17-800LR,config ⚙,2025-01-11T01:26:50Z,4,5a9bdeb42fc71f88169f6a5bc381cbeecb13feb3;e25cb45cac633b111e1befccba42a04063f0a8ec;06e582247d549e98a64eb8622d1ddabbc8bf7bc1;b5ac185655a3778df792da7c714a8276bd682eac
+zwave-js/zwave-js,7541,closed,True,zen20-800LR,config ⚙,2025-01-11T00:58:43Z,4,6c71212a019d13546687bdae0f0b7b32a97ee2b4;2cc25148ae7d3a66fe610de2f456fc7779cd79b4;dd15f4936cb8ff33f386cd0b15f53b8a9f2aae06;4f50bb05b60981c1d366fb97b827dc6b56b981e6
+zwave-js/zwave-js,7540,closed,False,zen32-firmware-2-dot-40-updates,config ⚙,2025-01-11T00:32:13Z,2,876120f9e49a669fa82f3d77bfde9d994d0d9f3c;ef5dccf2feb41939b26ced55d65dab7771a23504
+zwave-js/zwave-js,7539,closed,True,zen30-firmware-4-dot-20-updates,config ⚙,2025-01-11T00:15:21Z,3,bfbd30311ce8c800d6aa7753744327f6ad295eee;77d66d17707a6677a73a4cac1f8b9710587ded3f;fdf4f22757ef8494d46d6765b7245f6e55de8e91
+zwave-js/zwave-js,7538,closed,True,zen04-firmware-2-dot-30-updates,config ⚙,2025-01-10T23:50:34Z,4,29afc75f31ea86b1fd64c32eb593c01b523eab62;57611dd7f06b29ba5dcf5f6e2af2cc38dd379606;94b679e90c0754a4d1db548b5a30b6672723e037;ca05b5755078a90ba4d081f8d879859fadd20a06
+zwave-js/zwave-js,7537,open,False,zse11-800LR,config ⚙,2025-01-10T23:23:41Z,3,c805122a8bcc417ec2b0e98031b09a135bffb49e;ee9377b8b623b8ad197d224ea603eeb185fd9960;06527ec6e4c15bc19dd9c33e6505b23e6e46c2ea
+zwave-js/zwave-js,7530,closed,True,dependabot/npm_and_yarn/lint-staged-15.3.0,dependencies;javascript,2025-01-01T03:50:13Z,1,8b104f32f8576c958368a6b86d100a38660face9
+zwave-js/zwave-js,7529,closed,False,dependabot/npm_and_yarn/typescript-eslint/utils-8.19.0,dependencies;javascript,2025-01-01T03:46:24Z,1,b1794bcd6cb535a1abfab5f1646e77e3bfb79bf2
+zwave-js/zwave-js,7528,closed,True,dependabot/npm_and_yarn/typescript-5.6.3,dependencies;javascript,2025-01-01T03:45:16Z,1,b619f962d0627e5e98eca74be7532ab6c2c7bd5d
+zwave-js/zwave-js,7527,closed,True,dependabot/npm_and_yarn/typescript-eslint-8.19.0,dependencies;javascript,2025-01-01T03:44:57Z,1,4d900dbb57e79581359f00416858fe972d19dd55
+zwave-js/zwave-js,7523,closed,True,master,config ⚙,2024-12-28T18:47:02Z,6,c8c03158b825eb4925d0bb0293fe31574571abd6;932f4e190557de91f586a343c274f9d3aef60b44;e56ed99e943790671c6f4d756a61af13981fb7fc;91bd0de6df1b585e971a0e9d0a8d8323b06a0167;9d9267b2d57fa6734253c641ba935883eadf5552;303fb15a786e49c553ab46118256dedac1ed1b8e
+zwave-js/zwave-js,7522,closed,False,master,config ⚙,2024-12-28T18:43:48Z,1,c8c03158b825eb4925d0bb0293fe31574571abd6
+zwave-js/zwave-js,7521,closed,True,master,config ⚙,2024-12-24T15:42:25Z,2,92442b313cbddd016d56f68fccfa48cc03d52631;7992e9c389dc882869039009ea98f71db857487f
+zwave-js/zwave-js,7515,closed,False,master,config ⚙,2024-12-22T20:41:26Z,1,c8c03158b825eb4925d0bb0293fe31574571abd6
+zwave-js/zwave-js,7514,closed,False,patch-1,config ⚙,2024-12-22T20:32:36Z,2,56cd18c8b64affbb6c8d3899137d0d0ef974e508;4bd0367546267c813848f62ce1dc00a19195e027
+zwave-js/zwave-js,7513,closed,False,patch-2,config ⚙,2024-12-22T20:12:47Z,1,5fd0343f13923d064d80eba18d594572cd53e775
+zwave-js/zwave-js,7510,closed,True,jc2a-aeotec-zwa046-config,config ⚙,2024-12-22T02:31:37Z,6,45bf0b58d11b65388ac0811764e8f33512805fce;ee7316901be679e605ea5b29ae12f030fa36e170;85d3597cb1012e640a719f415c0c4dc5c57b44ca;bc9d1cc0c99fe1e7c0cafd9a0ff04dd7b8a825b1;0aee7d6bc6557c58fa653c36ded7d458a47f1c16;3af53f98ee3a85e67f681ca39b06ecb41cba2233
+zwave-js/zwave-js,7498,closed,True,philips-ddl240x-15hzw,config ⚙,2024-12-14T04:13:30Z,2,4c2ab00cdeccbe4c359f33ca4e218a44e38873bc;3906e0d3309a8a70052ddd0b262c815946112e3e
+zwave-js/zwave-js,7497,closed,False,philips-ddl240x,config ⚙,2024-12-14T03:31:26Z,1,33f23ba355842e833098cd419cc030463a566328
+zwave-js/zwave-js,7496,closed,True,zse70-800LR,config ⚙,2024-12-14T00:48:41Z,5,09e10e05001130b10ae624668d5c6f6db98d80a8;8f6f9ace8da580076e297796962fa1960130a328;42876b4a4e06b27b9d2f275b5d632962635bf235;1406d5441c4ef234db630ab458708072c7b5b7a9;4a5388f4cc73f99a276922e867ede3d9622bc695
+zwave-js/zwave-js,7495,closed,True,zen15-800,config ⚙,2024-12-13T21:38:16Z,20,3c604dfa6d38995a0acfa332ded6534a30757708;5583fddbe233ac1ffaa3abe0f95a5349a912c34f;48cabd76a316773fccead0eb099f783bf1e9968c;c61eb5378c7d2e19c7c30fc81c2ac6209a54573f;5ecab3751d907d37532ccca54b10b0bfe96f3381;b9a9399ed0650152d65c520d35796dd991230d35;8ee5ed6ac072dc63486719446221c5771394eea5;5fb6e15916268bbb86bac7c4768e0f8dcb8fefbf;c9c406c0eeda238a4d999dd0b534ff00a65657fa;1509aa0bd5bcfda50daff83285503367639f5cca;94936897f1c8ccdd31e382552081c55fd159423f;fad6ca5c78a3419f7cb6beaa492c00e0d8c1379f;779044a058be0c6491594f822da34defd9115f4b;b9586bf29c511bd22006824faf397d4a7a3d5ba7;5307394d245dd7d8c1ceab5a88ef45b22d401c90;92e0700c4278bcc89cfeda00ddd5e2c67ddaca7c;9b5915530e3c5a52b0d7669f760e49a9de6d9bfe;b9ee35018a127cfd4e6e8d51fd885d23b0e7d82f;cb2ccbc867109fb4cda87fcc1b07f31dc06c0256;37fd63e5f215e541b80ff4c40cad571f4fe26c7f
+zwave-js/zwave-js,7494,closed,False,zen15-800LR,config ⚙,2024-12-13T21:32:01Z,1,5f0174d714bdc3156ae2a0a1c14df7e4477908e8
+zwave-js/zwave-js,7492,closed,False,master,config ⚙,2024-12-13T18:53:07Z,19,c6acef962d44c48c335c8e9fccc0eb45ac1e6232;c6eb093ec9dfd25dc05df8c0eba4c29a6756920e;8d2c86aaad8445022212b1f6b6f363ef6ceb7f94;1d9d86312c52dd7977f5830dc22f9c3b72f6b3e1;3ab9b9f6341344c2152046293a1ed1b4da9db8a7;0aede62ae5bfe21e07e23b4b3d47e0507c24e2f2;3619ea8bbc46fd427682d9bf965995703c877e38;97689d2399da46370ef5977efb22c6196b7fee4e;fa13c47d9e0c06233273dfa3cc951b0ef2e332c6;01399d12e899a2ee1b15e8c276dfea6ccc8e410b;f4eaae1551b786931b41f1b57df6d9dbb65c9ef3;80538552e36c9d07e4d208d34ff99e761152be5d;c40af80fa2b68f8b14fee8f7e1777a7f2a5f144e;4f00283f60b6d51bc344b8018c9051674d2a1162;f6e3554f92b9e1c3320907404f2d7cdccfa2471e;347c4c1ba4625c1b1886aa3426f7043ad5b9568a;0d6435f1244de021c45758095fd15a0886175a38;d2d307880d42886e3439aefab26e798a280e87ea;e6b8e3cbd002a8569a388a314bdf3f3b879eacb7
+zwave-js/zwave-js,7490,open,False,master,config ⚙,2024-12-12T17:48:19Z,4,cf7c869378a2c3b4aaae2332a33c6d7052fb4e5c;be0f4e6fbfd686d0685203b621842b10a7fc3ead;94862f8ce2727d74de0e69c1065470a933317886;d9cdc8dd85709dae6e91f9533871df2470b5676c
+zwave-js/zwave-js,7489,closed,True,ZSE42-help,config ⚙,2024-12-12T17:34:42Z,1,918f35abe709f1ef88f5a4aa59d70b3003872ff4
+zwave-js/zwave-js,7488,closed,True,ZSE41-help,config ⚙,2024-12-12T17:19:53Z,1,a34ebc318003487f7f0180d5df3dc3feb26df6d7
+zwave-js/zwave-js,7487,closed,True,tree-shaking,,2024-12-12T13:51:21Z,1,468482b4193c88606269cdc490d17bccea0b1be4
+zwave-js/zwave-js,7486,closed,True,byodb,,2024-12-12T13:16:21Z,2,3962a67e705c23a829a176083e5679c7841e4fea;2cc6e66d7ddb4575736775086038980716ea646c
+zwave-js/zwave-js,7485,closed,True,remove-execa,,2024-12-12T12:28:24Z,2,c8de7fd32ce52bd3089eaa3c65c24be07ba7fef1;6f13c3e64491545b58fa0d5afb6755e4a1d7e596
+zwave-js/zwave-js,7483,closed,True,fix-devcontainer,,2024-12-12T10:24:44Z,4,a07b1869fdc88b538a29692de2b172c5eae0c0e6;6b6d43b6df249e6e26cf9dc98cf2ef524d2a6078;22652fb9b060732ac4b9cf8da0362fe319cd28ff;3fde66fc06650c1a6c0db0a82b79c41eb3d577e8
+zwave-js/zwave-js,7480,closed,True,dependabot/npm_and_yarn/nanoid-3.3.8,dependencies;javascript,2024-12-10T12:41:24Z,1,2f3dc847ac960ff6dcd5b7f2e8e782662fb1de60
+zwave-js/zwave-js,7479,closed,True,ky,,2024-12-10T10:29:42Z,2,482dc23fffd0820b3f623a848ea2ad6fe700cce0;887c00985e7d684b6ccabb9c35da2b9cc238df8e
+zwave-js/zwave-js,7478,closed,False,fix-labels-on-description,config ⚙,2024-12-10T08:12:36Z,15,c6acef962d44c48c335c8e9fccc0eb45ac1e6232;c6eb093ec9dfd25dc05df8c0eba4c29a6756920e;8d2c86aaad8445022212b1f6b6f363ef6ceb7f94;1d9d86312c52dd7977f5830dc22f9c3b72f6b3e1;3ab9b9f6341344c2152046293a1ed1b4da9db8a7;0aede62ae5bfe21e07e23b4b3d47e0507c24e2f2;3619ea8bbc46fd427682d9bf965995703c877e38;97689d2399da46370ef5977efb22c6196b7fee4e;fa13c47d9e0c06233273dfa3cc951b0ef2e332c6;01399d12e899a2ee1b15e8c276dfea6ccc8e410b;f4eaae1551b786931b41f1b57df6d9dbb65c9ef3;80538552e36c9d07e4d208d34ff99e761152be5d;c40af80fa2b68f8b14fee8f7e1777a7f2a5f144e;69dfbc0afd0433caf8b3a8ffefba6b2612b9cb24;b749dd650c466384b1283aa215f44ae5f188e356
+zwave-js/zwave-js,7477,closed,False,dlm31-patch-1,config ⚙,2024-12-10T07:57:18Z,14,c6acef962d44c48c335c8e9fccc0eb45ac1e6232;c6eb093ec9dfd25dc05df8c0eba4c29a6756920e;8d2c86aaad8445022212b1f6b6f363ef6ceb7f94;1d9d86312c52dd7977f5830dc22f9c3b72f6b3e1;3ab9b9f6341344c2152046293a1ed1b4da9db8a7;0aede62ae5bfe21e07e23b4b3d47e0507c24e2f2;3619ea8bbc46fd427682d9bf965995703c877e38;97689d2399da46370ef5977efb22c6196b7fee4e;fa13c47d9e0c06233273dfa3cc951b0ef2e332c6;01399d12e899a2ee1b15e8c276dfea6ccc8e410b;f4eaae1551b786931b41f1b57df6d9dbb65c9ef3;80538552e36c9d07e4d208d34ff99e761152be5d;c40af80fa2b68f8b14fee8f7e1777a7f2a5f144e;69dfbc0afd0433caf8b3a8ffefba6b2612b9cb24
+zwave-js/zwave-js,7475,closed,True,patch-1,config ⚙,2024-12-09T22:23:08Z,1,1103cee0fe2456ee3d9f5adcc76c49bd68c3937f
+zwave-js/zwave-js,7474,closed,True,remove-unnecessary-streams-import,,2024-12-09T13:46:13Z,1,0d908e58c440f1a0b17125d1f5c7da0033a46af4
+zwave-js/zwave-js,7473,closed,False,master,config ⚙,2024-12-09T12:56:29Z,18,c6acef962d44c48c335c8e9fccc0eb45ac1e6232;c6eb093ec9dfd25dc05df8c0eba4c29a6756920e;8d2c86aaad8445022212b1f6b6f363ef6ceb7f94;1d9d86312c52dd7977f5830dc22f9c3b72f6b3e1;3ab9b9f6341344c2152046293a1ed1b4da9db8a7;0aede62ae5bfe21e07e23b4b3d47e0507c24e2f2;3619ea8bbc46fd427682d9bf965995703c877e38;97689d2399da46370ef5977efb22c6196b7fee4e;fa13c47d9e0c06233273dfa3cc951b0ef2e332c6;01399d12e899a2ee1b15e8c276dfea6ccc8e410b;f4eaae1551b786931b41f1b57df6d9dbb65c9ef3;80538552e36c9d07e4d208d34ff99e761152be5d;c40af80fa2b68f8b14fee8f7e1777a7f2a5f144e;4f00283f60b6d51bc344b8018c9051674d2a1162;f6e3554f92b9e1c3320907404f2d7cdccfa2471e;347c4c1ba4625c1b1886aa3426f7043ad5b9568a;0d6435f1244de021c45758095fd15a0886175a38;d2d307880d42886e3439aefab26e798a280e87ea
+zwave-js/zwave-js,7471,closed,True,dependabot/npm_and_yarn/commitlint/config-conventional-19.6.0,dependencies;javascript,2024-12-09T10:47:56Z,1,dcaa28a9f11e3e6f00820eddfed72f919fe3e8ce
+zwave-js/zwave-js,7470,closed,False,dependabot/npm_and_yarn/execa-9.5.2,dependencies;javascript,2024-12-09T10:47:37Z,1,269fff247f9323b4ff7e4d0c36d5d411be6010ed
+zwave-js/zwave-js,7469,closed,False,dependabot/npm_and_yarn/typescript-eslint/utils-8.17.0,dependencies;javascript,2024-12-09T10:43:44Z,1,9e36cdc2f0ad93798d41327b75081563b8b322d2
+zwave-js/zwave-js,7468,closed,True,dependabot/npm_and_yarn/eslint-plugin-unicorn-56.0.1,dependencies;javascript,2024-12-09T10:41:50Z,1,bf9e0d68117f1cf46f0471b78ed0881ae78f94fd
+zwave-js/zwave-js,7467,closed,True,dependabot/npm_and_yarn/eslint-compat-utils-0.6.4,dependencies;javascript,2024-12-09T10:41:26Z,1,7e452f4a7ea4ccdf8fc30fc721f7dcaaa0db21d2
+zwave-js/zwave-js,7463,closed,True,patch-1,config ⚙,2024-12-07T14:59:34Z,3,39d9ae5b34f768ddf09ef9e1474cb6dbc9f508aa;56ec63f2127f90f7a8b3c06520ea55777d9f4d1a;d81f352b9ba47b412a5658d42df1b00ed837db7a
+zwave-js/zwave-js,7460,closed,True,native-state-machine,,2024-12-04T13:51:53Z,11,2596135595541433d16db69ab3cb18b718a4adde;5626aeaf2664e5b649efb9fb105c543545b783e6;243957ce2259c420497ed382e2829aa4fb4e19f5;e36395c3cfa0775a2b42fde92b04367c9aeb4262;d6a6edc89d72c27b0dce27cd5125cc073fde584f;7c2d751551253dbb06273a8d9bf1ea49ca229006;97804065b8aa190781fcac9de4868f66d59f6774;2c39fcd0d29f9133b1b127bc5058b8baec311faa;433ebd5c1ab09fd1c806d43a44a26b5306e76d46;4b4f22a86946daadd44bd444241b886dcd5a1297;2c17e746bde227b117ec53567fd5e77d8f5b998f
+zwave-js/zwave-js,7457,closed,True,web-streams,,2024-12-04T08:53:20Z,16,37a880e54fa809ad2296eb6cd1d215412a339686;c29afa57140564d349c6afb414b31ac3482d0dc0;26974ed39140199c2fb32ba362f13ce8bb0666dc;20316e66921002abd809c4f7281853115f49c4f9;3d9387deef339d38915af15b274d8598863f0ffe;bd7669bbac61d62e3da471cf86ebba51d8bdc73d;1978cbec5b14265d6b967b01dc951938103efc35;58d759b36d3173b138e13744e01957a28320862f;c1653a205e7e9a0513bb6ddc03757af5045b751d;a1416c635cef01e2d66867c6463862004406cd2d;fa6164365396be70a8273b69e7e0fe4be06386d1;73a1c45bc2a1af1b5b2bbcfb7aab35d5f55a3b40;a205fc3b4a7b9afb1e32445b1f1c8e37f145dc77;5a59ff88de40b436eb14512d02fe62833c7452c7;bba8a6b62e9728fe7de94c245c8eaf1b60df28f6;6b52a22591a0f11628751b2b53a88d5d89f66b6f
+zwave-js/zwave-js,7455,closed,True,patch-1,config ⚙,2024-12-04T02:49:45Z,2,958c04b508ef652ca14430c081da5534c67886ee;2755ed30de69a2c7986e8891e80bd5b3793446d5
+zwave-js/zwave-js,7454,closed,True,ZSE43-help,config ⚙,2024-12-03T14:53:14Z,2,d6d876f23234aac7c62e9f1cc8338039e6c99730;1f6cf634eb5588b648a2e5801565782264782f3c
+zwave-js/zwave-js,7452,closed,True,ota-hardware-version,,2024-12-02T11:41:07Z,1,11e41083334e80ad7786bd6ad668ff2ca92eca8b
+zwave-js/zwave-js,7451,open,False,master,config ⚙,2024-12-02T05:56:17Z,6,be31305093aac7232c145e443033a36ed4623b77;7e7d01be97136fa158a4ac75a08cef26273181b3;0e993bf074fd9c6055a5549dcd210c4333f23547;d2c4667422147c1d0c00abfc576f9c6dd1806b85;93c0c82dce1553250bc725c548e6ba179958282f;1391505ea473956d7c0eb57321c5724c2bd86fa7
+zwave-js/zwave-js,7449,closed,True,dependabot/npm_and_yarn/microsoft/api-extractor-7.48.0,dependencies;javascript,2024-12-01T03:10:57Z,1,2a2c78d857538e22f0213d720078cacb7713e00e
+zwave-js/zwave-js,7448,closed,False,dependabot/npm_and_yarn/typescript-eslint/utils-8.16.0,dependencies;javascript,2024-12-01T03:05:04Z,1,9a11a0ecb50b60e7264bf54e48ce5774e03d5707
+zwave-js/zwave-js,7447,closed,False,dependabot/npm_and_yarn/winston-3.17.0,dependencies;javascript,2024-12-01T03:04:40Z,1,93e23bb6ee564c117c8ec8d03f6ff34572f032a6
+zwave-js/zwave-js,7446,closed,True,dependabot/npm_and_yarn/turbo-2.3.3,dependencies;javascript,2024-12-01T03:04:20Z,1,61a0faf4b0946b17b391c3401cd8e7665d0c0baa
+zwave-js/zwave-js,7445,closed,True,dependabot/npm_and_yarn/dprint-0.47.5,dependencies;javascript,2024-12-01T03:03:53Z,1,400a311c8b5ff4dab6d187cd17643d6b8d2ab37e
+zwave-js/zwave-js,7444,closed,True,flash-without-init,,2024-11-29T18:49:08Z,4,babe66ee20ee8e8438ff14786ba0589eea70c39e;13bdcf5385028eb2db22e255406644e011bf83a4;b5637d51bdbdc2ac28ef33ef406b36c6ab5553bb;951ae35430878f30dc2158cc50527218d73fd8c0
+zwave-js/zwave-js,7438,closed,True,portable-events,,2024-11-25T08:48:52Z,1,b6738414311c97778c5e58061f0989a5f805616b
+zwave-js/zwave-js,7437,closed,True,portable-events,,2024-11-22T21:31:33Z,1,d5c8e0943e30b04d1276d6efb367b7b8d09c585a
+zwave-js/zwave-js,7435,closed,True,validateargs-defaults,,2024-11-22T16:16:37Z,2,03a719b472b4ab1a77bf45bae4f1810d9675ae30;b0ce9ea55a79536595c8824a9361895e497e1e3e
+zwave-js/zwave-js,7433,closed,True,validateargs-spread,,2024-11-22T12:52:02Z,1,b99b9f063d9769eca3357a2ed89c41a170bf6498
+zwave-js/zwave-js,7432,closed,True,nvmedit-binary,,2024-11-22T10:29:33Z,2,f6a3553037eb58c49935bbfd2cd975374c80ef09;4350d062ed1daad0c852ba98e383402ded9526f3
+zwave-js/zwave-js,7428,closed,True,fs-bindings,,2024-11-21T20:29:50Z,21,2e1fe8bfee85d66a0b7b42976f6b48c22f2fd4b5;ee3c587dfa250fe535b7d2023de2f80bd3f027f6;7a7b868cad145db29913f913aa48214cb1ba8d99;8e89e471cfd106b439e6e8cab48f3bf25ef2d383;a41cd9a89f63ec9535ee4fb94f210640f2912554;e53959866015e27e618b494fcd7606b4f6ca640f;cac22805d908360d2f4999d401b49f157fd997e7;d293cb5d96a202ce09e4424235d09f065cbfa22c;ca0c51b925d413993598cef7ed57cf68aacdd1a2;fc1d03cfe8abc9e57b58413a18c31c5e4e8e13db;3baa2fa9827486320bc761aaca343c88ec4ff24d;798a85cbe702270ee738f38ff3d7fc80e2b4f30a;806f46ab7f021939b27956337ffad25837d5f923;248af8e0613adcf1315ee3f6070a089aec7231ea;ed0a439fa982dd5a7d90428de6279e080b12bd45;42ce16ff1f667befa7b89079b3b94166fbe75be4;b9c724711246312e01587b3b7a81614cd293083a;f6d447caf576e5c4245a1c8ee963c7769cd83c14;d31ada5aacc54963df669018599346bcaabc1be6;ae3131ebb48ce3616e02f92b3df4c8f31f5e9626;1b0556a3e322ee287db03bf85a171966f5cefd5d
+zwave-js/zwave-js,7426,closed,True,fix-cc-constructor-names,,2024-11-20T20:55:58Z,2,cdb1e22bb06a2b108fbbbcb27ff3f03669f8d9a0;08aecbfff24f92d8bef34aaa9d4e7bad46e3d7cd
+zwave-js/zwave-js,7421,closed,True,dependabot/npm_and_yarn/cross-spawn-7.0.6,dependencies;javascript,2024-11-18T23:35:12Z,1,95be99832de8fe6b0b7b5ac58ec7bbe559915506
+zwave-js/zwave-js,7416,closed,True,patch-1,config ⚙,2024-11-18T02:31:54Z,4,d7d473a4d206f801033d5bc1320452c5b9093e98;ecc249db3cd9f1ad621dbffcc987d763d7ca042a;78238fd87451da4ece6d5c286f3c0ed9cb44692b;3379caab1e0674ffcd09041adb65503648c8804c
+zwave-js/zwave-js,7413,closed,True,patch-1,config ⚙,2024-11-17T18:30:50Z,3,7c58f28c999899e08e45a47a7dbf01817f656a7b;a415c7bbdc16a2e13264f8b5894d479d78c9fd7f;e72e7c7f0bb247f52dadd0d325f5d00dee33e0f4
+zwave-js/zwave-js,7411,open,False,AlCalzone-patch-1,config ⚙,2024-11-16T20:27:44Z,1,b8d9eb93a098cb008287c9c92309234681d5b6bc
+zwave-js/zwave-js,7409,closed,True,master,config ⚙,2024-11-15T23:52:32Z,4,9b24d57dfb3241a70e642c2b1a2ff9858d3a0f63;e653f0371bef51938674c111b4fa50fd5d6383d8;864e0c8c0eaa53b263e2036010929d7c4aaf9506;fc80f4a3e5a5d40e7a0f9de9fbf0d9823a8227ca
+zwave-js/zwave-js,7407,closed,True,better-validateArgs,,2024-11-15T21:44:21Z,11,6a3f0bb57a156e301ec4ef385838f1f47dad6575;f5287fbbb1335f68526ee967e9cc7660c9507272;58b0230652a92b09e8c18ed81f5831569d23c250;48a12ba7ce9f99e69183fc0c3345d679e0662c4d;af2690044c828fe37b32273a8e5a908a028b4004;d7838e686967942851d46a65330e7179dfe41778;1dc902f787af057793e6a484aa959fe2eb05daf9;302f5a3ec66304d054eb9c6ddc51019efb559592;113ae1f73b75153f08b6dbdb64319d4ea800e377;eca9d4633515a9412a4100e34f766e5d449205e9;2890826e8d94618fdec65fdee5c6e2d650bd3ca2
+zwave-js/zwave-js,7406,closed,True,dependabot/npm_and_yarn/eslint/plugin-kit-0.2.3,dependencies;javascript,2024-11-15T21:07:06Z,1,a037ea09d33ebe52d1122858f434d13fe21eda80
+zwave-js/zwave-js,7405,closed,False,import-config-1731057890,config ⚙,2024-11-14T20:49:57Z,1,e94fd491638081fde4153aca2386ee01383d84ad
+zwave-js/zwave-js,7403,closed,True,fix-class-validation,,2024-11-14T13:32:11Z,1,9c8ba909bdaa3cd70102294d008c27e445f94208
+zwave-js/zwave-js,7401,closed,True,fix-mock-server,,2024-11-14T08:42:09Z,1,44fec0bf65684b76e808b282f1fc48e3346b2f5b
+zwave-js/zwave-js,7400,closed,True,ShenZhen-d01c,config ⚙,2024-11-13T12:26:05Z,18,302a7493d1e7ada614a45f507a34ae84c6156a39;699a306bdce3e400416f401cd2eb2722f05e4a7b;8d2b5b7f9aea65feabf1b75e1d9d8b41a319a4df;3cefa153baa6959804af2ee9db0f47519b343f7c;65d40f805020d1538b6deb1c9e24dbe91bc91eec;cc2a274a3e608d3e7c6c5224ee655d1cc91c43b7;adee16af687a5557b245a7b589583bd055194b71;8153bcf4c81605a1a84ad074dae02e97ca96f7ea;da4dba1dd909f003e0f92c335fb0fe42211dd701;743a73411e33dd2a6057e6d1d199f6ff0fa46e35;ceda1342625c2c451c5e247c9f68066efe838c8f;34d508e658e7c2e09139d61267d3372e6001df05;8b2c560af014ea3d7dbaee5a9f6a2dc47ef19b93;bacc3992df8ee9166dd3411dd7731a8652a07291;bcebbae67a95c3a871179b5a4adfd275818d7099;4fb8fec0b17b56e7efc34924fd84e6e543063423;a930453c7c679613a9eb0fbe75fbaa7209ff7480;7514ae01f8340ad1694b9ade7b234469188fa057
+zwave-js/zwave-js,7399,closed,True,nvm-fixes,,2024-11-13T10:00:56Z,2,58f50e7d757b659c59f1fc411ca474bd617e3a8d;3fa9e398477c770aff09fb40ea61897200198939
+zwave-js/zwave-js,7395,closed,True,fix-ascii-encoding,,2024-11-12T19:08:12Z,3,7de47ec6d2c4978c44fff27c972e43686995fcb6;3f31b476c12d0737e76f0c1ac7ce2ac782cdf988;2880c388f9e63a43c369a888b69647905af07c9d
+zwave-js/zwave-js,7394,closed,True,browser-stuff,,2024-11-12T13:32:14Z,6,da62c8f6ca12dcf3f2c218096975a4087182d706;2cfb9759cae954f04a9c565f6c7174ca616b6056;d82c70ffffee638dc5b47c859c23b04c44aa6703;835984e900e51846dd8748a6239a0ef0de8e752e;afae9ee6a3b23576cd342a8810237fcd2a47a550;89d1d0d2f6a938b7211b04da39617e5846317a30
+zwave-js/zwave-js,7393,closed,True,tbz500-setpoint-range,config ⚙,2024-11-12T10:10:18Z,1,eb3c0b43e5c8c7c312c5583dcbdc70b36216623e
+zwave-js/zwave-js,7387,closed,True,are-we-browser-yet,,2024-11-11T14:04:58Z,3,05c63a79070752c7524985f8c3949569fdf1dba4;899bb4ec24d7886b6baf7e20777930536f8394f9;5a0e2b99f45dd638ecbc34dd1fd256bde9705819
+zwave-js/zwave-js,7386,closed,True,webcrypto,,2024-11-11T11:44:07Z,5,eec457e5f96aebdc4ce0fe5a91eca9eacf365a01;4a1a942f5d3fef3f3fe8b6363791d2e5fbe536f5;f88128829c3e11370958ccba9a4d06cf8dc8ec59;3d5901631e7b17a6404397aab1404da861ce2207;756e48b122b28c673d138ab89af3c8e01ed8abf9
+zwave-js/zwave-js,7382,closed,True,lockly-secure-plus-config,config ⚙,2024-11-09T05:16:01Z,4,40901147b3ad7a68be1b679a82dd1f593a23afb8;79883b25e659d03b2f5155de77af077c088dfda5;73e2c5c31cd118520ff323b2a1623eee7dc903f3;700271f435b55760d46107672c1aeea87f304557
+zwave-js/zwave-js,7381,closed,False,import-config-1731057890,config ⚙;config draft 🤖,2024-11-08T09:24:52Z,1,d6640926ac96982d5c8d748342acd598956a5cb8
+zwave-js/zwave-js,7380,closed,True,fix-import-config,,2024-11-08T09:14:33Z,1,d431472252c3cf69f2e1299f4f7672f3f317910d
+zwave-js/zwave-js,7379,closed,True,nvmedit-browser,,2024-11-07T13:17:13Z,1,c13383149ccb3b54ccaf218a2adc4b6a05a4d85c
+zwave-js/zwave-js,7377,closed,True,parse-async,,2024-11-07T08:28:17Z,5,afe51ba2ed6db5b031636a72ae4dbae3ae07c5c0;1e788ad5b56a3abdfe581d6a0c788c3bc5c39c7a;8b5fb360918a0b083aa9ff9cf5064f18bef06349;e3b05ee0ac3f6e4229e9f3fdc5a9366176083fed;ace008abbb2b27ca8c3a88340a6aa797fe3d82cb
+zwave-js/zwave-js,7376,closed,True,refactor-consts,,2024-11-06T20:20:24Z,3,2efdbe3291f296f8e51bd2f4012fd443f2076c84;2a8caf27da819fcf7543bb9cb9835640c33b40ac;9eaef5dfdf457fff0f530a9e71abd4aabf43e3a2
+zwave-js/zwave-js,7375,closed,True,flaky-test,,2024-11-06T13:44:53Z,1,9504dc67210c1c58532f31893de138f1540d596e
+zwave-js/zwave-js,7374,closed,True,browser-exports,,2024-11-05T20:42:40Z,5,d768246dbb7b61ed3bba39a1d9ad9c1c1034c17e;8daa1c0383c2757eb312df44013a4492eadf75ba;4432a18d027d850338b8c42ed497aa3aab4fa5a4;d86fd9660b8fceb520f775e5a09723489be0cc4d;7edd1b8cd92316903865d82c25ba5068a94f0614
+zwave-js/zwave-js,7372,closed,True,unzip-firmware,,2024-11-05T14:36:52Z,1,c5f86a775db7df3ef19657bbe005836b7c8830a3
+zwave-js/zwave-js,7371,closed,True,docs/update-typed-docs,,2024-11-05T13:57:28Z,1,6d275c925744accc9065bb093098a61741165d20
+zwave-js/zwave-js,7369,closed,True,ota-custom-region,,2024-11-05T13:51:00Z,1,23d8c85becb7b76b9d5ae2dcb6ab0405bb5ac309
+zwave-js/zwave-js,7368,closed,True,set-default-region,,2024-11-05T13:03:54Z,1,4201da446f70e826fe46364d14c0b75edf54212e
+zwave-js/zwave-js,7367,closed,True,fix-neighbor-discovery-timeout,,2024-11-05T12:57:03Z,1,94c2a07633800f36955cbe807b234093c855cdca
+zwave-js/zwave-js,7366,closed,True,fix-decode-setback-state,,2024-11-05T12:54:55Z,1,a6354860b45d3263bf277a1ab338205ef9853cf7
+zwave-js/zwave-js,7365,closed,True,update-config,breaking,2024-11-05T11:32:41Z,2,516123b4ba551029197b082aee9527ee9d802e14;87dc0d3c9b18cdbbcb4b3eda7de1cd1163cbf9c5
+zwave-js/zwave-js,7363,closed,True,return-new-this,,2024-11-05T09:12:32Z,3,766fa5cae858e3ef448a4e1fb4184d9dff5773c8;808fb9dc89663f0be6fd1b670133438cd8003327;28e6da744aceb4bbf8a8b7f558bf8525dd78b9af
+zwave-js/zwave-js,7360,closed,True,es-decorators,,2024-11-04T21:38:13Z,4,567c7675ff5619b82264a41c2339a96f72887b74;da5b466a7fc5e306a1cd993d7666c69f8250a64c;cd01d0a0f63e1d4f0f3662fada6567c393ede270;d1c48eb48bfe22181ce1dbbd2fcd45aaf4c70f2e
+zwave-js/zwave-js,7358,closed,True,fix-flaky-tests,,2024-11-04T12:25:13Z,1,47e6a74f0b930cdac4f28502f80032c5c37d614f
+zwave-js/zwave-js,7357,closed,True,fix-release,,2024-11-04T12:25:03Z,1,a4ed4b0f79bbcd05e16a9fa5c4207bbd699e49c5
+zwave-js/zwave-js,7356,closed,True,fix-github-script-paths,,2024-11-04T10:51:21Z,1,6475611ed250d9a5b3b8f4a100fd62423ad57eb8
+zwave-js/zwave-js,7354,closed,True,dependabot/npm_and_yarn/micromatch-4.0.8,dependencies;javascript,2024-11-01T04:02:53Z,1,75fdafbb3904d8ef69f3846c44642c39504c5511
+zwave-js/zwave-js,7353,closed,True,dependabot/npm_and_yarn/types/node-18.19.63,dependencies;javascript,2024-11-01T03:56:12Z,1,de9259eb720d1783b62d2c582694c6a34e098e63
+zwave-js/zwave-js,7352,closed,True,dependabot/npm_and_yarn/turbo-2.2.3,dependencies;javascript,2024-11-01T03:55:48Z,1,18d75c959c38b72f68b78525cebffe24feea1d70
+zwave-js/zwave-js,7351,closed,True,dependabot/npm_and_yarn/dprint/json-0.19.4,dependencies;javascript,2024-11-01T03:55:20Z,1,acee5ad56ce230e1c4facac6b7e152b6e77f343b
+zwave-js/zwave-js,7350,closed,True,dependabot/npm_and_yarn/typescript-eslint-8.12.2,dependencies;javascript,2024-11-01T03:55:02Z,1,caaa1d6ee45eef3acd835c63140118dd7a0313c9
+zwave-js/zwave-js,7349,closed,True,esm-hybrid,infrastructure,2024-10-31T11:38:42Z,41,38e6fe5f7ca84dcf5064d83253bf30bf5c0d7a7e;4611649c2ef739464073c00059f4939caf35d447;16b94e50b58a0aad45acbe4ecd50bafb1331c066;7ce80aad813079035230a35339d7f38f6753acdc;bf2ab299c866e86f975a5180f0cb2fa5558d5ad2;63948a418edc05df496a3bb2544f60e00a822cbe;e27015aeb40eea803552c550097eea05e1a8fd5f;58a46f67471b9b7c3b21ab18e6c879b038c77994;d3a99d5fecdee1d81071b779631254e589e8baf8;e8bc672545be67d962a8899f24b533bbf9c84af6;2799bea2e8a0839864039f759cd385eddf05339f;a63f7b799bae760cdc0705a234c23767a7499af7;8cd45ba08cddb98bceec7ef0ab04294ff9c7ec0f;0a57a17c95a64c5db183962a73a386f007895128;0b178557ca485dc97f820d2ef9ccd5be8e8c81ff;d74c95b34fe898244fc7b565430dd87977d34afc;619dcdb37229a4bf9cfebad3f5ab69799848b3f2;8a4213bb054ce79fc72a59404d15c890d2362301;095bc041a50011f78f61ef0012d3ab68f9457a58;8035a5063aa022f188e89cec348e3c6cac8d8109;e38848b304e45feba56ed69bb1f68bcd635e0cf9;4d4aa851aee901d812bc7f4f1773ee708e71f92d;55c4bd515fd672be500e399e4e7612d688a96e66;242d02f494d7d8e33b42079b8842ea05ec32e7b4;758db03e15905b79461bf1f1fce286be86cf13db;994dbcf423a978ec33197435f30535ecf53aceef;94d1ebf6a20a6fb73709cbcacbb2ec5e109548dc;c5af6784e20c1e584d138998deaeb84879a0b092;fe8d9d557963e690036f5b0469885ffc3d38c5b9;005d6489ea7c48d44f9ae615715e8d73f0928b70;33196dcdf5e54157abe10aaff4e50a7748e3face;0e627323c14fa1de408d9b30827271b38b99e2a2;37e611561ff461195e62ebdde1b4c122808f95d5;7ec89577064f40a3d17157327ac14539397ef8b6;1dd3eb9ba99f0b600e21a28390dd926fa97a873c;814753f876f6d0ee57096422f6e3e8dea2392617;ffa74f9d4a9415c7696deeb78608f33acd751b63;e84d8798aea740a5c7c47283136c7f01255778fa;956c0016d94acd4787bafd26553e9bb9f71b47a1;427c85173c908d5290720d4e1e68bbc3989acb14;16c558c9c73a61ac161dfa38d3fdc524571fcbe0
+zwave-js/zwave-js,7347,closed,True,fix-logicparser-formatting,,2024-10-30T15:17:38Z,1,41233ce000e4e0abe85f97c8ebd0927d0884152c
+zwave-js/zwave-js,7345,closed,True,no-dirname,breaking,2024-10-30T12:42:39Z,1,2b71c1cd3e17dd46fb711779f9616d88ddeb4b7f
+zwave-js/zwave-js,7344,closed,True,zwave-js-version-source,,2024-10-30T12:17:55Z,1,633ed370ab29fbd884e25c4f15453b77fd745e75
+zwave-js/zwave-js,7343,closed,True,config-version-source,,2024-10-30T11:23:34Z,2,d3c245423d9a33e96cea0e06323881bf40b2a5b9;f0a0e9f38f5b80fb366b717b19efc5f29b12769e
+zwave-js/zwave-js,7342,closed,True,trisensor-8,config ⚙,2024-10-30T10:19:21Z,3,774cfdd70c579fdc0aed865d6c461ca33fda8900;0ce65dbbca96050d599d630c557531893f12c401;81ae6936095c66f3683418e573c0a223aadbd15d
+zwave-js/zwave-js,7341,closed,False,dependabot/npm_and_yarn/execa-9.5.1,dependencies;javascript,2024-10-30T09:24:21Z,1,d990d4e12e87b789f0afd32184ae565a517b7abb
+zwave-js/zwave-js,7340,closed,False,import-config-1730279874,config draft 🤖,2024-10-30T09:17:55Z,2,a0af17be2b61ee95300692ef60255a1c79312212;ce9fb4f85b08023f66ee451e773d3fb49e01d252
+zwave-js/zwave-js,7339,closed,True,import-config-1730279854,config ⚙;config draft 🤖,2024-10-30T09:17:35Z,3,d0e1bd35e27deed40e109f0dcd99e280555ccec1;b3ca80afc76281054a3686a55ebac74dd7b498f7;0c99a2ad8f689a274ff5602515d025e1879cc128
+zwave-js/zwave-js,7338,open,False,import-config-1730279839,config draft 🤖,2024-10-30T09:17:21Z,1,523f5380af1ec45e7ee4ce7a4168e7265c944228
+zwave-js/zwave-js,7337,closed,False,import-config-1730279265,config draft 🤖,2024-10-30T09:07:46Z,1,d5048eff6340cf1011535a13c794e85505fe8fb2
+zwave-js/zwave-js,7336,closed,True,rework-s2-extensions,,2024-10-30T09:03:55Z,1,32a8899f1e8ec7a376488c85fa036aede3020265
+zwave-js/zwave-js,7335,closed,True,no-fs-extra,,2024-10-29T22:28:06Z,3,ee62b3009a3ee05784cb2b6f366c80ba0fb06f8a;34e2527306f64d54958f085a9cbdbb0df8a0bb72;d67a5949780b648c095aaf273ba65b488a6f9820
+zwave-js/zwave-js,7334,closed,True,revert-wait,,2024-10-29T12:39:54Z,2,4ca4e709c5478b60139c9b145b618989298ac1cb;d9a27b6cc82989b8e5adabca48edec69574ce2be
+zwave-js/zwave-js,7333,closed,True,se813-backport,config ⚙,2024-10-29T11:37:25Z,1,f6e33972e14bd5d01fbbbe8b60ed1d98c48829b5
+zwave-js/zwave-js,7332,closed,True,native-buffer,breaking,2024-10-29T11:10:08Z,12,3ce1dfc7749a5c51c9476086cbba3975a02e5514;c3603a81888c00b35e11d98329fd65e434df7b7b;964a8001d469bc9bb4f7450d223cbe3fa119ffdf;c3e28d7db0638573c81125d46c00e17f05c5bc2a;e863e3709295fb999340caff708ebe09f4992eba;98081e1e410407b06587ac11b7d8b9c3341a77b8;68eab518568539eb888a34f5695fa70307c70fd6;a7c122b7a3a825bd4f63011d5735b18d8bac3e2b;28080405708dd2fcfbcf40e23e5b975127392866;4a0b46314ab4f250a22b2592b896e3a95bccf18c;c430620a048794dd72ce7782e7be8c5a1aae1add;2612cb172a20cdfaca63ca5bf2e15c544cb63776
+zwave-js/zwave-js,7331,closed,True,se813-supervision,config ⚙,2024-10-29T10:50:22Z,1,cb8c73656bba2d3cdce5192bfbece55480d75983
+zwave-js/zwave-js,7328,closed,True,fix-zooz-zen74-params,config ⚙,2024-10-28T16:58:50Z,2,de5bf6da5b6a3ea4aa36ded69fc09b1a5ca6058a;2d524baa4fe95d53e957cd454b3d9f3e94885b6d
+zwave-js/zwave-js,7327,closed,True,backport,,2024-10-28T08:22:06Z,1,4c53bbd9cf16d5e853cfe093114c548384d9a720
+zwave-js/zwave-js,7326,closed,True,refactor-wait,,2024-10-28T08:17:10Z,1,ddf999b7cf9d8c121dc42527947d25f15b2a3b99
+zwave-js/zwave-js,7325,closed,True,bootloader-detection,,2024-10-27T21:14:56Z,1,3f387ff4ddccc6279d34d8a0aa8ccabb7a7f3058
+zwave-js/zwave-js,7322,closed,True,meter-cc-value-unit,,2024-10-25T06:36:11Z,1,f3d2a50d42ea04a5df60849dc6ed5b5fbb3c90f8
+zwave-js/zwave-js,7321,closed,True,tf021-no-supervision,config ⚙,2024-10-25T06:18:21Z,2,ca4154b81b8f73e12f7744ac70ce43426b07217d;bb521021456bc9fb0c73e01aa49c002f9e20cbcf
+zwave-js/zwave-js,7319,closed,True,patch-20,config ⚙,2024-10-25T00:42:31Z,2,9041fc38e282d27daad75914df40c34117772c9e;c2f6048cd0235647363da083e206f5049902a4c8
+zwave-js/zwave-js,7318,closed,True,bootloader-detection,,2024-10-24T21:21:22Z,3,91ddfa2da9dd51376b453378bbe787cb8c29ffae;bdbe73a6424c249712806cdd7cf532eb14424420;68aedf6969856f62891fcd3e33f3879cbac77bbf
+zwave-js/zwave-js,7317,closed,True,revert-7310-patch-17,config ⚙,2024-10-24T11:47:21Z,1,c1cbcf5c6df39c73f1516f1c732f17d47bda4822
+zwave-js/zwave-js,7315,closed,True,parse-callbacks,,2024-10-24T08:44:04Z,1,2a30a7b740cb75d25fb847237f1eca6604511010
+zwave-js/zwave-js,7314,closed,True,mock-add-node,,2024-10-24T07:44:47Z,1,23717f464b703433f6d732feac1c931840a6ebbd
+zwave-js/zwave-js,7312,closed,True,patch-19,config ⚙,2024-10-24T02:59:33Z,8,1921a9a0c4e060c6ced124d144160e070cbcab86;cb8240158e4acb9485c648e0e7d756da161fc07e;f38b3128af49206298de46aeded5a63b44326c02;fac53fc42b14000d4e0326868be67616e7fe41c2;06a54f4fd4044eff422d648b150a9ddf5b44fade;98c5dcb6a37ff20d90d2560289689827ee9af7d4;4aa09af5d657719e6f452cdc797b2c4c56d183f1;10bb0781e800ab94924126fc3c8d08cf526dbd61
+zwave-js/zwave-js,7311,closed,True,patch-18,config ⚙,2024-10-24T01:14:21Z,1,a8ba4fcbe3a20a07c1f38763459bfa4ec41d5818
+zwave-js/zwave-js,7310,closed,True,patch-17,config ⚙,2024-10-24T00:53:11Z,3,21f73c5fcb7864ef682f9239c0fb98419a47eb84;fecb6cf68e4dc79b8801a1ef0f62943a080437c9;49901c35c976d824c813c0a0757fd37cfdef5211
+zwave-js/zwave-js,7309,closed,True,queuelogging,,2024-10-23T19:57:42Z,2,33177d5e12bf42fcf82e5cd81f1e65842c43f433;dcb282bdc744fea03fe22b8fce8c6e379414f1ba
+zwave-js/zwave-js,7308,closed,True,fix-snippets,,2024-10-23T13:39:09Z,3,b469cb7dd1590c4da27b7b11d02e9dcfb2455911;b10672469af10251d8d8db4118753bb718992406;231e24842761d36d7f3b2abc8dd58cdbfb4a9308
+zwave-js/zwave-js,7307,closed,True,VCZ1-Help,config ⚙,2024-10-22T20:21:31Z,2,8e3326e9fe5a35f8cd8ddce27f87de05e32989dc;0937e8d5352bd9c82943c3200a912d4f1bb57a81
+zwave-js/zwave-js,7306,closed,True,decouple-message,,2024-10-22T13:44:11Z,8,18a179e88f6b965abaaaba5902f83f834cc01d26;b739ef9117f10a3ece35506740c6255de380b17b;1bc24d6c4b44596cf7ebbe8a447ff337c613bf38;35813ecc71399646ec20bbdd144fdbc570ca88d8;284e2f73e29707839e7723969cebc1e0476f0c5b;a6cb0c1c12d635298c9f59eca594061c4d4dc33d;4cf61593faac7f8e85ebce9c079e78e5ba96e302;ccbb262ae3e422d748b7b19e3d1c6b9f031ffb64
+zwave-js/zwave-js,7305,closed,True,v14,breaking,2024-10-22T11:18:13Z,21,9342f911aae8a923ebc7af2416d719dfa1363d51;72cb44693f094aea04f6afa8265743fbded2de5c;02fced2c65d94eb4449da3a3ef1cd50be53f75a2;62e6cfdceaf494d26c5697b397400f75a598e684;7db7887a17acdabf0a2e6d59c277c50e285edbcf;4badd605a4cf7143a4b1540c0d660580291d7161;4f2c006310e26f3e2a3fa19e7e1128e776713e00;300dfa50e5b723da401b8dfe1b7730774c4a9336;c90f592044929cd2fa44f0b0d65fa049481e523e;8b29a835024b341f770b9e8128b824889c85cae2;c465a2bb817bc4de2f1284b90e5470ddaffa0bbb;2b50e7a844fa177701a8e65916cfb68ed69266e2;7d191f18b509c2a7c5b2fdeadad59ae321220e3b;2fa01048c9e9466f2703375af2ff929bda38993a;a7fa6eb835f82efc3f50e4c18971d5b38dd8141b;0d9e74288ebbe17af9f6fbdfa70f2f4559acc213;943a65c4714d543698159e37515a9b7ab731e089;12e42188ad41803aa35f9bfde22a68ae4608a2c1;22be10e97c75837506dac05164b41dd30d158ab6;72659500dfb29b4bf996034dbf1d3f3af26b9183;ed89f72309db7af00e6e18871e6428b3c0d06499
+zwave-js/zwave-js,7302,closed,True,patch-1,config ⚙,2024-10-22T00:11:02Z,3,2de96a76df796c0c12b53fa0968ec746615663b9;df26287bd98fcacb4736e994950d19a61c39d6f9;53e4543a39aeb95e7d58f4d8889fd85825812722
+zwave-js/zwave-js,7301,closed,True,master,config ⚙,2024-10-21T20:14:32Z,2,0fab688949bcd5786802e848131543f5e5a4c38f;8e11ff0b7a3e2e3de664312a7344652bae6cc451
+zwave-js/zwave-js,7297,closed,False,patch-16,config ⚙,2024-10-19T03:30:51Z,5,7224c53b2264b25e9e59bbd4a4387ab34adba914;f57ea4232929c1002c8acd476cd614f8640db7bf;5727a54b04e5756657d2f6d38a1e815768b22129;d610f807a9b84cd0e319004df16a67aa3d53aaf4;7e2ab0ecad0bcc83c85ec6d09ad4d44cfb403126
+zwave-js/zwave-js,7296,closed,False,patch-15,config ⚙,2024-10-19T02:52:51Z,2,4a7c81ce730f4737f96b15e41dac52998edff74d;1e7fc8047d8fe8e98cda282e81f21213269a7eb1
+zwave-js/zwave-js,7295,closed,False,patch-14,config ⚙,2024-10-19T02:15:16Z,1,1cff0bac380c650414c8a8d8cef66adc73beda07
+zwave-js/zwave-js,7294,closed,False,patch-13,config ⚙,2024-10-19T02:13:19Z,1,a4f7872abc3c67f397b6398df440afde21723bed
+zwave-js/zwave-js,7293,closed,False,patch-11,config ⚙,2024-10-19T02:10:58Z,1,338f2ec2048d6ae3522db7ff4e5a52630528a380
+zwave-js/zwave-js,7292,closed,False,patch-10,config ⚙,2024-10-19T02:08:56Z,1,2017ae702d722be39bc91d9057ef3511224867f8
+zwave-js/zwave-js,7291,closed,False,patch-9,config ⚙,2024-10-19T02:07:37Z,1,847853c3848eec5cea566ea0679cd9f1529a65f2
+zwave-js/zwave-js,7290,closed,False,patch-8,config ⚙,2024-10-19T02:05:47Z,1,4de644d8c29b1da13b04b394df7d90b23fd691bd
+zwave-js/zwave-js,7289,closed,False,patch-6,config ⚙,2024-10-19T02:03:20Z,3,c2982bcf386d7d855f796600a9238f4c56be36de;4f3135f3fecb9174c3c3f6dd7eb12fe455e24633;9f7f8be1757e1f94b26b3ec80eb6a6581bfc64da
+zwave-js/zwave-js,7288,closed,True,decouple-cc-parsing,breaking,2024-10-18T10:38:27Z,13,8acbceeaf28b7450bae409f1affc9785bf5502bf;c397f75f001e4bc389e123935ee8dc38d4a207ae;759b5dace3a083742eb16ee9fdb21dca0eea1228;a002a7b9628df47bbc7899ab1080a85881d53025;5ad748c54b51691b26ee643b669aa0dfd8519a98;5ef636708d1ab234d06d57b00dba3905ebd8f98b;02c45cb7a661de28e49a46458174b12cddaed9d0;6396dc32d75433256d455fcc50126f4009c1981c;76193a44cbed14a9f4aea19640c475ac39870997;dcd7f0d416309568043b86112e5d4d8903d445b9;01fac3522ffee2cfd3f6707b7f82153cef042872;c7db8351ef96536bee26775460889ae170703d82;316f8e603f4220ef463639700b1505ccdc32a69d
+zwave-js/zwave-js,7287,closed,True,patch-1,config ⚙,2024-10-17T13:22:12Z,3,2a1f9dffb2f6d72cf1b2ab5520bd7f9d0ad4bc2c;d55dbb34cab0933ba3d9323ec01d44a8f022b43f;116725fc28f659a58d684d3ca667aae029803368
+zwave-js/zwave-js,7286,closed,True,fix-preferred-scales,,2024-10-16T06:37:24Z,1,ade80763163af6a15df1cd53aa0942b9dd17ce11
+zwave-js/zwave-js,7279,closed,True,zlf-filter,,2024-10-14T07:29:16Z,2,41c813f07761f32230057ed0453429c5af2cef3f;6f9a8ad58dc973d18893cc3d62aab338c448ffab
+zwave-js/zwave-js,7278,closed,True,fix-window-cover-inverted,,2024-10-14T07:04:20Z,1,cf028c3accc19858fe3318b5734433e21555249a
+zwave-js/zwave-js,7274,closed,True,master,config ⚙,2024-10-12T09:42:31Z,1,fbaff12f3cf62fced050cb2683d6b3ec46f8cd02
+zwave-js/zwave-js,7272,closed,True,sound-switch-mocks,,2024-10-11T08:16:21Z,1,f530acd96c339ed76b6e94c23b3ff72b69db643f
+zwave-js/zwave-js,7271,closed,True,thermostat-setback-mocks,,2024-10-10T20:20:37Z,1,81f953069a4e0a78ae4165c90a3b9b95d35c0015
+zwave-js/zwave-js,7270,closed,True,new-mocks,,2024-10-10T12:39:30Z,4,c3e88af65831d1c810646000e30f31262681a663;8a7414466cc7f7176931a41c1627a63e8cc82695;d0490eb605807a13ff05a0e70825401860748b18;7690c86d14a75d8551506b833828de21a7c14b9e
+zwave-js/zwave-js,7263,closed,True,vcz1,config ⚙,2024-10-09T17:54:26Z,1,7bf2c6fe742cca88d295f405fc96990a216e2f1b
+zwave-js/zwave-js,7260,closed,True,mixin-refactor,breaking,2024-10-09T12:33:11Z,62,03ac9e51dc02bab4baa6374facc4f04b12458c2b;b56cbb762095541b11b4ccdb219e35412b6bc268;7510a382e9abdd376d7f6dfbcc2630419682c83f;be65623cef99bbc586feb936dea5fab5c7068a34;bf5f13a8c2355950593d73711987065edb3440d2;7cb90ea61d307945cfc6cfe03a9c9b5350c9b04f;8983591e01ad30507e52889b8ca8644c23c591cc;cf13ee0e091fd228472fed137258de2095b0b1db;a0a7584257257089742aef387386b7f30abfb429;cbec3d41d1ffec03917460f11605cac2f9dec5e9;9b94e88f45d1be735c5f0ba53412501496821c77;be5d871e7e1463028f77def77f65da7b9651db55;190e7cd37b72b8c000bf86a26d98123b110e0e31;d6aca0c503ba5b0112d96f3e2757814bd0483b21;68c06a0c29d6e3a6a5622c0cf99d61635fdd8cf8;3fd80064e6189ce3778b517b78007b8f97b4553a;38c1699bb1e649a92b3c50294a340fbc29ec1622;a4400a8c11613ef5ec9c526c471aca505c32ea22;694a24168a54c144f4db0536352259f4dc9f0cc6;872e3bc8a09bc1f488d4e536af64c026ce01cdb8;5b234308e3db611ae569105dea2310eff399ee7f;6e55092012cc42560e1b8b507e52c885cf3b1b08;4c91090aedaa6134bc70865ae2fa0a53f433e391;0b398c6c8e2b9c0ea5c4f0bec96821ea1b3cbe3e;7a2aec781309f99de0f621c722f926692c08c14c;88828254ae4f90d1b82fa663fc0dc9c676452836;fe84f841b2087b681b78e53248ef959046c61e0a;b968b7bc24c1ff6084d25f134b335661c0258cd8;551b08c59691c1b725f857fbe0a8e69c01cf67a7;65bc8861dd87b38d325e94adceb22bb1ceb408f7;c774a1402d31a1b3972072ad1b5cc377193a63b6;b3981fa467642123ef44ded660a808988a3c0f1f;c08f8dea2601ad554422fecd600bc3447d9fdfb8;99cd2ba14e465fd6f7679d3c930a7ea063536970;d902546a5e301c7087b12f9cfe7cc7dc753e8f7a;2b920ef328d481da676ce1ba66a838696bf34913;83fddb7e08c328a2eaf5f2899bdb2dc6ca394873;a317a25c17bc6a8740e7f9bbbafb765bf5c7a36e;3671f11bc87f46cc798e646d5bbd8dfa56ef2a86;6437856cdc791e503118ad1a8823e8af01205502;7f0342c34485a9cb138f3e46a1d7c2fa1cc18345;4c342cd3a37acfa9bb37ec83ff97d37d12779743;dc7e12d4462dfd498d0e47bf0f4a31c63c367355;c280d4e4f2d0ccf3606e8543604ecff19296b03d;f98c05a89079847ac0fd6b25a0b16a67766e1d3c;a33ed082bf263fcbd3a59d41d849e55489a0c25c;e933ef2a81c33373ed0684f18650547748867f2e;8d896670504b246b9c826f8b32cd1fb465a7d25e;d902697fb30d74b965643e8a33d948c6b65835f2;838723c9b6ec80308e9b45bf27ce522da8594c5f;89d795ed86c52e7d46345cea4e385d988594a907;ea549c4ac9e14b69ce85e0ad984ab3fa4e6ddc17;f467c5aa8b035dab608c55c7679b73d7339fbfe7;2c5f84d0212377b17bbabc36807a44e44409b450;c645f87d2a8a4482dcf623cd47b8856d2bcaaf39;2041a5df90c639a02ba01abb0180f17c0b94752c;a02315eca4d524ecdf27494b587de344a50f9195;c4daea5f1670725363234180079832363ca00462;bd5aeeaeec990743e00f4a03734bf2af9964f8a2;4627146c40de3449c03e2519e2ab57cc67f6a330;7e3bb68d256d307e0c7d0ff45a003ee04c025e3d;72b801978279fd76867d4f9ec3d4260a22714dbc
+zwave-js/zwave-js,7256,closed,True,firmware-update-tasks,,2024-10-08T15:27:42Z,7,5b255688e0950aac6ac8d8c7bec0c566ff9c2337;b19a038f681efeeb56ca95ab832c569320810086;1ff2df7f0e94cf1d746fa1f6bbe2b32c86ae6c44;81e60a278e273675193bdaa100d398cbf63644c0;aa0c986098df2030b1b2d861530b60f95f398d90;d3179c3d189d2add3e4371175d16d2a475990e4e;f0ab1759bb073d0ebfddfcac4f35644749d6ad86
+zwave-js/zwave-js,7255,closed,True,drop-tasks,,2024-10-08T11:49:29Z,1,ba70c9248254a72bb21397c3c50d98c7c667c320
+zwave-js/zwave-js,7254,closed,True,devcontainer-bootstrap,,2024-10-08T11:21:24Z,1,63a4d10af323119da85b65f0559dc8a611af8273
+zwave-js/zwave-js,7253,closed,True,node-info-event,,2024-10-08T11:16:13Z,1,9205b13e867373fc956af6091cb720ee9e30e557
+zwave-js/zwave-js,7252,closed,True,rebuild-skip-priority,,2024-10-08T10:24:41Z,2,06c587ea09f99e064353bd835dbba2e71fa99d2b;a15f32e3857ebd7123c1801b0f1332f55f9e28d1
+zwave-js/zwave-js,7251,closed,True,fix-lint-error-message,,2024-10-08T09:44:54Z,1,d73ecd14426cec51c8a9cd889e0217e1e96d796b
+zwave-js/zwave-js,7250,closed,True,dependabot/npm_and_yarn/typescript-eslint-8.8.1,dependencies;javascript,2024-10-08T09:09:50Z,1,e7dcb4990b9aa9d24c3be9ddef01e436d45b2a4f
+zwave-js/zwave-js,7249,closed,True,dependabot/npm_and_yarn/dayjs-1.11.13,dependencies;javascript,2024-10-08T09:09:20Z,1,e1b053df285ec293d87fd35b065aa1785caf2128
+zwave-js/zwave-js,7248,closed,False,dependabot/npm_and_yarn/execa-9.4.0,dependencies;javascript,2024-10-08T09:09:00Z,1,c203ccdf47986af22df866abfe76311eb4e67b9e
+zwave-js/zwave-js,7247,closed,True,dependabot/npm_and_yarn/chokidar-4.0.1,dependencies;javascript,2024-10-08T08:35:17Z,2,702498eef47ad81800b6383d2a0980305e8680d8;5061cf0d13d155e50fa71561561c9fab451788c5
+zwave-js/zwave-js,7246,closed,False,dependabot/npm_and_yarn/peggy-4.1.1,dependencies;javascript,2024-10-08T08:34:59Z,1,94d3999d85e1b504da08796f43d379e292025934
+zwave-js/zwave-js,7245,closed,True,dependabot/npm_and_yarn/lint-staged-15.2.10,dependencies;javascript,2024-10-08T08:34:35Z,1,8451c4b8380b853d0cf9dc837ea4676eb463a775
+zwave-js/zwave-js,7244,closed,True,dependabot/npm_and_yarn/eslint-plugin-unicorn-56.0.0,dependencies;javascript,2024-10-08T08:34:12Z,1,77ebd3cfc154c8e4c8cb072c5a5697bddc73916c
+zwave-js/zwave-js,7243,closed,True,dependabot/npm_and_yarn/typescript-eslint/utils-8.8.1,dependencies;javascript,2024-10-08T08:33:51Z,1,7b476ecb44ff9822dd817f49bb305b549459b0de
+zwave-js/zwave-js,7242,closed,True,commitlint-stuff,,2024-10-08T08:15:44Z,1,74f6ddce69b2b952a875828567717c81ead97319
+zwave-js/zwave-js,7241,closed,True,dependabot/npm_and_yarn/del-cli-6.0.0,dependencies;javascript,2024-10-08T08:15:12Z,1,c7dbea4c6c0d356c2a3df1622044f3396f70aba4
+zwave-js/zwave-js,7240,closed,True,dependabot/npm_and_yarn/turbo-2.1.3,dependencies;javascript,2024-10-08T08:14:51Z,3,76f9b55f57a8376b4071f1e569e3ab7a85e4e111;915189586fa8bcbb2f1859ffbb3d59c4b4279b3d;01986e4304313c7edec7882a753ed90269f31502
+zwave-js/zwave-js,7239,closed,True,dependabot/npm_and_yarn/sinon-19.0.2,dependencies;javascript,2024-10-08T08:14:26Z,1,1215a50e2faa9440314ac20c1ccf862bd2a79999
+zwave-js/zwave-js,7238,closed,True,dependabot/npm_and_yarn/semver-7.6.3,dependencies;javascript,2024-10-08T08:14:04Z,1,c80721d3e9b4542c486eda558069864927266024
+zwave-js/zwave-js,7237,closed,False,dependabot/npm_and_yarn/husky-9.1.6,dependencies;javascript,2024-10-08T08:13:45Z,1,31126cf3d5914db086ee16be8b23fbe797c58b3d
+zwave-js/zwave-js,7236,closed,True,dependabot/npm_and_yarn/alcalzone/release-script-3.8.0,dependencies;javascript,2024-10-08T07:20:51Z,1,0ae21398519107376e8fdf3831ea85f0177927fb
+zwave-js/zwave-js,7235,closed,True,dependabot/npm_and_yarn/json-logic-js-2.0.5,dependencies;javascript,2024-10-08T07:19:56Z,1,6b20e1012b18e24f496e4cfea182eba3ebd5a2d5
+zwave-js/zwave-js,7234,closed,True,dependabot/npm_and_yarn/piscina-4.7.0,dependencies;javascript,2024-10-08T07:19:34Z,1,45577ff7eafb5b792cece7de667afce8f71c9ce6
+zwave-js/zwave-js,7233,closed,True,dependabot/npm_and_yarn/types/node-18.19.55,dependencies;javascript,2024-10-08T07:19:14Z,1,bed9f2e9990a3fdee38523f16adc05abf8464632
+zwave-js/zwave-js,7232,closed,True,dependabot/npm_and_yarn/actions/core-1.11.1,dependencies;javascript,2024-10-08T07:18:54Z,1,0e71a1dab4b985dec5d0f279af830cea06b38b54
+zwave-js/zwave-js,7231,closed,True,update-winston,,2024-10-08T06:50:01Z,1,dece737aeb75e6cd0d480e0f8fbc1d0857eed8fb
+zwave-js/zwave-js,7230,closed,True,moaar-deps,,2024-10-07T21:15:23Z,1,1ef86d577a37d9103af6e6ad7d3b0a0f4be199bc
+zwave-js/zwave-js,7228,closed,True,moar-deps,infrastructure,2024-10-07T21:06:16Z,1,fd43c3034987e6476a66027e9b511c2ef505a9e8
+zwave-js/zwave-js,7226,closed,True,fallback-keys,,2024-10-07T20:32:50Z,1,f5e8c8872caaab332183ffa8072f3e10ebc6cd34
+zwave-js/zwave-js,7225,closed,True,uzb1-warning,config ⚙,2024-10-07T20:12:14Z,1,af2209189314a27673f87b419a722187e9775e40
+zwave-js/zwave-js,7222,closed,True,ts-5.6,,2024-10-07T12:19:12Z,3,764d166f17356c9d51c751df727a82ae04be10ff;7622c29414bd8405942a9e0350760c6d27d5f0c9;d9cbd5b01dee47368688c03cac4a36fc208a1628
+zwave-js/zwave-js,7220,closed,True,fix-nvm-conversion,,2024-10-07T08:41:24Z,1,f63afc96abd3893308af9c1211f0d6e8e7bac3c2
+zwave-js/zwave-js,7209,closed,True,dependabot/npm_and_yarn/esbuild-register-3.6.0,dependencies;javascript,2024-10-01T02:57:53Z,1,823d2692f56e6d148015302d3fcfce2b6304c2dc
+zwave-js/zwave-js,7208,closed,True,dependabot/npm_and_yarn/homebridge/ciao-1.3.1,dependencies;javascript,2024-10-01T02:55:17Z,1,3d573c7e4b21a0f47cb050d552a391191b39be2c
+zwave-js/zwave-js,7207,closed,True,dependabot/npm_and_yarn/commitlint/cli-19.5.0,dependencies;javascript,2024-10-01T02:54:58Z,1,a51652eb23723e74b558636e2e4d578d7f8e251c
+zwave-js/zwave-js,7206,closed,True,dependabot/npm_and_yarn/types/yargs-17.0.33,dependencies;javascript,2024-10-01T02:54:37Z,1,6f3c4aa285c3fa563488cfeb70a25439fbd7cb7d
+zwave-js/zwave-js,7205,closed,True,dependabot/npm_and_yarn/comment-json-4.2.5,dependencies;javascript,2024-10-01T02:54:21Z,1,84b1d6f37fa351f6f836edf1d7476705ea62712d
+zwave-js/zwave-js,7203,closed,True,heal-task-improvements,,2024-09-29T20:29:58Z,2,0b5d42bd18a9bbde372e0c50c2145041ba737371;f4f2f1c4aa00ce15114f2cf6900c3730212a0173
+zwave-js/zwave-js,7196,closed,True,node-heal-task,,2024-09-27T11:56:32Z,5,43aee1b9294f0b8594f266413647d9af6cbbf26d;742070fd66c007795cb761e04b97f535cfe61b8a;71828b434b9faf3fddb3a222249c1d659f362ce4;00464c2d16368aa2d4087b7b2b90051b03b1a831;c12a1cc757642373829622cf08dacc02ebf7b0a6
+zwave-js/zwave-js,7195,closed,True,config-zxt800-update,config ⚙,2024-09-27T03:12:36Z,2,9f59090c82cf058014358f42efc2bb4ab0a8e6f2;8b8046a2f8e6eb7f4307638af361d665653b1e59
+zwave-js/zwave-js,7193,closed,True,task-queue,,2024-09-26T11:53:11Z,4,00699c6f27aee10acfd7b6fe280daa014e38f9f6;ea9a9ab9569240738b6d1ea7559c9c65411c9076;ec373c94b79650b973fe3bb8fcac10458eb89f93;5b33da4300e9f50b1a0fec50379403132d98bc6a
+zwave-js/zwave-js,7191,closed,True,patch-1,config ⚙,2024-09-25T14:43:22Z,2,960f47c200098da17f6e5581ee2c70af4f7974b9;b45481c5083ebb44208cf73258d0bca03cc63dcf
+zwave-js/zwave-js,7190,closed,True,update-secondary-faq,,2024-09-25T07:27:24Z,1,869572f8e635e6af64d2592027dc1f4e4a73c999
+zwave-js/zwave-js,7189,closed,False,dependabot/npm_and_yarn/multi-e2a8ecf813,dependencies;javascript,2024-09-24T11:03:00Z,1,4910af41e2604219e127de5e7fe6cf2eddc37da1
+zwave-js/zwave-js,7188,closed,True,no-watchdog-preset,,2024-09-24T10:50:35Z,1,8e07fb28d84e600a8ef750285a253c6bb60ff2a0
+zwave-js/zwave-js,7187,closed,True,update-sdk-warnings,config ⚙,2024-09-24T10:08:01Z,1,eacea19169f1668c3e6f434ba3cb20bce7a14190
+zwave-js/zwave-js,7186,closed,True,zooz-updates,config ⚙,2024-09-24T09:52:06Z,1,01550f43d574070626c48da9bfe506abc3e66816
+zwave-js/zwave-js,7185,closed,True,issue-template-hardware,,2024-09-23T08:02:40Z,1,3e53cfc2e7f267d76735229ab9bfd9772eeb7500
+zwave-js/zwave-js,7181,closed,True,s0-plaintext,,2024-09-20T11:21:48Z,1,0dfd7ee7560d0df848d591e15e34a65dd82d5243
+zwave-js/zwave-js,7180,closed,True,remove-logfiles,,2024-09-20T10:57:48Z,1,425a924de209ed6755e00e77f48c1d293bc2b5a2
+zwave-js/zwave-js,7179,closed,True,heatit-ztemp3,config ⚙,2024-09-20T07:58:44Z,7,88fc3037ace663baca0149d36c8c8d3a715f9bb2;dc3b8bb6e86c230af9e513322256b76f2a0013b2;a8fabb2e6c91995b2d627acaa357359d63386989;d5e143dd18183c1684e050278aa88d970a57d55e;0708a028eb75d71a49bce5d24cbb8a243644ffcb;93b55d23424666bddd566be209eb61b7fd2abdca;fbd9a1f321b6b75e29854cb0878f03c85443fbd5
+zwave-js/zwave-js,7178,closed,True,kwikset-lock-config-fix,config ⚙,2024-09-19T20:16:24Z,2,9146b6253dd5306067b7fa6b905d05f39b5e9618;72435b526f67d125f6914a5b86591e716606af16
+zwave-js/zwave-js,7175,closed,True,philio-template,config ⚙,2024-09-17T08:39:11Z,1,347bdeccc53c8579402125202f7660bb7e68e031
+zwave-js/zwave-js,7174,closed,True,fix-primary-controller-detection,,2024-09-17T08:36:02Z,1,22711be9398ad3bc041d609b2abf137b3e791c4a
+zwave-js/zwave-js,7173,closed,True,fix-update-options-transport,,2024-09-17T08:35:00Z,1,972f2f504d253d20e2c7526919a87a033a72017b
+zwave-js/zwave-js,7172,closed,True,patch-1,config ⚙,2024-09-16T20:29:37Z,1,d0f73599c54ead2969598d60cc5f84c4d2178a59
+zwave-js/zwave-js,7168,closed,True,philio-tech-psk01,config ⚙,2024-09-15T10:16:46Z,7,df167d998d937604872c75c5acbc7471bc61bd2c;21a155f6df173fbec79425616f03bfa59c891480;a4399651b2cdda86aaf2a16409b51501846e9bf7;4b382a781b8821fc97e81307c799e2e12c0afa59;c32d9e29258516619b8961165066d329fd12141e;75f646b34c7f8d22aa8551b3dce86a7295bedb62;5ddbcc794290c080388904e0c8bafab172cd4438
+zwave-js/zwave-js,7161,closed,True,mock-server-executable,,2024-09-13T09:54:18Z,1,e382044796f6a0f74ebc8fd9474ce85f7f60fa40
+zwave-js/zwave-js,7160,closed,True,mock-server-executable,,2024-09-13T09:48:10Z,1,c24347aa15bca36bc693c1b2313310fda6ed18a5
+zwave-js/zwave-js,7159,closed,True,deserialize-wc,,2024-09-13T09:43:58Z,1,d3299b9c994e22654de99389eba3b49340274b7e
+zwave-js/zwave-js,7158,closed,True,dependabot/npm_and_yarn/path-to-regexp-6.3.0,dependencies;javascript,2024-09-12T19:17:42Z,1,bac7ea81c7793cf306e45496bfb749ce3ac84105
+zwave-js/zwave-js,7154,closed,False,dependabot/npm_and_yarn/multi-06d4af78a8,dependencies;javascript,2024-09-12T10:12:37Z,1,2aef904e37040c0abdb73f0be9ad8f207492cd0f
+zwave-js/zwave-js,7153,closed,True,better-nvm-access,,2024-09-11T20:25:18Z,19,9658f998a539ec814d253aee075a399d88bb7a73;691c93137e3dca94cb787051e50b7beb25fb923b;b0cf5a2c378328734046b5eb8dbd6a7722d2ccf5;1973ad22c2168a8603cd258d49210b667bca4912;2856ac05fd424ee6dfe6a3b19e8fb1181b209cce;f4e099dcfbb28fbcf59e108c01e2532fc56613e0;5ea5d73fce83b20513454e465609f8562f8eb8c2;4e02af0ebe90f1181f1182a9cd34a24fcf1c9469;48984b783b6457ce70c500895ddab2422c3ad86e;21ab171eacda64cd2cb341085e6c0cc5febe3332;f9ece529d51097ed9d599bee2abb62a8e4c48e62;92d28c8ec753becb88dd5c24c12c2ee330aae74d;d5342b763986140f2b298b9a587aeff5d2d97dbd;8495383f9cf9cabfd6ccfbaa4ffc86f03c5200b6;0608d86623d08d85eb5b2dad2d0600ab9487f1c0;2b525e36552cb218d425b580c830bd02c307eca3;37593a6960bd9343b02688b63aa7fde8b5e75992;13dd03df8f6bee783a7b87b0d00528d120ecceac;0997213a62da362d4c15168008e354a49d379675
+zwave-js/zwave-js,7142,closed,True,dependabot/npm_and_yarn/axios-1.7.7,dependencies;javascript,2024-09-01T02:23:43Z,1,3f270b3436f634c5886659b390a6a2a50e6f065c
+zwave-js/zwave-js,7141,closed,False,dependabot/npm_and_yarn/multi-399e172621,dependencies;javascript,2024-09-01T02:23:08Z,1,c875f73cfa02cd23f6b8aa2a51710d4518f293b8
+zwave-js/zwave-js,7140,closed,False,dependabot/npm_and_yarn/eslint-plugin-unused-imports-4.1.3,dependencies;javascript,2024-09-01T02:20:29Z,1,4ad5915751717e62d061ba2882ce5ba0b69e0186
+zwave-js/zwave-js,7139,closed,True,dependabot/npm_and_yarn/husky-9.1.5,dependencies;javascript,2024-09-01T02:20:14Z,1,065e07aa3a84c8fb467aa9b79bd9a0e87cd37722
+zwave-js/zwave-js,7138,closed,True,dependabot/npm_and_yarn/dprint-0.47.2,dependencies;javascript,2024-09-01T02:19:57Z,1,b7f14ecd3ba9a5f91bc7a377e2288f5103e03c06
+zwave-js/zwave-js,7137,closed,False,dependabot/npm_and_yarn/typescript-eslint/utils-8.3.0,dependencies;javascript,2024-09-01T02:19:34Z,1,c2e0fcff08ff547494da34aa8537a1a87fe6775c
+zwave-js/zwave-js,7135,closed,True,learn-mode,,2024-08-29T20:14:27Z,23,82061db7e203c990a2dc6c091fe4fc4fa5539b6a;c231cbcd05a96d495a04bf5e9fd51f6c7c3776c1;102d3d002fa1e3f2c60b7096dcf7c6e166aba1ae;54f20653a9d438da767a5b8aba15452786fc1ca0;941117da99c6302d72c3c4ce8d666d062f0fda0b;4183751ce6512b4addd354494db5cb07dfff67cf;da8a3427f0bc0f57f90d430ff905a555dfb30425;ee8a3a0896fd9392488c45faf74beb4bbc1bf31d;c4c98de482140a0cf63a026447401e0edc7f4db5;d0cc28c3ede8f69d5fea33347aae08d0cae18073;5f5ab77ef81632e5719b2aa48fabca3bbd390b11;2edcb6b99d4a52a0d8392373c444c9d66dabef96;dc104ad581830cb2273f99a2ecef7363e2122f71;4e99ab1e2ede92c8ad1a6560166b4aa52acea90a;851d79723fedbc34b28d6dc2cbff78435c29ac0f;96ef717ab471c44d81b4ffd88e07dbf631e702ed;58624d9435a4bc6dd7b12a5cbe17459d0de50a59;e54a1e119498006162a74f567ddfca5311414832;6c8cb6ed5da7673a2021b392421d8472081ada45;ef831da89c1f8fd07814a858ba5f8568c8c51a71;c062fbff10f041b70835df0269fe889583f5db02;c66bf5f01f182a91de8d9a9be77e4498d2836771;1be77342b92e87a4b53ef95e1487ccdfd170ff15
+zwave-js/zwave-js,7134,open,False,import-config-1724919692,config ⚙;config draft 🤖,2024-08-29T08:21:34Z,1,cddbe4a0b401878d4aba8463775c8800101af4ee
+zwave-js/zwave-js,7127,closed,True,patch-4,config ⚙,2024-08-28T04:08:49Z,1,d011f708318e25e8fd03ca93b31abf8b52b74c3d
+zwave-js/zwave-js,7126,closed,False,patch-3,config ⚙,2024-08-28T03:59:36Z,1,c4bd6c8c5e883b699a46e44f85f6a8ce2e4240b5
+zwave-js/zwave-js,7125,closed,False,patch-2,config ⚙,2024-08-28T03:55:25Z,1,4a3d99b45cbbe99c80211b6438243d3936b1a583
+zwave-js/zwave-js,7124,closed,False,patch-1,config ⚙,2024-08-28T03:43:25Z,1,b4e620207431d303844e152a3afa95fe61786393
+zwave-js/zwave-js,7122,closed,True,fe599,config ⚙,2024-08-23T19:15:31Z,1,e956a7f9595f6669b55761d7867631b8c766304f
+zwave-js/zwave-js,7119,closed,True,docsdocsdocs,,2024-08-19T08:08:38Z,1,e1bc5dcd230eba131bdce7fcfc9993742f8a507b
+zwave-js/zwave-js,7118,closed,True,get-supported-region,,2024-08-16T12:46:15Z,2,1521939460a28e3b521cf8613e1430868f8eacce;1059a125b521f2ff182acfb5d4426084e9de606d
+zwave-js/zwave-js,7117,closed,True,import-config-1723808641,config ⚙;config draft 🤖,2024-08-16T11:44:04Z,3,dee627f1800ffaaa50391fb4e2b1338fc2792846;63806482db505d0783c3dc3f1707ba00de326ca9;95ade774819cbb3acb9e7d425ee30afab5550c05
+zwave-js/zwave-js,7116,closed,True,docs/update-typed-docs,,2024-08-15T11:57:21Z,1,99d84b64092c25f780f9cdc15edfb894aa1065f9
+zwave-js/zwave-js,7115,closed,True,zen30-workaruond,config ⚙,2024-08-15T09:08:20Z,1,9bd5ded9d1c9c34761e23e2a39473a4ef5141e08
+zwave-js/zwave-js,7114,closed,True,ext-nvm-backup,,2024-08-15T08:56:57Z,1,89c05f0dc91f58c7d5b6cc48d8ffe6d1361a4079
+zwave-js/zwave-js,7107,closed,True,docs-docs-docs,,2024-08-14T11:37:45Z,3,2f01fa4d809c3975405d77ae469ec744648ceaa3;36411b6629a150c5500f77e824f523e834207116;62cc7f226f3b0de4d996f09a4ffb3b548a8aaa6e
+zwave-js/zwave-js,7106,closed,True,function-types,,2024-08-13T12:01:24Z,2,12ea579e0d4364ce257240599c69d16144fce13d;326945f5a5f72adf9935cd76891280ef5969451a
+zwave-js/zwave-js,7105,closed,True,reset-span,,2024-08-13T11:22:16Z,1,80b60fdb701e7a8aecebfc17f8d7ee234c762689
+zwave-js/zwave-js,7103,closed,True,Wave001,config ⚙,2024-08-13T11:03:54Z,3,6beab4e1b871bc14948ae4c996e6fdfdefd446f6;76e852763e77939c61d7a3e0a5506eea4591a80d;1d8eba065b09013b1c1959c4afd331376983ad7b
+zwave-js/zwave-js,7102,closed,True,patch-1,config ⚙,2024-08-13T10:39:01Z,2,4fa96cfa262aefa86d8f66679810bddd4331f19d;567f76708db928467443e3e1cd97ed6e53c46cbd
+zwave-js/zwave-js,7101,closed,True,fix-endpoint-dump,,2024-08-13T10:16:10Z,1,b52ab81b5adf49ba3564a9d6faf55f6604ade8f7
+zwave-js/zwave-js,7100,closed,True,turbo-1.13,,2024-08-12T19:22:11Z,1,c2a07bc87779c39dcffa144066f2aa4d0a5b34bd
+zwave-js/zwave-js,7099,closed,True,check-device-config-extension,,2024-08-12T19:02:19Z,4,8355ff713bf85d1961d0ecd8b6225c6603df5749;968c10d3111f9c0a685a389fd070333d53222d96;b3138c9c5501b8f85311cbad390d8994dfc78bbf;33931b6d80910ab4a96c89f5d0bb2834aa21647c
+zwave-js/zwave-js,7094,closed,True,feat-get-all-device-classes,,2024-08-12T12:48:01Z,1,a58a7cc634e17b2786f48a8b254ebbbcb3bf1760
+zwave-js/zwave-js,7092,closed,False,patch-1,config ⚙,2024-08-10T17:15:05Z,1,9a4ee90a3c2dda1c51dedda2c94ce50958d54cf2
+zwave-js/zwave-js,7088,closed,False,patch-1,config ⚙,2024-08-05T19:54:34Z,5,be27e08704c003d0a5e6b79cbbd27447ba5b6a3b;24bc99a69c23c902bf670aa184bef1ed88d3710f;b63cf857e7dc965e893a26bf924c07dcf45e5156;6d73e715ed4b504a8651dfa5f672116436f41db2;7b5d2ba5ab6a0a0d68a85f9b965d104739e03414
+zwave-js/zwave-js,7081,closed,False,wait-settimeout,,2024-08-02T20:05:01Z,1,8def71f04ecad613040084719c0e8d7d4b3ae5a4
+zwave-js/zwave-js,7080,closed,True,try-handle-unsupported-cc,,2024-08-02T19:47:26Z,2,5c84335d19cb68d73333c89dfa7a3a8e4085e57b;a6973ab8cd45ac64c517885a359847797b3eeea5
+zwave-js/zwave-js,7079,closed,True,fwupd-v8,,2024-08-02T19:21:16Z,4,3cb1758c6b5b2a4eaab8bc37738a3a81466c0c9b;d0ebe56df5fcbff95a23d4ea33c0c55dc11c455f;41e9b54b3db4fc44ec9375e189d6fe8f0d55aff0;a77b8caf7799a1de604b23e2289decf6af59c503
+zwave-js/zwave-js,7078,closed,True,version-bump,,2024-08-02T12:02:18Z,1,8da961a0fbf81bc6c4d47795aa685ee70c2c8d4d
+zwave-js/zwave-js,7072,closed,True,add-new-notifications,,2024-08-02T07:16:25Z,1,c692152302689127fb2165f744b0186cae95259f
+zwave-js/zwave-js,7071,closed,True,rework-color-mock,,2024-08-01T10:53:52Z,1,bbd516be9604b779c3619b415042ba462ed18786
+zwave-js/zwave-js,7070,closed,True,s2-kex-set-echo-reserved,,2024-08-01T10:53:32Z,1,234a9889e9c4463c2fc94254d41acf89b418ed14
+zwave-js/zwave-js,7067,closed,True,dependabot/npm_and_yarn/ava-6.1.3,dependencies;javascript,2024-08-01T02:14:26Z,1,7ef0844156895b48f224552cc5f7da5b7ec0f306
+zwave-js/zwave-js,7066,closed,True,dependabot/npm_and_yarn/winston-transport-4.7.1,dependencies;javascript,2024-08-01T02:12:06Z,1,0851264904baa7b6224f3bd62227f4fd98b0b093
+zwave-js/zwave-js,7065,closed,True,dependabot/npm_and_yarn/dprint/markdown-0.17.2,dependencies;javascript,2024-08-01T02:11:48Z,1,2254fb173393ef2a9c8479bd9bf6d9c6ea804275
+zwave-js/zwave-js,7064,closed,True,dependabot/npm_and_yarn/types/node-18.19.42,dependencies;javascript,2024-08-01T02:11:30Z,1,6000014353ac160dee9dbff270a1d75f148c785f
+zwave-js/zwave-js,7063,closed,True,dependabot/npm_and_yarn/husky-9.1.4,dependencies;javascript,2024-08-01T02:11:11Z,1,d8c8de2e084ee75cab24c102247b2c0058e54678
+zwave-js/zwave-js,7062,closed,True,fix-cc-version,,2024-07-30T19:57:20Z,1,bf3d1de3fcc209379eb80596417fb20bd4a4ecb7
+zwave-js/zwave-js,7061,closed,True,update-ccs,,2024-07-30T19:55:23Z,1,b1d165304d63b675d98188fa5610e0b2b8346b15
+zwave-js/zwave-js,7060,closed,True,update-registries,,2024-07-30T13:01:29Z,2,428d216ef0259e9279fe172595ef2a2f5a6807db;bd3e9040e2b5e1243052986a699d4129ebf5f90d
+zwave-js/zwave-js,7059,closed,True,controller-inclusion-state,,2024-07-30T11:27:06Z,1,602fa2c95f1303cbc8db7da37a260a0480496342
+zwave-js/zwave-js,7058,closed,True,preserve-keys,,2024-07-30T11:12:02Z,1,ef473dd979c8be4d4653061cdf5b00f0570c83e7
+zwave-js/zwave-js,7056,closed,True,color-cc-mocks,,2024-07-29T20:00:28Z,2,8f1d5aafcf874e1b8f1f53b1600c916467cde8f2;9aa5576fa9ef8fc324071b1e8822d408a502e587
+zwave-js/zwave-js,7051,closed,True,zniffer-regions-pre-2.55,,2024-07-29T07:45:00Z,1,3f8375a45c7bf2e65859aa14742def3bdd04aae0
+zwave-js/zwave-js,7046,closed,True,fix-tspatch,,2024-07-25T09:15:47Z,1,3a3bef5c6cbd7922d8df09f54caec973f17a0b4b
+zwave-js/zwave-js,7045,closed,True,fix-dirty-tests,,2024-07-25T08:32:16Z,1,f03b0a9838cb8bbaf555cd83bd16217e4352df4f
+zwave-js/zwave-js,7042,closed,True,fix-multicast-groups,,2024-07-23T22:41:15Z,2,14a74150ba61f7c0a251b26006963f8b986b2bf9;8437e11039ee2f54725044c00dc61210cf3a5a8e
+zwave-js/zwave-js,7041,closed,True,fix-dev-container,,2024-07-23T22:16:57Z,3,054d602344094a53131aebec77f59f4b9080d157;0ac4b88b37adf26ebf8680d7e075c445918d1ad5;d5770d6d7e2a0e8c04d7aec2aca7ef72f61dde75
+zwave-js/zwave-js,7040,closed,False,alexschneider-fix-devcontainer,,2024-07-23T21:20:53Z,3,054d602344094a53131aebec77f59f4b9080d157;0ac4b88b37adf26ebf8680d7e075c445918d1ad5;d51c9ce5fdc9aed909895d98ffee12d6235614b5
+zwave-js/zwave-js,7038,closed,True,link-check-fixes,,2024-07-22T08:16:36Z,2,78b26efcb8308c117e568b96fd973832006451ef;dacd54d6b4bd058d645bed0458e5da9b3936426c
+zwave-js/zwave-js,7037,open,False,update-inovelli-lzw30-config,config ⚙,2024-07-21T16:04:07Z,1,e9bd96c83691294e820f7a7d3c7424c4a3d712f1
+zwave-js/zwave-js,7031,closed,True,fix-get-scale,,2024-07-19T08:15:08Z,2,b444931940c740a16b3955918a336d3a90c82285;34b990bda0779518e83c3ae4b9ff9ed8b1601d09
+zwave-js/zwave-js,7030,closed,True,linkcheck-no-verify,,2024-07-19T08:14:42Z,1,8dff84c97e6430367e0ad0e4989ee583fcac15fe
+zwave-js/zwave-js,7026,closed,True,patch-5,config ⚙,2024-07-17T09:48:56Z,2,5b6f174fe76d0c4e799d6c333442803e89367d8e;9410d87896ebadf020d3ab55b19e8104fa85891c
+zwave-js/zwave-js,7025,closed,True,patch-4,config ⚙,2024-07-17T09:43:53Z,1,755e50724c895774a7a0a342c72dfe8935844fc5
+zwave-js/zwave-js,7024,closed,True,patch-3,config ⚙,2024-07-17T09:27:33Z,1,9383970058c8f60a837ccb5c7fb67cf6826358a3
+zwave-js/zwave-js,7023,closed,True,fix-specific-device-class,,2024-07-17T07:59:03Z,1,303c892cbb2623a299e47d812a8bf30465391a42
+zwave-js/zwave-js,7022,closed,True,fix-abort-link-check,,2024-07-16T20:30:31Z,1,462bb1ae6150462dda21235e9451cb013d2cb8b7
+zwave-js/zwave-js,7020,closed,True,link-reliability,,2024-07-16T12:16:48Z,2,3b86d402ccfb679fa193a7e291b466c0888afc71;c627ecb03f65fec1476b8648dd943ce7b642fc80
+zwave-js/zwave-js,7019,closed,False,patch-2,,2024-07-16T12:04:29Z,1,56f05c38d7a5c641835c5b44f1d0dba4d39269aa
+zwave-js/zwave-js,7018,closed,True,patch-1,,2024-07-16T11:53:43Z,1,7122f8fca42d50aaef297bc67cd2bd2c9d02dfe4
+zwave-js/zwave-js,7017,closed,True,LR-multicast,,2024-07-16T09:40:57Z,1,780932d79239662a943dd4a806f65b0232b32f96
+zwave-js/zwave-js,7013,closed,True,fix-node-bitmask-encoding,,2024-07-15T11:47:25Z,1,00ed299a4d43e945f4a8c9c38671787b656d5e6a
+zwave-js/zwave-js,7012,closed,True,basic-cc-with-no-version-support,,2024-07-15T09:20:15Z,1,cfe32e80284617a004b7d12ddb57e1a27bee8988
+zwave-js/zwave-js,7010,closed,True,basic-supported-secure,,2024-07-15T08:55:38Z,1,b45ee148e3c0d67ee833ca28b16a1a019503c1e8
+zwave-js/zwave-js,7009,closed,True,docs/update-typed-docs,,2024-07-15T08:50:39Z,1,929b879580bbe3e1175d16037b37c54fbcf9ff12
+zwave-js/zwave-js,7008,closed,True,forget-endpoint-ccs,,2024-07-15T08:45:30Z,1,e8b52e6abdc61045877641b4ae00d5163c85aec3
+zwave-js/zwave-js,7005,closed,True,mock-server-encapsulation,,2024-07-12T20:50:08Z,6,ee801189ef6baf4e912964211bf6039bf866f8e8;1c2c655b69832e02f6684017c7ab2b134c491961;fc62ec97be0ed1a4e99e90b434e245143c5a2f1d;0bab29fc755c4cb553a6778a5d13f36cb6d2719e;cdcc663f9260660210d08d3e0298d02029bf979e;0e8ff97c98a6315142e2e7db67e2adfea947ad04
+zwave-js/zwave-js,7002,closed,True,no-values-on-controller,,2024-07-11T10:22:26Z,1,f0333c76889c90a75fd514931c2d391e6a6c5cf2
+zwave-js/zwave-js,7001,closed,True,fix-basic-cc,,2024-07-11T10:20:40Z,1,c4df30664a4a278f97e35476c707f9fd67b7b22e
+zwave-js/zwave-js,6996,closed,True,fix-meter-docs,,2024-07-10T10:29:57Z,1,60a464d9b2518c5445cd34d23a2857016f2ad736
+zwave-js/zwave-js,6995,closed,True,master-2-admin,breaking,2024-07-10T08:42:13Z,3,ec01ff3e0ebad1e6da47d91f5a8daefbfac8d64b;3e4da494b326c37bca325ef1fcf1527b366b8728;1b76c9fb40458d05107f611ca7fd3d4a2a1d0465
+zwave-js/zwave-js,6993,closed,True,fix-codefind,,2024-07-09T20:22:11Z,1,75e04185147c9c96e78e52a2dfc626a47d294116
+zwave-js/zwave-js,6992,closed,True,fix-code-scanning,,2024-07-09T18:52:42Z,1,deee0a0cb320f3461abb6981dfad75ecacfe691e
+zwave-js/zwave-js,6991,closed,True,gdz,config ⚙,2024-07-09T14:38:51Z,1,a7c1c063101dd9f6cf9ff7a3e0ef0a8c3db0bb32
+zwave-js/zwave-js,6990,closed,True,zse11-no-supervision,config ⚙,2024-07-09T14:32:39Z,1,d627df77ecbc446e45afb8ee932dc8300f871284
+zwave-js/zwave-js,6989,closed,True,local-vscode-extension,,2024-07-09T12:06:22Z,9,c0081efc1c8bf450c97e064e0e99b1f6c530edd3;f080874c0440079cd8a74a5b1264ef1af9979382;c8cf6c265f2269825b8ef75b1b978ae641f6a2b5;c23ab8aaffba8207b6b899dc788e50050a6bb1ac;6e638e83dbde451736e3d594820b23b28eba694b;0d0324a2a5d3bd16d088c1784142e8e0c402c548;e2353e91f28131fff85342215db2658dbfb50a8a;30940fb220b2afdac4f6687ad2d59436ee715836;fdc3892d6d5ed0a9058211980784304624455bfd
+zwave-js/zwave-js,6987,closed,True,ts-eslint,,2024-07-09T09:53:40Z,6,bec0bf7cbd23b64d1530bafe9c128a1381df892a;db57495cfd6544c244474f0ddd86ad0735c37f94;4ac78d04607de68e7ccf020c89f7739c1f83bc6f;b02f68b3e7047bbffdb02640838c725d59281345;71ecc54bcff752ac679098c112e8ec42ddd6ce19;d413952f80f1d41423900a47671b975bd0a47598
+zwave-js/zwave-js,6986,closed,True,fgrm222-multilevel-switch,config ⚙,2024-07-09T08:42:57Z,2,8f0bfcc81bd3a21cb1e9f589347234e6d17dce02;a53a4725148b798c2818547bf667c2a8be2a9fc2
+zwave-js/zwave-js,6984,closed,True,skip-basic-cc-interview-if-not-allowed,,2024-07-08T10:49:33Z,4,92589dcb85783e7f0e0a67fb8e655bb0ddc8f129;612619fe43861a1ecd22dd493719c685fc684097;e3ef70fbdd042b294b5b20ec8eca5483b80f0fc1;0ff111cd62da33cebb3e2072d5159a94bcd8fc5f
+zwave-js/zwave-js,6982,closed,True,fix-version-report-fw1,,2024-07-05T09:06:10Z,1,5853f865adfa170412f6d62703928420a58708cd
+zwave-js/zwave-js,6981,closed,True,unknown-notification-meta,,2024-07-05T07:00:30Z,1,bd0a0c4209fa133015f92edaed299e550ddf234c
+zwave-js/zwave-js,6980,closed,True,unknown-notifications,,2024-07-05T06:58:05Z,1,a76bad963bec56a60db934bc29a19346ae106374
+zwave-js/zwave-js,6979,closed,True,enable-barrier-operator-subsystems,,2024-07-05T06:45:08Z,1,70998351438c48387c7ad77059fd13ff7c98ff18
+zwave-js/zwave-js,6972,closed,True,add-yale-4x0-f,config ⚙,2024-07-02T19:29:07Z,3,ff78b71acc94e04b3606a373bb72ee1b27f9e51d;49038fb1570ff4951d5522752997d2c0861e4f6a;0f5d561d15a3fd9325377d48cc97cbc325e6f5f3
+zwave-js/zwave-js,6971,closed,False,dependabot/npm_and_yarn/got-14.4.1,dependencies;javascript,2024-07-01T02:34:42Z,1,21fc73634e29c1847fd5ee0290face2a002263c0
+zwave-js/zwave-js,6970,closed,True,ring-flood-config,config ⚙,2024-06-29T19:02:33Z,6,bed439850f23649a791b02f9312939888e9458e4;bed5f16c3144917c5a90f3d9fe4809749f26a3ae;505fa663d9427d9219f4cdd71ec21928f02fa71d;68e6cf0dbab9c0274d94f4c5e41f12725f4621d1;6cb0e9b8994b8ae244319989b101180ed098f09c;404bc8192fafb6ba9ab3be05875d91151035a626
+zwave-js/zwave-js,6968,closed,True,fix-unresponsive-recovery,,2024-06-26T11:20:14Z,1,fb89f28902178a7f3cd923218d8982eb2e641131
+zwave-js/zwave-js,6967,closed,True,node-dead-abort-interview,,2024-06-26T11:18:06Z,1,aea785801bfc618b2775e203d32a24e953c8912a
+zwave-js/zwave-js,6966,closed,True,docs/update-typed-docs,,2024-06-26T07:10:23Z,1,3116a913e413280c03bae45decc8e98d9d5e1d7b
+zwave-js/zwave-js,6964,closed,True,basic-current-value-compat,,2024-06-25T12:04:11Z,5,dcc791ff50f24bb21ad8a8cb68ee2ef2db2118cf;51823e190599564ec5287f7a23ff2edc325e69b4;0da635c427a7d1b476c3b8d652a5093759e121ab;e2748cf7d5711df571d20722a54fd5f6e152b9ea;6f67f02fc711a0e774511b32875de13e35a7f758
+zwave-js/zwave-js,6959,closed,True,unknown-notification-metadata,,2024-06-24T11:37:39Z,1,64c90cd24acb952aa8121a5e9f917df9cbb02a8e
+zwave-js/zwave-js,6958,closed,True,door-tilt,,2024-06-24T11:15:10Z,1,11dcbc395c751cd0757a872f07f1f86cd868efac
+zwave-js/zwave-js,6957,closed,True,get-supported-regions,,2024-06-24T09:38:10Z,1,71c25cf3175944b808b06fc3635c89fb82f8311c
+zwave-js/zwave-js,6954,closed,True,watchdog,,2024-06-23T12:29:13Z,3,454d9f18214177fbc1f5e62fb189c2f728436120;e23715abfa30b2c30c337bd36aebd19cf92a693f;24e3dc612ae44719bb223b7e513a71394387085b
+zwave-js/zwave-js,6953,closed,True,fix-sleeping-blocker,,2024-06-22T20:02:06Z,1,c9997dcdbc16041e3182a80b828635bf7f5a954d
+zwave-js/zwave-js,6949,closed,True,yarn-4,,2024-06-20T15:45:39Z,5,1ceccafca13f97217c89f1e25b2a927a3cdf0a84;25ff4201f9c756bcb49a581948ea98a731eb16db;a4f6f4ae441f4a652c2253ea54906710c7f3fb30;31c42cd76c804112e53dc7ccf7f5d2f0fa315df4;91e749568cf6b741e9f2c772ccc431b50923d5ab
+zwave-js/zwave-js,6945,closed,True,fix-routed-zniffer-frames,,2024-06-17T12:20:10Z,1,c76e8b06b1551bb1090220063a1d476a092c5ccc
+zwave-js/zwave-js,6944,closed,True,no-ping-dead-node-first,,2024-06-17T09:30:35Z,2,18595b93f1b1e7e83afb1e49ce50719efb582de4;d1cdbbb98098919393377fc0644b8dfca47a604d
+zwave-js/zwave-js,6943,closed,True,docs/update-typed-docs,,2024-06-17T09:30:00Z,1,70af3183c89348f480d9aa29c66a4ca8949b6ac0
+zwave-js/zwave-js,6942,closed,True,health-check-no-explorer,,2024-06-17T09:19:23Z,1,9c69d9d84eb1d86559d835e6af96bac8781a9869
+zwave-js/zwave-js,6940,closed,True,fix-logging,,2024-06-17T08:38:18Z,1,e0d9c64b20069666c0401a9950bde6352e10199f
+zwave-js/zwave-js,6939,closed,True,lr-neighbors,breaking,2024-06-17T07:38:02Z,2,1165a555c1aaa6d2c77317222b7d310f9b25b821;356b103d003f6c33d9415614772058402e377a03
+zwave-js/zwave-js,6936,closed,True,fix-return-routes-assoc-LR,,2024-06-16T20:20:10Z,1,83e4a08c9831b60dfe8a07f5f6872cc0e3b0906d
+zwave-js/zwave-js,6935,closed,True,is-association-allowed-reason,breaking,2024-06-16T20:15:04Z,3,8c110a724a9a5240403c2229636bac0978a464b0;e9450c47dfabfec4206c2cec7c4baef01392077d;d6371091e9d684271a4a62d0ebe47ea3830a93dc
+zwave-js/zwave-js,6934,closed,True,redact-secret-values-in-dump,,2024-06-16T19:15:33Z,1,f24d914f6064ec0b3009bf84092e705142e0fed5
+zwave-js/zwave-js,6933,closed,True,fix-binary-sensor-0xff,,2024-06-14T20:39:25Z,3,e59763c7c04df58367bef3102e394a93a8708fe9;30a163ed5adc13997fc26c17823b124f0f929e7d;6e62c20c586f01ac362b2e50ffeb6fc7f1e9e973
+zwave-js/zwave-js,6932,closed,True,dependabot/npm_and_yarn/braces-3.0.3,dependencies;javascript,2024-06-14T20:07:43Z,1,bfeadd535f420a4386742cddb966931894534f0a
+zwave-js/zwave-js,6931,closed,True,zen-30-800,config ⚙,2024-06-14T20:07:39Z,1,4c583ad5d12ad107a0df23aab6ebdbc6fd312b7c
+zwave-js/zwave-js,6930,closed,True,fix-package-links,,2024-06-14T20:02:26Z,1,f640082fdda715b6f40606253e144b6ae8e7862a
+zwave-js/zwave-js,6929,closed,True,registry-get-all,,2024-06-14T19:53:07Z,1,f168f863627144ec16d63a33060f90fbd1b47b9b
+zwave-js/zwave-js,6928,closed,True,remove-deprecated,,2024-06-14T19:39:17Z,1,6eaec69660aebf50f4a263d17ccd67ad7887793c
+zwave-js/zwave-js,6927,closed,True,tologentry-without-host,,2024-06-14T19:24:13Z,1,70687ffca0515654f82b1fd5a8c9008f7572b5b6
+zwave-js/zwave-js,6926,closed,False,v13,,2024-06-14T11:51:06Z,10,5fdb76fdc1cfec3e9df104094a3f3edadc5d3d73;4e2c47fc1af9fc2a7f041aa90a119847286b1c9a;82ee67bf61e85f6b19b443016dc4736af907ef5c;f9800b7fb55e843825959a9ff78390c4fdc2f893;ef5c0e6dc41803d9f8cba1e6e8f2340519cfbe19;3372892677b6c27bb9754afc6e46484be4ab7dbd;33a5f4588c67b673c045dcda26ae633371379c68;3b619cc9b5e9cc640e9365df09d5335fe60ee273;8d05189a99efa617ba8e10e0168b050e72a7bb43;50720748271af36f4cba283d6dd7df8034c92596
+zwave-js/zwave-js,6925,closed,True,internalize-scales-and-sensors,breaking,2024-06-13T20:57:03Z,11,005bcb56d7e4bbef72e4f63b85ffeeb325ea3130;7031dd31e1c02c32ab7c3a0ef8b83a8a3c75a227;cad6154641f9ce2e6d7e8d0d3decd8bddf1a7724;7475f1ba18e456be3445d80d2ecc361ff63e7413;fe3a1df43efdb789570bb0cbf0f0f6848870a8d0;d240c824efed0bcfa6c81da33ea8e253e28d28a5;687af8b3a3daccb8a99007d8b40379a5a2a7e320;16a2b6613c64ffeb047cf800638ec33f89042208;e218fd605eec56963772cd352f8b91dafd077429;d6b49d9220fcb1b6342ddaf56f976a0eb0cb29be;399c2f458e031f0d9c04786dce0a4d1c429f9ea4
+zwave-js/zwave-js,6921,closed,True,fix-meter-cc,breaking,2024-06-12T20:12:20Z,4,33c0f5aba495f6b2d163c89ce8f5b318f166ede5;87797aab0bf1cc256969162b106d2e8cc4623f1a;bf47a529a3b5ac0d0211416522d31232b145126d;030fd4b0826dc6119b7694d91f7ba2c498cfe0cf
+zwave-js/zwave-js,6919,closed,True,ts-5.5,,2024-06-11T14:19:52Z,6,fed322c319a77f763aefc9d04f093e18d8a020c7;291d73ade31cb6fa751daab8338567a39874d483;65f790149583078895c83c798562d7da3efea823;08817308560f4ef08f70370690a01652eacaf1ea;1739a42692085625d650604373f02cc5478f9120;44fa98b0dcd29b0b33772fc6bd8fe52ec90125af
+zwave-js/zwave-js,6918,closed,True,encode-with-target-version,,2024-06-11T13:35:56Z,2,193d13170d0f1fc557eebe67777b919646ec666b;61205ddbda77f9b2ed60ca1c2428b19323ebf996
+zwave-js/zwave-js,6915,closed,True,dump,,2024-06-11T03:00:40Z,1,00ccb0d6da4a3865110cf4070e2b9fcafd5c5684
+zwave-js/zwave-js,6914,closed,True,map-supported-notification-types,,2024-06-10T12:16:44Z,1,03998e5f9991cca817c90ea45ad75fc614e3016b
+zwave-js/zwave-js,6912,closed,True,fix-otw-timeout,,2024-06-10T10:02:32Z,1,1e2a21879af8c064c74b377601130f21f98b4a7b
+zwave-js/zwave-js,6909,closed,True,mock-server-mdns,,2024-06-07T13:23:31Z,1,3ac120bc0f19ed9fd7aa079d053aa34bb4eea3aa
+zwave-js/zwave-js,6907,closed,True,mock-dump,,2024-06-07T09:37:33Z,3,a71dbfcb8b231db9ef5d327fd257f82a514dfb39;e1f47e2a02101cb57c98713a7cad083567cf3f20;429c3a0650ef7d500db8428e656d6c992f172bc4
+zwave-js/zwave-js,6906,closed,True,dump-node,,2024-06-07T07:25:01Z,1,d918fb19f81b26d1d54b683162ffe3192e68c0fd
+zwave-js/zwave-js,6904,closed,True,patch-1,config ⚙,2024-06-06T19:52:22Z,4,e3cf91e387d11a29f10360be7cd2eea37dfe9c41;815bd0e966a6ccc04abc201e26bdc4fc8f0efdaf;89f8edbda4229ecc29197ef1458f51f3cb5f6745;86b657ea125167a372f98e3c6ceca5ba87a62e52
+zwave-js/zwave-js,6903,closed,False,patch-2,config ⚙,2024-06-06T19:44:02Z,1,a5eec65bcf1de4ccf93422f097e6207c871f1523
+zwave-js/zwave-js,6901,closed,True,docs/update-typed-docs,,2024-06-06T09:24:45Z,1,16fc64145bc029dd77f545ef6efcfeb3163092a2
+zwave-js/zwave-js,6900,closed,True,restart-jammed-controller,,2024-06-06T09:16:00Z,1,584ee00a34abb542b6f3a941b4dd996030de0363
+zwave-js/zwave-js,6899,closed,True,add-fingerprint-1717660232,config ⚙,2024-06-06T07:50:34Z,1,1172e09b5872f3487a0e47261435ed9ed87dbb6f
+zwave-js/zwave-js,6897,closed,True,fix-pack-pr,,2024-06-06T07:31:48Z,1,98c08ec38e7de5acd81cfaa3b2f5ad037eba8c01
+zwave-js/zwave-js,6894,closed,True,fix-supports-lr-on-older-controllers,,2024-06-05T20:48:41Z,1,3ec022a59fa6b482ee4d9b96317c02584c08cb30
+zwave-js/zwave-js,6890,closed,True,csa-abort,,2024-06-04T19:25:35Z,1,a5e452a861df13eafb7d26ff6ab2488b25c73e53
+zwave-js/zwave-js,6889,closed,True,nop-power,,2024-06-03T19:03:45Z,1,04aa7bf739fb62252a7fdc48aa54a878a683ea7c
+zwave-js/zwave-js,6887,closed,True,more-s2-fixes,,2024-06-03T07:13:13Z,5,9d25aabcff6608ea1408129340530c79610048e9;102b6f97201d57250a4db6f429c8d28584873188;7a4bebda60908eeef5ac01822c7e3c14e2d4f0f2;1fdcb1c26b2447ff99e8a2fc47581615202ddee6;ff46f299ac21f477992dfea2c5a4e6f22084b0d2
+zwave-js/zwave-js,6885,closed,True,dependabot/npm_and_yarn/semver-7.6.2,dependencies;javascript,2024-06-01T02:20:36Z,1,5e1e8b9ce2bcbfb49e0f6e8a9010ae4c76f65e9f
+zwave-js/zwave-js,6884,closed,False,dependabot/npm_and_yarn/got-14.3.0,dependencies;javascript,2024-06-01T02:18:57Z,1,381f9727fed39c8294307e2f70599d931d11a596
+zwave-js/zwave-js,6876,closed,True,vendor,,2024-05-29T18:27:24Z,2,d11b58d276995217cec5508f4bd39adcf686e202;98514220ea5477cbc04d40a006b6200f5032ac3b
+zwave-js/zwave-js,6871,closed,True,master,config ⚙,2024-05-26T03:04:14Z,3,9939cba41fdfc73556c41765d1633647e90bb0de;c7ade79ef4d1a42352a587354aeb4db769b5eef8;c6f62d937d396734c060dfae117fb05165211ee1
+zwave-js/zwave-js,6870,closed,True,brz1,config ⚙,2024-05-24T23:53:32Z,1,34c50e3e886d4dab647146a7525bd57c32fcfcb4
+zwave-js/zwave-js,6868,closed,True,master,config ⚙,2024-05-23T13:48:07Z,2,0a3d96f4cb46d21184f65af816e78d57131d5dea;7ff851ce2990961095f9425deaee7cae6e9226af
+zwave-js/zwave-js,6866,closed,True,cert-fixes-hello,Spec compliance 👮🏻‍♂️,2024-05-21T20:00:55Z,18,2f73e9404bb7221d1f4e06f168b3e3f272db7d3a;ae0ea73dda4e7e0c233dd9a73a9d1a7a84c070b2;579c489191ea51ec4217fd472a252e2b207e1427;6a3472f03924b1de20b4e0a0f8fe50593613c71f;4970955630639c82abc15b9a4aa25308f43c9d86;d08b74e6bbe7d23ff7735f3ad7e0dac8d0c3c2c4;926c45c9992648038cf6a72b5705fe120f633e5d;ff2079271ea1d3c6accc46c73da3eb2ad127dc55;476e3cc31b51458d989de6e746e289d77e25a93d;e18b9d0861dc9d323bf99110e369604c06af102c;8d11c56ff97d212c44d3140c506fb4b930eba127;91b3d08c8c70393f571a958f207738c1f158aed0;74cb8f03d334bbbb5f4c308870012c752d5c59e3;7048231d59dd3735a2deae9b1b6ea6385a80ce3c;8235ca9867fbbfe1732cbaa7b9804bd1e11067dc;2a7e298b2d2a3f52bb35a089e09765fa075931a5;e37f9eaf1790335e148652eae966556f295a8f98;e63b753f8377f45c5a24309740ab21e99ebe1d6b
+zwave-js/zwave-js,6863,closed,True,zniffer-polishing,,2024-05-21T09:18:52Z,3,c32031e2672b1340cbce942f8c912092040faf01;f5fa06a62cfb708490e6a72fa03f1face0952ff2;7e3e9b8b8ec079d4f81903372726fe3f9a3be15d
+zwave-js/zwave-js,6862,closed,True,patch-3,,2024-05-21T01:31:03Z,1,1888a338bbbb64a3fe95bb0e389254dd51777501
+zwave-js/zwave-js,6857,closed,True,cert-fixes,,2024-05-17T08:12:31Z,6,db1b122af848e697fb9701044b38aa84d764e828;f0b5f2ae423d587efbbc20384c0db5974835e8fd;f85143f55d7f8ee36dd479c8a1b1a38917d05788;46fbb1ce906cbb8b78920b857de3eb7f89cbdc1b;a307e02a8de0fdb8f7852c7a8dddb2e61fcb3363;04afc9e8ccfff931ec683dca0d9659761f1174c3
+zwave-js/zwave-js,6856,closed,True,patch-2,,2024-05-17T03:38:25Z,1,5e04cc531609fa8085bde39393c46a4f5ebef665
+zwave-js/zwave-js,6855,closed,True,master,config ⚙,2024-05-16T18:06:03Z,2,c2bd84512ab732af1850cdf5d67a1b66fb97371f;ae66709a4f5116567190d8b04d844b10f95b665d
+zwave-js/zwave-js,6852,closed,True,expose-capture,,2024-05-14T19:03:50Z,1,147dd444fea89f803108479286435636ca7f0687
+zwave-js/zwave-js,6851,closed,True,fix-zw-rssi,,2024-05-14T18:41:11Z,1,687fc6c6d17815c8641774db9d0d6d067b9e5f1c
+zwave-js/zwave-js,6850,closed,True,lr-channel-fix,,2024-05-14T11:28:20Z,1,ba9d58959936afb64b36e5eb0d6fe91ba634013d
+zwave-js/zwave-js,6849,closed,True,zniffer-fixes,,2024-05-14T09:48:16Z,1,defecf8b56c2f087e1430ee77739bea759164a9c
+zwave-js/zwave-js,6848,closed,True,destroy-zniffer,,2024-05-14T08:17:16Z,1,829e9465cbf2a3e19017fe62aaf1d148b6b3555e
+zwave-js/zwave-js,6847,closed,True,add-compat-flag-1715633273,config ⚙,2024-05-13T20:47:55Z,1,64b986a0419b53f932f71288b64ba74679e4d950
+zwave-js/zwave-js,6846,closed,True,lr-nvm,,2024-05-13T20:44:48Z,2,da77564961a9286c6fa0c4af1fee1b181e6f5e4a;513898dc579ce74c43e4f37e3abe6f81e344b3aa
+zwave-js/zwave-js,6845,closed,True,rename-option,,2024-05-13T10:56:40Z,1,1c0c075e6a6c27b16ac82153c8b2f11ea4fe2c3d
+zwave-js/zwave-js,6844,closed,True,docs/update-typed-docs,,2024-05-13T10:30:28Z,1,491bb646e6847822edca2e227f0918b64a8a4133
+zwave-js/zwave-js,6843,closed,True,auto-lr,,2024-05-13T10:17:43Z,2,9545790a62058b936d472ed0e2645474baa2d568;f5d46f046c15d5363cbe375ce58ddf973efffac5
+zwave-js/zwave-js,6841,closed,True,lr-channel,,2024-05-13T09:21:46Z,2,6eeb02b06449dbbd58644a0549c9faae6eafa9a5;a96182d0b33a10dffdaf3797cc59aa2c700fdca8
+zwave-js/zwave-js,6840,closed,True,fix-device-class,,2024-05-13T07:45:09Z,1,4e49838b37c496b880d891868ca00310dd4faec5
+zwave-js/zwave-js,6836,closed,True,capture,,2024-05-12T05:14:16Z,3,18f6af6472e3582b23cc69eb851cf70c0a2db904;d1d060816b716dfe4a616547cbcc78cf8e514ca7;9636f7eb83e2cf8beea634de0aa6ef6531393ba4
+zwave-js/zwave-js,6831,closed,True,import-config-ShellyQubino-00004,config ⚙,2024-05-09T12:13:05Z,20,2419a005b3b7e624589d0aba75f1af3723f6e6f1;4888945b1f87e0061f2c312b80c9a26298a0af7b;72395a46c50b23fcf0eb60b161e37cd682eb27cb;4c510c8351a9fc4f9ab14c27b072298f02d9b394;34ecae578788c91d13138918921a35555546193b;3351f54531d17f0379515c86ff4444a21e934b24;55330bf59e24be291c52d2b8c5782e78bd468925;256f65cd63073fadaf83464c56d1886042dd9a78;6f8bb38851632f9e6fbe52786535bd929188b89c;fbb00ff746244605a17a4839e1ae61e00d19864f;c1c9382a81c2f10ca003c37cdd8bd6ce2b399779;7858f688d6dad8b34150ed039fcbfdb1ed6d1104;0e5c55faedd9b342db525b6af40de8c4f973d827;d7a00a862ec7a26b3a29678477c12d3e793a4a4d;268f4862cbdc7791e74a319eda4b63ee8ab4427e;321a607f5f9aa5ca55021512139b0e5b0835fe30;fbc191ddb9949b6b110f7315e894ffb8de1fbc7a;6217bc5009379725b3b03a4d370811e5008179f8;8069cec839127403ce0244890213173745dc8409;a96bea0ab2fd4c31e08826dac20df4ae72d01f37
+zwave-js/zwave-js,6830,closed,True,safe-zniffer-types,,2024-05-08T21:22:35Z,2,8af2b6d1c197df19c4bebd1ea4cb439b81c8c7fe;41e2b82901831fc455e2c9f92a9823dc64205119
+zwave-js/zwave-js,6827,closed,False,import-config-ShellyQubino-00004,config ⚙,2024-05-08T14:09:23Z,18,2419a005b3b7e624589d0aba75f1af3723f6e6f1;4888945b1f87e0061f2c312b80c9a26298a0af7b;72395a46c50b23fcf0eb60b161e37cd682eb27cb;4c510c8351a9fc4f9ab14c27b072298f02d9b394;34ecae578788c91d13138918921a35555546193b;3351f54531d17f0379515c86ff4444a21e934b24;55330bf59e24be291c52d2b8c5782e78bd468925;256f65cd63073fadaf83464c56d1886042dd9a78;6f8bb38851632f9e6fbe52786535bd929188b89c;fbb00ff746244605a17a4839e1ae61e00d19864f;c1c9382a81c2f10ca003c37cdd8bd6ce2b399779;7858f688d6dad8b34150ed039fcbfdb1ed6d1104;0e5c55faedd9b342db525b6af40de8c4f973d827;d7a00a862ec7a26b3a29678477c12d3e793a4a4d;268f4862cbdc7791e74a319eda4b63ee8ab4427e;321a607f5f9aa5ca55021512139b0e5b0835fe30;fbc191ddb9949b6b110f7315e894ffb8de1fbc7a;6217bc5009379725b3b03a4d370811e5008179f8
+zwave-js/zwave-js,6824,closed,True,max-tx-power-lr,,2024-05-08T12:14:38Z,1,c611a2a022f864b63189280e45a4be45f34995aa
+zwave-js/zwave-js,6822,closed,True,wdtc-20-versions,config ⚙,2024-05-08T07:43:11Z,1,fa1f6d2397dc47eeb77d0b9a14234e51d7adf91e
+zwave-js/zwave-js,6820,closed,True,zniffer-fixes,,2024-05-08T07:29:08Z,1,f0693a54847212d32089a000fa59ce5071af7414
+zwave-js/zwave-js,6819,closed,True,no-lr-associations,,2024-05-08T06:55:03Z,1,f75523f416685d2c9b98adcb76adc5743273f81f
+zwave-js/zwave-js,6818,closed,True,master,config ⚙,2024-05-07T18:21:39Z,2,3dc87416fb00313e27e349dc417acbd6e85895b7;95aa568a48439a1879d0c03c8036e291f8d9825d
+zwave-js/zwave-js,6813,closed,False,dependabot/npm_and_yarn/semver-7.6.0,dependencies;javascript,2024-05-06T21:31:13Z,1,4bbd53532d29aae38fe6ac979e8531fdde56008e
+zwave-js/zwave-js,6812,closed,True,import-config-1715030359,config ⚙;config draft 🤖,2024-05-06T21:19:20Z,2,31a1bfca21fff77e7cdb379797d3a9a6f9d904ee;61a593b7a9193631cba1635e52200f778cfc6925
+zwave-js/zwave-js,6807,closed,True,master,config ⚙,2024-05-02T20:01:21Z,1,7aaf142ae31af609e3fe989cc39d3e8c4d123276
+zwave-js/zwave-js,6805,closed,True,dependabot/github_actions/dependabot/fetch-metadata-2,dependencies;github_actions,2024-05-01T02:53:49Z,1,b229e3b746985bd744851b40a917927db12bfa73
+zwave-js/zwave-js,6804,closed,True,dependabot/github_actions/github/codeql-action-3,dependencies;github_actions,2024-05-01T02:53:47Z,1,153db11a57518d2feb2fcb1c6c46527e0f1381fa
+zwave-js/zwave-js,6803,closed,False,dependabot/npm_and_yarn/got-14.2.1,dependencies;javascript,2024-05-01T02:53:32Z,1,ffe30e6d6d3de3f489deb7a900ead81e752d89e9
+zwave-js/zwave-js,6802,closed,True,dependabot/npm_and_yarn/p-queue-8.0.1,dependencies;javascript,2024-05-01T02:52:59Z,1,63293355dad00c912c25452f353f2fa050d5e9c1
+zwave-js/zwave-js,6796,closed,True,deprecate-device-class-ccs,,2024-04-26T10:46:35Z,1,76e8b352d15dd80db5d5dfbdbd334903a94643fc
+zwave-js/zwave-js,6795,closed,True,fix-remove-zwlr-node,,2024-04-26T10:45:26Z,1,29730854583034f0375e25a99577dd0f6f655b6f
+zwave-js/zwave-js,6793,closed,True,add-compat-flag-1714116348,config ⚙,2024-04-26T07:25:50Z,1,e802ca03a11736e953666c481ebcca31f80c1e88
+zwave-js/zwave-js,6790,closed,True,patch-1,,2024-04-25T03:15:59Z,1,9b4e806f753e51f9d4715480cd12ba18734943a2
+zwave-js/zwave-js,6788,closed,True,dont-add-mandatory,,2024-04-24T11:57:04Z,4,01113b678e59ebe133d4879fde38285e16576f7f;620ac7de86625233349b2c7f1d69f00f36722780;d1a8b6520d116da872932dfd11e4227dd0f1d835;5cec85cc54f9c63c8ed93852b599bc874516e3d5
+zwave-js/zwave-js,6787,closed,True,no-smartstart-without-keys,,2024-04-24T11:38:56Z,1,27ae9708058ea5e58ca26506ec6e4b40a60edb1a
+zwave-js/zwave-js,6785,closed,True,ztemp2-supervision,config ⚙,2024-04-23T08:42:47Z,1,13aedf8adc92c9be973ff218df92bbf251e2ed91
+zwave-js/zwave-js,6783,closed,True,master,config ⚙,2024-04-22T21:45:44Z,3,b77af27fde5d920cf86db3488a8e9126799310d0;f783979fe677520d7bcb685c8258388a95c8f845;4c453214db41f2db1328e0db34ba35ac607b5e93
+zwave-js/zwave-js,6782,closed,False,master,config ⚙,2024-04-22T21:15:23Z,2,b77af27fde5d920cf86db3488a8e9126799310d0;cf73d0a1dad2f29de088880e8060cf4e35a9e566
+zwave-js/zwave-js,6779,closed,True,fix-walli-param-size,config ⚙,2024-04-22T11:41:21Z,1,54cd24019942a89e0a166a524b253356a5a4f046
+zwave-js/zwave-js,6777,closed,True,fix-shifted-app-version-nvm-file,,2024-04-19T10:57:52Z,1,82d2e37d2de244595c445ce3ea1eeedc73219e22
+zwave-js/zwave-js,6774,closed,False,qr-frontend,,2024-04-17T11:56:05Z,1,b174eada829d54025445357d08e2e63d31f44fcd
+zwave-js/zwave-js,6773,closed,True,custom-basic-mapping,,2024-04-16T12:04:33Z,3,70f5a1fe809511c5d7789d0e4729fe38cae667dc;47d02d6ecd62ccd1adc73e253c78969b9a21cea0;d3cb3e8996ade8d32b9480cd9c602c9e0ae2accb
+zwave-js/zwave-js,6770,closed,True,reword-encryption-recommendation,,2024-04-15T14:00:49Z,3,5fb15cd5e7b01f22f4bc52d89fb311555e6dc7a0;9f3209697cee110e9902fa71ed539e7c65aff321;cd69e4f0686e33e35b2c1f8660c8ef1933779954
+zwave-js/zwave-js,6769,closed,True,fix-nvm-loop,,2024-04-15T12:14:30Z,2,831a98820e8e16a9bd3522775eb10676f9cba7ab;afffc39c776309460476ac94eb92f5ebbefcf5b5
+zwave-js/zwave-js,6765,closed,True,multicast-supervision,,2024-04-12T12:41:17Z,1,2ce0c0daba4e5320ee6c41b7f1176a183d6d3eb2
+zwave-js/zwave-js,6764,closed,True,fix-provisioning-entries,,2024-04-12T11:39:21Z,3,d4b29ecf45ce80d0d612bb2be8e01dd1634e3b72;ea96b13b66e7d1c4114b625dbf34fb13308bab47;798355d995b6ace09cca39a9ef20f4320003efc6
+zwave-js/zwave-js,6763,closed,True,fix-getbulk-missing-response,,2024-04-12T10:18:29Z,1,2fcee4eceb2e7dcdbdafc22491604c8cb56110c2
+zwave-js/zwave-js,6761,closed,True,zen72_fix,config ⚙,2024-04-11T15:49:49Z,1,a16a4e3b87ec95a370e4fb77ea9cfc895ade6fd8
+zwave-js/zwave-js,6760,closed,True,ignore-removed-ccs,,2024-04-11T12:15:36Z,7,987530bf1243d9b2902191c3da4d24dd3e2c3cec;270d4a1b72325c0934beeecea59a4d30b49f98a9;4d4352c8dc16c83c2b284af346aabd2c447d3a59;09665484afbfe61d61c46d1aaf56cfc1be5e1129;18975dc22efa5d731a27d7276980c1f0c03d6ec2;99c732c99aba2d1073796e085fdae87f3bc43fd6;c6e0c719fe6ca6c7d3a1dcd355ee57c08fd55dcf
+zwave-js/zwave-js,6759,closed,True,zwlr-payload-size,,2024-04-11T07:56:58Z,1,fe3bbb8553fd65ba4ce073d4d842e1bf23a78c64
+zwave-js/zwave-js,6757,closed,True,leviton-800,config ⚙,2024-04-10T12:13:53Z,1,09485e6b7ee808bb7ee2b7533b0ec13c4a2e0f61
+zwave-js/zwave-js,6756,closed,True,dependabot/npm_and_yarn/tar-6.2.1,dependencies;javascript,2024-04-10T10:51:03Z,1,7c517205f1086e6eb8e09287d52b5b47c26e2ccb
+zwave-js/zwave-js,6754,closed,True,dependabot/npm_and_yarn/triple-beam-1.4.1,dependencies;javascript,2024-04-10T09:08:19Z,1,97cb0ba8854ad3c19c6f7b69eaaa572c8100a23c
+zwave-js/zwave-js,6751,closed,True,rf-region-eulr,,2024-04-10T07:28:33Z,4,3ee65af9cbe08621c733d8a6b5a5e6e097e46939;e6a1a13e5a2507515c1f9812a7bd527cbb74b29a;58266c25adae2ced0624e43fb41f3755a81e76cf;cc2371001cbaa1dc810afd81870914cbfa5dbe4f
+zwave-js/zwave-js,6749,closed,True,no-self-association,,2024-04-09T13:05:14Z,3,20e017678b0247991dd0d87d93b36cb881a9f115;da2abeaf03ac28591498a7b7cf566e7e461b4101;91d41b15f469cb89640fc0a2f916f1dddab4c7eb
+zwave-js/zwave-js,6748,closed,True,revert-6747-revert-6745-tsconfig-solution,,2024-04-09T12:59:21Z,8,18a6a7a71a1719b845814e399bc8c190de42c949;55d11f0df1f248d661206ce697329a21142cfc09;a1c75cad0222dbe84af31b2a2c67019fb34067f8;388dd379ac95d22a86ab7a9e6d5ac4833874276b;207c3d58c6c4c22958b49870544a8ee270573eea;e143b8a43d861de252b8422830798a74265c8a7d;6c9d0c803930ce6846e240076c37a4279f6caae4;cc7cf0989ec258e7512c1c3c37990316f6c74aea
+zwave-js/zwave-js,6747,closed,True,revert-6745-tsconfig-solution,,2024-04-09T12:58:40Z,1,e12c244005b9a95d8e6f72884c14512239fea672
+zwave-js/zwave-js,6746,closed,True,protocoldatarate-optional,,2024-04-09T12:56:46Z,1,196e96afa936e68b5189b8716af724fb59f17355
+zwave-js/zwave-js,6745,closed,True,tsconfig-solution,,2024-04-09T12:53:41Z,1,1a96cb77ddf15f433cba60602e293892e540a123
+zwave-js/zwave-js,6744,closed,True,generic-controller-label,config ⚙,2024-04-09T12:16:22Z,1,19db787a5cded8fd5c258fc3334d61f97e80edbd
+zwave-js/zwave-js,6743,closed,True,ava-6,,2024-04-09T11:39:25Z,1,86943a53497322d6ff4ef93af6c4f2dbb15adaed
+zwave-js/zwave-js,6742,closed,True,xstate-bump,,2024-04-09T11:32:20Z,1,4e3fa520695c9969edd180134d8d11db4a182c00
+zwave-js/zwave-js,6741,closed,True,more-misc-deps,,2024-04-09T11:30:16Z,1,e03e599cedf196f3d03ff48d2f7409bb27d1ceba
+zwave-js/zwave-js,6740,closed,True,more-deps,,2024-04-09T11:19:32Z,1,35a386c99fee4c5d9ec40409b325dd7351ce7002
+zwave-js/zwave-js,6739,closed,True,typedefs,,2024-04-09T09:28:04Z,1,938f44e6859b00543289fb9a59cdb99b4df9da4b
+zwave-js/zwave-js,6738,closed,True,fix-husky-9,,2024-04-09T09:27:49Z,1,ebe8a09d0c7ca4f953529813789c690a3df0c88d
+zwave-js/zwave-js,6737,closed,True,ts-patch,,2024-04-09T07:12:28Z,5,9def157cabe9a8bc6ede17d240e72a526e197c99;9d7a5f1888f65207996c13f3ce819005e602a30a;fd2799bfc69cd1383d3cce7d7cf091da12f1d87c;b221814f6f5c3e2d151f5e6ccc88d224c9116390;aa6997b20144c2b11283ac6e7563cb5c97d3daec
+zwave-js/zwave-js,6736,closed,True,update-log-deps,,2024-04-08T12:26:21Z,1,dfd57991d37afeaeabaf119508f2ca81f9995e14
+zwave-js/zwave-js,6735,closed,True,ci-overview-tables,,2024-04-08T11:49:29Z,3,986917c1f9244834e39c1cc369e8e1e50a2be533;d101582999afc3e7cc5d3e2d5a9efccbd6eab6ba;bfb377d901be479d8fbef210776098c6c8e85c01
+zwave-js/zwave-js,6734,closed,True,fix-generate-docs,,2024-04-08T11:35:53Z,1,a817ba4e6a8984a6635309103bb9295c2207a750
+zwave-js/zwave-js,6732,closed,True,fix-snr-margin,,2024-04-08T07:30:21Z,1,f4673d90e88e10983acb5c67322e0d3104392ab3
+zwave-js/zwave-js,6731,closed,False,jwpine-zen52configupdate,config ⚙,2024-04-05T17:41:26Z,1,599f2664457428125747869f6654bc42c5addc6a
+zwave-js/zwave-js,6730,closed,True,jwpine-test,config ⚙,2024-04-05T17:32:17Z,5,924bd818509379c42ee1a0cfe4bf6a2f4ee93a88;7c6d4622cb1359798cffdf996ed74edc32b2f7ce;bf385e6d85b004790adbc32f32162bd19ecfa1fd;0487f97f5881e6bb95d0ac030739721b4ae60e99;7b9f0a7c00799e69bd2fd6f2ae4f6f6120ac018d
+zwave-js/zwave-js,6729,closed,False,jwpine-zen52configupdate-1,config ⚙,2024-04-05T17:06:49Z,1,4f85c117f11327e857efc5ac47fcf5dba187c75f
+zwave-js/zwave-js,6728,closed,True,gh-deps,,2024-04-05T11:16:56Z,1,3d9b58ce5be96d64b1932dd5c068f752547b3ac9
+zwave-js/zwave-js,6727,closed,True,ts-deps,,2024-04-04T19:12:57Z,6,ebf8225a0b1ab2609527ae99b26bb066e63fc43c;338e17fde839a8d1f39c74f5213aea4cbef9245f;984b52c0e3f86ae8ccb17e48fb1bb8cab8c1827f;0b59d4e017e2f9321fa7d1960b3d48d2f1c4fca1;db07d01eade1ca74bf610f4fe0126a080e0bff95;d46ee2b48dcdf2763a8d2196e48be724c29701cb
+zwave-js/zwave-js,6726,closed,True,ge-4011new,config ⚙,2024-04-04T18:58:03Z,3,0d3f09a26e668af3a0e11b6ca33a6d1a3411786b;d2b1ea920c1aabb3469570703063036498821be1;58591bcbf7803887c1ba397ba2cb8ca9990c80dc
+zwave-js/zwave-js,6724,closed,True,dprint-deps,,2024-04-04T17:53:42Z,1,29111a0d35887c21e159fda7c7c0073ac10c4f2b
+zwave-js/zwave-js,6723,closed,False,commit-deps,,2024-04-04T17:53:33Z,1,ebf8225a0b1ab2609527ae99b26bb066e63fc43c
+zwave-js/zwave-js,6720,closed,True,docs/update-typed-docs,,2024-04-04T14:45:49Z,1,c624dbf0f7d1806669540d1eb7e1a192cc7c1c29
+zwave-js/zwave-js,6719,closed,True,notification-parameter-no-data,,2024-04-04T14:33:51Z,4,e2ba7fa5d432cb3caad92d37393761851d57779a;dc26facf1a34dd6abe05db35458b9cb22ec65f57;25f1cdd339e74debdfacca7333315d844599fbb9;62b5383bf736714bb4a936c064ceb0c480547ecb
+zwave-js/zwave-js,6718,closed,True,rssi-channel-3,,2024-04-03T14:35:57Z,1,bb130f2a828714a7817278ad86a510f1e5b7761f
+zwave-js/zwave-js,6716,closed,True,ci-updates,,2024-04-02T12:36:51Z,1,52ac7e32072e961fbb9eb7483e1f4fcc86e5885a
+zwave-js/zwave-js,6715,closed,True,dependabot/npm_and_yarn/ip-1.1.9,dependencies;javascript,2024-04-02T12:19:32Z,1,24ec36c6a2d550d670718bdc7591b2c7aec65767
+zwave-js/zwave-js,6714,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.6,dependencies;javascript,2024-04-02T12:17:58Z,1,afaa37ee84062a1f4faf7754e568aca9143e2585
+zwave-js/zwave-js,6713,closed,True,release-12.5.x,,2024-04-02T12:05:02Z,9,3fd27bc2cc7ac229a049288545061be1d5730e25;415f35d72ad963bd5ab7c777e24f175e20ddeb95;e207ba6ffc7b723bd95003fd7863114de4988639;76d8de44d4728ff97360e2f623796bcd43f7e25a;5b3b71a72c622a98e5a72acf4df55cd263eb357c;83f8003b846a46035a206a1aa5232acf6a9b8b73;194e19a5f479587f5b10cb22738a7b5dc8128410;5d7bbe1921b0efe3da775a19db2298a55b304a7b;00fce03c4c92fbe96ff1f50b001a85271dec7f4e
+zwave-js/zwave-js,6712,closed,True,pr-6548,config ⚙,2024-04-02T11:14:32Z,3,fbc5adca58c5e3bd33d33a06a3bbc27103749b2c;2cdd52c12835000b2c350f389457f46419ca1c90;12449f0affa7b932608b5da202202edcaf68625b
+zwave-js/zwave-js,6711,closed,True,therm-fl2-scales,config ⚙,2024-04-02T10:26:27Z,1,3da0a876f6b4099085bd98fb9a122236361ba566
+zwave-js/zwave-js,6703,closed,True,26931_zw4006-fix-group3,config ⚙,2024-03-24T00:01:29Z,1,485813f28ad9db0f6f720d7e6cd6f30472dca058
+zwave-js/zwave-js,6691,closed,True,aeotecHEM,config ⚙,2024-03-06T19:27:50Z,1,20ef82cac85e5bda411e82578d389d5fbfbfd23c
+zwave-js/zwave-js,6686,closed,True,rr-fix-mp21zd-config,config ⚙,2024-02-22T13:39:52Z,3,3bb691abcb44a52c4ac232dcfc19b5f3419ed53d;7db29b59ab8226a0c4582dbb7bd72c5b51982442;9da89d9265fc319c87dfa6fc6db883e72677ee22
+zwave-js/zwave-js,6685,closed,False,patch-1,config ⚙,2024-02-22T01:28:58Z,2,0b5e70dc9a510115a752a4f300960e3f5a8ed5ca;419ed9b743987cdd5a3b1e59d5914c9b7ce8a115
+zwave-js/zwave-js,6676,closed,True,ringlr,config ⚙,2024-02-14T21:00:20Z,2,c38bf63344dd7f054ab7bcab574c089adb1b3594;8f709e98228ffcc513fc11dcbbebd467d24e42f5
+zwave-js/zwave-js,6675,closed,True,master,config ⚙,2024-02-14T20:23:05Z,1,44fb91f5dd2f2d2fd8a4b338fc3f12d26847c471
+zwave-js/zwave-js,6671,closed,True,docs/update-typed-docs,,2024-02-10T15:13:24Z,1,d807b3c6dfb4970010d47a35930fe65c940a16f0
+zwave-js/zwave-js,6670,closed,True,nvm800,,2024-02-09T21:40:57Z,3,1b5ed3b74727eb1bf097e749c90f72cabc05abeb;31e854b251ea38fb02a2e818613eedcdfd2984dd;276c377613e121d24f7c50d79c8d2109b807b031
+zwave-js/zwave-js,6664,closed,True,config/zwa4012ult,config ⚙,2024-02-07T18:11:35Z,3,306fc31820286a0d2a1e8b26d6fedad03d69e0a5;84fc9935baf9045fad5dc4058730de577a18ed1b;53330330668f20a7aa173f00a9c8e063fe2aebe3
+zwave-js/zwave-js,6656,closed,True,upgrade-dprint,,2024-02-02T12:49:57Z,4,f7882ef297123e4dd157ff365112abc815ef3a5c;a43e1191a2851012f5992157b1bb29de05fc195d;492d9c4999d4f0c6861b4a3c6b20fbf577a4808a;78db55f4f083bdb230196d8ed12e2b9310e48092
+zwave-js/zwave-js,6654,closed,True,patch-1,config ⚙,2024-02-02T06:17:46Z,2,4f74384f59e1019520ce8040e5cf953de1c1379f;1c07ccd2cc60ba23ec342c09efa72f722de0b802
+zwave-js/zwave-js,6651,closed,True,zniffer,,2024-02-01T15:17:23Z,16,63919f2fd9aab4fc08c551a1c108a69eaf925a9b;fc33823ae1bc98d445bd92a63b4f767d10f7f17b;4ff5b73aeb36c533cfd23ddab7233d13b4798f05;b402826e3a8bd3036587680757033ade33d7c550;fed6e0437396289cd150c54375be67dfa91c7908;418ba20e6b74b5dfe6f8e4fd249fa5dbb2241d78;42cdfaacbd5d41b585d4ccb2bbf3167b4436f2d7;c7f9dbaff685f71f192bc73fb17624779e51b702;577b9d25a38b06c1f1aad85cd441a8a334f2761a;de7f6306007dea1f216ff4d22354b8a03f141fcc;47049b92d0e03ab4f05470204d1c09bb8efef1ac;6aa977f863b3ebd96ead46a158ce3c3f5a011a2b;8a538b1de20ce0150e8bdd2835853996ab8473fd;4572c5dd4bd0ce47e1304cc5f88f9ea10fa3f15e;d6eb1d4730ac62d623c767d4d44dd88d25187969;8c3a2b1fe6f61628856e54cdf07ea47998284f63
+zwave-js/zwave-js,6648,closed,True,zen14,config ⚙,2024-01-30T13:09:24Z,2,cc1d61067507fed298ba20783a3b5c2ed8eb84dc;00a77a540b1f8ead7844ee19dc280884fe02e94c
+zwave-js/zwave-js,6640,closed,True,update-jsonl-db,,2024-01-25T12:17:05Z,1,e95b5c66f1c5e05283963385b66b78cf95967816
+zwave-js/zwave-js,6636,closed,True,master,config ⚙,2024-01-24T10:09:02Z,3,c73b717baff2afc58a264215e97992c6904dec37;223f9934cddd299fdd017c223194ccf5fd6bdc4b;2dfd67a2327e809a0173ed4a16569b62b765201e
+zwave-js/zwave-js,6633,closed,True,import-config-ShellyQubino-00004,config ⚙,2024-01-23T12:22:43Z,17,2419a005b3b7e624589d0aba75f1af3723f6e6f1;4888945b1f87e0061f2c312b80c9a26298a0af7b;72395a46c50b23fcf0eb60b161e37cd682eb27cb;4c510c8351a9fc4f9ab14c27b072298f02d9b394;34ecae578788c91d13138918921a35555546193b;3351f54531d17f0379515c86ff4444a21e934b24;55330bf59e24be291c52d2b8c5782e78bd468925;256f65cd63073fadaf83464c56d1886042dd9a78;6f8bb38851632f9e6fbe52786535bd929188b89c;fbb00ff746244605a17a4839e1ae61e00d19864f;c1c9382a81c2f10ca003c37cdd8bd6ce2b399779;7858f688d6dad8b34150ed039fcbfdb1ed6d1104;0e5c55faedd9b342db525b6af40de8c4f973d827;d7a00a862ec7a26b3a29678477c12d3e793a4a4d;268f4862cbdc7791e74a319eda4b63ee8ab4427e;321a607f5f9aa5ca55021512139b0e5b0835fe30;fbc191ddb9949b6b110f7315e894ffb8de1fbc7a
+zwave-js/zwave-js,6630,closed,True,Zen30-4.2mods,config ⚙,2024-01-22T21:36:57Z,5,76ba90100fe59408a83ae81e13bf06a264c83aa5;66dbeab92e15e1a427a03daa103ae516c3b90a18;9ad439c750804b92c045ff16405e84115be1ffdf;0224f70e54f0eb557d371105cd6524d51601e49a;11692af64d749d0c0b788f8a698f1cf7d225154b
+zwave-js/zwave-js,6629,closed,True,alfred-supervision,config ⚙,2024-01-22T21:04:09Z,1,8af3e0ce2686b3192bc6d48cf7c15bbceb6863ee
+zwave-js/zwave-js,6626,closed,True,zwlr-docs,,2024-01-22T19:57:51Z,1,f14cbf890d14d1784bd62a2ccb59043fbfffa415
+zwave-js/zwave-js,6625,closed,True,controller-has-device-config-changed,,2024-01-22T12:33:48Z,1,4ee7bee29f80740ebb25c6b83e92f33ee5396642
+zwave-js/zwave-js,6623,closed,True,master,config ⚙,2024-01-22T12:16:23Z,2,6f78a82c03347776c830abb29ed25982a845dc33;1b4594867ce8df446406cd0a7c6729943e4b5484
+zwave-js/zwave-js,6621,closed,True,docs,,2024-01-22T07:50:54Z,2,098c73440c5b7dbd791f01e2f876be9e3cd04e5d;8e756f61f659ed5224f89e79e7accc8dabd20998
+zwave-js/zwave-js,6620,closed,True,zwlr-keys,,2024-01-21T20:41:14Z,1,ec693ff51b8e6afd1cf2e756de0e38d8dd0e113f
+zwave-js/zwave-js,6611,closed,False,master,config ⚙,2024-01-17T16:20:51Z,1,1c5c29f1c2894bd5e163b0e1c420612a1cbefeb5
+zwave-js/zwave-js,6610,closed,False,import-config-ShellyQubino-00004,config ⚙,2024-01-17T13:18:48Z,2,2419a005b3b7e624589d0aba75f1af3723f6e6f1;4888945b1f87e0061f2c312b80c9a26298a0af7b
+zwave-js/zwave-js,6606,closed,False,notification,config ⚙,2024-01-12T22:46:05Z,1,8a0c5ecff852565cfa62ceace6cd379c1121c288
+zwave-js/zwave-js,6605,closed,True,heat-it-valve-closer,config ⚙,2024-01-12T21:13:43Z,2,175f630fbea4b3d8fd9d33be42edc71cf1b972e8;3c477a8966402a4d0dce47fb2b2ef6ca5eb6f721
+zwave-js/zwave-js,6603,closed,True,fibaro-smoke,config ⚙,2024-01-12T15:38:25Z,1,26fa23c150e4238fb18fdc5adc93356fcfb8c882
+zwave-js/zwave-js,6602,closed,True,benext,config ⚙,2024-01-11T22:14:22Z,2,2ca0d55a8be6e20eb2f8e6fd60601fd4cd30b8b3;39f57676c92d3f27e6af2d00ac9f5ff09963d4a8
+zwave-js/zwave-js,6601,closed,False,ge-zwa4011,config ⚙,2024-01-11T20:38:27Z,48,e704ece23ca3765d8e646e48ef81f6a6eed01806;fe705163760f311d8bd6a620d23fc19bd4a14c6e;f712ecee3e8a813d871b1a915976c5b42aefe9ce;e607d40dbeb405f8ba6368b70499cd4429a0205e;7bfda37d627388ec3121ec10e5903e1ea083074a;62e5048dadb4bd09bd0b994a5a0f7ed87834723e;06c2713733392ea936e22758d4becaccbe509d6c;508d10100e4268877c49781a2de2a0e03b1f949b;223965f2b70333d581480fbea4029b595984f8f6;72cae6dccbbba0d62d11d9284ea2eedb0ff63d0f;b98399a4f12960f44d5de65a9d213f5de349bc29;641a5c69a8aa73a135ea483ddcf168f7cb9f5e8b;4229045c84c6c38676c94ec0f3f66ce6f69e516b;1165af99302304482a654581f1709cc1f75b1d0a;dcb5570e5ce4d120c390860a94835a30d6489248;fcbeff746d86280e48bfa4b2d762602bedb6ec3b;e333701e71c1ce046f160529a703892e98fc855e;031590416a488682d28441700acbc16033e2ae84;8463014f889ef9c316858f05ca9b5755272947e6;f19f2a4fc0b2f410c7bc6867d24a5b7b30b11752;55d0be74d5e12da06e8cdec3153e401b120f5746;88eb02d3479d144a7507f761c9fdafadd93d5809;2ed4d579fb07625fc37767f09b22a8a2de1acc81;e4a0fa7f44f21a9a44092427327560ef46b7a5f5;8111427e273cece7d6710416aa1f5c1c4c7643aa;a85d49abdafbafec81ceb950e77d0d21a1e3048e;8d6695da918d6500c86a69b966ef1ef809e0ee59;749a736c7c9049a39619b50b9fbfeada4dfaa0c6;4f6be2ccda90565540d8c19312cf280f3f4b4c24;9cec9e30210270f8cb0d77fb85c97256a78f0f73;4bf9ef5d9124859b44f7ba93a313f8ac0f2dfc9d;4bf34a90739dd36196d13a8a7639e926bde8bb21;63d1107dcbb90a6cc6ef969809052ff918622ef4;827a427805458e8428c0e586dfc2f5fbfe977a9c;943b10d1a795068596ffb547934d650c6dba6e31;c997a95bced7e0c5d71d8ad231f67faccbfd5284;53c249c04029bc57a3b905c5267d1bcd5740136c;ffaa0a9b973aa4ee8bca646678a9914f152aa6b5;d250c9b3ffdecdb3eb97b5693295a375eb2ee35e;2e752142b44c487c2cb046f5646b6f2c2f6efb85;6f54bf8e379488a75b0967d5bc1a40401589845a;ed3f1c70578ef16795d66b6aae61c4722a5a66cf;088bc80f069b768e5c93c9a9c9089d6bbada59cb;1c11c470ccccbd14fd8f684008079f3fadfd6fa3;759d792a30e7a4431f8f2065cf5abd80e7733953;000d8f0e29dfbce041dd6d9dd483979c3442ee10;826104573c91e8a2155e66e4471f0b21239bdc24;19540953a7a429cae545694cf4e2b3c4451801dd
+zwave-js/zwave-js,6595,closed,True,master,config ⚙,2024-01-08T21:33:25Z,2,e7e38c8f2e5a15bbfdebcbd71fa470dee48943af;a94684604e94e4b36852585f57df86990227d6dd
+zwave-js/zwave-js,6591,closed,True,patch-1,config ⚙,2024-01-06T18:03:32Z,2,9e8c10ca525d0f94ee4e2ca5f58f00a479e72685;197e5b1e62beb6ec28663ef8a748fc868206eba4
+zwave-js/zwave-js,6590,closed,True,master,config ⚙,2024-01-06T15:12:27Z,1,1b7b83a098b7cb928f18d04bb7d76b73a92c53ce
+zwave-js/zwave-js,6583,closed,True,comet,config ⚙,2024-01-02T09:28:36Z,5,a87d8d0836b16ea74f7b32973b0706f9e7f18b25;7d18ed02753fe198ef7cba5b1fdd77600e13e715;dad23666ae47cb9d0dda2b0675e89839bd6bffac;0c8a194737be9b8bcd96fe31313d6532e99c73c9;c95618501a904192f21b71930e71202adf524104
+zwave-js/zwave-js,6581,closed,True,master,config ⚙,2024-01-01T13:52:22Z,1,bd7c6bcd48195e7c9c0d0c8df25a3dfaea6082bb

@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+slyfox1186/script-repo,22,closed,True,dependabot/pip/AI/Qwen2.5-Coder-32B-Instruct/pip-512858e340,dependencies;python,2025-06-10T08:32:57Z,1,6a08ef461866c3048211ab5aa3dfe5f579632bef
+slyfox1186/script-repo,21,closed,True,rust-gcc-builder,,2025-06-06T04:25:47Z,1,7553e3e41a40664b47615abb6029ced10115f4a9
+slyfox1186/script-repo,20,closed,True,rust-gcc-builder,,2025-06-06T00:20:59Z,3,f2407e58ad7dfcf4d3d664b99efe6da3752b6b7c;350ebe025e211dd1dacfed3f0c22235a3cc6990b;254ab4b998f6746b401d41cedb3f1ce7c037edd7
+slyfox1186/script-repo,17,closed,True,patch-1,,2025-03-05T15:32:08Z,1,6c6dad812cabccdbf4a3d30281089bff6cdad1f3
+slyfox1186/script-repo,16,closed,False,patch-1,,2025-02-18T15:02:52Z,1,08d5bd2fdf47622e8f6e6da5402428bc69574fe3
+slyfox1186/script-repo,15,closed,True,dependabot/pip/AI/Qwen2.5-Coder-32B-Instruct/pip-e49d2f513e,dependencies,2024-12-24T01:17:28Z,1,009643364d41c07bd59d6d2694f7c3508d4e0e39
+slyfox1186/script-repo,14,closed,True,dependabot/pip/AI/Qwen2.5-Coder-32B-Instruct/pip-b8aa707d84,dependencies,2024-12-13T20:27:01Z,1,1912c7af01ef61ebfa4c9483cec97ba36ac71601

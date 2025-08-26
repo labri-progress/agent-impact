@@ -1,0 +1,14 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+amondnet/vercel-action,276,open,False,example-angular-v20,,2025-07-15T05:35:06Z,10,c399944bf24825d1d5ba8d08ccfb676173c03d87;61557463cb141febaa97a9ed8477b6841134b002;eb3a8131f567a8afc4c9033278e1d700c17f5ccf;837ebc81cc2f1bfaa29f0b81576d45272c519b6f;f6784a40c2c39245675397fbb2466ba35bfc021e;0d67e3d007ed4c1d248110ad9d0614df9e35c741;4133ccfd3b1a1e93e1128155f408806e22239548;a2f60294fb67b5062575a92d12a68bdc68ec8df0;275a486b900f3fdf25a0b946ea6b4e71d1c13ba5;a2b0c7f7fb934327dabbe14edd923f9032d3b9b5
+amondnet/vercel-action,275,open,False,typescript,,2025-07-15T02:41:34Z,2,da4bc3838084d7152b1f8240d5ad5b7dc6f56cf3;8cdab4e99ef6eb03ab7ef94138b26dfe7495f2cf
+amondnet/vercel-action,274,closed,False,add-claude-github-actions-1749704934495,,2025-06-12T05:14:27Z,1,09900e995781b0f718b4523fd569fa2ad0c499e6
+amondnet/vercel-action,273,open,False,add-claude-github-actions-1749704934449,,2025-06-12T05:09:09Z,1,09900e995781b0f718b4523fd569fa2ad0c499e6
+amondnet/vercel-action,272,closed,True,add-claude-md,ai-assisted,2025-06-12T05:05:05Z,1,cf0a906558a5e8baa6222cd11b759e0ca06e306b
+amondnet/vercel-action,270,closed,False,remove-examples,,2025-04-08T18:51:40Z,5,833b71eda1f99ce6909e45421b16a0133c4ed159;39cc87691ea0b1de213d781d758635badbad7529;a91bd66bb6044d580f19fd2ab7cb4fbb68622749;cd7e68ed8619694009934c663c1698d7c359b2aa;d1df9b20cc226ef9bba6a3ff29b75aba0cc46792
+amondnet/vercel-action,268,closed,False,master,,2025-02-22T06:02:38Z,1,5b3b91a4348836d6d3c88b93394d2ae1fa6dd3cb
+amondnet/vercel-action,267,closed,True,fix/vercel-args,,2025-02-19T11:59:31Z,1,25803282cfc8acbb5f5aca2b5a9e7c969d57ef2a
+amondnet/vercel-action,255,closed,True,node-20,,2024-03-20T00:27:39Z,2,0d44d64b0bc96c826f4f5648473bac0d48510c2b;ac11fb04de7b24dc44f97067eda71a9ed4a541ca
+amondnet/vercel-action,254,closed,True,master,,2024-03-19T20:00:07Z,1,ebe269feeda2dabea7591586c508264419698118
+amondnet/vercel-action,248,open,False,dependabot/npm_and_yarn/example/angular/follow-redirects-1.15.4,dependencies,2024-01-11T19:47:03Z,1,aa03f9d59b65338aac50dc49908cf83151cdb349
+amondnet/vercel-action,247,open,False,dependabot/npm_and_yarn/follow-redirects-and-axios-1.15.4,dependencies,2024-01-11T09:47:14Z,1,fc98d759a9a759b03267c87b2a807324125af6a0
+amondnet/vercel-action,246,closed,True,master,,2024-01-03T21:09:26Z,1,a6909b1b0dee862d129b5f5a80cfcef63e53368d

@@ -1,0 +1,6 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+PaulDuvall/ai-development-patterns,5,closed,False,dependabot/pip/examples/ai-security-sandbox/black-24.3.0,dependencies;python,2025-07-23T16:56:34Z,1,6c4fac1e3ac5d42adc8b666922f834cc8561d23e
+PaulDuvall/ai-development-patterns,4,closed,False,dependabot/pip/examples/ai-security-sandbox/jinja2-3.1.6,dependencies;python,2025-07-23T16:56:16Z,1,346263b87e43b1e0f93572c7c89d305e5996177d
+PaulDuvall/ai-development-patterns,3,closed,False,dependabot/pip/examples/ai-security-sandbox/requests-2.32.4,dependencies;python,2025-07-23T16:56:02Z,1,84e1ee6e21c5dd72fe2ce5b12db866c054e70c77
+PaulDuvall/ai-development-patterns,2,closed,True,dependabot/pip/examples/specification-driven-development/black-24.3.0,dependencies;python,2025-06-29T14:41:34Z,1,f8a73740485f0a9d1681c147865a7b80ebca4e57
+PaulDuvall/ai-development-patterns,1,closed,True,add-claude-github-actions-1750286758531,,2025-06-18T22:46:10Z,2,9609ff781501d314e82d7b5ec3db1a188885ffe9;d61af97783d07b7c03512aab359c034b5d712445

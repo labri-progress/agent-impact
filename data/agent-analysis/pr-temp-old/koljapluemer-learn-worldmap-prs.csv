@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+koljapluemer/learn-worldmap,57,closed,True,main,,2025-06-29T17:51:39Z,1,a252728ccf221676340f29245161f85f222892ef

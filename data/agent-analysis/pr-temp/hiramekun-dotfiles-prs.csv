@@ -1,0 +1,15 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+hiramekun/dotfiles,19,closed,True,feature/complete-neovim-automation-setup,,2025-06-15T03:50:34Z,3,893cbbe65b987bf9dc1eb0def0c3e6e376691f85;8cc85c1eefadaeb5511add7a2f72ea72d4f97173;ef472129dbf0f04732d2b7494123629d6d977e6b
+hiramekun/dotfiles,18,closed,True,fix/add-nvim-nio-dependency,,2025-06-14T14:33:44Z,1,10e6df1916bb2251e7ddde74d06ebca1f24aeb05
+hiramekun/dotfiles,17,closed,True,feature/enhanced-neovim-go-development,,2025-06-14T13:53:28Z,3,6717561b0d2668dd365463b66d15a87cc3b0aacc;7a6512ab6add6bd318ce3b0e3fac25a3c728f171;c950c8891caa1ed3ff28890bf9d0104fa51761cd
+hiramekun/dotfiles,16,closed,True,feature/comprehensive-nvim-development-setup,,2025-06-14T12:13:16Z,5,25ae4fccbcc90d14806884de35509470f0ec6a0a;c143858c71fee9746c26d779ae8b30f3b1ba3e08;1a7873b53300b11ec9cbc2122d78f1c20311e0de;998c6611d5eae85330f9530e404ef04e31411d28;a38693fade1adf3ff57ce2b8a85a7668f2c6efb5
+hiramekun/dotfiles,15,closed,True,update/config-improvements,,2025-06-14T11:24:57Z,1,8e4ac62705c46c0a0298edefa6bb0198b03412d6
+hiramekun/dotfiles,14,closed,True,fix/provisioning-warnings,,2025-06-13T16:38:26Z,1,fc3a13bc33f77eaa0adac39a36d116c73f4cb188
+hiramekun/dotfiles,13,closed,True,fix/shell-env-variable-check,,2025-06-13T16:31:24Z,1,e3f23f4e4bad879f5a4618de793bb6656403445f
+hiramekun/dotfiles,12,closed,True,feature/replace-anyenv-with-asdf,,2025-06-13T16:19:11Z,6,b54447055f6a5bd4742aa65bac5ccda694f1f664;18ad5fb018d2220a3fd91ad61ddb6a307712381e;1883d269dbb773cf75ced2125e5d0115398b383a;8768f70e1f1fd847018b6d117fe5d96ecf83cac9;511d6596eff0376474a60bad9ee8de162e16add3;7484f663986d8b484b3cfdf7b71f7a9c3589c3de
+hiramekun/dotfiles,11,closed,True,revert-9-codex/インストールスクリプトのテスト作成,,2025-06-07T16:57:53Z,1,b62fa3df85eeb06dd4f63e1e518247f7111df9d9
+hiramekun/dotfiles,10,closed,False,codex/fix-test_up_dry_run-assertion-error,codex,2025-06-07T16:53:10Z,1,94b0757a2f1f5d2263e8eb457b1f6cce56a16be0
+hiramekun/dotfiles,9,closed,True,codex/インストールスクリプトのテスト作成,codex,2025-06-07T10:50:58Z,7,b2662a5f98bba70e721919cda6cb52861b4d6ead;40e1c7cac57425afb88ac4808b9388bf27b97710;9e76812b10409aeb110e5f2b93b387cb59c16044;5c46234c018e88214233557de04ae768b8183a20;046f5a14dfd22adc9e4c4e61fcd7da2c72113a1c;98b6859a8ec4f91650c366777cc80895d7cd7849;b543510fb769d8693924c2613fd8d27ab605caa9
+hiramekun/dotfiles,8,closed,True,codex/vim設定の改善提案,codex,2025-06-07T10:45:19Z,1,cb1e06fe49bc93cba6084499951ec655eaaf82e1
+hiramekun/dotfiles,7,closed,True,codex/修正：slimv-プラグインの変数名,codex,2025-06-07T10:31:40Z,1,49d1877eaa4aba24c6971b07b957ed12a3b9aa3f
+hiramekun/dotfiles,6,closed,True,codex/コードベースのバグ修正,codex,2025-06-07T10:21:02Z,1,8b25bc1be9040946e2bad5137cb26099dfdc2907

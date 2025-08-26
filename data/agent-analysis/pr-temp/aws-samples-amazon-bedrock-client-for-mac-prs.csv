@@ -1,0 +1,10 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+aws-samples/amazon-bedrock-client-for-mac,110,open,False,feat/org_sso,,2025-08-01T09:23:56Z,1,041df67ec881597004cc23b4a4ff06b216f2f1de
+aws-samples/amazon-bedrock-client-for-mac,81,closed,True,patch-1,,2025-03-30T15:34:31Z,1,bdf688ac806848e9745ff0404899f7b33c7b3cc2
+aws-samples/amazon-bedrock-client-for-mac,76,closed,True,feature/feature-69,,2025-03-13T16:32:55Z,1,18a02db90127e1b64aafbe6f689368153058efeb
+aws-samples/amazon-bedrock-client-for-mac,71,closed,True,feature/claude-37-thinking,,2025-02-25T19:34:19Z,3,b2542d84865b263e77f88f3b9015bad4e6f8f2c5;479c6d228af26f1810b2c28b596c0adcb948e4de;015b67b54fcad117b76e2f0da0570c53984c46cd
+aws-samples/amazon-bedrock-client-for-mac,61,closed,True,main,,2024-12-19T16:49:03Z,1,96e70d08654960bfe48e0be41266cac098dfd905
+aws-samples/amazon-bedrock-client-for-mac,55,closed,True,main,,2024-11-28T10:09:35Z,2,2f594c6fa01169b3c379375bac741649b40b3eb1;ebbf964e7041db79b842f388c97aed2d7a4a3335
+aws-samples/amazon-bedrock-client-for-mac,46,closed,True,improve-chat-performance-and-ui,enhancement,2024-09-18T13:51:17Z,1,d888f4a6224d042cc4407d12eeb60a03c2223e5e
+aws-samples/amazon-bedrock-client-for-mac,27,closed,True,code-block-copy-to-clipboard,,2024-04-09T19:07:54Z,1,53108658a2569836c69d8e0db93e9303e92dcc04
+aws-samples/amazon-bedrock-client-for-mac,25,closed,True,fix-date-sorting,,2024-04-08T15:58:13Z,1,eebbf2b18de338a12199f237cfd585c91a12ea41

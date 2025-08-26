@@ -1,0 +1,15 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+cool-team-official/cool-admin-vue,155,closed,True,patch-2,,2025-06-23T02:59:33Z,1,2fc8c351ae867f76fed1a720ab126878106d83cc
+cool-team-official/cool-admin-vue,154,closed,True,patch-2,,2025-06-18T08:36:37Z,1,66b36ac39fd5612e157b94ab4f89cfca8fad8b2d
+cool-team-official/cool-admin-vue,150,closed,True,patch-1,,2025-05-16T07:25:23Z,1,8976bf67a2306aeddf2ad77d7357cd7da10392a6
+cool-team-official/cool-admin-vue,148,open,False,8.x,,2025-04-19T11:01:59Z,6,3f8b80faa73010a95f65f98b82c761c9b8b6f922;0a64aa645187fa1c6098a3b04f23634e3797ef08;7b9c0bc4584440156f0d817dbe60aa31bc38835a;01494d3144db04b60596f3f2494d3ad6a97abff8;634ccd69350dd1f4b6335d1f4a919c7da4653d27;7c3990d87fddea7fc7a34595eef7bc8cd164592a
+cool-team-official/cool-admin-vue,142,closed,False,patch-1,,2025-02-14T07:31:51Z,1,2c6e7372255404caaa9c89b4ccd8778431245bca
+cool-team-official/cool-admin-vue,140,closed,False,feature-appointment,,2025-02-01T09:42:30Z,1,f05b3d3244978139fd37c928a02e43153cb1ff09
+cool-team-official/cool-admin-vue,136,open,False,search_key,,2024-12-03T08:14:43Z,1,ea850150478d75d16278b1f3a1a80c2fc8956a46
+cool-team-official/cool-admin-vue,131,open,False,main,,2024-10-25T07:09:46Z,1,1ecebf8d61db5b9c7a825b4868b2300a23ff542e
+cool-team-official/cool-admin-vue,128,closed,False,7.x,,2024-08-24T00:25:06Z,1,1c1c97cd9df3567b813a209942006aa6156e79c2
+cool-team-official/cool-admin-vue,126,closed,False,7.x,,2024-08-09T11:58:03Z,1,b3965a9d18de296fcb1e026bc7e2ae94e79df137
+cool-team-official/cool-admin-vue,121,closed,True,7.x,,2024-07-17T16:38:36Z,1,37adbf5eb31630dadf2985b08a91191c6fd8a7be
+cool-team-official/cool-admin-vue,118,closed,False,7.x,,2024-06-28T14:20:03Z,1,5e278c7fb986c6742dac2d0750d5f220960ea7a1
+cool-team-official/cool-admin-vue,111,closed,False,fix-upload,,2024-02-17T14:40:46Z,1,5ca09cf2a2561af2a0640b1e4691880eeb6c591b
+cool-team-official/cool-admin-vue,107,closed,False,7.x,,2024-01-18T10:11:59Z,1,e144835ed78d5427802ab9d96b28eb7f4dd69db7

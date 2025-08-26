@@ -1,0 +1,12 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+hexdocom/lemonai,44,open,False,feat/ai-coding-debugging-enhancements,,2025-07-09T14:10:57Z,1,5a0e45cf03a6b2c8c3471a39a8bc9e486fe9892b
+hexdocom/lemonai,43,open,False,feat/agent-enhancements,,2025-07-09T13:44:12Z,1,64b23dabe03d4961b4142bc85e33c368931957a1
+hexdocom/lemonai,42,open,False,feat/calculator-tool,,2025-07-09T10:13:27Z,1,ce4c118253b49f33ce78dfa9f284dbf1fcaf4d36
+hexdocom/lemonai,39,closed,False,rocymp-markdown-support,,2025-06-25T06:58:56Z,4,b240c77b04cf697a19824d657eefe949983e9495;4c0672dbf0461cdc18864ffc92537812115a4682;1708dde7d9908d78b3cba15faf245984cf4bc008;c96050188780a9fc073222019b5cef02f79c4218
+hexdocom/lemonai,38,closed,False,rocymp-markdown-support,,2025-06-25T06:48:44Z,2,b240c77b04cf697a19824d657eefe949983e9495;4c0672dbf0461cdc18864ffc92537812115a4682
+hexdocom/lemonai,19,closed,True,main,,2025-06-05T07:38:03Z,2,72e90206a67983601d680dfabd2f9d310555fd50;dbf0e4749b3f88f32536fc028c6fd16730670191
+hexdocom/lemonai,18,closed,False,main,,2025-06-05T05:57:26Z,1,72e90206a67983601d680dfabd2f9d310555fd50
+hexdocom/lemonai,14,closed,True,bugfix/read_pdf_file,,2025-06-03T06:10:01Z,1,2402436415dcd56da58552f1a85480f162cdce0a
+hexdocom/lemonai,12,closed,True,bugfix/wrong_code_path,,2025-06-03T02:30:11Z,1,d1d5eb7059a2886680b966891379b4cffc528028
+hexdocom/lemonai,9,closed,True,bugfix/openai_key_not_configured,,2025-06-02T15:27:48Z,1,3909a449b71c31566f1dcf14eadd43025d1f9bd3
+hexdocom/lemonai,7,closed,True,main,,2025-06-02T15:11:19Z,1,c4a41c1634144e45a64f61d36caaae5f78b20088

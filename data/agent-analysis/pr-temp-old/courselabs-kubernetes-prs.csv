@@ -1,0 +1,5 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+courselabs/kubernetes,26,closed,True,updates-2507,,2025-07-30T07:47:05Z,1,39924bf10d32b3065133f8cc9fe1fb29203db50f
+courselabs/kubernetes,25,closed,True,updates-2507,,2025-07-30T06:42:07Z,2,fdbd9fc5733b2815d9952ffd81c2912ca8739ccc;b1175342ccecd026b9e533c5da46680b6d4dc2b8
+courselabs/kubernetes,24,closed,True,updates-2507,,2025-07-24T13:22:13Z,2,dfac8c4a26d20316a993d264d26acc5909420b82;c3715bcb9a70b94cb94d060a9525fa5caad846be
+courselabs/kubernetes,23,open,False,patch-1,,2024-02-27T18:17:57Z,1,4f73e1a0c573c67092c35c590bb980ccb1195b1a

@@ -1,0 +1,989 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+jandedobbeleer/oh-my-posh,6655,closed,False,main,,2025-08-04T10:21:21Z,3,d55f68103e4cbad25748aa42fa3a210d468b9767;1ca6dc489430a9e22b073cd5c53aa3e7aaf0c434;edd8ba5004219b6d04e478f6e686acc647b3f40f
+jandedobbeleer/oh-my-posh,6652,open,False,feat-add-golang-projects,,2025-08-03T07:05:14Z,1,e6308e962e49fa4cfe2bf4d60521900098ed2eb6
+jandedobbeleer/oh-my-posh,6651,open,False,website,,2025-08-02T12:08:09Z,1,e7b77fcfd43ec16b2a41be0454fabc0bec5d1333
+jandedobbeleer/oh-my-posh,6648,open,False,extension,,2025-08-01T03:47:30Z,1,169a67a00fa2ccad16b625900abf5cff9bbad459
+jandedobbeleer/oh-my-posh,6643,closed,True,next,,2025-07-30T06:55:31Z,1,b6b7982f4ff878ae7ce29bfbf9e0939fb3df248b
+jandedobbeleer/oh-my-posh,6640,closed,True,all-contributors/add-RichLewis007,,2025-07-29T04:50:22Z,2,9df3449747509ecbc8aca756c04c7de75af197f9;549d0167d69f24d2d316cf10aa0b335daae82f84
+jandedobbeleer/oh-my-posh,6639,closed,True,next,,2025-07-29T04:46:08Z,10,0d42764652abbc7595c38ea7a3eafd425ab9f5ac;6f60a29ba9164fb9d512f25dd0c65e0c8a5bd488;76de0ceb38b7451559558d3df773f8197cf2a0f8;9c106135c766cf3462aa7a7bcd50005069c4ac44;1eaa14d51ec2c5dc0b23e14edb6dc56085b453b6;ffcf6476052b10c317eb52a27a69a6c17a425db8;aeec04f4e4f1b11a33ca9386f59d9043f566b12d;f307546fc451b7bc72fe4b300984c65d44e4ecc1;d13a77c7a7e7da6a2c3069f7e69d283894172759;27337b90f8e1ba209325053959e986fb99bfc41d
+jandedobbeleer/oh-my-posh,6638,closed,True,next,,2025-07-28T14:41:39Z,1,dc786af3edbcd3576341a8ee21b8969685a93ad1
+jandedobbeleer/oh-my-posh,6636,closed,True,next,,2025-07-28T14:34:59Z,1,464734adf13a1c4c6152043c8ae7658648d15885
+jandedobbeleer/oh-my-posh,6632,closed,True,patch-1,,2025-07-28T03:20:01Z,1,09ce5fb204c450c2ced10e007fa51c49a940826d
+jandedobbeleer/oh-my-posh,6631,closed,True,devcontainer,,2025-07-27T07:24:38Z,1,151ba6a1c36c8b69a89c5f2aa04cc4d7d0c588db
+jandedobbeleer/oh-my-posh,6630,closed,True,toml,,2025-07-27T07:05:41Z,1,25eb894e67a9dfbe52cdc82e65042a283d6553b2
+jandedobbeleer/oh-my-posh,6629,closed,True,all-contributors/add-JamBalaya56562,,2025-07-27T06:07:24Z,2,007d729fee43b86f98017aa3d5c72950a56319a5;3eaf3b1b1141066f28b14177b50e835a8ca05f7f
+jandedobbeleer/oh-my-posh,6627,closed,True,auth,,2025-07-26T15:20:04Z,1,2ab6a3343b6ea0a070de2e7ac635916de0264539
+jandedobbeleer/oh-my-posh,6626,closed,True,next,,2025-07-24T07:02:06Z,4,42c1069ebc227bf8064150b973664c1381f50caf;615f7eee6e2e3c0b217c2bc85ac6c8316ba51d3d;1f7900c25e7c298f3357b7c8ef5a1b985ba3f8bd;10f766d41955ad5cf403ce0563d83ffad9e1ec8c
+jandedobbeleer/oh-my-posh,6625,closed,False,patch-1,,2025-07-23T19:03:59Z,1,927c9d8004755db8350893572378f7f9de2a38bd
+jandedobbeleer/oh-my-posh,6622,closed,False,dependabot/npm_and_yarn/website/api/form-data-4.0.4,javascript;dependencies,2025-07-22T06:55:37Z,1,9ef9b1053e3014bdc3bceea1fadd63c33b47171c
+jandedobbeleer/oh-my-posh,6621,open,False,dsc,,2025-07-21T14:54:49Z,3,cf71a0b06695fbff38a8a6317ad2fe1f688cb18b;8038c09e5c464ec0b24b3034f1d96a32a61823fe;87ed7e7851c98a2e57e86d5ec54783dd44abecd0
+jandedobbeleer/oh-my-posh,6619,closed,True,all-contributors/add-arjunrbery,,2025-07-18T14:25:35Z,2,ee113074a33938b1df8b27005fadda1d12be06e8;6f192072d55401d6c15c7cb7b41dcc8d0332889f
+jandedobbeleer/oh-my-posh,6618,closed,True,docs/add-apple-terminal-to-fonts,,2025-07-18T13:31:33Z,1,1080c4f369fafb3de92022203b0b5111b20edad8
+jandedobbeleer/oh-my-posh,6617,open,False,copilot/fix-71ced80d-b5d5-4cb3-819f-e9da7ab39917,,2025-07-18T07:09:18Z,2,6638dfc2df0cdf115be1da091c742cc8fdc4c39c;46eee055cbc5dba999c5ad6e17ad529cb8f37214
+jandedobbeleer/oh-my-posh,6616,closed,True,next,,2025-07-18T05:21:46Z,3,0aadf8d90db7f9a6ceec080a73323367e565b0b3;78d29c6a6404b4a092ac6d854622904000579ca5;e04982e22f2203c4a267cd0cec753d60c90524d5
+jandedobbeleer/oh-my-posh,6612,closed,True,next,,2025-07-17T05:10:05Z,1,6ddeb8227dac1f4fc931e9e6bcd7ab24564f5f35
+jandedobbeleer/oh-my-posh,6611,closed,True,dependabot/go_modules/src/main/minor-patch-4fd1af7ade,go;dependencies,2025-07-17T00:14:41Z,1,d978413b0da75ddda972c1eaee0b8684b49c195c
+jandedobbeleer/oh-my-posh,6610,closed,True,next,,2025-07-16T10:27:00Z,3,da0de370282d9715f5c9ebd776e21aed9ac8604d;5f094b35bf34defcc1720d9be9dbd275c51f7053;40a72d8519ce2fe9906afdee3145dc13ec2b0861
+jandedobbeleer/oh-my-posh,6608,closed,False,add-rohit-theme,,2025-07-16T05:29:04Z,1,148ad7cd14cce5c924d8d6808f0d30dcfe8b3d84
+jandedobbeleer/oh-my-posh,6604,closed,True,dev,,2025-07-15T17:35:05Z,1,145776c1e6fac683a08abc1eac2b90eb73ae8a4b
+jandedobbeleer/oh-my-posh,6598,closed,True,all-contributors/add-jasonm23,,2025-07-14T16:48:59Z,2,07a0022d07bb2e6c89c696f0a06709d9a5e6dadd;660da395a3772090892ca2037682f58e388a1c11
+jandedobbeleer/oh-my-posh,6597,closed,True,all-contributors/add-Cierra-Runis,,2025-07-14T16:03:20Z,2,cd2e8289915dfe5b9cfd0f0b46678e9456c42ae9;c3fa7975535f62f68bc4905aca1b04c5faa15be0
+jandedobbeleer/oh-my-posh,6596,closed,True,main,,2025-07-14T14:29:04Z,1,ea2af7edf6dc4deb69844c3d8ab2d83473e6eadf
+jandedobbeleer/oh-my-posh,6591,closed,True,update-node-lts-version,,2025-07-10T01:16:13Z,1,62a8fd6b3d3f7cc979918ca438fb56b96ae8b43e
+jandedobbeleer/oh-my-posh,6590,closed,True,dependabot/go_modules/src/main/minor-patch-3d1d8a217b,go;dependencies,2025-07-10T00:51:52Z,1,eecc8bf6d638626146376393ea98c45466ee1f73
+jandedobbeleer/oh-my-posh,6586,closed,True,next,,2025-07-08T07:30:13Z,19,a3f180e79ee0b177a41031a28850057195a865ed;f40955f77bdec2e11153a123fbb7cda234075c78;f52cc39f4479c815b23c0f06ef2b0467916904ce;7c36ff4ef6553d9441200f3d8445bceff867fa35;9da1ff15b4a9e8e738a21c1443f8db1e94c961ee;088bea815ec4fd03c18af8f36c08cb6c4d473b0c;ca4fc240de42fbdde3ad429e13ee116c5f74fb76;b85acf9349b0a6987049ad3968a56ae1fe20bf52;791a11d6654e200a808c5d4e22409ca41d1eedf9;6e20ca91caadca6f63d9df549dc31382d08242bb;8591ef6b043f865bb8365611ff58ead5806a9a80;b545fb32c97e207470beeb100de35d8e89848fd4;69ea64c4d31339997d556e8c820478e918525806;581c5a5dab107d3d57ed2fc2e72e9d149db94712;815359d4e38c27806fe1fa5b76cb779cd8ff4e7c;75f0651aa06477edfba553d8309af8275f13e3f0;99f0a7bd1abb90b193a3f498c48e1b36e1c1f586;b6b39e7708ba5428d6cea255fc60d071ce4c9ec2;01371245a7387650721e3d5f2739b00a66a8b8dc
+jandedobbeleer/oh-my-posh,6585,closed,True,export-image-fonts,,2025-07-08T06:00:53Z,5,c9dee0e69b605779d5e070fb6cd6205906a83657;d4c073fd51c6bad15a8d6858ef9bb045154d4888;ea0711f124d3f1dc14a55a3186ae05d676675e15;957472b47e24093692baa15cac2e8357fa3493c4;c2c4e7e3465c8185be2c61596f8e536f3b384b46
+jandedobbeleer/oh-my-posh,6584,closed,False,dependabot/go_modules/src/main/minor-patch-80a4a51a6c,go;dependencies,2025-07-08T03:27:37Z,1,45e474ee3b9c16b104d500b0bf7ff5502985767b
+jandedobbeleer/oh-my-posh,6582,closed,True,fix-config,,2025-07-07T08:24:42Z,1,18c265bf1e3a37dafc1eaf56993cb156824485f0
+jandedobbeleer/oh-my-posh,6579,closed,True,next,,2025-07-07T07:02:14Z,1,f10437e7246b0ae4fece9274ceeabcde94c23146
+jandedobbeleer/oh-my-posh,6576,closed,True,next,,2025-07-07T05:01:42Z,1,2f223dd6cc9fbc8d893e53db5ead66109b7b30a1
+jandedobbeleer/oh-my-posh,6574,closed,False,patch-2,,2025-07-04T12:40:51Z,1,c9d82e0031509207efae780850b1bb10099b7618
+jandedobbeleer/oh-my-posh,6569,closed,True,dependabot/go_modules/src/main/minor-patch-24c752cd02,go;dependencies,2025-07-01T04:36:04Z,1,534d4c024fa2013b3177929eccfc71d312ee671f
+jandedobbeleer/oh-my-posh,6567,closed,True,next,,2025-06-30T18:34:30Z,5,6526e91c0aed61301f5ab51f97d111547a791d6f;d1bc67ab72f1260a79ac2b4ef2b2373c1f573886;5452ab15e243610b118c452367419249408e2987;8c2c03f241402cfa9930eb85d89fdb7bc4c8872c;1dfaf795dab8ad6eb8050eb4df30a224cbcbf7ac
+jandedobbeleer/oh-my-posh,6565,closed,False,main,,2025-06-29T14:14:45Z,3,4a6aa0888191a4a1f39c81d68656dddc1dd2fde9;6f1796479071fa9bf08270bb1fcd149e9c510610;9582ae78838e4db497f4370f27abb7b43eec147e
+jandedobbeleer/oh-my-posh,6562,closed,True,next,,2025-06-29T08:14:52Z,2,ca65522f211da94f56e61b356bfccd83e4598c25;5776fe03d3654e0f52fd12cd4b371d95e61913ff
+jandedobbeleer/oh-my-posh,6559,closed,True,config-inheritance,,2025-06-27T09:31:38Z,8,67de7afb4e5f92937e9ccf73a39d1c6821c91989;b87936c7e6d1585fa34c4702bf25ec18c18e291d;8cbc749263741c4577d911fda5de63e99d0bca28;4ea51451007019fd3cb58f817329f3654507aea1;0a08fdfb8006ead9ddf8e04c1951eeb377b59af4;7090764dd8a1ec7aa96abb85fc22a35ba50c30ea;c79f4031cf579dff513bcd65d878c04086ce6d5d;3253f7d90b4543d6742a3ff6b03466c50fa39b24
+jandedobbeleer/oh-my-posh,6557,closed,True,next,,2025-06-25T12:50:41Z,3,2591d463f578f1056a5d45de0b39f08d4d852238;ea420516cc2bc202aaedfb5c350d74cefd5aca9e;058d97c3e4d8091cbf2c17352100730472c59925
+jandedobbeleer/oh-my-posh,6555,closed,True,fix-msix,,2025-06-25T10:36:19Z,1,9e575280ba99611bb2c16a478bbfde0e9992051e
+jandedobbeleer/oh-my-posh,6552,closed,True,dev,,2025-06-22T04:40:35Z,1,7ca948b19abdff150aa42ac7b0f89286988b6b75
+jandedobbeleer/oh-my-posh,6549,closed,True,next,,2025-06-21T17:46:33Z,6,ae6ee8d3cc5a82063b23261939d0da55a3c416ae;cdbf48211313e7b2ea7fa53eb5ffc28b9a6b5a33;f4fd985896d1885c83663dc5f6f7f6dd56cd267a;3cfca4209d060dcf59d203805648ed57ba832397;6f3d6bf447cd8d2b792c1056e7e1817726cfdc45;32c983015ad98036bbea100bb7284f6c5b26fd36
+jandedobbeleer/oh-my-posh,6545,closed,True,next,,2025-06-17T06:26:14Z,5,47f2e5d45d445875619f293d831db59eddccc43b;abd58f46670578575e02d48a16ecb1d5056d7043;bf10aa26d07fb04f7ff691285d803f69e296b259;0c1b9191192f35854eac41f23ba60030c3974616;fb0cbbd27da281b3b3da3c0a8e8418764e58213b
+jandedobbeleer/oh-my-posh,6544,closed,False,export-image-fonts,,2025-06-16T07:14:13Z,0,
+jandedobbeleer/oh-my-posh,6542,closed,True,next,,2025-06-14T19:36:58Z,1,8eb236ecab73e8182d099dd36c34ebb3cffeae3f
+jandedobbeleer/oh-my-posh,6540,closed,True,next,,2025-06-14T16:34:25Z,1,2c0d5123b5c5b118832b37338278b0168a6ff9b4
+jandedobbeleer/oh-my-posh,6539,closed,True,next,,2025-06-14T09:57:20Z,4,5321ed6c5c6d3572f2333d98b64258915cf2e830;6a0be4e35ece25aad775d426bc2db5adcef1ec77;31544786a0298c8e56d6a9fcfcaedf3e96e86ee9;1ed3821b4fcb534dea6ff51826f66fee6b914a6d
+jandedobbeleer/oh-my-posh,6537,closed,True,dev,,2025-06-13T03:31:22Z,1,8a50336b3f6007ae8eae0b7669b576dd83946382
+jandedobbeleer/oh-my-posh,6536,closed,False,patch-2,,2025-06-12T13:04:12Z,1,be0439c96d240ab46fa6eba980db260f85d9a495
+jandedobbeleer/oh-my-posh,6534,closed,True,rjstone,,2025-06-11T08:18:25Z,1,c07a0abe0dad225d735e1b9eafb589ce84e9d5c4
+jandedobbeleer/oh-my-posh,6532,closed,False,main,,2025-06-11T07:36:51Z,2,96b0b38aac3b2768173ce571c7e7e35eca84f02d;464942668347a82d186c07fd3fb039647cd282d5
+jandedobbeleer/oh-my-posh,6531,closed,False,main,,2025-06-11T03:45:12Z,0,
+jandedobbeleer/oh-my-posh,6530,closed,True,dependabot/github_actions/main/all-6bbbf9925a,github_actions;dependencies,2025-06-11T00:10:34Z,1,dfe98ff427a03683b9e7273dd5ea76cc589fd085
+jandedobbeleer/oh-my-posh,6529,closed,True,all-contributors/add-beaualbritton,,2025-06-10T13:12:37Z,2,bac4a546e9f48d8b54e818e19ad3d9d50c349c83;0f627819aa4c99f4fa9f81ae14282685d8a57d38
+jandedobbeleer/oh-my-posh,6528,closed,True,batched-spotify-calls,,2025-06-10T05:54:05Z,2,03118d26a3e58af5cee59ece230e94019687cb37;7e565f9231dc0293895e1036e049f212c6de7963
+jandedobbeleer/oh-my-posh,6527,closed,True,all-contributors/add-plamendelchev,,2025-06-09T19:27:12Z,2,6096624e36c79ac20b24b3ee63dd6ac956fdf014;997871e180bfa70d58e6fac5cb57074def9abb1f
+jandedobbeleer/oh-my-posh,6524,closed,True,dev,,2025-06-09T02:33:43Z,1,4a226779d3626b549c0911fc1e7b3d419934eb4a
+jandedobbeleer/oh-my-posh,6521,closed,True,all-contributors/add-b-simjoo,,2025-06-08T19:59:10Z,2,f5903858177734f4336c6c72715c866c3b6c34ce;fba968c1f60ab9d4c2d27e608df07c3172485f1d
+jandedobbeleer/oh-my-posh,6520,closed,True,next,,2025-06-08T19:56:52Z,2,a63897a7c0a8e00f4b95ce9de2d9a3eab6aeb2d0;f8a1c305dc9e60c8ec40f5c1057429f0c1f9590e
+jandedobbeleer/oh-my-posh,6519,closed,True,gcp-env-vars,,2025-06-08T18:48:04Z,2,1c9ad057820c2297a1392acf29d17a124edf451c;9df7ba0c361183f2678d9d86e858c50428d1f41f
+jandedobbeleer/oh-my-posh,6518,closed,True,dev,,2025-06-08T04:06:01Z,3,2f06d3c9c401acc730d4dd119a2861378e2dab49;5a83a3ec4a02d37b4f78a0290f8068fbf721bb52;29c2119e28da8c29d2b46438693cf6043f53d718
+jandedobbeleer/oh-my-posh,6516,closed,False,patch-1,,2025-06-07T10:22:27Z,1,4468fa4f27ad7a3020b2f878acc745451fd8d96c
+jandedobbeleer/oh-my-posh,6513,closed,True,next,,2025-06-06T18:36:30Z,4,aa6756feade4888df53dd5520f9a35eb4fa00f09;a3cfadd6579247ee4586efd288e6b78ac5feb718;a1b0165064b557c94a6028f90e1e908f2dac561e;6c227397fe1ff418bb4fff2a0b11d3bf247cf584
+jandedobbeleer/oh-my-posh,6512,closed,True,freebsd_icon,,2025-06-06T13:31:23Z,2,536ab16cc0578d7249b88074cc00d94db414d04e;6dc06de8b043e042b5a5132e0fc9d04e1bae067e
+jandedobbeleer/oh-my-posh,6511,closed,True,dependabot/go_modules/src/main/minor-patch-c50821f314,go;dependencies,2025-06-06T00:29:38Z,1,54088a01623fccd5c59948a011f753af344e1056
+jandedobbeleer/oh-my-posh,6510,closed,True,next,,2025-06-04T13:56:16Z,4,0c151cb99cd298f179a6161c706b09a604512b45;cce760ab2415ce7aa41d22ec64e4b85425c2954f;0c4ec0ec41f11dcf6e856e1da7cfa726f3cb3c5e;47d61727927f8b3bf6e4602e9ce6a51978057d05
+jandedobbeleer/oh-my-posh,6506,closed,True,dev,,2025-06-03T19:40:43Z,1,5cda03cc819328cee96ab851385ab6cc538447ad
+jandedobbeleer/oh-my-posh,6505,closed,True,dev,,2025-06-03T14:27:04Z,2,aa2124813da66bd34b2c40b54be5fcc47d8f2fb3;935b4e4f3ce1abd7baa3ffb8b147e522d7296ec8
+jandedobbeleer/oh-my-posh,6504,closed,True,next,,2025-06-02T18:26:34Z,9,6eadab1c0736def8f57fdf4557601d3ac1817f15;f601a5a394b2606d59d05c112f21412bf597bcc1;671ef315858f23ec293e3de4e1a46e22b59b549e;1b3c0d9cff781ed180c59ec90396b555438c53a5;c1db516dbfdebd2383b91f15491de9081bbe19fe;53371b051cdcba1590499e1b79dc70a35880ae6f;97ffc8ea10654184bd5be860100f126e6a24b621;d399dc5e8ed37491474919b8feccb09bc34ace78;47064fbf6290e6b1144da5cad47859837c6b0e1e
+jandedobbeleer/oh-my-posh,6503,closed,True,apiruntime,,2025-06-02T08:54:05Z,1,64a815be5165064d9d02ead27ab0815a1bba8e15
+jandedobbeleer/oh-my-posh,6502,closed,True,docusaurus,,2025-06-02T08:29:15Z,1,012913baf4bf4516e0076fb432355cc9d34604ae
+jandedobbeleer/oh-my-posh,6501,closed,True,export,,2025-06-02T07:52:16Z,1,a264b94324a9f1f7c3fda869f7d3d2ec5885859d
+jandedobbeleer/oh-my-posh,6500,closed,True,properties,,2025-06-02T07:25:07Z,1,647a6abf86e795011a7df10735f2773f12b902c4
+jandedobbeleer/oh-my-posh,6499,closed,True,sidebar,,2025-06-02T06:59:16Z,1,fa49e55dfb97a3bc0da6feedf8680607af888bf3
+jandedobbeleer/oh-my-posh,6498,closed,True,bump,,2025-06-02T05:48:20Z,1,d0bb7e4a5bc197d7a9b12d1ba09ed94f0e0619e4
+jandedobbeleer/oh-my-posh,6497,closed,True,docker,,2025-06-02T04:30:13Z,1,067bfa948adb1011c0eb904055b4071f83fe3356
+jandedobbeleer/oh-my-posh,6494,closed,True,all-contributors/add-Marukome0743,,2025-06-01T15:09:47Z,2,5e5e80e62754b22ce449a517b3175809b0c4f38e;f835c5853111505efbe86ec713326cf1f4009572
+jandedobbeleer/oh-my-posh,6492,closed,True,node,,2025-06-01T00:04:48Z,2,0cdd4c3df658caf9c31b7032e3115e39c82b8723;d36d74e38beaaf4e2852e6a518556461916fa43d
+jandedobbeleer/oh-my-posh,6491,closed,True,bun,,2025-05-31T23:17:32Z,1,af338f6e42340813d8a9661426fc81ff4cdb0511
+jandedobbeleer/oh-my-posh,6490,closed,True,next,,2025-05-31T19:11:54Z,4,d45ae06bea05b6c20c2bedc334cc9a376ad3e1b9;72be5f5d2ec2bcacabc857aa4f05cfc8503b1ecd;5a54d74068a267d0725376131dfefc88a9fa7e9d;8c5fa0b584efb1edb5e5005b91523cfd1419cbd0
+jandedobbeleer/oh-my-posh,6489,closed,True,next,,2025-05-31T09:18:58Z,2,00920bde25c45782553793fa7841a4843adbb876;7c387fb86a329c58b9afba0375aae9d8d0ddc68f
+jandedobbeleer/oh-my-posh,6487,closed,True,next,,2025-05-30T08:50:24Z,1,c228c24ad85ff82f6bf1caa6b80e48130e6af6cf
+jandedobbeleer/oh-my-posh,6486,closed,True,next,,2025-05-30T05:45:15Z,5,c3295ec646cba3969cec44a13926d9d9e201dd2a;63b3edd3a1dbeef670fba8f2ec07fac9e3ef15e4;907fd60afe3c3d40ecccc0e6d44517449c3e9260;411476eb72c8ca28c51ddcd18868072c97dbec7b;3f2977564c07a87ca9ca772f5f8e7f511c92cb98
+jandedobbeleer/oh-my-posh,6483,closed,True,node,,2025-05-30T01:34:38Z,1,f088415e8116f8d162a6a06b422935505f8a43db
+jandedobbeleer/oh-my-posh,6478,closed,True,next,,2025-05-29T17:53:37Z,1,81fa1f33bfef08e4e396518f18bd9579a2eecc36
+jandedobbeleer/oh-my-posh,6477,closed,True,next,,2025-05-29T13:50:11Z,1,1fb649b02b9df52e314b9547f4bac3a947a11208
+jandedobbeleer/oh-my-posh,6475,closed,True,next,,2025-05-29T09:07:20Z,1,16c76ccecf10c6caae5be60626344a8f24981faf
+jandedobbeleer/oh-my-posh,6474,closed,True,all-contributors/add-AspectBruise09,,2025-05-29T08:49:12Z,2,6a523b392723f3556881333d8b7ca8e6754cee1b;58d7db884470df4dccb6c4affd6ba713d1416e94
+jandedobbeleer/oh-my-posh,6472,closed,True,theme/robbyrussell,,2025-05-29T02:19:38Z,1,161bfcfe6c67ddaa7356d720870fcdea9c9242b8
+jandedobbeleer/oh-my-posh,6466,closed,False,next,,2025-05-27T11:23:18Z,0,
+jandedobbeleer/oh-my-posh,6465,closed,True,all-contributors/add-mreinhardt,,2025-05-27T11:23:15Z,2,df648cf53cc36503f1704d34e21b794e81618c48;a20b296d997b9b29cd0febde872fd7235c82427d
+jandedobbeleer/oh-my-posh,6464,closed,True,all-contributors/add-Marukome0743,,2025-05-27T10:20:15Z,2,d37d481a89a89a1b2a64d7077f1c0e7a3b3bf347;0b18c5ba11ff37f3e1f3a7ec6503006559df2aed
+jandedobbeleer/oh-my-posh,6460,closed,True,next,,2025-05-24T15:49:50Z,2,8b5815c11fe4f41661d9ae7ac1da7698e50d4041;385291d1456ab6903b45481511575031f115f997
+jandedobbeleer/oh-my-posh,6459,closed,True,all-contributors/add-BusHero,,2025-05-24T15:43:43Z,2,15aa424667c20accb2e2ffebe9957a1606a75626;f45036681e8342d3785701f81825be6b3ed4d668
+jandedobbeleer/oh-my-posh,6458,closed,True,patch-1,,2025-05-24T13:39:05Z,1,ae8124911de83f6572cdc0085ad4ae977622b222
+jandedobbeleer/oh-my-posh,6453,closed,True,bun,,2025-05-22T00:34:11Z,1,eec44da2664b0a5ca83beeb4d84f6cf412c86947
+jandedobbeleer/oh-my-posh,6451,closed,True,next,,2025-05-21T09:26:48Z,3,3b8544e200d9fd77e0ab9b71d767b4c2e2957ceb;38417f9bf541ed7801c0c5f5c64d85c6eb7f06ea;c595b444f8314e306cfec9a34d2e1280e50fa075
+jandedobbeleer/oh-my-posh,6450,closed,True,all-contributors/add-kaien07,,2025-05-21T09:03:46Z,2,c147d3812ea3be4906c5eb9e1a73b5093afead92;1e240f68a7e144b0277b45d1b0de169e2d3ee269
+jandedobbeleer/oh-my-posh,6446,closed,True,all-contributors/add-player131007,,2025-05-18T13:39:51Z,2,382a2335748d872f3459932da57567342eb06ee4;2d86c654bb72bd0d2eff41c2f84f549d83ed72d0
+jandedobbeleer/oh-my-posh,6445,closed,True,main,,2025-05-17T10:12:12Z,1,f77bd123df1dbd1466045305eb9c1b01e0fb540e
+jandedobbeleer/oh-my-posh,6443,closed,False,add-kartikshankar-theme,,2025-05-16T23:49:29Z,1,b522d70f37680be1b6e920a7146f661702bb9f41
+jandedobbeleer/oh-my-posh,6438,closed,True,feat/segment-aws-region-alias,,2025-05-12T20:26:48Z,1,570875268cd1fc6d8f9674c83231407e576ffaab
+jandedobbeleer/oh-my-posh,6436,closed,True,next,,2025-05-12T06:32:21Z,3,515c10337b50e65e355f6c878c970cb3c1885348;e505b3e3455a439bba3f80d8c1bdbf3a4b7cc4b5;4ef78e5886ca47feed9689bd7f5deed6d9730343
+jandedobbeleer/oh-my-posh,6435,closed,True,all-contributors/add-raylu,,2025-05-12T06:31:20Z,2,6d06d8a8e9bb4d7b72e3b1780cb333510626cd42;a5417a818816f978603ad3d2ac751ff50b0754d8
+jandedobbeleer/oh-my-posh,6434,closed,True,ericdachen/main,,2025-05-12T04:33:49Z,1,883e41e4e4665161f55c7a5e668ceec0fde5f828
+jandedobbeleer/oh-my-posh,6433,closed,True,dev,,2025-05-12T04:02:00Z,1,05234f8f694b2c77f251983456a0237c710f6e55
+jandedobbeleer/oh-my-posh,6432,closed,False,main,,2025-05-12T00:38:30Z,2,8db87887fab08b389ccfaf64780b9b2a9af92a22;406259e0f2d55481d382a9e7851d55cef06726a6
+jandedobbeleer/oh-my-posh,6431,closed,True,fix-wsl-spotify-encoding,,2025-05-11T16:16:57Z,2,713b3641750aac0234a8e5f8e6bd303944064b66;26c2dd696dc85e5bd2f88c25b3a9cdde7798f924
+jandedobbeleer/oh-my-posh,6429,closed,False,main,,2025-05-08T22:37:05Z,3,cbfdeadab8f26eaef07cbf44d071407df962ea87;48640855545b05f9cd3232eab9099f00f61ea834;59e0f2118e4a50c4bb7829ecbe6a608bf4dc1f49
+jandedobbeleer/oh-my-posh,6428,closed,True,next,,2025-05-08T19:06:25Z,1,0726e304f651665f66a624778909be92f157abb6
+jandedobbeleer/oh-my-posh,6427,closed,True,instant-prompt,,2025-05-08T19:04:38Z,5,8ab8d86f02e13ec86739a72ce70fa9309ba884ad;244363b96567d5c806558a6794fc524fe7b31452;6fa60bf83b143fadac1aa87f5f9b683747b60703;ab8ccdeef423dd396b149a60fd9d871995e13e9d;c6a266fcf3c2452b9bd021116d11a43cb1e4bf32
+jandedobbeleer/oh-my-posh,6426,closed,True,next,,2025-05-08T12:46:02Z,1,2c1c6bdd500218a7f367dfd40237fc2c40541c66
+jandedobbeleer/oh-my-posh,6422,closed,True,dependabot/go_modules/src/main/minor-patch-cc4583ffb4,go;dependencies,2025-05-06T00:51:53Z,1,3d2d53076a4ae997739327f59f2e1349b0501d58
+jandedobbeleer/oh-my-posh,6420,closed,True,dependabot/github_actions/main/all-b5bd5a21f8,github_actions;dependencies,2025-05-05T01:00:41Z,1,1d6f7beebd649d4a3b0b43b39531c1e876135b45
+jandedobbeleer/oh-my-posh,6419,closed,True,jj,,2025-05-03T05:58:35Z,1,90cb9b7a765af5acd2737173e275f1c376bddbd6
+jandedobbeleer/oh-my-posh,6418,closed,True,next,,2025-05-02T11:20:13Z,2,0c2ba73043faa73e90102dd767b5f129e2fef155;16ede27d4a63c0439fda35d058f3e434a18f1fe8
+jandedobbeleer/oh-my-posh,6417,closed,True,next,,2025-05-02T05:38:37Z,1,8e99ee250db1b0f9f58e83b1fac241f66c042c3d
+jandedobbeleer/oh-my-posh,6416,closed,False,main,,2025-05-01T09:00:23Z,1,4feae46241e65f22e091fa02faf0c8e862b69745
+jandedobbeleer/oh-my-posh,6415,closed,True,next,,2025-04-30T08:29:10Z,7,8a90c9158c4ab15affd18277d345d2f2e1ccd17a;4413c085d8e845c941bc6f45b8a56db5355ba54a;dd8eb00cc2dee86d0f222ddb18a24b8eaeeb20e6;e109f397ca81ccb6313f56698c765173716606e0;5b49311bbbee731338d8f3d511347556163e2572;514581234c36e7dbe4215b6ee431d59305d75391;25e0aceb9b1e43707fa619361c26d6b7f16a90c8
+jandedobbeleer/oh-my-posh,6413,closed,True,dependabot/go_modules/src/main/minor-patch-846cabb0cf,go;dependencies,2025-04-30T00:36:19Z,1,29b99d0f073e2d6518268d10c47361b7a968712a
+jandedobbeleer/oh-my-posh,6410,closed,False,dependabot/go_modules/src/main/minor-patch-fc2b498127,go;dependencies,2025-04-29T01:14:55Z,1,877d155205cf1eb6ec09efab14163c8bb0d3bd58
+jandedobbeleer/oh-my-posh,6402,closed,False,main,,2025-04-25T07:48:00Z,1,99e3371c883ccbafa67368b893430fe398405717
+jandedobbeleer/oh-my-posh,6400,closed,True,dependabot/github_actions/main/all-beb19bfee9,github_actions;dependencies,2025-04-25T00:40:25Z,1,0179a3ee953f4921fbe604944d05d0582f936df3
+jandedobbeleer/oh-my-posh,6399,closed,True,all-contributors/add-0-0-1-0-1-0-1-0,,2025-04-24T13:18:43Z,2,3d02cb07083aad3fb6a2758545c81476cbc0beed;1f2961ad3496ae33da655cb0ad31318ab3d13439
+jandedobbeleer/oh-my-posh,6398,closed,True,next,,2025-04-24T13:14:28Z,4,97e77a72b71040204f3809e62f927a7a4a37a4d2;a1fbbeb8cb30e6f47f22e8e752a785f394667532;e96e5451635b18fd48a00a558e79ccc7a53981fd;4d6c88b9feff276f72aa158281643641e8db967e
+jandedobbeleer/oh-my-posh,6397,closed,True,all-contributors/add-mwiedemeyer,,2025-04-24T04:43:11Z,2,ac6ef2bb03e5d2e5dda1c7fecd418376d940a8f4;335970e3ed587ac6197c6167c35d9f1990f9baf8
+jandedobbeleer/oh-my-posh,6396,closed,True,next,,2025-04-24T04:39:16Z,2,a13fbfc3717d60147388f8c89c75eea9b997535f;4350d758fb7f1ad52dfe0aead80410a4f1c8dfdd
+jandedobbeleer/oh-my-posh,6395,closed,True,all-contributors/add-RubixDev,,2025-04-24T04:38:54Z,2,abb8937829a42ad415a014013f1b2733455567c6;17a8b9796391b6bcf29cbe3aa19d7e728f715718
+jandedobbeleer/oh-my-posh,6393,closed,True,feature/nu-job-count,,2025-04-23T17:14:48Z,1,e823439348c9c102a95d22debad6f979cb1037fd
+jandedobbeleer/oh-my-posh,6392,closed,True,all-contributors/add-OwlBurst,,2025-04-22T13:49:52Z,2,38dcf9eeb6382313001ba36dad1a11c07e3089bc;0c9488e28d196992d540ddcafb556781c7301e61
+jandedobbeleer/oh-my-posh,6391,closed,True,main,,2025-04-22T13:16:50Z,2,e2f681cd941b417ba9cc6bf65e15175f320a8bd4;158824e22bc33c37bf3d32d49f2fb810c2b4c0b7
+jandedobbeleer/oh-my-posh,6390,closed,True,patch-1,,2025-04-22T09:42:12Z,1,622ad36b1ac389f6cabbb8eb3a878b50c6453f67
+jandedobbeleer/oh-my-posh,6388,closed,False,main,,2025-04-22T04:26:47Z,1,e2f681cd941b417ba9cc6bf65e15175f320a8bd4
+jandedobbeleer/oh-my-posh,6386,closed,True,next,,2025-04-21T15:48:28Z,1,140cf969d0b86dee29bdd536c1b906be9c36c2c3
+jandedobbeleer/oh-my-posh,6382,closed,True,dependabot/github_actions/main/all-7f321800dd,github_actions;dependencies,2025-04-21T00:26:39Z,1,de48007904f04f1c8f55e206610b5a579aa51e42
+jandedobbeleer/oh-my-posh,6380,closed,True,next,,2025-04-19T20:01:33Z,1,b285617df2f45f19d4f1cdccfd6d124ee57909a2
+jandedobbeleer/oh-my-posh,6379,closed,True,all-contributors/add-lechwolowski,,2025-04-19T19:37:25Z,2,3baaa40f07a9d76b2e31e714d38d151e8404c03c;d7f4bce0464f5f79d0905a7e1b4a900efdc2c2e5
+jandedobbeleer/oh-my-posh,6377,closed,True,next,,2025-04-19T19:28:20Z,2,b978b11c81e16f93f756b80ac536498f21a0f143;05720379dd85b3c70ea66604459c775e2186e675
+jandedobbeleer/oh-my-posh,6374,closed,True,next,,2025-04-18T09:49:16Z,2,c4f3d1a36d2b1335ce3064dd25b9a1ab88825f38;ad4a8b8989ffc63c246fd53420c9a72e206e311b
+jandedobbeleer/oh-my-posh,6373,closed,True,fix/withings-correct-weight,,2025-04-17T21:52:08Z,1,c885166c0098d9f193ba9732ce61dda68306b56a
+jandedobbeleer/oh-my-posh,6371,closed,True,next,,2025-04-17T05:59:20Z,1,5b2ac88fff455425640a0a97d85ae3d7017e25bf
+jandedobbeleer/oh-my-posh,6369,closed,True,next,,2025-04-17T05:06:13Z,3,682108bb0589af88a5f53d6f4cd3ee34f6ad93bb;588cb163d08f3780b523e1c57a70bc68cd1deaac;c0e567f0e59d091b782e8a4a9c44390b5c9a6cf6
+jandedobbeleer/oh-my-posh,6368,closed,False,fvmflutter,,2025-04-17T02:41:15Z,1,ed4aa159362bc3bd544e1f78ef3761909abb7bd7
+jandedobbeleer/oh-my-posh,6366,closed,False,fish-darcula-theme,,2025-04-17T01:40:53Z,1,4709da58bb2f151f2903efa69e26254638507a58
+jandedobbeleer/oh-my-posh,6364,closed,False,takuya-goth-theme,,2025-04-15T22:15:52Z,1,03d84450ac1b861a747430bd31d98d32ed8b6736
+jandedobbeleer/oh-my-posh,6362,closed,True,dependabot/github_actions/main/all-37cd5763f6,github_actions;dependencies,2025-04-15T00:26:18Z,1,cb41af44d851a393bb161937f1f466ba0845491c
+jandedobbeleer/oh-my-posh,6357,closed,True,dependabot/go_modules/src/main/minor-patch-040ba93397,go;dependencies,2025-04-10T00:12:35Z,1,1707cf789beb26c6d46a2e8b9f13d91326ce7bec
+jandedobbeleer/oh-my-posh,6355,closed,True,all-contributors/add-raylu,,2025-04-08T05:28:39Z,2,8b4d1a5925f8b6790ad5096c015cd9aab0033294;994699b1d0fcb955e91ce5ce87d5655b43e61f41
+jandedobbeleer/oh-my-posh,6354,closed,True,themes,,2025-04-08T04:49:45Z,1,264999154bf7ce1f2e232f7f60ecab57ee6c9049
+jandedobbeleer/oh-my-posh,6353,closed,True,dependabot/go_modules/src/main/minor-patch-dc06ac1414,go;dependencies,2025-04-08T01:35:49Z,1,20b87c0f622c5404483a7f9b3e77e31f7c396b00
+jandedobbeleer/oh-my-posh,6352,closed,True,main,,2025-04-07T05:56:51Z,2,634d7b44bc4fc2cdbd8736a811d373afbb152bc9;aa1aabd6faf6e8800887c13497ac3c2926df1335
+jandedobbeleer/oh-my-posh,6351,closed,False,dependabot/go_modules/src/main/minor-patch-bfa55fe313,go;dependencies,2025-04-07T00:46:28Z,1,801e345974854859699c20de68b537b47b0241db
+jandedobbeleer/oh-my-posh,6344,closed,True,all-contributors/add-tleepa,,2025-04-03T08:20:59Z,2,d1a0d50b864eb2eb425aab071e84d43295b0cbbc;687b4b5355e4086438b7af1fc9988a60db1ee356
+jandedobbeleer/oh-my-posh,6343,closed,True,next,,2025-04-03T07:18:25Z,2,5bae7f2a8a1b0bb9dbb551d09b01ec854ab6f21c;3a8819afd59d458e822a599b1cff17c81792a8a0
+jandedobbeleer/oh-my-posh,6342,closed,True,dev,,2025-04-03T03:19:30Z,1,1020227e16c66eb3943bd588a88f1e73eaab2eb6
+jandedobbeleer/oh-my-posh,6341,closed,True,dependabot/github_actions/main/all-188647c471,github_actions;dependencies,2025-04-03T00:14:36Z,1,a864dd3dd2f71398a52ef838b8c4fc6366efb360
+jandedobbeleer/oh-my-posh,6340,closed,True,next,,2025-04-02T10:54:08Z,2,45d571837037a9212fe0c5acfdf08733ee140bdb;d5e1d939857e28d1fa983b6045b26b97e28cc63e
+jandedobbeleer/oh-my-posh,6338,closed,False,feat-az-reverse-match,,2025-04-02T07:36:10Z,2,db58a13ec8ede83b4d13054893dd6dcd528c7e47;17d8282ef6808728c17bb37a0c17ec1333ee0cb5
+jandedobbeleer/oh-my-posh,6336,closed,True,next,,2025-04-01T17:45:15Z,2,f1e856179a9ceb5362ce2da34b2372b043c6c487;791ebe50204252941fb3800de64b0f3353dca2b3
+jandedobbeleer/oh-my-posh,6330,closed,True,next,,2025-03-31T19:01:33Z,2,1a93df5ad8dfb1e3d069990b277231def9f441a5;4f1d0a8a46ef2b7a784a0d7325a34144d8166d2e
+jandedobbeleer/oh-my-posh,6328,closed,True,next,,2025-03-31T13:58:41Z,1,ed563eae03f3cbe08828a3b2c002317af7911599
+jandedobbeleer/oh-my-posh,6327,closed,True,next,,2025-03-31T08:23:58Z,1,56d626bd14933337391ca4f2a6e9139f3a32bd22
+jandedobbeleer/oh-my-posh,6326,closed,True,next,,2025-03-31T06:21:25Z,1,0263dfd90d25b636366515221d1dec5356698e54
+jandedobbeleer/oh-my-posh,6325,closed,True,dependabot/github_actions/main/all-ed7e0e2f82,github_actions;dependencies,2025-03-31T00:06:04Z,1,b036c70103033120156165125e4e7354f50363a7
+jandedobbeleer/oh-my-posh,6323,closed,True,feat/sort-schema,,2025-03-30T15:15:34Z,1,66c1b2f75cdbc7b098e0befff0073c758b388fbf
+jandedobbeleer/oh-my-posh,6322,closed,True,all-contributors/add-luisegarduno,,2025-03-30T15:07:09Z,2,95582ec8819dcfd7fcf13af763755fb0234da8b9;564c3ba7d2244b7cee0be0d33a0190535c25d152
+jandedobbeleer/oh-my-posh,6321,closed,True,next,,2025-03-30T14:55:27Z,3,2c297cd7154cc1fbef6918bb2f69cc5a96c44c58;aa0360db5b875e0cd6d711cb590b7a4b1c59fc95;77795823440a3d2e9f8f351167e10ac1e236e8bd
+jandedobbeleer/oh-my-posh,6320,closed,True,dependabot/npm_and_yarn/website/api/axios-1.8.2,javascript;dependencies,2025-03-29T20:13:46Z,1,c35a9d349b5be96474a5dd5d6c45ac5138165ce4
+jandedobbeleer/oh-my-posh,6319,closed,True,next,,2025-03-29T19:45:41Z,3,c66ba9d59367ef1708911a409f12e79cbdd329ad;c8f2178097ccdbb9f8e61cca5829252bee744445;53e3a0a25bef278db6c0b1385a32ededc7f2b516
+jandedobbeleer/oh-my-posh,6318,closed,True,next,,2025-03-29T15:51:19Z,2,373dced00899fdf23d9a298146a42ff3604e16e4;55aab591d70a2e15fb02cc9b7ba100a5636a16a7
+jandedobbeleer/oh-my-posh,6317,closed,True,next,,2025-03-28T16:27:56Z,1,e1e54727d7dfa16272e124eb351b83d96452b8b7
+jandedobbeleer/oh-my-posh,6309,closed,False,main,,2025-03-25T12:07:21Z,1,e34f84ee3f034a40711e8051bb4b192c73d22cad
+jandedobbeleer/oh-my-posh,6308,closed,True,next,,2025-03-25T07:47:34Z,2,6afd6531faa0091d5516aaa4bbb24a4971e41610;54f188e10ccb1eb2c177a42fe40240ce2b94c313
+jandedobbeleer/oh-my-posh,6307,closed,True,dependabot/github_actions/main/all-e4eb14636d,github_actions;dependencies,2025-03-25T02:45:36Z,1,0152ca6ebd675b7c17c298042787a0ce319f0434
+jandedobbeleer/oh-my-posh,6305,closed,True,next,,2025-03-23T15:35:43Z,1,2054abdb0765047d025666081a96cc697fc2bd3b
+jandedobbeleer/oh-my-posh,6303,closed,True,next,,2025-03-22T15:21:39Z,1,26930c666ded0d90ae936a110289e2a1c09206cb
+jandedobbeleer/oh-my-posh,6294,closed,True,dependabot/github_actions/main/all-aeec8888df,github_actions;dependencies,2025-03-20T00:48:53Z,1,637508737c1c173a31f1ef8cf018306e30852b18
+jandedobbeleer/oh-my-posh,6291,closed,True,securityContext,,2025-03-19T01:43:34Z,1,40dcb55eb8031e057dd53728268c17a5d6ece632
+jandedobbeleer/oh-my-posh,6290,closed,True,dependabot/github_actions/main/all-57b3552e85,github_actions;dependencies,2025-03-19T00:52:07Z,1,3485ac1466408a8a9e41d935fbeeb15fa0f052b8
+jandedobbeleer/oh-my-posh,6288,closed,False,new_theme,,2025-03-18T09:43:19Z,1,1d0cab933f471ab2c025555dd88d90ec8c7d45e2
+jandedobbeleer/oh-my-posh,6287,closed,True,next,,2025-03-18T07:46:43Z,2,beadc0936f5f91d008860c871e7603f1076e1741;4c9aeed8f4b07e7bea6ef57ddb3dfb49e38ddb54
+jandedobbeleer/oh-my-posh,6286,closed,True,dependabot/github_actions/main/all-93b3aa05e4,github_actions;dependencies,2025-03-18T00:50:47Z,1,5bfc376fefa6b7d506708655b4f5578c249adb04
+jandedobbeleer/oh-my-posh,6284,closed,True,dev,,2025-03-17T16:41:22Z,2,9a701703435c5b080a2c176cc86550cf725c4ecf;cc46e05de4b4776fb95dd73f12f9e1cb87c8c891
+jandedobbeleer/oh-my-posh,6281,closed,True,dependabot/go_modules/src/main/minor-patch-29c955af3f,go;dependencies,2025-03-17T00:53:25Z,1,5062119a3b59575cfd337a29040ba43a311b4d21
+jandedobbeleer/oh-my-posh,6275,closed,True,next,,2025-03-15T09:23:56Z,4,fb4cfecf8c8ec0ed54faa37046b19323e7a89c32;7b04a7043363a88095bc93564c18f31afd22bf1b;f6e23670f38621eda497fddb52c73cf368024be5;5882f49e260f533b5edd6d1fd444de784e77d773
+jandedobbeleer/oh-my-posh,6274,closed,True,all-contributors/add-d3v2a,,2025-03-15T09:11:58Z,2,5570d2a51ca3aed389a1889eebd3b2f8fa927f79;7a2d20ca44002403172ec7dba61947c7031fb884
+jandedobbeleer/oh-my-posh,6269,closed,True,dependabot/go_modules/src/main/minor-patch-4d5a7c9736,go;dependencies,2025-03-14T00:35:43Z,1,6870108cf506e7ffc500fddb36e600976544f347
+jandedobbeleer/oh-my-posh,6268,closed,True,fix_root_path,,2025-03-13T20:15:29Z,1,dab21eec6d0be70ebe17643505cc6263288d4092
+jandedobbeleer/oh-my-posh,6266,closed,True,next,,2025-03-13T05:45:43Z,2,629bb74a1f323a20a3db47e446d2662a0830881a;55d04236b6154efa2853f435b591eb46446c454c
+jandedobbeleer/oh-my-posh,6264,closed,False,dependabot/npm_and_yarn/website/babel/runtime-7.26.10,javascript;dependencies,2025-03-13T00:45:25Z,1,8eb93f63ecabdebe54263e285294968f27574def
+jandedobbeleer/oh-my-posh,6263,closed,False,dependabot/npm_and_yarn/website/babel/helpers-7.26.10,javascript;dependencies,2025-03-13T00:45:22Z,1,f25b1596dd942d06654883f820a8144f320251cf
+jandedobbeleer/oh-my-posh,6262,closed,False,dependabot/npm_and_yarn/website/api/axios-1.8.2,javascript;dependencies,2025-03-13T00:45:05Z,1,545d37f2c442473d396e25412035488ce867f10a
+jandedobbeleer/oh-my-posh,6261,closed,True,dependabot/github_actions/main/all-ea2f213dad,github_actions;dependencies,2025-03-13T00:39:27Z,1,031f779790da4b52914b93227d0a12b8755b5840
+jandedobbeleer/oh-my-posh,6259,closed,False,dependabot/npm_and_yarn/website/babel/runtime-corejs3-7.26.10,javascript;dependencies,2025-03-12T19:49:44Z,1,21beca66391158bab8130381d35ea60f2de739fb
+jandedobbeleer/oh-my-posh,6258,closed,True,next,,2025-03-12T08:48:19Z,1,6761b68f24b5a0e4a476156a3643c6b875576dd5
+jandedobbeleer/oh-my-posh,6255,closed,False,main,,2025-03-11T20:59:59Z,1,9207a1aa2d82edaefb6687e800629f9dd2c2760e
+jandedobbeleer/oh-my-posh,6253,closed,True,next,,2025-03-11T15:49:17Z,5,e0a7b724d513c1af685d10ab3e157d785a607336;acd2e34fd2ff13efef7835b528ae0ceeb93a8588;293fd07f783b4a884b1225843f88ff9c0f7dcbf1;b75ab9981980b45deb909a9b37fa2ed304dd6e83;5dbc158549f4bf6a539e6d8010f392902da8609e
+jandedobbeleer/oh-my-posh,6250,closed,False,dependabot/npm_and_yarn/website/prismjs-1.30.0,javascript;dependencies,2025-03-10T22:25:49Z,1,f36ce3ebee6bb00756e1c2b60307e33c4e3ac97b
+jandedobbeleer/oh-my-posh,6249,closed,True,all-contributors/add-rbleattler,,2025-03-10T07:13:40Z,2,bd7af87cf5ac928dcbbd791b352ded231f84b260;61f8122a3b1d0e7d750e8f3d50361c6468d3bb47
+jandedobbeleer/oh-my-posh,6246,closed,True,feature/update-segment-title,,2025-03-08T19:56:54Z,1,5e3fff39489b3f133073b797ab1b92436a4626fe
+jandedobbeleer/oh-my-posh,6244,closed,False,patch-1,,2025-03-08T04:24:07Z,3,110ddeac1a7e92eac151018256364a09925130cf;024920181fa77bd9bb34f60135b7b8db49916cdc;9a59a296d3a9afb97c04ce873d3364437bef71d8
+jandedobbeleer/oh-my-posh,6242,closed,True,next,,2025-03-07T16:10:08Z,3,199906e066a0b340335daddeedb3ea89198b302c;f61d940dab4c216934cacf149a71f18b4ee67b33;2682610e6ad8bcf33ff8127ffc9520fae60e5d05
+jandedobbeleer/oh-my-posh,6241,closed,True,next,,2025-03-07T09:20:00Z,3,01152c86c1505205dc0cffa049892197ca526eef;a55dd47b76889f503bf1faa6fdc42a0e0dbe42cb;228e3cc746b0c03ead5b63e224cd482625e93f9f
+jandedobbeleer/oh-my-posh,6239,closed,True,all-contributors/add-chrisant996,,2025-03-07T08:27:48Z,2,afc2aabb32c10cf93bb23362af1268178403d422;26dc45d19a7bd2333788177fd11ee81ac6527826
+jandedobbeleer/oh-my-posh,6238,closed,True,fix_lua_popen_error,,2025-03-06T22:05:34Z,1,9e9e578d7ca9cc412634dc4bed93c76b2fc5e9c3
+jandedobbeleer/oh-my-posh,6235,closed,True,all-contributors/add-tiaoxizhan,,2025-03-06T13:33:51Z,2,4ff92b08005ac993f28bb08b969d8a5b7fa74b97;f095a77f6cc98f1e3a0923c38b6137b1e04cb5c1
+jandedobbeleer/oh-my-posh,6234,closed,True,main,,2025-03-06T10:50:04Z,1,64f05097af85c342a2d8ba05036c4d43fd00934d
+jandedobbeleer/oh-my-posh,6233,closed,True,all-contributors/add-Mr-Vipi,,2025-03-06T09:21:17Z,2,b216b52380ab58a6a2e9b3cec1434436985acd61;aee778ecc7d8ef2ab6ed4240e6b863d9b36ce491
+jandedobbeleer/oh-my-posh,6232,closed,True,dependabot/go_modules/src/main/minor-patch-e1e4b60db7,go;dependencies,2025-03-06T00:41:02Z,1,70d16a5993d75adf9f990d6761b410dd7886e961
+jandedobbeleer/oh-my-posh,6228,closed,False,docs/server-mode-6124,,2025-03-05T01:15:39Z,2,8c63715041358284bde1ed3e64181e09a385f2bf;ece47e986ced90afbd7edc6ac856a4b67b9cde3d
+jandedobbeleer/oh-my-posh,6227,closed,False,main,,2025-03-05T00:54:51Z,1,8c63715041358284bde1ed3e64181e09a385f2bf
+jandedobbeleer/oh-my-posh,6226,closed,True,patch-2,,2025-03-04T23:30:01Z,1,dda8c95281f8b2fe4e2f82093900fd063e49a5a2
+jandedobbeleer/oh-my-posh,6224,closed,False,feature,,2025-03-04T10:42:37Z,1,9b0de962dd9c4f57005930e0b70d87b31d9005f6
+jandedobbeleer/oh-my-posh,6222,closed,True,next,,2025-03-04T06:41:07Z,1,5ef8065e3527a37a77482068f863741c95b289ef
+jandedobbeleer/oh-my-posh,6218,closed,True,all-contributors/add-JamesAndrewJackson13,,2025-03-03T12:52:55Z,2,d61c3b7b41749f7433f9e2a5bea833f449d007a4;1281605feca4e9cbd6bbc8bb7211fd390496bd42
+jandedobbeleer/oh-my-posh,6217,closed,True,all-contributors/add-Edu4rdSHL,,2025-03-03T11:57:10Z,2,2dcee7c63b2b2be5fb3e3330e8f89b7c41b9d459;52369bc8752ece2e4e23fceea9eb19a73b48cfbb
+jandedobbeleer/oh-my-posh,6216,closed,True,fix-memory-metric,,2025-03-03T03:37:22Z,7,ef435964a3f63ecd65677d73d0907e7cf539580d;519a1bbd309252f140916350edf07d6e70f90c9a;3c1eb253f5effa73d8693ff402f6f6cca3b097b4;3dcd2ea3ae943485a38e61196d1128153eb44e95;79952461fb4415fb1544a7bca6f372731b851525;42e4229b3a7b259ef864c2ebd1b131defd62d804;ea411361418ed64d4281d097bab8f748b8210bfa
+jandedobbeleer/oh-my-posh,6215,closed,False,main,,2025-03-02T22:16:37Z,1,3a0ffd62c23a22af5e23fd8cb02ff007bbd501a8
+jandedobbeleer/oh-my-posh,6211,closed,True,all-contributors/add-BoscoDomingo,,2025-03-01T16:32:07Z,2,444c4aa4b6369a974d132cfa86aee04938bc86a9;50b62891a9252b5a574d330daf2ce5f9b8078e50
+jandedobbeleer/oh-my-posh,6210,closed,True,all-contributors/add-mdanish-kh,,2025-03-01T16:14:44Z,2,389388f8fc5c792557e3fc6a97d75556f8748339;eda2d00eeff3b37909adb5e02d2d5123c0f46ff8
+jandedobbeleer/oh-my-posh,6209,closed,True,next,,2025-03-01T16:13:02Z,9,f5868ac9050f1e64e32ce8f4e4e071023fa4d478;be0137498a926e5f9713aba30eab0f9b1391f226;e8a8c783977545b22dee473368f60df571c40efb;ae7529f5aa7a93b90a1587b81f258d8974445304;cfcd9176b9f580980a1a413e55799804c45adbc3;8706ba6e96cfed491f76befa489471324b9b784f;7fff139d5e6a3d637140cfef4189b386da3348bb;8ba05bc4e0fdeed46a768e573098fdfc9c47ad16;c6d7b3380a5dbf35c5f2752436f8ffb3db35cae2
+jandedobbeleer/oh-my-posh,6208,closed,True,all-contributors/add-spg-iwilson,,2025-03-01T16:12:11Z,2,accc063698045e629821629d1dcc01cd8ccb13ae;a095579ff23ebcb86714e38f90902e29622e176b
+jandedobbeleer/oh-my-posh,6203,closed,False,main,,2025-02-27T23:24:45Z,1,7272d409bdbd09aa69be88f1c98550498b6623cf
+jandedobbeleer/oh-my-posh,6202,closed,True,config-convention,,2025-02-27T19:22:19Z,1,f0c091d5c0488721e36608240799099b453f68c3
+jandedobbeleer/oh-my-posh,6201,closed,False,patch-1,,2025-02-27T19:06:53Z,1,caa9ee34a5f8fa45946cc06da9165f16d9e583b7
+jandedobbeleer/oh-my-posh,6191,closed,True,dependabot/github_actions/main/actions/download-artifact-4.1.9,📦 dependencies;github_actions,2025-02-26T00:14:24Z,1,694966cd01ff55120bb4eb8d494212ee027662c6
+jandedobbeleer/oh-my-posh,6190,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.3.4,📦 dependencies;go,2025-02-26T00:12:13Z,1,43fcc4d28aba7fd8626d5d32f0f243e37bc94c75
+jandedobbeleer/oh-my-posh,6186,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.6.1,📦 dependencies;github_actions,2025-02-24T00:56:34Z,1,ac0fd45f365af0a5a63b9697d3ffac69b9aeed38
+jandedobbeleer/oh-my-posh,6178,closed,True,all-contributors/add-abhro,,2025-02-18T20:49:05Z,2,9c217191b18b8dd71cae183a9dc5c3971899a9c9;8aeeacd57a2008109c2f79e0f0ebb0dfcc4c23d8
+jandedobbeleer/oh-my-posh,6172,closed,True,dependabot/go_modules/src/main/github.com/spf13/cobra-1.9.1,📦 dependencies;go,2025-02-17T00:58:41Z,1,97b637cc324de64964cb839ed0c6784c59eac42c
+jandedobbeleer/oh-my-posh,6171,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.5.0,📦 dependencies;github_actions,2025-02-17T00:20:54Z,1,3494460033ad18bfeb2f5f5daff7c6c63bb3e52a
+jandedobbeleer/oh-my-posh,6170,closed,True,patch-1,,2025-02-16T14:40:29Z,1,034764a62d185ed8acc0d2afb823e450487357c8
+jandedobbeleer/oh-my-posh,6168,closed,True,patch-1,,2025-02-15T18:54:57Z,1,121dd90b1800d01199c9ec98fbe794bf27c50542
+jandedobbeleer/oh-my-posh,6164,closed,False,dependabot/npm_and_yarn/website/elliptic-6.6.1,📦 dependencies;javascript,2025-02-14T00:59:57Z,1,3fb84c3eb4db2a77972f6f2bbaa4e9a50a6b914f
+jandedobbeleer/oh-my-posh,6163,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.4.0,📦 dependencies;github_actions,2025-02-14T00:53:55Z,1,a346b40a26f933e505bac3eff719425b9d691658
+jandedobbeleer/oh-my-posh,6158,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.3.3,📦 dependencies;go,2025-02-12T00:30:27Z,1,69702d5763457f2cecd68a58effb26d654f3c599
+jandedobbeleer/oh-my-posh,6157,closed,True,dependabot/github_actions/main/goreleaser/goreleaser-action-6.2.1,📦 dependencies;github_actions,2025-02-12T00:07:14Z,1,e7fb3b11337487d01a19882467e27cddd54b5142
+jandedobbeleer/oh-my-posh,6156,closed,False,dependabot/npm_and_yarn/website/serialize-javascript-6.0.2,📦 dependencies;javascript,2025-02-11T00:26:36Z,1,2bc1bd0687b8ee37916a5fb41def3e2e6d2d3ef2
+jandedobbeleer/oh-my-posh,6155,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.3.2,📦 dependencies;go,2025-02-11T00:24:12Z,1,4997ef9ed8ef7a252a426aac39ace87fca7dd1f9
+jandedobbeleer/oh-my-posh,6154,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.3.2,📦 dependencies;github_actions,2025-02-11T00:20:45Z,1,3bd20a1f2956da226a1f34fa1792c7d2549739ac
+jandedobbeleer/oh-my-posh,6151,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.3.1,📦 dependencies;github_actions,2025-02-10T00:51:08Z,1,4a823a0cfc169de011cdadcb632a186dec747ccf
+jandedobbeleer/oh-my-posh,6150,closed,True,all-contributors/add-wiyco,,2025-02-09T14:30:27Z,2,de602bd51e1dd0fccf783bbc52984fa8f6bea9c1;e0fa400fcc6c8d974f325dfc1ff9605a9af805e8
+jandedobbeleer/oh-my-posh,6145,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.3.0,📦 dependencies;github_actions,2025-02-05T00:53:27Z,1,c3f98807b88c39d1c3472e222e3860151d9798fb
+jandedobbeleer/oh-my-posh,6144,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.3.0,📦 dependencies;go,2025-02-05T00:29:08Z,1,01a7f89a97773cb561cd9e743c59a7fa89aef9b7
+jandedobbeleer/oh-my-posh,6143,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.30.0,📦 dependencies;go,2025-02-05T00:29:04Z,1,8df4467c082068019d1ba93a8cd860727efb8565
+jandedobbeleer/oh-my-posh,6142,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.23.0,📦 dependencies;go,2025-02-05T00:29:02Z,1,c88177293b24a56dff50b6bba2099915af3c6cab
+jandedobbeleer/oh-my-posh,6141,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.22.0,📦 dependencies;go,2025-02-05T00:28:57Z,1,c83553c0da528ff0457df3f3076224850f8cdb98
+jandedobbeleer/oh-my-posh,6140,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.24.0,📦 dependencies;go,2025-02-05T00:28:54Z,1,7dc24b326338f9cc77bb2095cd8211d1dcd9e46d
+jandedobbeleer/oh-my-posh,6138,closed,True,feat/bun-1.2-lock-support,,2025-02-04T04:09:37Z,1,551cc3cdbd1ea39f34c5e6f63aeb62cda2bc1b0c
+jandedobbeleer/oh-my-posh,6137,closed,False,feat/bun-1.2-lock,,2025-02-04T03:14:28Z,1,035da04189bd59c68fbca5cfb084bea16ae394aa
+jandedobbeleer/oh-my-posh,6135,closed,False,My-new-Theme,,2025-02-02T00:15:10Z,1,03025a64bf6e892ca6ff3bacbfafbe894e33dfe6
+jandedobbeleer/oh-my-posh,6130,closed,True,dependabot/go_modules/src/main/github.com/spf13/pflag-1.0.6,📦 dependencies;go,2025-01-30T01:01:44Z,1,8760e371f1b12450cbc59c0b4caa6a38de407ac5
+jandedobbeleer/oh-my-posh,6129,closed,False,feature/add-git-property-to-extract-from-regex,,2025-01-29T13:55:45Z,1,34b0cdcbf4e9126b3aca8888ca1ee5d2199768dd
+jandedobbeleer/oh-my-posh,6128,closed,True,dependabot/go_modules/src/main/github.com/goccy/go-json-0.10.5,📦 dependencies;go,2025-01-29T00:07:24Z,1,2c5165d262242b051001fc50bc33a65f51ebaad9
+jandedobbeleer/oh-my-posh,6125,closed,True,dependabot/github_actions/main/actions/setup-node-4.2.0,📦 dependencies;github_actions,2025-01-28T00:38:16Z,1,77e7db19f42608f7c4931fc95e8a0074686d59ec
+jandedobbeleer/oh-my-posh,6122,closed,True,next,,2025-01-26T15:42:20Z,10,64bd60dc069caeaf434621dbd680b3d05cdf55e8;c93750ff621f1a875ad9c00987f343bb5bd3ebfa;b21d0d9939e3ac17f694cfd87757807c0392b293;0c67c1894ea1343a6e601599ad225e8b327c0173;b4ac5e27a649e8e818d4e2e817d722f965f6bba6;65ec86bec24093d0397f45ff25c0a6fd2d0581a3;609d3a279e699b99cc1e02dfed3ad8e7750cfce5;9bbb536d8245488b75233f07d961bebe6c695b5e;34d2f842677ddc632bc5920f187f1a579415331c;10e63b23b7cc3aec35e01513da1966fd277bcde1
+jandedobbeleer/oh-my-posh,6120,closed,True,fix_some_typos_2,,2025-01-26T10:35:27Z,4,e0754c2e9c3b08fdd99f1c917051ce59a0c3da2e;49b118d6cf00b3ac5d3fe6751cd45aa0537e59c2;510fe9b57f35f4caf1381f5dda1eac67ffeb033f;31e2ecb62eb1d62b8d11b9eda79ba2b84d892e12
+jandedobbeleer/oh-my-posh,6119,closed,True,all-contributors/add-vil02,,2025-01-26T10:02:53Z,2,a548e7cd8da6357c3105b55b592d0a19c79d5038;10e0a9cef40b627f4879040476ab9394ed2e6877
+jandedobbeleer/oh-my-posh,6115,closed,True,next,,2025-01-25T15:50:01Z,3,376f71ac6e0eb02458c085855b79f9e86cf7939f;528a1f8b4c8b3b0e274589f249290eb56c33489c;34907e3f39517a781eab372e26e11e0ba56bc758
+jandedobbeleer/oh-my-posh,6108,closed,True,fix_some_typos,,2025-01-20T21:01:43Z,1,23cad437fc3fedd13e7f9104a3a15b08905688b0
+jandedobbeleer/oh-my-posh,6107,closed,True,all-contributors/add-Pietrucci-Blacher,,2025-01-18T13:49:35Z,2,810b111e15b593cf1b228287af16922e0e579111;aa6a247d57b4455691cac74deab73c55768ae128
+jandedobbeleer/oh-my-posh,6105,closed,False,fix/velvet-theme-environment,,2025-01-18T02:55:46Z,1,40f4952e864e0d843fab8928eeb2d04550382368
+jandedobbeleer/oh-my-posh,6099,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.2.0,📦 dependencies;github_actions,2025-01-17T00:40:09Z,1,fe2e9444ea0ea4d9241b2989b91573c763371183
+jandedobbeleer/oh-my-posh,6096,closed,True,feat/bunfig-support,,2025-01-15T20:22:30Z,1,a611a2cc9e7a99a4348f5ff938a6fb80b97f756f
+jandedobbeleer/oh-my-posh,6092,closed,True,slices,,2025-01-13T16:51:05Z,1,bce9ce871e7f8f6c8d07a9ee2edddc79456e4daa
+jandedobbeleer/oh-my-posh,6086,closed,True,issue6085,,2025-01-10T03:10:54Z,1,6095a68e5e76b1a4dbcb70361cf929d34aa8291d
+jandedobbeleer/oh-my-posh,6084,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.6.0,📦 dependencies;github_actions,2025-01-10T00:34:08Z,1,f69d5494dec1fc60d71ad3f21db7382e650b6e44
+jandedobbeleer/oh-my-posh,6081,closed,False,patch-1,,2025-01-08T06:25:07Z,1,90585862309409a5e3f496b155de915bd83de669
+jandedobbeleer/oh-my-posh,6080,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.2.1,📦 dependencies;github_actions,2025-01-08T00:42:13Z,1,d5203115759f1d7ea81314e192d75cf0e955f7eb
+jandedobbeleer/oh-my-posh,6079,closed,True,dependabot/go_modules/src/main/github.com/ConradIrwin/font-0.2.1,📦 dependencies;go,2025-01-08T00:17:39Z,1,64feb3256b608775b902711765ba59529c24e684
+jandedobbeleer/oh-my-posh,6077,closed,True,beta,,2025-01-07T07:39:45Z,4,7e465b14b815e1d68370916cfcc6b647f9f6990b;76263b40f6be241e8efe3db14fd8583ebf7e64ba;bf11a92adc89630dd22e81a3cb57e3dc2708bea2;8fcd0678efd050f00e7794b5ec64d2b66dac624b
+jandedobbeleer/oh-my-posh,6076,closed,True,dependabot/go_modules/src/main/github.com/ConradIrwin/font-0.2.0,📦 dependencies;go,2025-01-07T00:14:22Z,1,81a5d45b37459238d35d5622f39a0bc92df5571a
+jandedobbeleer/oh-my-posh,6074,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.29.0,📦 dependencies;go,2025-01-06T00:37:47Z,1,ee175fe2713782f27700ba30944551490ae92e7c
+jandedobbeleer/oh-my-posh,6072,closed,False,main,,2025-01-05T18:33:44Z,1,35359f0cfc4c40d3dd589d3deac195769300baa9
+jandedobbeleer/oh-my-posh,6069,closed,False,main,,2025-01-03T17:57:47Z,3,3e90d45aab03b1612849c3e0585c207b028f30e4;34cc5b6480e332224ca02c3c0cdbae37d2746407;e2da5572b91ab46f5306e585e28b9e349c60f069
+jandedobbeleer/oh-my-posh,6063,closed,True,all-contributors/add-TristanLeclair,,2025-01-01T21:53:01Z,2,cd9c3096d712a901a2178119258813a88892767c;86f4ece73ca3716598d09c5a058b8a556d7da530
+jandedobbeleer/oh-my-posh,6062,closed,True,fix-typo,,2025-01-01T20:29:57Z,1,886539646bed8ed31c17eb81c56fa13094852c96
+jandedobbeleer/oh-my-posh,6057,closed,True,feat/nim-vlang-segments,,2024-12-28T18:18:54Z,4,aeecc4fcdd49363f642d4ff836346571c63494b4;91fbec79c1b5ff95ba5bb0ba622679f3e4e5a4b5;c0f0b9bd941f67ddb50c0933f0aa0fb8ff55c143;14a684ad84001f8db95507df857d32e2c25228d4
+jandedobbeleer/oh-my-posh,6055,closed,False,main,,2024-12-26T11:10:24Z,1,21965ed7514c1c11e58c6bcdc09467ebb92ba246
+jandedobbeleer/oh-my-posh,6054,closed,True,dependabot/github_actions/main/helm/kind-action-1.12.0,📦 dependencies;github_actions,2024-12-25T00:51:47Z,1,911272a697134bd4742c6fcba95e5bfd536587fd
+jandedobbeleer/oh-my-posh,6049,closed,True,beta,,2024-12-22T19:43:23Z,4,e9adf493e27e5d41ce62b908dbdf8da1b19557d5;d9229f666cb749959cfc0ee2aff72a74859bcbbe;52e00916c4785e5073c23c67ee7ef40f9b66b0c3;3f9256ed8350ff2aedfa3238a47838709e26ec06
+jandedobbeleer/oh-my-posh,6048,closed,True,all-contributors/add-HypheX,,2024-12-22T19:37:22Z,2,64351757c640c9cbe9eb79dd0a22514f7a231d0d;787747404d1228f8b6be2b86d61eabd97a5a4e5e
+jandedobbeleer/oh-my-posh,6047,closed,True,sunday-brunch,,2024-12-22T19:28:35Z,1,30c914f65cc81ee1d3dfd3892293ac479112bbff
+jandedobbeleer/oh-my-posh,6045,closed,True,sunday-brunch,,2024-12-22T16:29:19Z,3,1027f0652524c10121dff6e3c841940959c06b72;add3501020a48c62498d009dfd9bb22c82eec1ed;d74f00ab2b8d74dddb98cbd684614b10c2d38122
+jandedobbeleer/oh-my-posh,6040,closed,True,editor,,2024-12-20T08:06:43Z,1,2fbffe6df88735dab0010facdac8477dd4ed82cf
+jandedobbeleer/oh-my-posh,6039,closed,True,font-install-windows,,2024-12-19T19:34:37Z,1,7d7869b2faa323a39b81ef354be31dc0fee5e983
+jandedobbeleer/oh-my-posh,6036,closed,False,vite,,2024-12-18T20:30:02Z,4,7983e2a98dd33d247f8d2fec98e7ffd50f2dbb8f;dd17e63dba2a3bf69615c1d8ff5959c259af75b1;4d2b4c729210811e5525df9b57ab26ae1111d66c;d7e9ec561483264f48b3cb443e457835a311531e
+jandedobbeleer/oh-my-posh,6035,closed,False,main,,2024-12-18T19:42:24Z,2,8a456f2ce5fd683a992faa839350c6963908b941;5146d03e2867d351c9dfa0b9a5cc6db1713d4a13
+jandedobbeleer/oh-my-posh,6034,closed,True,font-install-windows,,2024-12-18T14:23:43Z,2,37d97b8318ee9f78284931c7b372893050ff41ce;376a9c2987fc856788c29056bba6a02b8ab8dff2
+jandedobbeleer/oh-my-posh,6033,closed,True,patch-1,,2024-12-18T10:14:25Z,1,de60ba184c3fa10c1418920e04aecc5e514bbd6f
+jandedobbeleer/oh-my-posh,6032,closed,False,patch-1,,2024-12-18T09:47:16Z,1,9e2a91761c8978e35cadbdd73132154b9096c55d
+jandedobbeleer/oh-my-posh,6031,closed,True,all-contributors/add-heaths,,2024-12-18T07:55:53Z,2,644cbf5c7eceba108a2884ddccce33211b9d5217;193dd19c96308edcb9a769cda35330d977cb00f7
+jandedobbeleer/oh-my-posh,6030,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.5.0,📦 dependencies;github_actions,2024-12-18T00:16:07Z,1,e48f587638ac71001824e83bf0b4b302192123a8
+jandedobbeleer/oh-my-posh,6029,closed,True,font-install-windows,,2024-12-17T11:03:57Z,1,d4c6c2e59ebb0d855a5a2020c5ddf773c96bebcb
+jandedobbeleer/oh-my-posh,6026,closed,True,dependabot/github_actions/main/helm/kind-action-1.11.0,📦 dependencies;github_actions,2024-12-17T01:03:40Z,1,ad7ee5d57d431024739a34a9683f6a735a26dbf1
+jandedobbeleer/oh-my-posh,6021,closed,True,font-install-windows,,2024-12-16T05:52:56Z,1,a9a8dcd4f2c120deed189a865ce4c55de779a99e
+jandedobbeleer/oh-my-posh,6017,closed,True,rollback-action-gh-release-210,,2024-12-14T22:30:45Z,1,d1f383aa73a0fb7296c59fb364cc489d47c2c4a8
+jandedobbeleer/oh-my-posh,6014,closed,True,issue6012,,2024-12-14T19:38:50Z,1,962e2ea1b79fb10a8adaefaef04038546e6b98e9
+jandedobbeleer/oh-my-posh,6013,closed,True,all-contributors/add-pashagolub,,2024-12-14T15:11:17Z,2,a0af6904b1118105eda42b4e3f64814c06827075;84a2db067676ab833b5a927b458c640af7cd36fa
+jandedobbeleer/oh-my-posh,6009,closed,True,weekend,,2024-12-14T07:43:19Z,5,9c741cab1a5e42fea4c52188ebeeb786b6a080e7;63b339a29c738dde566f1bd513e7e87dbf1a9771;01e03d5a81a72f6367d6812e96578b5c8fdef266;1970188fd94d4e6e6f8edbf88d477da73f61df36;d1a2657e9451f06c501797cc7bef86a5e8a0cae9
+jandedobbeleer/oh-my-posh,6008,closed,False,patch-1,,2024-12-13T03:23:32Z,1,bda2b19b4db7c2ebfed7faa36f7c88bd68bc204b
+jandedobbeleer/oh-my-posh,6007,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.9,📦 dependencies;github_actions,2024-12-13T00:41:16Z,1,7515f6e24ea8ca5190f226be6c1dfe3f98e79a07
+jandedobbeleer/oh-my-posh,6006,closed,True,dependabot/go_modules/src/main/github.com/goccy/go-json-0.10.4,📦 dependencies;go,2024-12-13T00:08:26Z,1,1ba520d6566c1f091ab95d11b237c3981c6fcc13
+jandedobbeleer/oh-my-posh,6005,closed,True,patch-1,,2024-12-12T15:18:38Z,1,062ef0c9c77b50a9583c2c17b94c80b6e7119b18
+jandedobbeleer/oh-my-posh,6001,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.2.0,📦 dependencies;github_actions,2024-12-12T00:56:25Z,1,85d2be23f529f86eb90382cec4be0ff90babb725
+jandedobbeleer/oh-my-posh,6000,closed,True,dependabot/go_modules/src/golang.org/x/crypto-0.31.0,📦 dependencies;go,2024-12-12T00:23:19Z,1,eb0964ab243acdab073cea5841d7e8dd070c620b
+jandedobbeleer/oh-my-posh,5994,closed,False,dependabot/npm_and_yarn/website/nanoid-3.3.8,📦 dependencies;javascript,2024-12-11T01:07:30Z,1,b5f7e3c66d788008e0f7411210cc9251cdcdcc92
+jandedobbeleer/oh-my-posh,5993,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.7,📦 dependencies;github_actions,2024-12-11T01:00:36Z,1,169d19ee77968faa9f84bb00a86437f3ef087446
+jandedobbeleer/oh-my-posh,5990,open,False,main,,2024-12-10T00:39:54Z,3,b37e6964df439f0f4428f19e09c61caaa98a714f;581c06220b33b570b5ead815d80f10808f77f882;32c939f343fe5f890a89e6059e24678f74f9fd6c
+jandedobbeleer/oh-my-posh,5989,closed,True,dependabot/go_modules/src/main/github.com/gookit/goutil-0.6.18,📦 dependencies;go,2024-12-10T00:17:09Z,1,91dfbeffc724bc1200d9c7db019354ade1521d12
+jandedobbeleer/oh-my-posh,5987,closed,False,distrobox-segment,,2024-12-08T23:11:09Z,1,6633293910518b2924917b1abd7fbfc7c566534d
+jandedobbeleer/oh-my-posh,5984,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.28.0,📦 dependencies;go,2024-12-06T00:56:26Z,1,a72992f38f823a3cd908dcb591b7931fa7a1d840
+jandedobbeleer/oh-my-posh,5983,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.21.0,📦 dependencies;go,2024-12-06T00:56:19Z,1,4424824be08e585cf4e3fff1e27bd4e45fec7494
+jandedobbeleer/oh-my-posh,5982,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.23.0,📦 dependencies;go,2024-12-06T00:56:14Z,1,d19ce539c0530d7e826eab59c5e928dc20aa18a3
+jandedobbeleer/oh-my-posh,5980,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.6,📦 dependencies;github_actions,2024-12-04T00:16:13Z,1,5be03770120c02fecef7d0020e9930a53e6c8f57
+jandedobbeleer/oh-my-posh,5976,closed,True,upgrade-source,,2024-12-01T19:46:11Z,2,fd9f896aa2c0877aa68c6a0cffaa69febac496f2;1930f98fa74a0d9940ef13b5f8d5cc01b87a8848
+jandedobbeleer/oh-my-posh,5975,open,False,main,,2024-12-01T19:05:27Z,1,d0f604a7760edbced10a96926d4092b983082284
+jandedobbeleer/oh-my-posh,5972,closed,True,next,,2024-12-01T16:58:11Z,1,11723fb31765fb4ebeb445b205115a9abef715ed
+jandedobbeleer/oh-my-posh,5971,closed,True,next,,2024-12-01T16:32:55Z,3,a9924a0ac8839ca66933f8c2ebc273306b246f5c;0fed8fa4b4eeac335551423ecc6e8050dab60120;0019a5e95d71c5292c97f15f5e72dcc7d4a56004
+jandedobbeleer/oh-my-posh,5965,closed,True,next,,2024-11-30T16:52:02Z,2,a295d26fbcf91b0a75760d278c86f604e98d5da2;09ca8f59181427f36b13a46332dc647256403835
+jandedobbeleer/oh-my-posh,5964,closed,True,all-contributors/add-Pietrucci-Blacher,,2024-11-30T10:23:22Z,2,6266d97b40692f62362cacf94fc9ec3e941f659c;d66f5a9d9f52c31d7357fc838df45eea746189d0
+jandedobbeleer/oh-my-posh,5963,closed,True,next,,2024-11-30T10:18:25Z,4,724e76d533f0e3eb4983562c8421ffaf75b2d384;fd3333e5dd176ae64c7e0df43a9dc7dad445b4ba;f528bca0acc4d5aaa79c890d9b8d42bf00347999;e123c6f50e1c32e7431b5f0340fcf61da227378a
+jandedobbeleer/oh-my-posh,5960,closed,True,fix/segments-sort,,2024-11-30T00:00:41Z,1,981a4ee112b16c24be573eebe2960cf93aee084a
+jandedobbeleer/oh-my-posh,5958,closed,True,dependabot/github_actions/main/TriPSs/conventional-changelog-action-6.0.0,📦 dependencies;github_actions,2024-11-29T00:49:02Z,1,1b955281e76d7f23ce6696b870d3a3f147984248
+jandedobbeleer/oh-my-posh,5956,closed,True,all-contributors/add-dusktreader,,2024-11-28T18:45:38Z,2,5d4f0b9e23e14115d56cab54374db6dcdad0c980;6bb9edf1c2c501bb879ee284a6293e99b375eb3d
+jandedobbeleer/oh-my-posh,5954,closed,True,next,,2024-11-28T09:28:15Z,2,be875e098ca5ecd5139cc32b1e85cf590f1eaf95;da5b6125702fd7e230e274502e6e556374d4f8b2
+jandedobbeleer/oh-my-posh,5953,closed,True,dusktreader/feat-block-fill-template,,2024-11-28T05:31:24Z,1,3ff23407e6d1f4c590beb7cfa842382b12264db1
+jandedobbeleer/oh-my-posh,5949,closed,True,next,,2024-11-26T19:37:52Z,1,35e62ebdc08623261296d00cafccd4845080c277
+jandedobbeleer/oh-my-posh,5948,closed,True,next,,2024-11-26T18:48:14Z,2,4069736251838da60876bb3b367912b064da8ccd;1187dda9134eb26fcc2318aee4a1065dd0e353df
+jandedobbeleer/oh-my-posh,5939,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.2.4,📦 dependencies;go,2024-11-26T00:26:31Z,1,5c2e8f15b866b1bfbd08e4580afe8505864c0c43
+jandedobbeleer/oh-my-posh,5935,closed,True,next,,2024-11-25T19:26:54Z,3,d88a11314a991f8a5dc13212d6d52ee9626f4fe6;b61ae144db31aefa2162c3a097ed7b7c5fa34a36;f51492c6974da531cfa8f7a438abe0b9ff7cbe79
+jandedobbeleer/oh-my-posh,5932,closed,True,next,,2024-11-25T07:46:00Z,1,6eb5064b5f21edeef10f8662a72420d699897983
+jandedobbeleer/oh-my-posh,5931,closed,True,dependabot/go_modules/src/main/github.com/stretchr/testify-1.10.0,📦 dependencies;go,2024-11-25T00:29:04Z,1,8389b8ee00824419095b8dbe6d70cfe5d3c8b20c
+jandedobbeleer/oh-my-posh,5930,closed,True,tauri-svelte-fix,,2024-11-24T16:27:18Z,1,daa07cc6929fe7d23247966b42b4d0259e9a595b
+jandedobbeleer/oh-my-posh,5929,closed,True,next,,2024-11-24T13:23:32Z,11,9e9ac0884f599ad4eb143d837619aeb157879c65;f74812df20f60f512f81e32c105f808fb0c2eac2;ce70bfddc189c9b087d4279fbadabf24de6d73f1;859eeb8ded2ff197d6661d96e5da1a19c6a456a5;bafe0719680fa25002ecf38006393fc87612a83d;f621d020e3aa7d7219e2d63a4d1cb59289bf6eb6;de2515026e68afe4410a156b91072b7827aec1b2;2ad88631de048d91ff486f504a37dd9c4f5e0950;8e090ff6805e961d67af80357bb3100e07a2e8f3;4a459579b9da9c64d266b2241caaf3d43a36c143;50c2c831b805d31d5e3cd9749fb18c4b75d93406
+jandedobbeleer/oh-my-posh,5927,closed,True,all-contributors/add-Hampter,,2024-11-24T09:07:44Z,2,3562b0693688be16c4de4c97bf057e8d75b7f69a;35be0c788fdddf56392df652cb994174d5eaa54d
+jandedobbeleer/oh-my-posh,5926,closed,True,all-contributors/add-Silzinc,,2024-11-24T08:51:48Z,2,f6a8a57bd421c12c7b4af7f0d8a75d887ac3427c;d798fc41bb2b06c4e50f5848a14309cfbdf9fa4b
+jandedobbeleer/oh-my-posh,5925,closed,True,next,,2024-11-24T07:56:52Z,3,ecea79d5c0e83a3b1fcbc7252b034a0c23c4d918;07e1c8dbd0d9b21ce069052815e227738dabd520;77e5f33f7b42f2a924eaccea36e7d2a6061c9a28
+jandedobbeleer/oh-my-posh,5924,closed,True,windows-msi,,2024-11-23T21:54:07Z,1,7d15827fd623909a9977ee820e44c120ca8db88c
+jandedobbeleer/oh-my-posh,5923,closed,True,windows-msi,,2024-11-23T20:50:21Z,1,d05c1b02ebd07c34818ef4df87af826a82591ff8
+jandedobbeleer/oh-my-posh,5922,closed,True,windows-msi,,2024-11-23T08:53:40Z,1,5ba39f31107af278b5209cafd09f5a1d451fefe6
+jandedobbeleer/oh-my-posh,5921,closed,True,fortran-support,,2024-11-22T18:45:54Z,1,32fe88837f48ca871b67dfa982357be2ee6d5372
+jandedobbeleer/oh-my-posh,5916,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.5,📦 dependencies;github_actions,2024-11-21T00:09:30Z,1,e15c86439631c395862589b8ca8dfcdaa6dcb628
+jandedobbeleer/oh-my-posh,5915,closed,True,tauri-svelte,,2024-11-20T22:08:11Z,1,2ced75ece30086581b1aa711c5042e4616ac187a
+jandedobbeleer/oh-my-posh,5914,closed,True,multiple,,2024-11-20T05:58:54Z,1,3ba6df7b63a51342566b072f9b75bdb2730c0fb1
+jandedobbeleer/oh-my-posh,5913,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.2.3,📦 dependencies;go,2024-11-20T00:33:18Z,1,84eefd54205aefe7789590f4b55184b279ec2238
+jandedobbeleer/oh-my-posh,5912,closed,False,dependabot/npm_and_yarn/website/cross-spawn-7.0.6,📦 dependencies;javascript,2024-11-19T23:22:33Z,1,3baeaf117870d7edfb2b06d98cfb786c3c5d7782
+jandedobbeleer/oh-my-posh,5910,closed,True,all-contributors/add-vshulcz,,2024-11-19T13:40:06Z,2,d7f3f9b5fb29660ee071c6bca0a12ea8344bb37d;dc5d18bfd09911e52fb6d5b885c05e1bf1f9f902
+jandedobbeleer/oh-my-posh,5908,closed,False,main,,2024-11-19T06:38:23Z,3,b800cff857925a329d9262c29ac15c59b5466bc7;451ec651ad58454895487d450ff068662c2e5f36;99a45ba6b732aa17900145af309ce7c497f7dd06
+jandedobbeleer/oh-my-posh,5906,closed,True,improve-test-structure,,2024-11-18T20:39:14Z,2,57e74e6f3bb4294a7e77c313f984575640f86dce;dfc48198cfe494377156546f8fe796a89ed0b3ed
+jandedobbeleer/oh-my-posh,5904,closed,True,dependabot/go_modules/src/main/github.com/hashicorp/hcl/v2-2.23.0,📦 dependencies;go,2024-11-18T01:04:09Z,1,fe67c1901a731e11ed674e82fdab4d9c4b9d1f25
+jandedobbeleer/oh-my-posh,5900,closed,True,issues,,2024-11-17T10:28:11Z,2,10087caaefdf6e84894ce2b642ac571834d38cec;04d4dc46a2777613cec6421c4cb0d0ad656a1b28
+jandedobbeleer/oh-my-posh,5897,closed,False,dependabot/npm_and_yarn/website/cross-spawn-7.0.5,📦 dependencies;javascript,2024-11-16T13:08:30Z,2,1026c0d7e7baac52e6d7477d048e2f94dc2c4290;b2ae2df583137193f0c13827dfbd523f5c2769a7
+jandedobbeleer/oh-my-posh,5894,closed,True,fix/react-segment,,2024-11-15T16:54:30Z,1,99a7e0df162f1f362f2ded52b42bc94717f23074
+jandedobbeleer/oh-my-posh,5891,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.4,📦 dependencies;github_actions,2024-11-15T00:20:54Z,1,a428f99f1e1969f293cef9d2cf70c5c2b93f2ece
+jandedobbeleer/oh-my-posh,5890,closed,True,clean-debug,,2024-11-14T19:30:55Z,2,1cbefb1ce4a44d36b480b271fb3031c12ab92da5;6903642142b30c511a114825887b6614abc94b16
+jandedobbeleer/oh-my-posh,5887,closed,True,all-contributors/add-eelispeltola,,2024-11-14T15:30:20Z,2,a352907ea3cc703e8b6d0a434f70f5326e27bafe;dcf499f646bdc46e8fd0572732c83d20439a5813
+jandedobbeleer/oh-my-posh,5886,closed,True,patch-1,,2024-11-14T13:31:17Z,1,f32fe6c6ba0bb8cdfa2e034b87913c1b478e4bfe
+jandedobbeleer/oh-my-posh,5884,closed,True,clean-debug,,2024-11-14T08:39:24Z,3,91b1eadd990d139d920eeeea2736d93ce43a0acf;9606c0e942ba1ae2cb5ca153d88d0cb48510fe4b;ae324997316a745b6f013a98d98fcdfa1093c123
+jandedobbeleer/oh-my-posh,5881,closed,True,debug,,2024-11-13T16:13:07Z,2,f51e4a25ff22bcdef87283353f4d976cd7274278;f36a2505f4a45b3d7e6798720663e8ba54154cbe
+jandedobbeleer/oh-my-posh,5877,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.2.2,📦 dependencies;go,2024-11-13T00:53:18Z,1,2e38c7f15d5e65c38ca6f44182c8bd51bee4739a
+jandedobbeleer/oh-my-posh,5876,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.3,📦 dependencies;github_actions,2024-11-13T00:49:23Z,1,87baa046589ba608e51bd3977cf11455f7b2c2c8
+jandedobbeleer/oh-my-posh,5873,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.1.0,📦 dependencies;github_actions,2024-11-12T00:41:11Z,1,ff10c885a45703561ec8498b085f1870e249a441
+jandedobbeleer/oh-my-posh,5872,closed,True,minor,,2024-11-11T16:23:58Z,3,b465ecd173a5849da06bd2b93870f531cdda965e;c9c5295444f6d4b2fa97ae0b570f5d17f220ce54;bd30fa805cec951078637f2941f9b8e6830c2afe
+jandedobbeleer/oh-my-posh,5870,closed,True,update-docs-schema,,2024-11-11T09:46:24Z,4,63456a4eb7e9b724f6e89ff3a77bdb305b60fea2;eab40ff25590f4716a825da8e3d40b4e62436f29;8ed6797eca3b641b813876ff5cf7285f47a6ecbf;5ff1b3e20e467e0710700d14455923cabc72ad4b
+jandedobbeleer/oh-my-posh,5869,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.1,📦 dependencies;github_actions,2024-11-11T00:25:31Z,1,bb92abe961f195e17b007cb3af2ee5c57357bed9
+jandedobbeleer/oh-my-posh,5868,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.2.1,📦 dependencies;go,2024-11-11T00:19:43Z,1,41f2a5e125dc8085bef54fa6d8c755e737cdef9a
+jandedobbeleer/oh-my-posh,5865,closed,True,dev,,2024-11-10T16:39:19Z,2,6969505697ef32a4e614494bf75859930b3dc069;c2c1bb83af7d794ff309f569ee9385f4bb08490b
+jandedobbeleer/oh-my-posh,5864,closed,True,next,,2024-11-09T10:38:57Z,1,ee636c1021c86292452feea81f2d95cf1a496a53
+jandedobbeleer/oh-my-posh,5863,closed,True,next,,2024-11-08T20:38:05Z,1,f292434c6638b9f2c393ac6c0858a831137adc01
+jandedobbeleer/oh-my-posh,5861,closed,True,next,,2024-11-08T15:24:47Z,2,4c0654fcb6e158d6d37995a19abc29ff686a0d9e;62bc2935aa1b9450c59152dfe1ce0981163ac29f
+jandedobbeleer/oh-my-posh,5860,closed,True,fix-schema,,2024-11-08T13:11:26Z,1,9194a188bdefc2fc55fe6903adad937ab84583be
+jandedobbeleer/oh-my-posh,5859,closed,True,next,,2024-11-08T11:11:34Z,2,a42849fba3c1305288ec4defcf5b2b464dd24f5a;94e78957ac6c06fad21077d6d463d7da58332ca5
+jandedobbeleer/oh-my-posh,5854,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.22.0,📦 dependencies;go,2024-11-08T00:44:17Z,1,059caa3029496a97bee18ae751b7c6c9272c7268
+jandedobbeleer/oh-my-posh,5853,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.22.0,📦 dependencies;go,2024-11-08T00:44:13Z,1,df0c9a492763a495e5bfe7c4d64c119e0b868650
+jandedobbeleer/oh-my-posh,5852,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.27.0,📦 dependencies;go,2024-11-08T00:44:10Z,1,feec1358568cda93f2624ea12d1b5e7866edde6b
+jandedobbeleer/oh-my-posh,5851,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.20.0,📦 dependencies;go,2024-11-08T00:44:05Z,1,b21e435d7ae64c1ea0b7ffda40840a58a9658957
+jandedobbeleer/oh-my-posh,5850,closed,True,dependabot/github_actions/main/goreleaser/goreleaser-action-6.1.0,📦 dependencies;github_actions,2024-11-08T00:40:58Z,1,705dc3775b5b7673d5c3fb51c0c2f8b758e790f0
+jandedobbeleer/oh-my-posh,5849,closed,True,all-contributors/add-ernstc,,2024-11-07T15:33:04Z,2,a94205b95867b2f31885daf89615dcf1a8c0edb7;b24ccf3ed26df87f33374b9e3066038422bc8922
+jandedobbeleer/oh-my-posh,5846,closed,True,dev,,2024-11-07T13:56:27Z,3,51b78fde00197c974a7006f0a1751c6966766d81;03d34c77b0deae5a5ee9cf52277e614a167f1ee2;0e7a10fdbf26dbfdcfd1b6ea9e13c1d6d2600fca
+jandedobbeleer/oh-my-posh,5845,closed,True,ernstc/main,,2024-11-07T12:56:05Z,4,8892c279c9c826240d04fab22c1b8888e114c97b;e8f47b92bd942003f57994cb2854aa6277bd89b1;c96db5613366dcceddbcd8fa419f1679b85a2e71;09a3f6af9ed443907bf584ded80d892c5813e69f
+jandedobbeleer/oh-my-posh,5844,closed,True,next,,2024-11-07T10:43:41Z,5,8f438fe7ada169d9872423c72b084b22727f42ba;59632860c139a3fd27a96781fed513886be4a234;da21e54f7d1bc6a532cfa1bef2a34cf9521035ee;534b54f39b9d76b09a708dd4a5239cf08e1d0a99;46a21d05448ca88bd8de877cc3b0422a881d71a6
+jandedobbeleer/oh-my-posh,5843,closed,True,all-contributors/add-00ll00,,2024-11-07T10:43:05Z,2,b8d2e2ad0eb6ffce504377b8c8195ec1bbce6351;c91a3d207054ceef5f3fe7d53c63676e824ddc41
+jandedobbeleer/oh-my-posh,5842,closed,True,feature/json-api-segment,,2024-11-07T09:23:56Z,1,9212d3cb0d3b2492bdf302193032506c37ee3ad0
+jandedobbeleer/oh-my-posh,5841,closed,True,fix-v24,,2024-11-07T07:43:34Z,1,0bb8669b150e1ee4017a59f19239271eb744ef59
+jandedobbeleer/oh-my-posh,5839,closed,True,dev,,2024-11-07T03:11:05Z,3,2a3ca1af1cd93f46fdf9d4879b29fba1bd5929f9;df0fc22e39cbf72065ce79bb67f8e7ff1409ac23;21def375d125d3a3a7b374b62e46de7d4676c599
+jandedobbeleer/oh-my-posh,5838,closed,False,dependabot/npm_and_yarn/website/multi-9f37c16f8f,📦 dependencies;javascript,2024-11-07T00:55:38Z,1,4b9949edb35a74c6a9f05ee7636eb84de6022546
+jandedobbeleer/oh-my-posh,5837,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.2.0,📦 dependencies;go,2024-11-07T00:49:42Z,1,7e626e1b44ded885e4dca30b6144953b13a27a3b
+jandedobbeleer/oh-my-posh,5835,closed,False,main,,2024-11-06T23:43:20Z,6,3ebf00a6bc32d80dafa9ae01cdbbc7449fddb850;0fe2155cbef97cf8672a05f5c699d270bca6a8d4;bd37c7dc6aae584b273ca4a2cfe12c81d36df7cf;03d773ab59459f0f32d8589dc141ff7268c585ff;0b42140e3797517525b49035ae80917885f933fa;c601790d17ed75d35fdb0c27e146b7cdfbb600eb
+jandedobbeleer/oh-my-posh,5833,closed,True,fix-v24,,2024-11-06T16:04:23Z,2,cf7966acbac020420fa4af269e62e1fcacb52183;a88457436e5a695cda30bc147c2ac2e2b4121daf
+jandedobbeleer/oh-my-posh,5828,closed,False,main,,2024-11-06T08:05:55Z,1,621db8b2cfb90885588b1ee51c4cd867532669bf
+jandedobbeleer/oh-my-posh,5824,closed,True,feat-support-zig,,2024-11-06T03:21:08Z,1,18071e3bd45104cdc1dd655cc74cc02e115628b2
+jandedobbeleer/oh-my-posh,5820,closed,True,fix-v24,,2024-11-05T20:03:57Z,2,323e32aa02896eeed4a0b9e98ef997f5d88d9207;50d40581641681250ee7558087ffadd5dbe4ca6c
+jandedobbeleer/oh-my-posh,5819,closed,True,dev,,2024-11-05T16:40:34Z,3,29e797b3b82f2d3b11ec80916f6ccb7ebfed9f98;6fb5a5d61df35f7d4beab49638b0f1f3cbebdb78;d90dc86a72968444f676c0a7fade2a4336d4d53a
+jandedobbeleer/oh-my-posh,5817,closed,True,fix-v24,,2024-11-05T11:47:56Z,2,f8e94d9da3d90fdb6a9e5b34e178a35238fdb371;dabb2a51e0328601e558a7f8b1412cbb3215c031
+jandedobbeleer/oh-my-posh,5815,closed,True,fix-v24,,2024-11-05T07:22:18Z,1,0b94b9b13b28591eab6586556c227f746363c952
+jandedobbeleer/oh-my-posh,5810,closed,True,dependabot/github_actions/main/actions/setup-node-4.1.0,📦 dependencies;github_actions,2024-11-05T00:07:28Z,1,b13a3272f249b6a1530edbec1b0f2bcd652cc03f
+jandedobbeleer/oh-my-posh,5808,closed,True,fix-v24,,2024-11-04T17:51:56Z,3,be56675b4a53c0585b2461bcadee9282769719f6;923e19addfcbcb4650b226d4d1bc8bd1c74746d5;4bd5adee4ea08698b33c38431ab816815ba5983d
+jandedobbeleer/oh-my-posh,5807,closed,True,fix-v24,,2024-11-04T17:37:17Z,1,a43f61bc6f64300380ae31e144c51d7f44fc52b6
+jandedobbeleer/oh-my-posh,5803,closed,True,fix-v24,,2024-11-04T15:43:27Z,1,45c7bf3f5908d9f0a70635f9f35865570001b5b2
+jandedobbeleer/oh-my-posh,5802,closed,True,fix-v24,,2024-11-04T13:45:15Z,1,15cb4c37e73fe3a8a123ede1ad716c9246cb5271
+jandedobbeleer/oh-my-posh,5801,closed,True,fix-v24,,2024-11-04T12:59:41Z,3,4ba270729784ac6448a668863e03009f0af9ca6c;c702a5b584b08b8af249d524ae33ad5d524ce00c;50ba15a915e3db6f8bb34861a06abc78ff1a25b3
+jandedobbeleer/oh-my-posh,5800,closed,True,fix-v24,,2024-11-04T12:18:35Z,3,4deae776614513d14312bc9a1a792e619e0cba51;0adcf36fb65d1bd9d5fda07e44a0ede11727f2b8;c77c13e36c3ab398aa298fbe709f684feee12e5f
+jandedobbeleer/oh-my-posh,5795,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-1.0.0,📦 dependencies;go,2024-11-01T00:52:11Z,1,fd6c88404aee2ca79fe89613e985fc4ae9e4b401
+jandedobbeleer/oh-my-posh,5794,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.0.9,📦 dependencies;github_actions,2024-11-01T00:08:55Z,1,9b66d4cf3fb8e6959f956d9553f199359d8dcff2
+jandedobbeleer/oh-my-posh,5793,closed,False,dependabot/npm_and_yarn/website/elliptic-6.6.0,📦 dependencies;javascript,2024-10-31T02:24:28Z,1,ff0d6c68d0a334897ae9dc1692d060a4c46bc5cd
+jandedobbeleer/oh-my-posh,5778,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.1.2,📦 dependencies;go,2024-10-25T00:48:55Z,1,d35018a6c0d18783ec428d6899c0c9c7d32a72fd
+jandedobbeleer/oh-my-posh,5777,closed,True,dependabot/github_actions/main/actions/setup-go-5.1.0,📦 dependencies;github_actions,2024-10-25T00:44:49Z,1,9ec1cbe1401ce7f803fa849e82ecbf07e3c7e704
+jandedobbeleer/oh-my-posh,5776,closed,True,dependabot/github_actions/main/actions/setup-node-4.1.0,📦 dependencies;github_actions,2024-10-25T00:44:45Z,1,a6b1a4598d417b4c6e816cd8636f8699625b0457
+jandedobbeleer/oh-my-posh,5775,closed,True,dependabot/github_actions/main/TriPSs/conventional-changelog-action-5.4.0,📦 dependencies;github_actions,2024-10-25T00:44:42Z,1,274edb839a78ffd27f1278473ef85051b4201ca1
+jandedobbeleer/oh-my-posh,5774,closed,True,dependabot/github_actions/main/actions/checkout-4.2.2,📦 dependencies;github_actions,2024-10-24T01:02:58Z,1,ba5d70264181ab7916d7ac9b81bc0f901d97dd23
+jandedobbeleer/oh-my-posh,5772,closed,True,dev,,2024-10-23T12:36:20Z,1,e9d9d19301c973968ca07759870385a7342fcfba
+jandedobbeleer/oh-my-posh,5771,closed,False,dependabot/npm_and_yarn/website/http-proxy-middleware-2.0.7,📦 dependencies;javascript,2024-10-23T01:05:42Z,1,0c560f0fb35d3a55f7367795843ee616b7fe9e6f
+jandedobbeleer/oh-my-posh,5770,closed,True,dependabot/github_actions/main/github/codeql-action-3.27.0,📦 dependencies;github_actions,2024-10-23T01:03:02Z,1,eaa2945b7cd96efaf7387ea342ea61d27de956f5
+jandedobbeleer/oh-my-posh,5769,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-0.13.1,📦 dependencies;go,2024-10-23T00:58:11Z,1,e1d8e8c0a721c5c5082c2f2c2e83a1c9f4a68428
+jandedobbeleer/oh-my-posh,5767,closed,False,main,,2024-10-23T00:51:25Z,1,7250aedb9b8c7929a89441703678b6664145dabc
+jandedobbeleer/oh-my-posh,5765,closed,True,all-contributors/add-oleksbabieiev,,2024-10-22T18:46:37Z,2,1b9b2778db84e1ccfaf6c6e0a6dee5c5f92834ee;039998994b278643ce2c3254c38b0e07153ea68c
+jandedobbeleer/oh-my-posh,5763,closed,True,project-segment-dart,,2024-10-22T17:49:38Z,1,5baeddcf01cedd41455d8af700b2eb712972adf2
+jandedobbeleer/oh-my-posh,5757,closed,True,project-segment-mojo,,2024-10-19T14:31:27Z,2,b33bece301f1c2f1e3026468e647d3df84eb8113;6634a5334b72cabb44befb8c8d2f4a6b59783709
+jandedobbeleer/oh-my-posh,5756,closed,True,mojo-segment,,2024-10-19T12:23:49Z,1,5a9b70ada2395e4872facc103f4a7fcbd81a75ba
+jandedobbeleer/oh-my-posh,5747,closed,True,main,,2024-10-15T16:29:17Z,3,79ad47becd73634a9cd325043e7ea563bee4bf11;3576436e178f3f4d340e0763b58f294c6e0b45b0;7e0204b1e1c1eac8e4164eb0f726a442bfadecac
+jandedobbeleer/oh-my-posh,5746,closed,False,mojo-segment,,2024-10-15T06:24:57Z,23,d9f1a767272c105977b87ecc058b8c9a4793c03b;99be0d9ed5d7b3e700e9cb973ccfb8050f1d6def;88c890028466d0c48bcb0b5df0e984c6a65392b1;17b97f3de4785e2352ad71311eb8f72c882c2456;0a44da9a7ac34b810142e994206076df3e170797;68a61ad725291de251ef0dc72ef058e7c3648576;8c3b3629047993fca28ee535dc8ad2dc76c83276;3d65085419b25916d0766c7bbe4199ecea7be9a8;ce70a7e513e1b7ca71f20bd6690263c6cb285433;c2b5fffa86a80441ab5e49d47b3fc62e684f258a;786d014dc4ade614090bab520d00778639045d2e;c26a7e77c8703f5ebbd34c3151378931cb189f0e;ecb2f4e248385323a71b25624927653850964693;7cd5903d7bebfa1ad9734f84c26924a41367226e;e55e1b73e81176809a106450fc65d8b6ea296105;54a013c3a3941a4532b583c4ef7f9be26a1c5c61;83fdc60e2c7a4edf64f2076ab80c48b93e8d731c;3835ad740c00065cce630c68382fb4c3a25280af;a57d98bf3abab29ee08d8737e983dfa2ebab896d;ba33b780f7962f26f9e00507ff3d1733d39929a8;447504b55480b95f0d2a88b99bf70ac705b701ec;f4f13b9d25794cb1d2f32814bc7a86fd4c9b204f;4d52c0658a9f1e6272c1fcf4b8b55120be153bc1
+jandedobbeleer/oh-my-posh,5745,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.13,📦 dependencies;github_actions,2024-10-15T00:40:56Z,1,e16b3e72e0f0bc8d67eb6c9d1a027ccebb260bb5
+jandedobbeleer/oh-my-posh,5743,closed,True,issues,,2024-10-14T11:39:42Z,1,0d3d6e45401c1731e1729af02858251ff8f4e503
+jandedobbeleer/oh-my-posh,5740,closed,True,issues,,2024-10-13T10:49:10Z,2,8e13ce36b3d6f1c02e2afb605d8bad3e4a81914d;f2ce6bf8ec0eb06c59175d9e2f29adcbe5ba5e89
+jandedobbeleer/oh-my-posh,5739,closed,True,issues,,2024-10-13T08:23:00Z,1,5ce69904ad782e8d23f8a8d2ffbaf8cbc4be21d2
+jandedobbeleer/oh-my-posh,5737,closed,True,all-contributors/add-AntoninRuan,,2024-10-11T19:38:17Z,2,9ff9a339b16aa3cc13440eb148dd75937bec0fd7;1fac3d880feabf11ef2b8f5ac56fcac1009e13db
+jandedobbeleer/oh-my-posh,5736,closed,True,all-contributors/add-devxpain,,2024-10-11T19:25:13Z,2,9b08fabdfe886dafdb11a0822ff4101d25fe2e12;3e2951250367f45bb3da5955d065141b20f5c23e
+jandedobbeleer/oh-my-posh,5735,closed,True,issues,,2024-10-11T18:58:35Z,1,342045764b46be16e20c3550d57229b0707ab97e
+jandedobbeleer/oh-my-posh,5733,closed,True,main,,2024-10-11T11:34:23Z,1,d356c22f9cbb799449d6946bd5c936ada8c3551f
+jandedobbeleer/oh-my-posh,5729,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.4.3,📦 dependencies;github_actions,2024-10-10T00:46:24Z,1,b0e7411e3b02ef52e908049d6288d6f9068b3397
+jandedobbeleer/oh-my-posh,5728,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.4.2,📦 dependencies;github_actions,2024-10-09T01:03:27Z,1,ff604bf7af0bf39a4d6545868c4df34c66183428
+jandedobbeleer/oh-my-posh,5726,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.4.1,📦 dependencies;github_actions,2024-10-08T00:20:07Z,1,2b8c47ae08177cbc5baa6ddf172538b0ee2ea329
+jandedobbeleer/oh-my-posh,5725,closed,True,dependabot/github_actions/main/actions/checkout-4.2.1,📦 dependencies;github_actions,2024-10-08T00:20:03Z,1,99cea32784950195fc833805f1f640d577c8201e
+jandedobbeleer/oh-my-posh,5724,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.12,📦 dependencies;github_actions,2024-10-08T00:19:58Z,1,b1053a10af4c047d51a74274e7f5dc15f16abdea
+jandedobbeleer/oh-my-posh,5720,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.21.0,📦 dependencies;go,2024-10-07T00:58:52Z,1,4858419561a4810b35e4c781a2ee5b84e3cbf6c4
+jandedobbeleer/oh-my-posh,5719,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.26.0,📦 dependencies;go,2024-10-07T00:58:50Z,1,bdd5b23f3cdc258abab9a29cc3f3a76fc5b0b340
+jandedobbeleer/oh-my-posh,5718,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.19.0,📦 dependencies;go,2024-10-07T00:58:44Z,1,4cf1e8c267d0cbf7e6e8f7957160bf3742bb28fd
+jandedobbeleer/oh-my-posh,5716,closed,True,main,,2024-10-06T08:31:57Z,2,eb7a3716c21188cbae0665c620dbddb52a818411;f0bbc9550deae77f21a10ec4ba8cf0bb9685b19f
+jandedobbeleer/oh-my-posh,5715,closed,True,dev,,2024-10-05T17:22:32Z,1,e088aa736801b0a2d5fadbbc984697daeb7b9256
+jandedobbeleer/oh-my-posh,5714,closed,True,issues,,2024-10-05T11:19:17Z,2,b514c6e5418f08f387ce775f038bad4982989398;581fb0a18a8e42d68d22feb27491a49d71fa9a87
+jandedobbeleer/oh-my-posh,5710,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.11,📦 dependencies;github_actions,2024-10-04T00:27:47Z,1,32779cf5016c7abb50ea6e22fbd7f820bb2a7796
+jandedobbeleer/oh-my-posh,5709,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.1.1,📦 dependencies;github_actions,2024-10-04T00:27:28Z,1,7245c9120bcbcab6e811fed0a40c8dff1253155c
+jandedobbeleer/oh-my-posh,5707,closed,True,dependabot/go_modules/src/main/github.com/gookit/goutil-0.6.17,📦 dependencies;go,2024-10-03T00:11:07Z,1,7dc5b1b12de14f50bc9b236d4f200f9e944763c6
+jandedobbeleer/oh-my-posh,5702,closed,True,patch-1,,2024-10-01T19:26:51Z,1,854c29aab9a99fd901c7c356ff261e6010e9e8f5
+jandedobbeleer/oh-my-posh,5700,closed,True,ftcs-marks-zsh,,2024-10-01T06:25:23Z,1,4c6b84d73d83b48d641717c30b9c3cb06281014a
+jandedobbeleer/oh-my-posh,5699,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.10,📦 dependencies;github_actions,2024-10-01T01:09:17Z,1,c864fea54fdba5f260a091e8cd393db5a5cd1a4f
+jandedobbeleer/oh-my-posh,5696,closed,True,fossil,,2024-09-30T13:38:17Z,1,0ae334feefc2330076da4e09f549250a049bce88
+jandedobbeleer/oh-my-posh,5688,closed,True,all-contributors/add-trajano,,2024-09-29T09:14:32Z,2,1d02d1da48259be38821c1b567e84fdc8913a0fa;9438d9c3515ad73edf1ade3136169de52a4d1ac7
+jandedobbeleer/oh-my-posh,5687,closed,True,fossil,,2024-09-29T09:08:38Z,1,cb0733bb8129c5de478048abe050a0f9538005e5
+jandedobbeleer/oh-my-posh,5686,closed,True,beta,,2024-09-29T08:19:23Z,35,c9c5e2f64212ef585f5b9d5862a51ad333ccd314;815ef5984339b8650a2c39fc5774591a4cce5ebe;1719f2b5b21bccc3cb7af5438368751075f64572;d73c4fcd11e561ed9be5d910324fed6eb62f553a;be36a489c4af2650c260f83782cb493fd9b29784;4c79be5d6060d2af997bdef4790b4585aa56f086;37ec74ff7e89789f1108d3ff61f93d29cdf42453;1c7cd510e0b8c6edad2bd69b96e43548b7e2f357;f4666863d54a1f8f8aebc4db6174a63aadc62de8;81055063e34d0cd58dd9ed361aa14aeca0d664bc;4b90dd178a443326d50b111e3bb0d87657228bbf;2dffde6c06b6fc0545be6b121e9071a05b43cb10;a6eaa6e9c3e86e578525b930716225a015186063;85185c37515c5aa09f30b52bb2ff24b6650a5f6c;1041a6020825a72f792d4a9dbed10d3505a71c7e;5e85a9189a248fee4dafe77201efbce12886a622;3ba3424226cb7ef38c836d95785eabb1f9a2293f;19ac211e8212b569f5f1ed8dbb4216baebac9bf1;ac5f56ddb00894280d0b0e3236279addcf854e85;aba7b48d4fa965ba9fbaabf443bb017421377d88;69742096bf83c7c00ce153e41764c6d27d503f37;5c3e9f1dce7c9a3ee835f480601ecab9d9f3f26b;8412bbc0bd96fef6f2509d0072e2dc944be7c5c8;605b213a281ff5105eee009de650d22e123e4e29;9e3d48df8657bc28d676be54b1d5f04be7a8033d;a8962f5498cdda32487cf1be7c8ee8f21fced5e6;541a26d414f720c9d445ccdda5d56f0333b13f39;3fa7b82d6acde3d968336103b6c632269e2e8f19;79d66edb7d469e878b4f3ae6696478565ff0cd07;063bc92397734618924bd00b360c2ee7efc4cc74;f5d80c6f85badfc214550951d20a345c3473119f;7abb706ddf656a455043f946e04069c3b64798de;a20d0e96c85ab41293cbf5ba7c749c7a8fbd2a20;7e62c7cf3bfa7f9116811ba600c1c6af69261998;58d7f323e9a5e50eee21d11cedc8e0e89bfbd713
+jandedobbeleer/oh-my-posh,5682,closed,True,all-contributors/add-ilaumjd,,2024-09-26T17:53:34Z,2,c5baf1a7a26d2a15fc6012cec2f11177752a5495;a8863517ab93b0088bac2ad7ed091720c41262b8
+jandedobbeleer/oh-my-posh,5681,closed,True,swift-add-podfile,,2024-09-26T14:52:41Z,1,2aa8763c732e3a733534d4ec548af36926a2a25f
+jandedobbeleer/oh-my-posh,5680,closed,False,contrib,,2024-09-26T09:25:03Z,1,fcf55bfe68e9a11a81ecb1cef12b6720eb8312f9
+jandedobbeleer/oh-my-posh,5675,closed,True,dependabot/github_actions/main/actions/checkout-4.2.0,📦 dependencies;github_actions,2024-09-26T00:22:30Z,1,b4e933e1b273a298e6c05c9706b5216d06f8017d
+jandedobbeleer/oh-my-posh,5674,closed,False,patch-1,,2024-09-25T23:37:10Z,1,7efad3be5afc252ed3f44b652b6aa37d299eb05f
+jandedobbeleer/oh-my-posh,5664,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.9,📦 dependencies;github_actions,2024-09-25T00:04:51Z,1,db535b1d85941778a9756fb20faa42c7d06cd555
+jandedobbeleer/oh-my-posh,5658,closed,True,patch-1,,2024-09-23T14:30:18Z,6,729f76b540dc7b2ba9bc555beacfe5730ecbeaf5;95263bbc2be669e0d83ce57f16f5527a950425ce;f8429a85659f4356bafcacc137a4c8cf03437b15;bfb9c1a1cfa91d628fae579bf8a7eaad62a8695a;6ae6f3107a64fc27dd14cd0bd3d513f91254054f;2f3857f1e33545fe2bed8a6eeb9f1bad19356ff1
+jandedobbeleer/oh-my-posh,5657,closed,True,dev,,2024-09-23T12:37:31Z,1,cd1f9f0f8c1c0f9dc2fc3309b2a52bc61235074d
+jandedobbeleer/oh-my-posh,5654,closed,True,all-contributors/add-garysassano,,2024-09-22T07:02:46Z,2,feb9bd519098804847d7c887334245c539cde7e4;375827e520f58969ec9f8bb665c1ea9b0a7e473f
+jandedobbeleer/oh-my-posh,5649,closed,True,all-contributors/add-oliviaBahr,,2024-09-20T06:46:56Z,2,322f8057ee50ae1a94fc7503e4f77b6957b76120;1bba7c949e80728f9a499f2854e4cbc6c616ac33
+jandedobbeleer/oh-my-posh,5648,closed,True,fix-toggle,,2024-09-20T06:35:38Z,1,42b304e61d9b0b97d52fa8372b65197568783276
+jandedobbeleer/oh-my-posh,5646,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.8,📦 dependencies;github_actions,2024-09-20T00:42:52Z,1,7236cea9fdee7e448b7290be6180fdb63b732480
+jandedobbeleer/oh-my-posh,5645,closed,True,dependabot/github_actions/main/actions/setup-node-4.0.4,📦 dependencies;github_actions,2024-09-20T00:42:45Z,1,cdb8081e64844a38c9e27228ae2b8c676e2f67f0
+jandedobbeleer/oh-my-posh,5644,closed,True,Random-Template,,2024-09-19T19:31:08Z,4,b8475c9c5eef57424a8cd857c6470a7d47978498;0def4d82b278d5dbb3624662f5906a9936393541;4dd10ed10ee73b3f249eb333c66bae0e12b7d264;526dba6737ca63ad107f7de61410f46e07a047d7
+jandedobbeleer/oh-my-posh,5643,closed,True,fix-toggle,,2024-09-19T14:29:11Z,1,994a303220e6bfdb7332a7342c8e3148cc6f2857
+jandedobbeleer/oh-my-posh,5639,closed,True,dev,,2024-09-19T07:04:32Z,1,a5c681773158c07b15cb3cf93c39f03612fbbb8f
+jandedobbeleer/oh-my-posh,5638,closed,True,dependabot/github_actions/main/azure/login-2.2.0,📦 dependencies;github_actions,2024-09-19T00:20:19Z,1,edb3a840707f2d1a9797517851c8b42fe2e6887c
+jandedobbeleer/oh-my-posh,5634,closed,True,patch-1,,2024-09-18T05:50:32Z,2,b7adf4d55c8e6129655d16892af4a5c7edfa715e;dee457683f36a51ddc7220f8428df1b78dec4f6b
+jandedobbeleer/oh-my-posh,5633,closed,False,jsonc,,2024-09-18T02:58:20Z,1,dd4e3e259949e1d3ec4c19da263838bc407bdb4e
+jandedobbeleer/oh-my-posh,5631,closed,True,badge,,2024-09-17T17:51:16Z,4,a587d69bf679e4f9ab5c3fbb72491fde043ba169;512d0ade83f8a71ce0f06fca416e0aec429f1d3f;4bce6b346183f1102bbe15557a981e8132426f5f;d0200b567e97109df0c531b818c4e221c0e77365
+jandedobbeleer/oh-my-posh,5630,closed,False,main,,2024-09-17T15:15:44Z,2,659dd177851a0927ab4fbdb03c3c734169103924;d41258ba6160d66e8d868bc06067f427eefe008f
+jandedobbeleer/oh-my-posh,5626,closed,True,faq,,2024-09-17T00:25:26Z,1,966fc6c2cc747dcf037e3aabea295f82600be97d
+jandedobbeleer/oh-my-posh,5624,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.7,📦 dependencies;github_actions,2024-09-16T00:29:16Z,1,86e8f373685d5c00a106778c92cc979b643e7e8c
+jandedobbeleer/oh-my-posh,5623,closed,True,commitlint,,2024-09-15T21:35:29Z,5,4f76d7e49a69ad0003443a89f135929353035d6e;b2e8c80bd192d85e07937233da2d44f97b73912a;f33d592cf8e408325d8a488234c7018b00d4bd58;9fc042859884fb515f1e2a705f010ec3bda98280;31f90628514662e0587901b21148545a8502847a
+jandedobbeleer/oh-my-posh,5622,closed,False,pr-templ,,2024-09-15T13:41:19Z,8,544179e2dcf2ede0682db822d48db77c414344dd;a2845ef6fbc0bda5b4c023add6f960866ebd2d88;2d42bbc73318342efd372e031ad326a6bfbeda72;05e491b641baeda3c0d5d41d3ed99d9efac85328;8440de01b5d5c7509d02d0db63a46d1803287eaf;a58ea665554341bc9eb48bb0415882c61ecfd280;7868db55ba5585150232b3894f19b5ce1c0b380d;71d58aca548c207082f935e19f4ec0354219596d
+jandedobbeleer/oh-my-posh,5614,closed,True,dev,,2024-09-14T08:46:19Z,7,45c32ffe7965a8d2d96252047f36a587f7ec8286;7874a658a76faa122c78a71d1c44b999cd8ce330;c4e104fd116531650a9919b44caa97e1fab36e28;5e7730a35a943581a5007e3e6c1775458a38631f;65ad1527ceed1700aab5ac0d660e95a6ee27a30e;bfbe3368c1a47e666f679d0244001000af3e6973;ddfd36f325c7a6a52af6b803654247391672a024
+jandedobbeleer/oh-my-posh,5613,closed,False,dev-000x,,2024-09-14T08:37:52Z,1,6b2c406472c3bc0caa6b9b19b0cf1bc87d1ad8e2
+jandedobbeleer/oh-my-posh,5608,closed,True,fix-pwsh,,2024-09-12T18:09:20Z,1,594a26165dbb6193aaa09e721b294a44abbbb16e
+jandedobbeleer/oh-my-posh,5607,closed,True,all-contributors/add-ClxUne09,,2024-09-12T04:52:43Z,2,ff100d8d23ff4a6e902daecd3f89419a302745db;c4b1bc0049bb34b5f093f196237bd649a4bc5924
+jandedobbeleer/oh-my-posh,5606,closed,False,dependabot/npm_and_yarn/website/express-4.21.0,📦 dependencies;javascript,2024-09-12T01:12:19Z,1,19e82da7a7b969fef0dc7e2ff1b2d770bef5db8d
+jandedobbeleer/oh-my-posh,5605,closed,False,dependabot/npm_and_yarn/website/multi-cf87d80143,📦 dependencies;javascript,2024-09-12T01:12:14Z,1,d29a5dbdf97dda62b161f8133105f99a369b75b8
+jandedobbeleer/oh-my-posh,5604,closed,False,dependabot/npm_and_yarn/website/multi-d66d039ac5,📦 dependencies;javascript,2024-09-12T01:12:13Z,1,11c17fd71f9570427d5ed8c728ee3e41b319b5cf
+jandedobbeleer/oh-my-posh,5603,closed,False,dependabot/npm_and_yarn/website/multi-9423f4c335,📦 dependencies;javascript,2024-09-12T01:12:12Z,1,d1fcf41395f1b7672eb061ee4679a426c21d8610
+jandedobbeleer/oh-my-posh,5602,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.1.1,📦 dependencies;go,2024-09-12T01:05:31Z,1,8f45000a394d8577ad602be1d3ec30b8cbc71b26
+jandedobbeleer/oh-my-posh,5599,closed,True,all-contributors/add-mgrubb,,2024-09-10T18:55:05Z,2,b5441dc4a4fd91d39743ee2fec0aa7f8bce508c9;0c276649de6fa78621d94d7b890a4d8403559490
+jandedobbeleer/oh-my-posh,5598,closed,True,fix/python-display-mode-doc,,2024-09-10T18:43:46Z,1,f3d35b1ef12ad12440fb2fb60074821e0251120a
+jandedobbeleer/oh-my-posh,5597,closed,True,time,,2024-09-10T16:10:14Z,3,fe63a2ca7b5037b240e84aaa0d2742234dfb6b44;a39016f030171eab09e3ba2ae493b939804cddf3;5880e3126d019e8f7e63998328cc143cb8f8f32a
+jandedobbeleer/oh-my-posh,5594,closed,True,all-contributors/add-kizivat,,2024-09-09T16:54:07Z,2,5e11b45c0ae32cd5bedee1cbdc332aae1685d130;2d6504e53c98af9ef34e1c9137a18e1e0dac5806
+jandedobbeleer/oh-my-posh,5593,closed,True,circular-shifting,,2024-09-09T15:46:51Z,1,78ceaff79987a1761d3ae0dae2bdfc145ee7323d
+jandedobbeleer/oh-my-posh,5592,closed,True,main,,2024-09-09T13:55:05Z,2,60f71fb9c71aa34a5864c412d4206fc724e687fc;489dcef4078290dc13925d373c741be014dbd6af
+jandedobbeleer/oh-my-posh,5591,closed,True,emojis,,2024-09-09T05:28:25Z,1,f12abe8857d5b7caf408be44290b305bba571e34
+jandedobbeleer/oh-my-posh,5590,closed,True,vscode-ext,,2024-09-09T03:09:42Z,1,f39513acf098650aba005a5a54867f28c8997eb5
+jandedobbeleer/oh-my-posh,5589,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbles-0.20.0,📦 dependencies;go,2024-09-09T00:55:05Z,1,e9ef60e65e636c8897babafa9416ba3ea2b5ddc6
+jandedobbeleer/oh-my-posh,5588,closed,True,favicons,,2024-09-08T15:56:39Z,6,2db1db4d78e6a0d14f7d8896b7e686bf309bbea9;ffa0cc5345378c455a3ab5d6b5c1873dc149d848;c4722fca02a8e3f1d9f076e474f6971ffdb6ca0b;c2f678809262872c4fcfbbd73bdf14435d323113;8dc62fae2adabf1533436b9ea235eb39adff2b77;6b397993940074a279ce7e1e258f75cc7432fc5a
+jandedobbeleer/oh-my-posh,5585,closed,True,upgrade-docs,,2024-09-08T09:28:06Z,1,d67fac4e5cadedfbdf91d38ac463619afe48b90b
+jandedobbeleer/oh-my-posh,5583,closed,True,all-contributors/add-hsnabszhdn,,2024-09-08T07:31:09Z,2,ac9ee290fc55b60de1048188a6410edbdef58608;151a45e6356f4b011b18e3bc02707dd4112c4458
+jandedobbeleer/oh-my-posh,5581,closed,True,azure-devops-ssh,,2024-09-07T21:49:59Z,1,e2d100366f8da3ba9063d438600877060528d8b6
+jandedobbeleer/oh-my-posh,5580,closed,True,azure-devops,,2024-09-07T20:21:51Z,1,dc5bab80a77549cae46dfbe56a30e34c2114baf0
+jandedobbeleer/oh-my-posh,5579,closed,True,all-contributors/add-rocketraman,,2024-09-07T20:09:10Z,2,3e76a1c43248b8c25c0c98d05edcc02c3a0c611d;ef3ea1bdd87e32238cb1c944a8474a15de402c2b
+jandedobbeleer/oh-my-posh,5570,closed,False,main,,2024-09-05T18:29:33Z,4,8b21e619f0e45d4e21ca8b4fd95b91d8eca75414;accd37c2a51cd56bd45c2aba928236447bbae26e;044dbb0b4da195e71a1e5ee1ff010ff435b0094e;2572f89fb2a3532cf24d9f395c3ae04224aeaa27
+jandedobbeleer/oh-my-posh,5569,closed,True,rg/dir-nav-faq,,2024-09-05T12:19:54Z,1,69266c73dac18309f2155ae7e7eef8dca2740283
+jandedobbeleer/oh-my-posh,5566,closed,True,go-url,,2024-09-05T00:57:51Z,2,f6045708d14e25dd1b4e183987e46a28f429aeac;0a31be3361410ae999d4be65192a00afd4d0d6f4
+jandedobbeleer/oh-my-posh,5565,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.20.0,📦 dependencies;go,2024-09-05T00:32:12Z,1,8c7ca4a4f8a0938f36d35104b1faa4efad4fbd7f
+jandedobbeleer/oh-my-posh,5564,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.25.0,📦 dependencies;go,2024-09-05T00:32:04Z,1,e09713971d860946c11addbe935a9ff108b49530
+jandedobbeleer/oh-my-posh,5563,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.21.0,📦 dependencies;go,2024-09-05T00:31:57Z,1,0dee4ee7822ba03a6d11cecd822e24c9e3e0dc47
+jandedobbeleer/oh-my-posh,5562,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.18.0,📦 dependencies;go,2024-09-05T00:31:48Z,1,11284b364f5aa07f3a3632c01947308789b12994
+jandedobbeleer/oh-my-posh,5554,closed,False,favicons,,2024-09-03T03:05:59Z,4,7fc1a18be87da436bba3837fd6c8a17c2f43d497;f3cb96111812cce23057306c813da6677e9cbb35;e636f6c4897d01045c491be0edade412b1e62e8f;c76877acbe26082a8a77184b260ffd3faf75e1a4
+jandedobbeleer/oh-my-posh,5553,closed,True,navbar,,2024-09-02T23:17:13Z,4,b9b89d9ec2b091dcd46f1a2c6adb17657f0f58cf;2805dc7e4ae2703ab38f6b62c4adf1a7e749d20d;f262d4d83ee67275cf14516a8fa34496289a6a2f;88071d4d1cd4c5fd6f550bd5059e2b78cddf6c04
+jandedobbeleer/oh-my-posh,5552,closed,False,main,,2024-09-02T21:19:04Z,3,dfc83acf2866cb484b995a66412e107ff85d880d;0e211759674a1c23d6bd573ea917e13761738d28;1e676f68e1d1fb95ed0479c5ca41e5a21faaf5fb
+jandedobbeleer/oh-my-posh,5550,closed,True,various,,2024-09-02T10:40:54Z,5,343c22b0c5222801329f670d187bc9be2f67e12d;66731dd82c56a88558d87f0cd13081aa5a48894f;2a75a5738530d84f96a6f86eb4da711d01b6f830;24d422104a15ecdabec3a1ce1d5288e34a205ac1;ce849db82b5319dcf915eeab8a6096938f2db873
+jandedobbeleer/oh-my-posh,5548,closed,False,main,,2024-09-02T06:00:26Z,0,
+jandedobbeleer/oh-my-posh,5547,closed,True,fix-elvish,,2024-09-02T03:11:13Z,1,dba6d440241e1b1051e7646d0c2a2ed3c51ddff9
+jandedobbeleer/oh-my-posh,5546,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.1.0,📦 dependencies;go,2024-09-02T00:48:37Z,1,76799fbc32493efa2e4349606e559d3b502bfc50
+jandedobbeleer/oh-my-posh,5545,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.4.0,📦 dependencies;github_actions,2024-09-02T00:17:45Z,1,0ad75bced106050d91278592490e242621e909c3
+jandedobbeleer/oh-my-posh,5543,closed,True,update-schema,,2024-09-01T03:22:17Z,1,cbb49bc25d95b60800693a1ee794e32bf9ebb17e
+jandedobbeleer/oh-my-posh,5541,closed,True,auto-mode,,2024-08-31T08:55:11Z,2,d84c0028e806255f0e4b589881f90981fc4c3cb6;67481917642a5635fa9a4ecd840fa107f8b7b603
+jandedobbeleer/oh-my-posh,5539,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.6,📦 dependencies;github_actions,2024-08-30T00:57:37Z,1,2b3443b6325846678b976c46e412289d87c7e3a4
+jandedobbeleer/oh-my-posh,5538,closed,True,dependabot/go_modules/src/main/github.com/Masterminds/sprig/v3-3.3.0,📦 dependencies;go,2024-08-30T00:46:43Z,1,4ab88cac1f7c936608de9943059b63faf85a8402
+jandedobbeleer/oh-my-posh,5537,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.0.1,📦 dependencies;go,2024-08-30T00:46:39Z,1,f981ab0dffc9837cb6c349ee98b4b493244851a0
+jandedobbeleer/oh-my-posh,5534,closed,True,fix-path,,2024-08-29T14:25:31Z,1,d8b82cb3290b3dfec5471d1a8717a074e9f32b0a
+jandedobbeleer/oh-my-posh,5532,closed,True,cache-location,,2024-08-29T08:00:40Z,1,a855b4c16fcadbc1200e3d7b9eaf2278a0118b08
+jandedobbeleer/oh-my-posh,5529,closed,False,dependabot/npm_and_yarn/website/webpack-5.94.0,📦 dependencies;javascript,2024-08-29T00:41:08Z,1,fc6a1570d3f8db920ff994fc2f2446fc34ff7362
+jandedobbeleer/oh-my-posh,5528,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-1.0.0,📦 dependencies;go,2024-08-29T00:34:07Z,1,7fa5ac9228fe4d0a59eaa106152eb13c29ae3378
+jandedobbeleer/oh-my-posh,5523,closed,True,joining-prs,,2024-08-27T07:38:05Z,6,9dc8265d8d4cd6665dad4d49bc759b41ed58d94d;cf5ee11245c23f55c3cfdc1f1967f260feb00f3c;4268e2e3c17a222a339cd92a9430a8a3496bfcd4;c17693f66181073f689b79b32fe2004130dd8e8e;6e5547a2f97a55d610218d6b2b39e452413024d9;9bff36579cce970aed33a600dbf4b794476ef6bd
+jandedobbeleer/oh-my-posh,5522,closed,True,dependabot/go_modules/src/main/github.com/hashicorp/hcl/v2-2.22.0,📦 dependencies;go,2024-08-27T00:16:50Z,1,4fdcbc662afba2e53160d2af99703de8851a8b38
+jandedobbeleer/oh-my-posh,5521,closed,True,dependabot/go_modules/src/main/github.com/pelletier/go-toml/v2-2.2.3,📦 dependencies;go,2024-08-27T00:16:45Z,1,0a76539aefb8cf46197de661e510a27a7e3ebba1
+jandedobbeleer/oh-my-posh,5520,closed,True,all-contributors/add-guspan-tanadi,,2024-08-26T19:14:35Z,2,33a41bcca4103a0e2fa74aeb3f3d279229e681df;20be179ddc026a1523fa72201db275d75c3fde29
+jandedobbeleer/oh-my-posh,5519,closed,True,recentlinks,,2024-08-26T11:56:15Z,1,ee434741191cfbea042f6fb1a42a9f7a2db26406
+jandedobbeleer/oh-my-posh,5518,closed,False,dependabot/npm_and_yarn/website/micromatch-4.0.8,📦 dependencies;javascript,2024-08-26T01:02:10Z,1,4ad11ba726e96cb6b9ffaab20fdd589cfd62e875
+jandedobbeleer/oh-my-posh,5517,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.5,📦 dependencies;github_actions,2024-08-26T00:55:30Z,1,b2569e7987dfd9c06c5ec507ac0c39fe6bee4b6c
+jandedobbeleer/oh-my-posh,5516,closed,True,all-contributors/add-ClxUne09,,2024-08-24T15:10:31Z,2,610ea74947ddb62360aa60e8996b462a42ce583e;07ce4dc46725db650a81ba923a479c18c11a71da
+jandedobbeleer/oh-my-posh,5515,closed,True,main,,2024-08-24T09:13:40Z,1,bc061a96ce20c19fd452b31341b421d85e7752d0
+jandedobbeleer/oh-my-posh,5514,closed,False,main,,2024-08-24T09:02:54Z,1,90f90d1fc8610a0438c87722fa0e2512b43202d4
+jandedobbeleer/oh-my-posh,5510,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.27.1,📦 dependencies;go,2024-08-23T01:00:09Z,1,60d118bd2f1e5af71bee8e162bb0a3bec63fb29f
+jandedobbeleer/oh-my-posh,5505,closed,True,fix-elvish,,2024-08-22T17:55:07Z,1,83e7101521660220818956f9931f6a12f672cfea
+jandedobbeleer/oh-my-posh,5502,closed,True,fix-bash-executable,,2024-08-22T11:10:25Z,1,fc989dfa9ab85cdb01407373bd107dbc003e2748
+jandedobbeleer/oh-my-posh,5500,closed,True,all-contributors/add-thep0y,,2024-08-22T06:33:21Z,2,0ac796cbe02d0f2a6ec472b9247a7acaec83b2af;bdb7b08936e9ff6927356368342d592d00b8563c
+jandedobbeleer/oh-my-posh,5498,closed,True,main,,2024-08-22T01:36:38Z,1,6ae6d4d69b145285c62727ff8455a9bdc70b0efa
+jandedobbeleer/oh-my-posh,5497,closed,False,dependabot/github_actions/main/github/codeql-action-3.26.4,📦 dependencies;github_actions,2024-08-22T00:35:39Z,1,4404b8b0ee05493176f73bb9c307a465f37cfbe4
+jandedobbeleer/oh-my-posh,5491,closed,False,fix-pid,,2024-08-21T11:00:07Z,1,bf14231515fd47c6aa0b6281fe30d4ae57fd5f12
+jandedobbeleer/oh-my-posh,5490,closed,True,remove-goofle,,2024-08-21T07:35:38Z,2,986c5ebe317d6c8b5c4b60dda0a3dd19d3c22578;e0ca5466f33c78d198a3a7e5f3985988e663c082
+jandedobbeleer/oh-my-posh,5488,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbles-0.19.0,📦 dependencies;go,2024-08-21T00:46:48Z,1,17efd146718ac98f8cfe6e1d06521da2802b9f80
+jandedobbeleer/oh-my-posh,5487,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-0.13.0,📦 dependencies;go,2024-08-21T00:46:44Z,1,834be0065e33f73bc2f2ba8ae80e2df0248608d4
+jandedobbeleer/oh-my-posh,5486,closed,False,fix-cli,,2024-08-20T17:26:26Z,2,81d629f0ce347fe9130fb193fd9c5d7e183fb8ed;f8e59f3dc6b896e0d689e7939af3203ee31a1fde
+jandedobbeleer/oh-my-posh,5484,closed,True,all-contributors/add-clemyan,,2024-08-20T14:38:53Z,2,dc69e1ec14028ed427021084fa8a104d8e30d3c1;85b57d4232b0dfddceda0598d0d1e9771ff90d57
+jandedobbeleer/oh-my-posh,5483,closed,True,fix-valid-error-line,,2024-08-20T14:02:47Z,1,5b8fdd994d70164bc7a3e2d04a46c7c5ec6f32b9
+jandedobbeleer/oh-my-posh,5479,closed,False,patch-1,,2024-08-20T05:03:48Z,1,109c0b20639c1cba6724747eb5634ac574dfe394
+jandedobbeleer/oh-my-posh,5478,closed,True,feat-owm-set-location-by-env-var,,2024-08-20T03:38:22Z,1,9326498ed173b9f87c27f47d91a033130c6721a4
+jandedobbeleer/oh-my-posh,5476,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.3,📦 dependencies;github_actions,2024-08-20T00:04:33Z,1,9922aa5806980dfeb455a948cfbb3cd5798adc23
+jandedobbeleer/oh-my-posh,5475,closed,False,patch-1,,2024-08-19T23:26:46Z,1,7ecf4b70bfdf194d13179d9c720fb26e640a810f
+jandedobbeleer/oh-my-posh,5474,closed,False,dev,,2024-08-19T08:26:48Z,2,3d614da3d74617bfbe1d501dc78253a24362f786;46b5d2c1424967391e29d2de80443d7971e4a2f0
+jandedobbeleer/oh-my-posh,5473,closed,True,revert-expansion,,2024-08-19T06:10:44Z,2,c1e64e3840bc2636d47e0db4724e511a1c3d9a32;617fb04850a5cb600c5eac9f9cb66dcf809e9148
+jandedobbeleer/oh-my-posh,5472,closed,False,dependabot/npm_and_yarn/website/elliptic-6.5.7,📦 dependencies;javascript,2024-08-19T01:06:31Z,1,da603543b0f5d6b799740c9dd08166d023fda4ec
+jandedobbeleer/oh-my-posh,5471,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.27.0,📦 dependencies;go,2024-08-19T00:59:46Z,1,e08df8bf9f3e8a642959f50c70d5b6fbdb997248
+jandedobbeleer/oh-my-posh,5466,closed,True,fix-bash,,2024-08-18T16:12:29Z,1,445f54370ca05891f402837da2880a954b306ae7
+jandedobbeleer/oh-my-posh,5461,closed,True,fix-ci,,2024-08-17T06:08:12Z,2,25fd4b9ea786e08824779a2491c91c5f907ee0f7;ddf98d8fc754ccc867df2275494843749cdc4093
+jandedobbeleer/oh-my-posh,5457,closed,False,Random-Segment,,2024-08-16T02:25:20Z,4,b8475c9c5eef57424a8cd857c6470a7d47978498;0def4d82b278d5dbb3624662f5906a9936393541;4dd10ed10ee73b3f249eb333c66bae0e12b7d264;526dba6737ca63ad107f7de61410f46e07a047d7
+jandedobbeleer/oh-my-posh,5456,closed,True,dev,,2024-08-15T16:44:23Z,1,dacb14c29477867007317caf93a1b9e49db0fadf
+jandedobbeleer/oh-my-posh,5454,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.2,📦 dependencies;github_actions,2024-08-15T00:52:08Z,1,189e05a0b5ba1ae013e53b913648f615ca65a2af
+jandedobbeleer/oh-my-posh,5451,closed,True,dependabot/npm_and_yarn/website/api/axios-1.7.4,📦 dependencies;javascript,2024-08-14T01:00:02Z,1,9bef7194627df2eaa7ad21add01ae9ff2a681959
+jandedobbeleer/oh-my-posh,5450,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.1,📦 dependencies;github_actions,2024-08-14T00:53:59Z,1,09862d2a805f30a8da71fd24ac432ff0e1fd60b3
+jandedobbeleer/oh-my-posh,5447,closed,True,main,,2024-08-12T10:34:38Z,3,22fe13ad7943049bc08e6df70eba9ecd372c4343;343658a7a89c58b68e688aac1944d6b1cb986429;d3cbb1439ca2536b7b321be17535ec2e080db9b0
+jandedobbeleer/oh-my-posh,5444,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.24.0,📦 dependencies;go,2024-08-12T00:21:10Z,1,d791759dd6026d2ac69ab91a1bd59313df58a888
+jandedobbeleer/oh-my-posh,5437,closed,False,feature-devcontainers,,2024-08-09T21:35:33Z,1,76590a1b2dcb8d425cc5cd6d40ac97089d3967fd
+jandedobbeleer/oh-my-posh,5435,closed,True,all-contributors/add-sarpuser,,2024-08-09T09:37:24Z,2,cbeeaa71bf72cde217297fcb2b3e2cc70ae6968a;4c4452b804839e29d3b0764c1195d4b9123cab55
+jandedobbeleer/oh-my-posh,5433,closed,True,patch-1,,2024-08-09T03:07:15Z,2,021f92a255391a878d468c6ad4f97650f1deb479;fbe38ceeba480df682ef4eced04fc3534c3efd69
+jandedobbeleer/oh-my-posh,5428,closed,False,main,,2024-08-08T09:45:58Z,1,6235388b63149490afbd836b8ca6538732040a36
+jandedobbeleer/oh-my-posh,5427,closed,True,dev,,2024-08-08T07:35:24Z,1,5fdea7d0a3698d8a542f4df9cc76e775efc63b61
+jandedobbeleer/oh-my-posh,5426,closed,False,main,,2024-08-08T05:25:45Z,1,e36141d5c39a9f1f3f4e208093425d0f382ebfae
+jandedobbeleer/oh-my-posh,5423,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.17.0,📦 dependencies;go,2024-08-07T00:18:52Z,1,966e43588ebc52170b2e7582e007f3959a532c68
+jandedobbeleer/oh-my-posh,5422,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.19.0,📦 dependencies;go,2024-08-07T00:18:47Z,1,876a44de94ccd5bdb3a8a4358d69e0050a80e70e
+jandedobbeleer/oh-my-posh,5421,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.3.6,📦 dependencies;github_actions,2024-08-07T00:14:10Z,1,3414d50f4eb3320fbe0f10301a2d8b95ed984c55
+jandedobbeleer/oh-my-posh,5420,closed,True,dependabot/github_actions/main/github/codeql-action-3.26.0,📦 dependencies;github_actions,2024-08-07T00:14:07Z,1,12fc395e0246a93a1ba5a41550413a95b22a0b0e
+jandedobbeleer/oh-my-posh,5416,closed,True,pwsh-handle-non-fs-path,,2024-08-06T10:04:08Z,2,6e83a70e264e80013a7cfe7d56f50152b02fa21d;51337eb5d7e71330a78866d164f6225ca1757554
+jandedobbeleer/oh-my-posh,5414,closed,False,performance,,2024-08-05T14:11:44Z,16,cf8526cd0222782ac8255689db402a97c35eefc7;d4f384e41c812d9fed1cacd70aa719771274893d;14122c663c9a9bed4b7b33136646656dcc12529c;2d5c4ffe07ca98412fe6b6d8aa55a496008823b4;001911da8ec15e46ee06660c1e072bfc66d02212;d74523e23aefb121d49782f0749b4c32e6783af0;6afd7acc89469d7a9d3fff010bf83d5a282de64b;ab2a32090809a3dc81c47e7a9f58f8e887ee78ac;213fee51d59e233dcf45dbf996096792c6bbc32a;bba12e220b44cc799f4641cd3fbb8fca6e813db6;1052911b6c9099f58551cc88b8a671970b6fa054;899aca79284ef3758cac5ca67d5c225fa6b77d26;ddaf2be1509a87893649cf8c3d80dc1c213e10de;5543721e0cee5e3f6644ecd9a7c1e7dc7d589ab4;e11a08cf062da9b73086786bc04035d370bc8415;f86bb875ea651647096f2869aff183681917cfd4
+jandedobbeleer/oh-my-posh,5413,closed,True,fix-docs,,2024-08-05T04:02:56Z,1,043617a0f8bb80860584a9234eeec5ecd64382de
+jandedobbeleer/oh-my-posh,5412,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.23.0,📦 dependencies;go,2024-08-05T00:50:37Z,1,c83983c1c0eaa84a0fbb713ea5d5941358ef063c
+jandedobbeleer/oh-my-posh,5411,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.20.0,📦 dependencies;go,2024-08-05T00:50:33Z,1,51c3173c52db4bd89ed433502d6cea1493a96c38
+jandedobbeleer/oh-my-posh,5410,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.3.5,📦 dependencies;github_actions,2024-08-05T00:43:47Z,1,9db684b33542a46cae2d7d70a43729894c671806
+jandedobbeleer/oh-my-posh,5409,closed,True,refactor-pwsh-init,,2024-08-04T18:30:24Z,2,c6cc677c28efed61b8cc68118c3599cedcb37a4b;0614214fedacc77cfc7740f1de9d612f47227643
+jandedobbeleer/oh-my-posh,5407,closed,True,dev,,2024-08-03T04:18:38Z,1,8c489ccf7a40b2e5b6bc3d05080cc269725d3d6f
+jandedobbeleer/oh-my-posh,5395,closed,True,flag-notice,,2024-08-01T05:50:39Z,1,652104715612b877b405c0f2d7b01fdc03b44f23
+jandedobbeleer/oh-my-posh,5394,closed,True,all-contributors/add-Yash-Garg,,2024-08-01T05:49:02Z,2,601348185f8ab2a12d7d0b5e34f18191b31e7762;4dbfd027a84208ed14486af3986d966ed6056cb0
+jandedobbeleer/oh-my-posh,5390,closed,True,kubectl-cache-default-0,,2024-07-30T19:14:48Z,1,2c8f23e7c5c39d335984aaf0650d47f25630cf50
+jandedobbeleer/oh-my-posh,5389,closed,False,revert-5305-kubectl-cache,,2024-07-30T18:36:03Z,2,c88ec55c4c5dba067d36c3a84733cb8da94003a8;d56e550733ac65e1124811c37394aace1066efa7
+jandedobbeleer/oh-my-posh,5385,closed,True,yg/nix-segment,,2024-07-30T17:35:46Z,2,6bfa44bb103d43f7da81ec369334d8874df8565a;d1df528a835bae5cd6b04372cf8321be8424cf94
+jandedobbeleer/oh-my-posh,5380,closed,True,fix-config-flag-precedence,,2024-07-30T12:58:34Z,4,1600c68bd18234893bd7d2b459258dd79fbb7ba1;8d8b17d10db2da774383f75d814de0dcddea828c;0a1945960c315f4566f401f2290906daa6a6ebdf;92a2209a550c5bc366dcc8467197493af242d55b
+jandedobbeleer/oh-my-posh,5378,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.1.0,📦 dependencies;github_actions,2024-07-30T00:32:53Z,1,01318923359a9f10efd7873557d53af6c6bd837d
+jandedobbeleer/oh-my-posh,5374,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.15,📦 dependencies;github_actions,2024-07-29T00:19:10Z,1,9d38fb67c6817e3b82209081903c7401e6ccbba9
+jandedobbeleer/oh-my-posh,5373,closed,True,pwsh-ogstatus-fix,,2024-07-28T23:51:13Z,1,5b27b35edcef9fad012c1831e6c93346a8bd27a1
+jandedobbeleer/oh-my-posh,5371,closed,False,main,,2024-07-28T12:07:26Z,1,901f087d9497eb5ca2996548641d929d5b806444
+jandedobbeleer/oh-my-posh,5366,closed,True,all-contributors/add-Soyvolon,,2024-07-27T16:02:54Z,2,ecc09e5fddea5014a28bda3db24e88daac007740;b0e945b93ff61d5ac02347124cda598f2ce4bb55
+jandedobbeleer/oh-my-posh,5365,closed,True,pwsh-original-status,,2024-07-27T14:15:49Z,1,e6b471ad6adf06223123e562cbffe1b9fd5781e2
+jandedobbeleer/oh-my-posh,5364,closed,True,dev,,2024-07-27T14:05:11Z,1,2aadba7b11800c68e741efa7822ab4be62e007b7
+jandedobbeleer/oh-my-posh,5363,closed,True,all-contributors/add-EladLeev,,2024-07-27T10:12:53Z,2,528b152d5d8ef561de0a356bf61a5ed8cf550f83;c269f77ddfdf85e655348358a442781e1833bbdf
+jandedobbeleer/oh-my-posh,5359,closed,True,git-fixes,,2024-07-26T21:06:51Z,1,b5db9dee41940fc123c66bc295893961a26e1911
+jandedobbeleer/oh-my-posh,5353,closed,True,git-fixes,,2024-07-26T13:46:49Z,2,05bb96385c4e560a667bfbbbbc82cad3032bad1f;219d2b61228c6621f6b5600574ee7e0695c1125f
+jandedobbeleer/oh-my-posh,5351,closed,True,dev,,2024-07-26T08:30:09Z,1,71317deed324e7ff8269d3b8f18f734a41bc2c49
+jandedobbeleer/oh-my-posh,5350,closed,True,init-docs,,2024-07-26T05:19:38Z,3,74f9a7bc492ef3748b73658634877f6258234f49;9367ea23d5974953f2286aa4bbdd23ded352fb73;bf68d40995a03aa47697c5dfe5101f1f1d2f755c
+jandedobbeleer/oh-my-posh,5349,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.14,📦 dependencies;github_actions,2024-07-26T00:20:18Z,1,ca6208decb4cccc27eeeb0fc39fadf423a6f7fd2
+jandedobbeleer/oh-my-posh,5347,closed,True,all-contributors/add-DeepSpace2,,2024-07-25T18:39:57Z,2,16a510d94f23bf481de109aa6673702d47b837ee;561029c34144b7b9c09949486c44f0eeca9971db
+jandedobbeleer/oh-my-posh,5346,closed,True,refactor-init,,2024-07-25T18:20:00Z,11,4246eb7b2ec6d421ae90c6bd876ef57445c55d21;b30cb7b069ecec3ba10f66e397de96fb674a70f9;88ead79c366bde8f0d2faca4b2a267206d052ed2;9d6c41bc63084be44e62beac56084b73a9905eca;ec77d813f3340db3555f73b268ac2a32fa2bdcc2;d47b2847199221451ac09f8adfe4527653954580;be0c8b374d905c7d818723ebcf42614265f1c44f;437d9e3dcbd24aa7a0e5f8e2fa8462d32045620d;76f7287036df4d612c1f6cdf0a7e19eb5ac47071;6c454488e21823975c24744a7030df3188a3c216;aee6bd5f9f50127363b2b93c51ce8ab463593e2e
+jandedobbeleer/oh-my-posh,5344,closed,True,all-contributors/add-felipebz,,2024-07-25T15:33:13Z,2,2b6e6bc9923edd5c32d4f242cb39e64b983adf71;fa6f396e559c79a228270a0465703e939225baa7
+jandedobbeleer/oh-my-posh,5342,closed,True,spotify-segment-cache,,2024-07-25T14:15:01Z,1,393e93224dd72840614068c854db3914abb44e44
+jandedobbeleer/oh-my-posh,5339,closed,True,add-maven-segment,,2024-07-24T23:52:16Z,1,1feb585630eaa301bc6485676a54270ec12658b4
+jandedobbeleer/oh-my-posh,5338,closed,False,smoonlee-theme-upload,,2024-07-24T21:03:11Z,1,4eb33b3db47681b8957d75a9480e4c88ff3f12c1
+jandedobbeleer/oh-my-posh,5335,closed,True,stuff,,2024-07-23T18:07:13Z,1,333ff75a8414e22d15911e9ac9617c3190d8fadc
+jandedobbeleer/oh-my-posh,5333,closed,True,stuff,,2024-07-23T11:29:55Z,2,73dbaedb76763da1c9a414db4811ce8ea4d3807e;93e8501422711740adbd8829c06dd8ac68cafd28
+jandedobbeleer/oh-my-posh,5330,closed,True,dependabot/go_modules/src/main/github.com/mattn/go-runewidth-0.0.16,📦 dependencies;go,2024-07-23T00:10:45Z,1,1ddb4c5ce1428f3179105a616da2074d4758da51
+jandedobbeleer/oh-my-posh,5327,closed,True,docs-bash-rprompt,,2024-07-22T14:10:48Z,1,9289c7ad7100675718138f2fc22f7dbe130fe74d
+jandedobbeleer/oh-my-posh,5326,closed,True,fixes,,2024-07-22T09:25:07Z,2,92ddb83508d0daf5bc757759c596f4ca5755a161;b44540f85aad4135fb22b09562331eb9bcb3bc23
+jandedobbeleer/oh-my-posh,5323,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.13,📦 dependencies;github_actions,2024-07-22T00:30:12Z,1,b74a93694e13e87d2ed3ed920ad58b208853442a
+jandedobbeleer/oh-my-posh,5314,closed,True,fixes,,2024-07-20T21:51:05Z,6,592e9b4606025aeefdd78bb83fde5391498d8f03;dc6b7c246078b267f5510c756aad4845deff18de;cd230faa6829779136d1940d7cccc51fac4c58ae;68caf8a167ca141d47beffd83e27d17f4aae1f96;83d78b2db870590472a13d45eda971af4edc0696;c53c0a7d89204a475791417be67e5f6eda590a3c
+jandedobbeleer/oh-my-posh,5307,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.0.8,📦 dependencies;github_actions,2024-07-19T00:32:44Z,1,f6d083c39c31e33bbcfbc1e7b8cc18156a2694ff
+jandedobbeleer/oh-my-posh,5305,closed,True,kubectl-cache,,2024-07-18T20:44:12Z,2,cd9ee2f6e4bbcf5359e47cfdd08e6a3fd74f5780;15607251034043ae8dbb0f6c825cb73e63b277fd
+jandedobbeleer/oh-my-posh,5304,closed,False,pwsh-original-status,,2024-07-18T17:11:46Z,41,72b995e6a5bc857c414089f66e0f987e3b6df4ef;6e20be9b967bd3054672a2091566ddfe923d03f3;4ec0f3028e9e7318e6b7adbf71217bdccfe4dbdc;2828d6c4506a1130066fdc3cd26384d74ecea050;5267a681fd0303f624770f56309c33439937b46e;a459ac9acc8471c039e38433d59daa7bb4a91652;14b28b6cb4e06083b57a905da1f9dd43a7d955a4;dbeebf79f73a2698b9a6ce1beaed0f6e98bfd565;f95ececc9beec9f81153898fbe0062d2bd419062;5407e9a45d83a4229a260e65a1fc23e3d34abd18;4233a572b229288f6fa950b135c40fed025dfd9a;4156d630cc9a1adefa85ed62af199e22f1dbcc2b;c78af8ab8712a67d7923cdf85f4952d19473c8ff;3229d8ac57a27d6912c28eee0e15f2e6702fd248;7585018e8115a280ab3d2a790d9c81d8254e8e31;6bc9a204c9bf12e91abd5d2428ebfa3e627b9693;ed8c6bda1a2ee87188d8375d2994e06bd3ae55ba;022f3b1fba8ed5f2a514b621cfc0b0f8645e5f90;7150d91ed1d405f4a1f80ff355739a9c141869b5;9c2a05416450c58c2fa949cba98fcccbe7a0be6d;4647417b5911335de1c22aac17054bedf5d8dedf;a27998b313f3b2506cb3996d8e0c061c45e446b4;9c8ddbe5c7d39ca78940e898f58a85e39c1770e7;49b158807503b14b6e155ed75d88a0b46c2f581d;cdc0d5a59c037fec1eca29aa59728c4fc3402ec1;c1ff224364ca4e7910a63c5527e0b1e69681c841;44c6a7d62eb8db519b6c64becb98586d1ca22beb;09cb7a071cdb205e6afb1a94de91e260f75d5a4f;1e746508caa74e5d4bd0e44b97d963f3e4199ed8;0710dd4a800c5a03f497bca1daaaa6ceb062dfa3;45e13176a505f4fa1626a1b039c5d6e53d5f0fc9;98de5908c3c38c4dc396cef390153b79330238be;d02cf7ff7ab7d2ece0e4558198dba8ffc2096ac7;6e84625600f9683f8e5c2ecdd489099eedb16252;c7206662498b233d2dcda43a7c2eee4bddb1565e;0f2c60b2945c2da299b08f6373ecc4d9a42a2dbf;e8fe450966b4c468a3938e5a54f2146761536892;50010fdccc5e044a1afdbeec022fec4a1262f32d;38dc63ab33e2bc74c59ed2028d4eb174be4e2012;5ff5a65206e12932f229f20084889346b5271ed3;dfd3064433f8c1ce6f95fdf88266ffe9f2157e87
+jandedobbeleer/oh-my-posh,5302,closed,True,all-contributors/add-gschizas,,2024-07-18T13:44:39Z,2,406f865600c886dbface7be38c5fbdd0b685a04e;eea9497e2c254190994b10aea4226646247c0dec
+jandedobbeleer/oh-my-posh,5298,closed,True,main,,2024-07-18T10:07:55Z,1,90004f5007aa61bb93547241c34da2ec6be8a0a3
+jandedobbeleer/oh-my-posh,5297,closed,False,patch-1,,2024-07-18T09:58:11Z,1,5beb8b378d037bbcd2d4b677e2a0d54517c16000
+jandedobbeleer/oh-my-posh,5296,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.0.7,📦 dependencies;github_actions,2024-07-18T00:45:15Z,1,bdad3657f66271e8860c0afa8f94bfa930b45183
+jandedobbeleer/oh-my-posh,5295,closed,True,dev,,2024-07-17T13:21:37Z,1,c41cb5ac3144ecf8c303b468dc11becc27d81d44
+jandedobbeleer/oh-my-posh,5294,closed,True,dev,,2024-07-17T08:46:20Z,1,667b84a1d12c3580be6423b53a48b237a524fd87
+jandedobbeleer/oh-my-posh,5293,closed,True,multiple,,2024-07-17T06:46:23Z,3,c127164eeadde24aea9e1cd5fe2999e01cce0232;28956d4752edf713f43fbe14d3d84504251ffc66;873b12d9405c0a2e52a0376b6a3f45f97fdaa422
+jandedobbeleer/oh-my-posh,5292,closed,True,multiple,,2024-07-17T05:20:52Z,1,b4d2b14699c6280d7f59942e8da5c1bbc9515e2a
+jandedobbeleer/oh-my-posh,5279,closed,True,multiline-prompt-bash,,2024-07-15T19:59:20Z,1,e3ab88d6943470b4fddb135e0452c9a4e970710d
+jandedobbeleer/oh-my-posh,5276,closed,False,main,,2024-07-15T16:13:53Z,2,365fd56552ba4d38e4e313701f5f88cb5facc9e0;4244abe5ed47e3c3f03baa896e3215a3a5f6b958
+jandedobbeleer/oh-my-posh,5272,closed,True,dev,,2024-07-15T03:07:12Z,2,e4d922c2341019152f49c649eece7ed443f4b84d;6288204da8285c4f90b716e67b63c7e1ee26ddc3
+jandedobbeleer/oh-my-posh,5271,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.12,📦 dependencies;github_actions,2024-07-15T00:55:24Z,1,ca35295f582d2f6e8cb304b5a44ce5a7823a62ec
+jandedobbeleer/oh-my-posh,5270,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-0.12.1,📦 dependencies;go,2024-07-15T00:42:57Z,1,fc145a53b2f7f13e9142af836c6c6133fe4ab895
+jandedobbeleer/oh-my-posh,5268,closed,True,caturday,,2024-07-14T18:41:30Z,1,b5791c2405566d74f5774ed374ab4babefaba3b3
+jandedobbeleer/oh-my-posh,5265,closed,True,caturday,,2024-07-13T19:06:24Z,3,262fbec31fcd007dbbed14cd622803ead5301830;9ca9a53af2066f13206343b76b256ae516eedc2e;46f72da4fb359fba6f56191b5f897ecfe547cf69
+jandedobbeleer/oh-my-posh,5263,closed,True,friyay,,2024-07-12T15:24:08Z,1,a271d32d11e9f1bfb2f67a9c7860f1ca85fbfe51
+jandedobbeleer/oh-my-posh,5262,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-0.12.0,📦 dependencies;go,2024-07-12T00:08:33Z,1,f543c451005b2f60b39cc6d0a950d9319e7ae9ed
+jandedobbeleer/oh-my-posh,5260,closed,True,friyay,,2024-07-11T21:02:29Z,1,be80e09bf0f93ac3aee194441b5022437ba73fdc
+jandedobbeleer/oh-my-posh,5259,closed,True,friyay,,2024-07-11T19:19:25Z,2,ddba2629504e7d5dd50861f659da54d16dbdf8e0;53898471adbf09b8f7e7a1902914e9beed974c61
+jandedobbeleer/oh-my-posh,5258,closed,True,all-contributors/add-EDIflyer,,2024-07-11T18:52:11Z,2,1074efdfe7d5ffa84fc0d6ee8a5ca2da7bc922b3;7d75ce46fff557004f494d2f977a1e7b6ad52060
+jandedobbeleer/oh-my-posh,5257,closed,True,decorate,,2024-07-11T17:24:22Z,1,bdfd69e73a0ec7c67d20135671bbde763ed06ae3
+jandedobbeleer/oh-my-posh,5251,closed,True,all-contributors/add-po1o,,2024-07-11T05:47:17Z,2,c84affd1440d15836cfd08d61545a6e3889c3ab3;d4469f2a7080799d60d48c12f5c8a052c543e159
+jandedobbeleer/oh-my-posh,5250,closed,True,dependabot/github_actions/main/actions/setup-go-5.0.2,📦 dependencies;github_actions,2024-07-11T00:42:15Z,1,d56b4c3a70dc8f9274e943acdb0574c08bdb45f3
+jandedobbeleer/oh-my-posh,5249,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-0.11.1,📦 dependencies;go,2024-07-11T00:10:59Z,1,a270e9c1a9f43c451fc6ee7341f6ad4325e7370d
+jandedobbeleer/oh-my-posh,5245,closed,True,fix-installer-lock,,2024-07-10T08:01:08Z,1,a489fa675bc9f54bc519907ee2bf3ea884521fcf
+jandedobbeleer/oh-my-posh,5242,closed,True,dependabot/go_modules/src/main/github.com/gookit/goutil-0.6.16,📦 dependencies;go,2024-07-10T00:56:16Z,1,8f7ed4d83d629465fa58d7cf31cd6cc9bcd6d4b0
+jandedobbeleer/oh-my-posh,5241,closed,True,dependabot/github_actions/main/actions/setup-node-4.0.3,📦 dependencies;github_actions,2024-07-10T00:55:00Z,1,114b44493f318cbe51c0f7790df07b6a7e29c285
+jandedobbeleer/oh-my-posh,5240,closed,True,fix-installer-lock,,2024-07-09T20:30:45Z,1,d21cbbef9027a46d7e19b8ea5e76496cc414dd22
+jandedobbeleer/oh-my-posh,5239,closed,True,all-contributors/add-jcdickinson,,2024-07-09T13:34:40Z,2,13ec04724c84827df5298716b35ad50f4b314a57;38a0e5258532ec31111cafce9d2ca171a903a2fd
+jandedobbeleer/oh-my-posh,5236,closed,False,sign-binaries-on-release,,2024-07-09T11:22:55Z,2,a2e01d21f04e82f47a170cdb2d7f96686b7d7404;59df5875895356f0842e5690bd05e6246f091860
+jandedobbeleer/oh-my-posh,5235,closed,True,sign-binaries-on-release,,2024-07-09T10:25:49Z,1,4d83b3191cc88ac4d28a62e6dadaf7778565ad3d
+jandedobbeleer/oh-my-posh,5234,closed,True,all-contributors/add-edwin-shdw,,2024-07-09T07:25:39Z,2,6e1c40dd61e5aa0798ca7903cc242542474b9890;eb19d246b9f186e684c8ca808ccb708de8110487
+jandedobbeleer/oh-my-posh,5233,closed,True,main,,2024-07-09T06:57:50Z,1,a9918694876fb648fa14343325ca08d7bb24264d
+jandedobbeleer/oh-my-posh,5232,closed,True,various,,2024-07-09T05:46:50Z,2,4c95ecd0badbf7fde6dac3f15ae2579f6bd00a93;087ea81d60593d0a7606f3538f104842fcaf46b6
+jandedobbeleer/oh-my-posh,5231,closed,True,fix-bash-status-code,,2024-07-09T02:22:26Z,1,f4deb315de71429ce1e992018b5cafe050d09432
+jandedobbeleer/oh-my-posh,5228,closed,True,fish-mode-faq,,2024-07-08T18:59:17Z,1,6dff157eb60ff98875ca4f097b127c6b2f6aed14
+jandedobbeleer/oh-my-posh,5226,closed,False,patch-1,,2024-07-08T18:37:03Z,1,08df55ad04289dd92aab70cc3557b3a4b12eed30
+jandedobbeleer/oh-my-posh,5223,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.3.4,📦 dependencies;github_actions,2024-07-08T01:04:18Z,1,1efbe8991be5d2cb96b02d1e310bdb840885e0ba
+jandedobbeleer/oh-my-posh,5222,closed,True,various,,2024-07-07T12:19:08Z,4,53df59145f53adbf019aa7fad690dc76e86875f2;dcc439c941bcb34135f8d153f35861d2ddae07ad;f78c9ccc1b1fda5c1bca91e447669426170149e4;1bc3fa100d2a7b8d6a61b1e979917465a2257d02
+jandedobbeleer/oh-my-posh,5219,closed,True,zsh-wrap,,2024-07-06T17:50:46Z,1,64bffc27256879cb64b10262af2234a9049722bf
+jandedobbeleer/oh-my-posh,5218,closed,True,main,,2024-07-06T15:51:16Z,2,bc5f6cc1a83099e5ab9005150b61e53489434ae0;f5a54b25dc7437e626bc73be4a44497224bd7f13
+jandedobbeleer/oh-my-posh,5217,closed,True,various,,2024-07-06T13:07:04Z,1,6c6227b2c37561300c76d734ea978e9a22c67117
+jandedobbeleer/oh-my-posh,5216,closed,True,various,,2024-07-06T08:28:01Z,3,ff64380a03ae59752768ddcd18ba1ba73ab35b62;1971c1dea6e50f4693111698385d4525ad9f6b1f;b4dc486139e2466e12ce22cfb07b35c7dde30f95
+jandedobbeleer/oh-my-posh,5214,closed,False,fish-mode,,2024-07-05T22:50:43Z,1,a9a552047aeb6ead1c9c22592af5aaa1af5915b5
+jandedobbeleer/oh-my-posh,5211,closed,True,segment-layout,,2024-07-05T10:22:58Z,2,a0040022fe286b24e40597b77e0b1195f9d288ef;46fa91257a79dfd99eefb6d766ebf1518a897455
+jandedobbeleer/oh-my-posh,5210,closed,True,winget-configure,,2024-07-05T07:01:11Z,1,7509a46084e410ca36417ea81d31795ec8de07ad
+jandedobbeleer/oh-my-posh,5209,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.19.0,📦 dependencies;go,2024-07-05T00:21:07Z,1,ac473b20e65d1e02af84cb4049c9e07f70e3381c
+jandedobbeleer/oh-my-posh,5208,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.22.0,📦 dependencies;go,2024-07-05T00:21:00Z,1,86fd7726ea82dd5d1e733896966d1bee13953f9a
+jandedobbeleer/oh-my-posh,5207,closed,True,fix-autoupgrade,,2024-07-04T21:08:15Z,1,97113161c1ee299e9ba51fff4791933e7fb40b73
+jandedobbeleer/oh-my-posh,5205,closed,True,update-docs,,2024-07-04T18:15:22Z,3,b98f5a74b6e830d5ad1a73ee8dbae11d896d47f5;d1bf232b5670e2a2c9b28c27f63b5345e5aa9362;b3e0eea03a2b1551a690c9df038c02a3b9815208
+jandedobbeleer/oh-my-posh,5204,closed,True,update-key-algo,,2024-07-04T14:59:15Z,1,72e0d0a931cf6c797fece43b0c3313930ecfb3c7
+jandedobbeleer/oh-my-posh,5203,closed,True,fix-engine,,2024-07-04T12:24:17Z,2,133d959d0954bed5739e9061da6f1d34d43cdb74;1f0960905793c945a99bd94f891b0b0e0cd249c4
+jandedobbeleer/oh-my-posh,5201,closed,True,validate-signature,,2024-07-04T10:56:00Z,1,823ea9a7e7e986804c6111667bbe15d927857014
+jandedobbeleer/oh-my-posh,5200,closed,True,refactor-modules,,2024-07-04T09:34:24Z,1,201e31ba45aa7fddec7f60f2802b71ef9d513cda
+jandedobbeleer/oh-my-posh,5192,closed,True,refactor-modules,,2024-07-01T07:13:58Z,21,3b336d66395fcac3f1be1a99fb4f82807b5c4322;2ec22edde616cff7ba25ae5b18744de0a9d2bcd3;feaa9d6c5b81339c76bce9614f1a558fa582ec76;5823aac33682c095d86d2a96f3d11aff00424df0;f4e88618a0c26461d1b70550c100b61f13eafcee;cd96112cbc17513d0ac78e9900567c922dab2a96;f9c809edfecbeee7b63ff2044c4dfe989a557b7f;aeb149544b92f3a9d2853a78883dcc086bf999cf;fe6ab79bcf1a3e720d272db7a8608ebf186c8ab4;adeb36ca0e8911087da5410a8fbe3b60861b1c35;17220cf83b501aae45639f0b6658175f6d9458f6;d3baa456888b420f0b0e1d5199919d37a675c6a6;f95ba9d0baed1ccede0db21f28340a42f4f8c32e;6b735412d83f5078cfed3ee8feb91d90ee4c2691;4ac20ab21becb6d3552baeca8a24087c4aa16362;e3a44f1a64fb1f510466b381ccc5d0577b0a8210;5414906687e5cdd3cfe5d53a54cefe45822627e8;0d36988c5504ca310473453f390c601d47dc6f61;c4ee166aa6430d36d5a0ca1034e50988a1cc5ddc;ad6caf5cfb1c144fd646aa71951509f3ceac8d3b;20260edc3ae27782311a4ff900516eeea69ae167
+jandedobbeleer/oh-my-posh,5189,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.11,📦 dependencies;github_actions,2024-07-01T01:13:34Z,1,7144a8be08ce030c9efd8b827572c51fa302c81b
+jandedobbeleer/oh-my-posh,5185,closed,True,upgrade-fix,,2024-06-29T10:08:15Z,1,541baf16d6ab397ba3f535474a8299a11666a63c
+jandedobbeleer/oh-my-posh,5183,closed,True,cmd-pid,,2024-06-28T18:51:00Z,3,de5908a5ae7384ff26fe00f73ce0ed00ec629634;9b880bf01fe83561701e0c9d4c6cf7eba67634ea;fbc985cb27ce174d583b8cdfcb3c07eceac71fe1
+jandedobbeleer/oh-my-posh,5181,closed,False,all-contributors/add-ThisaruGuruge,,2024-06-28T08:04:06Z,2,de5908a5ae7384ff26fe00f73ce0ed00ec629634;9b880bf01fe83561701e0c9d4c6cf7eba67634ea
+jandedobbeleer/oh-my-posh,5180,closed,True,all-contributors/add-kimsey0,,2024-06-28T08:03:54Z,2,2e7f58547675702f3382cc4e952fbb869746fba4;048ce559bb96ad0a9580a16e944c22762edd2745
+jandedobbeleer/oh-my-posh,5179,closed,True,config-cache-optimization,,2024-06-28T07:58:36Z,2,504b61f03081eb9ad6c31770d27df6183a2b6ccd;cd9b4a63ec03066ed01c885efa4a0ebd67949dab
+jandedobbeleer/oh-my-posh,5175,closed,True,patch-1,,2024-06-27T12:35:28Z,1,915cb293c2aa46aa7519446d371170157a2e1179
+jandedobbeleer/oh-my-posh,5170,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.18.0,📦 dependencies;go,2024-06-26T00:44:35Z,1,47087d0c56e5cdc064cb26adac8502af5830a3d2
+jandedobbeleer/oh-my-posh,5168,closed,True,patch-2,,2024-06-25T13:02:28Z,1,1a986748da897b1b0428fb309666f197be6d4c69
+jandedobbeleer/oh-my-posh,5167,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.26.6,📦 dependencies;go,2024-06-25T00:29:18Z,1,fa4e4fd7e2e5710585b2fe30638bccd4b2180883
+jandedobbeleer/oh-my-posh,5165,closed,True,unique-installer,,2024-06-24T18:58:53Z,1,72450f1979b7161771a82110c61d87641d81728f
+jandedobbeleer/oh-my-posh,5160,closed,False,main,,2024-06-24T10:49:05Z,1,af8439463d15438568561dea7f4ea643033917f5
+jandedobbeleer/oh-my-posh,5159,closed,True,pwsh-dbg,,2024-06-24T06:45:04Z,1,503d77885a7a3da71baf1b1f42698e62c3bf433f
+jandedobbeleer/oh-my-posh,5157,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.26.5,📦 dependencies;go,2024-06-24T00:58:06Z,1,6637dd895d97d875aac690e5a14d8818ef38e067
+jandedobbeleer/oh-my-posh,5152,closed,True,all-contributors/add-aramikuto,,2024-06-23T08:34:48Z,2,f7176bd64e8d64546852f1d5a283a24fc8ec3322;44413ecea8ddcfddcd8a37f4ddc1049c70167b91
+jandedobbeleer/oh-my-posh,5151,closed,True,deprecate-homebrew-cask-fonts,,2024-06-23T06:10:48Z,1,a4105e3e342bc0a2c2581698f47c34ba40b91368
+jandedobbeleer/oh-my-posh,5147,closed,False,theme-rexxmix,,2024-06-22T18:18:37Z,1,3d4048bc3e77d8318021dbc95394d5ce0c270e5e
+jandedobbeleer/oh-my-posh,5144,closed,True,osc8-docs,,2024-06-21T14:10:15Z,2,addde4ef581507cf5d9d2d716e6c59b8a1c7f15b;7f790ebedc514fa0928665a6d836cb8d0add588a
+jandedobbeleer/oh-my-posh,5143,closed,False,main,,2024-06-21T12:48:25Z,1,3c7962fee68a33c82689dd0836bea64ca0e7262d
+jandedobbeleer/oh-my-posh,5142,closed,True,all-contributors/add-carehart,,2024-06-21T11:58:02Z,2,b81bcb87c9116e4bd7f82d5ee4d3ea2604c19cfd;aa19a97dac8f1cad047975309a0907e67b7c9208
+jandedobbeleer/oh-my-posh,5141,closed,True,patch-1,,2024-06-21T11:55:01Z,1,00ee6bf10a1f11afe61ef07a2c88cbf50ac92815
+jandedobbeleer/oh-my-posh,5140,closed,True,features-and-stuff,,2024-06-21T11:47:23Z,1,ecc5f72964300a347f098a08a57135f29841b835
+jandedobbeleer/oh-my-posh,5137,closed,True,patch-3,,2024-06-20T21:22:47Z,1,8680e8da8efd949d990965cf27146a90cf5b6fc9
+jandedobbeleer/oh-my-posh,5136,closed,True,patch-2,,2024-06-20T21:08:21Z,1,edf26d0f763a22049cb07c07ba0f2e2b91581dd8
+jandedobbeleer/oh-my-posh,5135,closed,False,patch-1,,2024-06-20T20:49:22Z,1,d945f1c71251ef219070dfc42bc7b9760c34bc4f
+jandedobbeleer/oh-my-posh,5134,closed,False,patch-1,,2024-06-20T19:24:11Z,1,dd0451d61bb1b736822739d8d670fdd266e90882
+jandedobbeleer/oh-my-posh,5133,closed,True,features-and-stuff,,2024-06-20T10:22:11Z,3,5bdfd9f3578f0fac1849c85abe7fa3725b4e8a65;1cb754babb9de357d7ca476b0e323b049fd01b3c;e75fc7de729950c6607dda1347cf27807672dbfc
+jandedobbeleer/oh-my-posh,5132,closed,True,fix-status,,2024-06-20T09:59:51Z,1,bf644983bf6ca7d20ff8ae56e1988bb9e1ad4c99
+jandedobbeleer/oh-my-posh,5131,closed,True,all-contributors/add-sassdawe,,2024-06-20T07:32:45Z,2,ff99fb7cd704b23a81cc219f8a67d6b66087e73e;30063f6a433501922ce95f9ea13a2b5049197173
+jandedobbeleer/oh-my-posh,5130,closed,True,azure-segment-docs,,2024-06-20T04:10:28Z,2,27d164212d2213386e7a5d6651962fc032c1c7a3;bb79631673744fe05a84470a0fcf310e1df2a51f
+jandedobbeleer/oh-my-posh,5129,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.0.6,📦 dependencies;github_actions,2024-06-20T01:00:59Z,1,ccdaece6c93d873ee1e5d8425111c637a168195f
+jandedobbeleer/oh-my-posh,5128,closed,True,dependabot/go_modules/src/main/github.com/hashicorp/hcl/v2-2.21.0,📦 dependencies;go,2024-06-20T00:13:10Z,1,88894e65fb1fe7e13a620403372efbaf804bd15e
+jandedobbeleer/oh-my-posh,5127,closed,False,patch-1,,2024-06-19T19:12:51Z,1,6f206980c0ab8b748afa92b8e90e65df80fd9db5
+jandedobbeleer/oh-my-posh,5123,closed,True,update-docs,,2024-06-19T03:58:01Z,1,d7b0e57f2ca679e80b8ee63472c5bfcc0804a9ba
+jandedobbeleer/oh-my-posh,5122,closed,True,main,,2024-06-19T00:09:19Z,3,c62b24123ece065654bc7a8690292592d5f05e20;3954af847e63269cff7a01f32a2c8540831adbff;5e25ad61eaca8322e12177d9d6d5819527c1f793
+jandedobbeleer/oh-my-posh,5116,closed,False,themes/p10k-rainbow-advanced,,2024-06-18T18:44:03Z,1,ad8c664cd539038b2c60df4d0e496db05c92f9a8
+jandedobbeleer/oh-my-posh,5112,closed,True,docs,,2024-06-18T10:59:27Z,1,3173318a2096e710e8c445b0de894e8850f5aafd
+jandedobbeleer/oh-my-posh,5111,closed,True,fix-yaml,,2024-06-18T10:44:49Z,1,865a203f6704bc03a8eb49a4d90def335f84e613
+jandedobbeleer/oh-my-posh,5109,closed,True,all-contributors/add-Nibodhika,,2024-06-18T06:47:08Z,2,9253453979b08d666b4c1857990348568dbbfb80;864fcb258f01615c6042cb994aaf0305f94425f0
+jandedobbeleer/oh-my-posh,5107,closed,False,main,,2024-06-17T18:20:03Z,1,cc6f2b5741aedc03f10208696dde5df210579595
+jandedobbeleer/oh-my-posh,5106,closed,True,newline-tcsh,,2024-06-17T17:41:00Z,1,8d7ecb207a48f6a1206b87e395723346ca794fd1
+jandedobbeleer/oh-my-posh,5104,closed,True,max-width,,2024-06-17T13:12:17Z,2,c1bc8d821e33eed1e20aea9ded5569be82d2c32c;659d511fd3595d484ba508fd4970f68c382991db
+jandedobbeleer/oh-my-posh,5103,closed,True,all-contributors/add-michaelschwobe,,2024-06-17T06:41:52Z,2,4e9ef9a67957d9fb3bc23d979555681dc1c00647;d7107c7a8efb637cb01979ab386e567cde012249
+jandedobbeleer/oh-my-posh,5102,closed,True,fix-bash-columns,,2024-06-17T05:53:38Z,1,ee0cb7db1159f7ed6bfa79218d52e082ad3acc27
+jandedobbeleer/oh-my-posh,5101,closed,True,dependabot/go_modules/src/main/github.com/spf13/cobra-1.8.1,📦 dependencies;go,2024-06-17T01:00:32Z,1,7468bc61377c3c4e0736e6c58df95b6bf5908f10
+jandedobbeleer/oh-my-posh,5100,closed,False,patch-1,,2024-06-17T00:32:49Z,2,d5b7b1de0c2bab3366b93dbd98d71d5b9b706240;4078c5c50679997f7e16f00f8bd547051d6c6d02
+jandedobbeleer/oh-my-posh,5099,closed,True,main,,2024-06-16T21:56:59Z,1,c62b24123ece065654bc7a8690292592d5f05e20
+jandedobbeleer/oh-my-posh,5098,closed,False,patch-2,,2024-06-16T20:25:12Z,3,22322d9dfcd1dbf13d4d6de0aea2bac4b9f1c0b3;725fbd89d06043022bb98e1476380ac315f915fb;c00f1dd02604319d3e66d090af655c564bc5f1bd
+jandedobbeleer/oh-my-posh,5096,closed,True,nu_context,,2024-06-16T08:39:30Z,1,90fbc6f11d0a5e2d2b8d176b4d70b6c055d58d61
+jandedobbeleer/oh-my-posh,5094,closed,True,fix-git-bash-native-term-width,,2024-06-16T07:28:21Z,1,d8ada7160c28cad83c2420d380446a3819eaa4e1
+jandedobbeleer/oh-my-posh,5091,closed,True,fix-git-bash-native-term-width,,2024-06-15T15:34:46Z,1,09793b76141af710273e414c0661d6b94358137d
+jandedobbeleer/oh-my-posh,5088,closed,True,all-contributors/add-denehoffman,,2024-06-15T06:36:38Z,2,f1f5e75f2a1c2ebf2012d52b6aab697caed1b512;cb1fc9417cfc2fec9c54efb8128c43471bd5e566
+jandedobbeleer/oh-my-posh,5086,closed,True,main,,2024-06-14T22:42:49Z,2,14d4a8747c0815fa57ac61d86ce500e27bad799c;d2bf8f22360acdae6cc13ac376b6efe3cd335d2c
+jandedobbeleer/oh-my-posh,5082,closed,True,upgrade,,2024-06-14T16:56:14Z,1,46548aa464a7d8294019c1daaf4294623f0e9ad8
+jandedobbeleer/oh-my-posh,5080,closed,True,upgrade,,2024-06-14T13:49:34Z,3,ec316859fc9a7b047ffef263ff3067093f06a735;74398b7ad6f6d69234cb6ac99f470b4394e4c67f;0ce0623768e532c61b0a8a7d0cd755cc8cfd762a
+jandedobbeleer/oh-my-posh,5078,closed,True,all-contributors/add-rose-m,,2024-06-14T11:11:15Z,2,061161c19833f27591bdeea29fc45ae98355570d;0c66ac49d08e8bae555b2c115cfba2a195e8dc81
+jandedobbeleer/oh-my-posh,5076,closed,True,multiple-tooltips,,2024-06-14T06:22:28Z,1,96e79c90dfeaa01deb0a951e505823c06cc03d2c
+jandedobbeleer/oh-my-posh,5073,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.10,📦 dependencies;github_actions,2024-06-14T00:09:34Z,1,46e21afd4278254b104f6602b5f5d34c17c84f3e
+jandedobbeleer/oh-my-posh,5070,closed,True,dev,,2024-06-13T13:40:51Z,2,bbf709d263b73f478c63219c1e1c62770f861760;8f0b56e27825c838bceb7844563e01a86b031e4e
+jandedobbeleer/oh-my-posh,5067,closed,True,raw-pwd,,2024-06-13T12:58:34Z,1,f2bac358018bc56affd244279071723ef8d0db0f
+jandedobbeleer/oh-my-posh,5064,closed,True,dependabot/github_actions/main/actions/checkout-4.1.7,📦 dependencies;github_actions,2024-06-13T00:53:40Z,1,2a524906e6a507de8faae9a4b8a1f9db71c068c9
+jandedobbeleer/oh-my-posh,5063,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.9,📦 dependencies;github_actions,2024-06-13T00:53:35Z,1,75cf9d586fb38bce085eb607daeb3c91c8bc9676
+jandedobbeleer/oh-my-posh,5062,closed,True,patch-2,,2024-06-13T00:33:55Z,1,ea0d4eaa0276c47a8d00af1be89ce19b0a87421a
+jandedobbeleer/oh-my-posh,5061,closed,True,all-contributors/add-Dartypier,,2024-06-12T14:45:03Z,2,aa6ecd07b39bc8adfd5fd20fa3c29a4692f206e8;8e7f5dd1f07b41ceef11e24be7a5e4a6c0c9260b
+jandedobbeleer/oh-my-posh,5060,closed,True,patch-2,,2024-06-12T14:03:24Z,2,f2a62fb4c4aa102367efc944037d1c8e03ae7531;c0c3557544c2e4b6f054eaf983d4d6e7911fccb5
+jandedobbeleer/oh-my-posh,5059,closed,True,all-contributors/add-aaronpowell,,2024-06-12T10:22:07Z,2,fee746fe03accbc4764746e67abf104c1733bc75;75c4dfd54cf5f396618b44872cf5cd2403572e97
+jandedobbeleer/oh-my-posh,5058,closed,False,dependabot/npm_and_yarn/website/braces-3.0.3,📦 dependencies;javascript,2024-06-12T07:40:05Z,1,8fa0946725aafbf97618197f1c7a5dcca13e23b7
+jandedobbeleer/oh-my-posh,5057,closed,True,website-banner,,2024-06-12T07:38:56Z,3,bc7e111bacb9099dd7f8219266d7d31afaf0cae1;51c5885a41c7568a76317d9f534815bf824f6951;00b9db6d9d1de82c6b8dc9676dc044d170a4dfdd
+jandedobbeleer/oh-my-posh,5043,closed,True,fix-prism-theme,,2024-06-10T22:18:36Z,1,9ab5f97fc13dd07b456513330e734264e6924031
+jandedobbeleer/oh-my-posh,5041,closed,True,issue-templates,,2024-06-10T17:57:43Z,1,0c74f626ee24f412d231d9cef39761db583772e8
+jandedobbeleer/oh-my-posh,5039,closed,True,font-install,,2024-06-10T14:14:13Z,3,739eda70c8dadc8e99501119cebf44d85246735e;b4bc9b7ca40aeb3e0214bf864c8c72f6d425714f;77746b6b3c205d8874216a4c4c6154d1f291bfc1
+jandedobbeleer/oh-my-posh,5037,closed,True,all-contributors/add-Joxtacy,,2024-06-10T09:34:06Z,2,fa8ebb36dfffabd167576b44f2166e1e968cf1d6;ab85dce8955d405b2cacef0f0bb56d1917a5a1ad
+jandedobbeleer/oh-my-posh,5031,closed,True,joxtacy/bun,,2024-06-09T09:41:13Z,1,11ac0b98e287eb40d01345f52770b0f83a8a04c8
+jandedobbeleer/oh-my-posh,5028,closed,True,patch-1,,2024-06-08T16:52:36Z,1,c205bcb0f96d50d25d93cac6038c1e0f436b0425
+jandedobbeleer/oh-my-posh,5025,closed,True,all-contributors/add-FireIsGood,,2024-06-08T08:13:32Z,2,85483e4c7c768db4610dcfab4cfb35c8a75f1c10;bdda7fdc60c7175ac90d176b08727d2e0c339a26
+jandedobbeleer/oh-my-posh,5024,closed,True,all-contributors/add-FireIsGood,,2024-06-08T08:12:25Z,2,44623962297d803977da843e58e1456101229590;bfbcf14e218a76bf5c14a436895df1a23555acad
+jandedobbeleer/oh-my-posh,5022,closed,True,docs-home-page,,2024-06-07T21:43:28Z,4,67fac4829922e892bd660bdcd3ead796a6090c40;cb90ca368c0826fbfbe63b54e85df18269f72114;03a1fea0f4eadbab49565d8e8213633236f0b287;27ffe6364aedf64376056588dcbc486d9d87b611
+jandedobbeleer/oh-my-posh,5021,closed,True,add-react-router-dom,,2024-06-07T21:09:09Z,3,befd0b6c459601695efa4a09e7e2fe043feb978c;d953bdc7f0837cfc88d5611e05a6104f72cbe291;3206cb22612b82894b1269f809d676c99f8cc354
+jandedobbeleer/oh-my-posh,5014,closed,True,os-name-override,,2024-06-06T12:34:55Z,1,2bd9f96736896b6663825b8687dde5d0cb3af69c
+jandedobbeleer/oh-my-posh,5010,closed,True,dependabot/github_actions/main/goreleaser/goreleaser-action-6.0.0,📦 dependencies;github_actions,2024-06-06T01:01:30Z,1,5e9a3ea9f9c206000e4df3c8b3c203ae0a3e1ec7
+jandedobbeleer/oh-my-posh,5009,closed,True,azd-segment,,2024-06-05T23:24:25Z,1,ed54a44aa172caea8703a406225d68cf55a29e1c
+jandedobbeleer/oh-my-posh,5005,closed,True,all-contributors/add-0323pin,,2024-06-05T05:22:25Z,2,d3dc541387b9e175c2d6922ccd86551dfc57fe09;2722d83b1d58dcfb97783db4e9a4eba05b07c48b
+jandedobbeleer/oh-my-posh,5004,closed,True,main,,2024-06-05T05:08:35Z,1,0cb88692797465de25eb6dbb0b5b4e334eff744c
+jandedobbeleer/oh-my-posh,5003,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.18.0,📦 dependencies;go,2024-06-05T00:42:06Z,1,0bfdb4fdec3f9bdd461daf8e9567f7be1e6ca55f
+jandedobbeleer/oh-my-posh,5002,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.21.0,📦 dependencies;go,2024-06-05T00:42:02Z,1,9738218aa81438db302edaf19aea6b7136e16d09
+jandedobbeleer/oh-my-posh,5001,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.17.0,📦 dependencies;go,2024-06-05T00:41:57Z,1,e1978a8793864873e8a74ef4add1ef467be0944a
+jandedobbeleer/oh-my-posh,5000,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.16.0,📦 dependencies;go,2024-06-05T00:41:53Z,1,c85b38f8e9e305169c0fad19e98d1f012d0b6d82
+jandedobbeleer/oh-my-posh,4999,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.8,📦 dependencies;github_actions,2024-06-05T00:38:08Z,1,4d60bc72db408378fb69832f07c58f4edc89210e
+jandedobbeleer/oh-my-posh,4996,closed,True,fix-linux-install,,2024-06-04T09:22:39Z,2,f05de03a3f49a7bff8618ab1f5818c86f98a44eb;9a98edf1e47d697ecd99958e2289bd4f60b6947f
+jandedobbeleer/oh-my-posh,4995,closed,False,fix-linux-install,,2024-06-04T09:04:31Z,2,9e67955152edda986be00bb64e5e5a533b7e2f39;4622799e94981ded76a3a1b141adcffaec6ba2f8
+jandedobbeleer/oh-my-posh,4994,closed,True,update-note-lts,,2024-06-04T03:58:53Z,1,ac3d091a5cee5cd8af545bdc010dbcb166ab547d
+jandedobbeleer/oh-my-posh,4990,closed,True,all-contributors/add-arjan-s,,2024-06-03T12:00:43Z,2,42d206471da82a1e35defdd005174e216b33d3c3;be72c6eca558a08c350b3e9e14b138ada00faafc
+jandedobbeleer/oh-my-posh,4989,closed,True,codeberg-icon,,2024-06-03T08:19:53Z,1,efdad1459855fd0f98d98141e12da42494dabcaf
+jandedobbeleer/oh-my-posh,4988,closed,True,dependabot/go_modules/src/main/github.com/shirou/gopsutil/v3-3.24.5,📦 dependencies;go,2024-06-03T00:30:50Z,1,2400cca87425b53e156ba7ae097674a6624239a8
+jandedobbeleer/oh-my-posh,4987,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.7,📦 dependencies;github_actions,2024-06-03T00:10:20Z,1,40345053d5cd8016405e5b7c8162994be8005162
+jandedobbeleer/oh-my-posh,4982,closed,True,upgrade,,2024-05-31T14:03:53Z,1,6b3695ba9cfc134521701feb87d1508e613ebd60
+jandedobbeleer/oh-my-posh,4981,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.26.4,📦 dependencies;go,2024-05-31T00:39:24Z,1,8c38bd2785fd9f68043e329956adddb13b55e299
+jandedobbeleer/oh-my-posh,4978,closed,True,bug/owm_location_fix,,2024-05-30T18:21:53Z,1,fba10299723d55ef3778b49862bee6b7318ead62
+jandedobbeleer/oh-my-posh,4977,closed,True,all-contributors/add-LNKLEO,,2024-05-29T15:25:38Z,2,1f6371634a565f0d993fdb2ee50b4635808753b5;d49409a712fefe0496e2131f655566e0614a4ac1
+jandedobbeleer/oh-my-posh,4976,closed,True,all-contributors/add-herbygillot,,2024-05-29T12:33:00Z,2,ba1fb9599f8acb13696dd0ad22147002a4a21e3b;8633c05cb35a0c327dbecf60da6d40c3f3d6c923
+jandedobbeleer/oh-my-posh,4974,closed,True,fix-ansi-transparent,,2024-05-29T12:05:24Z,1,0124ed36477241084d974808c48c35f08a55d7c9
+jandedobbeleer/oh-my-posh,4973,closed,True,owm,,2024-05-29T06:20:26Z,1,0c1549ece983e321a609bdb6179ba30976459890
+jandedobbeleer/oh-my-posh,4969,closed,True,font-install,,2024-05-27T18:06:31Z,1,26e93408d9c7918034ab60fe162b50f0448b87f3
+jandedobbeleer/oh-my-posh,4967,closed,True,dependabot/github_actions/main/azure/login-2.1.1,📦 dependencies;github_actions,2024-05-27T01:03:18Z,1,b81d799b58eb1dcf1d794d09037828d0ff7b0e25
+jandedobbeleer/oh-my-posh,4965,closed,True,cmd-cache,,2024-05-26T15:40:43Z,1,b1f8e62488d7920243a80bca53c632d2aec2e230
+jandedobbeleer/oh-my-posh,4964,closed,True,docs-macports,,2024-05-25T21:17:10Z,1,2a98702ebddc50324df197fed269ae000f4ae054
+jandedobbeleer/oh-my-posh,4963,closed,False,main,,2024-05-25T15:59:03Z,1,3098ea28f44cb6d260a5d2a5442b3b7a3866f052
+jandedobbeleer/oh-my-posh,4960,closed,False,main,,2024-05-25T02:31:29Z,1,b139a03505c469fecd26344547663ea3bba67b10
+jandedobbeleer/oh-my-posh,4958,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-0.11.0,📦 dependencies;go,2024-05-24T00:50:18Z,1,5c16d8d5a8b1547ff1a4ba28898b40069015d3b1
+jandedobbeleer/oh-my-posh,4957,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.26.3,📦 dependencies;go,2024-05-24T00:50:13Z,1,f62904d5cc36cb74638dd08fee9c92eb0ecfba3e
+jandedobbeleer/oh-my-posh,4956,closed,True,all-contributors/add-jlabonski,,2024-05-23T16:13:15Z,2,8d41c39c239dd37eb634b4d3be6d735eef097323;98a7de8df8adf260148356c08ad8d7c9172415b9
+jandedobbeleer/oh-my-posh,4955,closed,True,thursday,,2024-05-23T07:50:21Z,1,9d0f66c34d2b95057465cf0f8b6731c26321ecc6
+jandedobbeleer/oh-my-posh,4953,closed,True,dependabot/github_actions/main/TriPSs/conventional-changelog-action-5.3.0,📦 dependencies;github_actions,2024-05-22T00:19:19Z,1,315eac4e14644bc497a3cae00a5c8fbeca3f94ac
+jandedobbeleer/oh-my-posh,4952,closed,True,dependabot/go_modules/src/main/github.com/goccy/go-json-0.10.3,📦 dependencies;go,2024-05-22T00:19:09Z,1,6e8f3e5cd48be795027e4f2c7e9b09d7ea0b9cec
+jandedobbeleer/oh-my-posh,4951,closed,True,helmfile_support,,2024-05-21T22:07:32Z,1,3fbf2605dc3db4f8e4a0257dd63cef2953d1c9d5
+jandedobbeleer/oh-my-posh,4948,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.6,📦 dependencies;github_actions,2024-05-21T00:57:22Z,1,5a0e749a91e889e1f7d4638d8c6b2e91fb7c0dd2
+jandedobbeleer/oh-my-posh,4947,closed,True,sunday,,2024-05-20T18:00:03Z,1,adc79ebb63a7dcf5ff428b404576975f6b5a5b3f
+jandedobbeleer/oh-my-posh,4946,closed,True,main,,2024-05-20T11:03:48Z,1,529097f1ddbac43233e2cf4a2b859ec0a4dde1fe
+jandedobbeleer/oh-my-posh,4944,closed,True,dependabot/github_actions/main/github/codeql-action-3.25.5,📦 dependencies;github_actions,2024-05-20T00:52:15Z,1,96df271b1e2a77268cd2681852a9779857790f93
+jandedobbeleer/oh-my-posh,4943,closed,True,sunday,,2024-05-19T11:35:06Z,1,f5f0c14227b2569dbc967f65f7133eb824381cec
+jandedobbeleer/oh-my-posh,4942,closed,True,sunday,,2024-05-19T07:05:16Z,1,1428b97ab083888f568192b8688b40ac322b38e4
+jandedobbeleer/oh-my-posh,4940,closed,True,sunday,,2024-05-19T06:38:49Z,1,5b88ee664431c9e4d212bf121e93573c69f3eeae
+jandedobbeleer/oh-my-posh,4937,closed,True,tuesday,,2024-05-17T11:51:00Z,1,8f89e96981542fcd54949298a6efb861b84a995d
+jandedobbeleer/oh-my-posh,4933,closed,True,dependabot/github_actions/main/actions/checkout-4.1.6,📦 dependencies;github_actions,2024-05-17T00:06:41Z,1,f944abb599710ea707e205399184ea343587cf64
+jandedobbeleer/oh-my-posh,4931,closed,True,tuesday,,2024-05-14T18:11:23Z,1,60d528f6e6b056b030a88e4c3cfe9409a0ae9ed9
+jandedobbeleer/oh-my-posh,4926,closed,True,mondayz,,2024-05-13T06:32:00Z,2,aba62ad57ac3b04db5cb15f65989ab3547cf8be1;f86f146c0fa2c38f016ddb33dee3248900010cea
+jandedobbeleer/oh-my-posh,4925,closed,True,all-contributors/add-YashJM,,2024-05-13T06:29:21Z,2,fdfb405dacf9bbcff795e197cbdda8db09621f44;07ce7e8254bb13e71a2097b9c8e2bc55d35ac82d
+jandedobbeleer/oh-my-posh,4924,closed,True,dependabot/github_actions/main/goreleaser/goreleaser-action-5.1.0,📦 dependencies;github_actions,2024-05-13T00:57:51Z,1,2bd9adbdede02ec90b5aea88cc97bb815103479f
+jandedobbeleer/oh-my-posh,4921,closed,True,YashJM-fix-theme-template-montys,,2024-05-11T04:14:51Z,1,2940bd4d5c705783670ba4ceef0d4028e6b6106e
+jandedobbeleer/oh-my-posh,4917,closed,True,dev,,2024-05-09T09:49:37Z,2,aff24a1acfa39b6de9250ce89e2288f53cde4160;38154733ecbca08176ab7ec16aa1e689427ecab8
+jandedobbeleer/oh-my-posh,4916,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.26.2,📦 dependencies;go,2024-05-09T00:36:33Z,1,c61ee042fe0ce068662a072a311f7c0d3b7125fd
+jandedobbeleer/oh-my-posh,4915,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.0.1,📦 dependencies;github_actions,2024-05-09T00:20:09Z,1,2ce7832e0b6f40e50604408c20a83683785a3b9e
+jandedobbeleer/oh-my-posh,4914,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.0.5,📦 dependencies;github_actions,2024-05-08T00:53:02Z,1,f3626cb28b0194400cb27437c851544680974b66
+jandedobbeleer/oh-my-posh,4912,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-6.0.0,📦 dependencies;github_actions,2024-05-07T00:45:49Z,1,5c09185bfeeb852dec1d4f5400c33da95a257848
+jandedobbeleer/oh-my-posh,4911,closed,True,dependabot/github_actions/main/actions/checkout-4.1.5,📦 dependencies;github_actions,2024-05-07T00:45:42Z,1,fbac5b1654547ce7782ff73a7f9fac7499de6813
+jandedobbeleer/oh-my-posh,4909,closed,True,mondayz,,2024-05-06T18:36:14Z,1,5a5988adb9c8000614c9b24d42b227f74a9ec190
+jandedobbeleer/oh-my-posh,4908,closed,True,all-contributors/add-tiwahu,,2024-05-06T07:58:50Z,2,df8dd6d021cd25c0ff8072c6b2d3905021eb237d;ecf254828ec9ec1d6835771bed8726496e92deea
+jandedobbeleer/oh-my-posh,4907,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-5.3.0,📦 dependencies;github_actions,2024-05-06T01:17:32Z,1,f6a8ff85f0a97fa3bdca534908323d17c8fd6041
+jandedobbeleer/oh-my-posh,4906,closed,True,dependabot/go_modules/src/main/golang.org/x/text-0.15.0,📦 dependencies;go,2024-05-06T01:07:13Z,1,e4565d5eb483e0db8893d5cb98fff93606f033e4
+jandedobbeleer/oh-my-posh,4905,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.20.0,📦 dependencies;go,2024-05-06T01:07:07Z,1,c73a002f8154e3cf0ac11056c9104db21edf539d
+jandedobbeleer/oh-my-posh,4904,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.16.0,📦 dependencies;go,2024-05-06T01:06:55Z,1,a009b6d864223f6d5e07c82a54f6079c7b73888f
+jandedobbeleer/oh-my-posh,4903,closed,True,patch-1,,2024-05-05T20:08:48Z,1,08ee3e7a462c19bc421af7e38b38175b6aff9433
+jandedobbeleer/oh-my-posh,4901,closed,True,saturday-shenanigans,,2024-05-04T05:53:20Z,2,c14bc6051b2abfe06700b97b4f7efff38cf66273;3c5252ec1128d1f205b844dd2d0ea84dc4d2a18d
+jandedobbeleer/oh-my-posh,4895,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.26.1,📦 dependencies;go,2024-05-03T01:00:01Z,1,7ce74968337549e49e34f22c977a8a87643dc8ce
+jandedobbeleer/oh-my-posh,4894,closed,True,dependabot/github_actions/main/actions/setup-go-5.0.1,📦 dependencies;github_actions,2024-05-03T00:24:03Z,1,440c7079583f8d7f105c74b1859ebb67fc7a8df0
+jandedobbeleer/oh-my-posh,4892,closed,True,dependabot/go_modules/src/main/github.com/shirou/gopsutil/v3-3.24.4,📦 dependencies;go,2024-05-02T00:32:40Z,1,70e4515c98357c4e335c6c4295c18ecf6cd87f47
+jandedobbeleer/oh-my-posh,4891,closed,True,dependabot/go_modules/src/main/github.com/pelletier/go-toml/v2-2.2.2,📦 dependencies;go,2024-05-02T00:32:32Z,1,0b6821452480de5e37b713e9effea726643582d2
+jandedobbeleer/oh-my-posh,4890,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbletea-0.26.0,📦 dependencies;go,2024-05-02T00:32:26Z,1,2db8e908c3e64fa1d9a46e3459dbd0811ed77ffc
+jandedobbeleer/oh-my-posh,4889,closed,True,feature/talosctl-config,,2024-05-01T21:36:09Z,7,bef25e30e8df82cfacc5a8c99e2530b6af7784dd;bb6e0c83565802ce311037e9c2d269ee3965551f;bb196877cce240fddfaa0871995c57338ec4f985;4363339186a9d665facaa53660abcf6db83a5bd4;0ece00166d57f5a081c387407d4223ee6dd02e1f;8161627ee49508395ff13007a2c139b648179ae8;5b0ceeb12c244a32248e9be8239ffb4520653c5c
+jandedobbeleer/oh-my-posh,4888,closed,True,fix/JSON-schema-width,,2024-05-01T16:20:13Z,2,ee85953f1cf0a9a98b5c9a5c6d7fece9c28d3fb6;11424bbaeb59d351a86a9d0c4e52d51fc38a942e
+jandedobbeleer/oh-my-posh,4885,closed,True,extend-pwd-config,,2024-04-30T06:31:03Z,1,ce66785f82c2913e5b66b99a1e6920db0c688fe6
+jandedobbeleer/oh-my-posh,4883,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-5.1.0,📦 dependencies;github_actions,2024-04-30T00:57:49Z,1,3e14eded60b2d4e14a3c153438fc2325305dd654
+jandedobbeleer/oh-my-posh,4882,closed,True,all-contributors/add-MarkDaveny,,2024-04-29T19:54:49Z,2,2ffc4389b297bcad54f657062afd759d938e1474;217ca8dd40078fda7a1cfd21314d44ed2ffd55ec
+jandedobbeleer/oh-my-posh,4881,closed,True,main,,2024-04-29T13:04:45Z,1,2e02e2b96fa75d9cc6ba4891677a575616d101aa
+jandedobbeleer/oh-my-posh,4877,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-5.0.0,📦 dependencies;github_actions,2024-04-26T00:53:26Z,1,888f23208526e3e947df7c88dac943e70979ab51
+jandedobbeleer/oh-my-posh,4876,closed,True,saturday,,2024-04-25T06:28:39Z,1,dcaf9bb12241ec1f35340c86c01aac41f36ac688
+jandedobbeleer/oh-my-posh,4875,closed,True,dependabot/github_actions/main/actions/checkout-4.1.4,📦 dependencies;github_actions,2024-04-25T00:57:54Z,1,a4c55aafb76d90682b55c8755ceaca85657fd4e2
+jandedobbeleer/oh-my-posh,4874,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-4.0.1,📦 dependencies;github_actions,2024-04-25T00:57:46Z,1,0b1beb4f3de641a88bf848e540cb2d55618c1e88
+jandedobbeleer/oh-my-posh,4873,closed,True,dependabot/github_actions/main/helm/kind-action-1.10.0,📦 dependencies;github_actions,2024-04-24T00:40:19Z,1,8946ef4eca68d1b471caa5687752d131a0eecabe
+jandedobbeleer/oh-my-posh,4872,closed,False,patch-1,,2024-04-23T02:55:52Z,1,55b7515a2cd4ac667798b4fadd6fb756b530eb64
+jandedobbeleer/oh-my-posh,4871,closed,False,rezak.theme,,2024-04-23T02:51:25Z,1,2d4667cc4142d96eb83596822c513a4dc5c4d826
+jandedobbeleer/oh-my-posh,4870,closed,False,main,,2024-04-23T02:40:04Z,1,2d4667cc4142d96eb83596822c513a4dc5c4d826
+jandedobbeleer/oh-my-posh,4869,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.3.3,📦 dependencies;github_actions,2024-04-23T00:14:27Z,1,1daf7adbdaf505c1a4cdc22a303bab24c52246fc
+jandedobbeleer/oh-my-posh,4866,closed,True,saturday,,2024-04-22T06:54:47Z,1,45ff1b0d023e7414a1ea321588f73767bfc07e86
+jandedobbeleer/oh-my-posh,4865,closed,True,all-contributors/add-jtracey93,,2024-04-22T06:27:16Z,2,e66fcf1021b00f60a816f8a4f55afe4a2b545b49;efb8dc58203c6bf047a2f9b3fa96cf020099fe02
+jandedobbeleer/oh-my-posh,4864,closed,True,dependabot/github_actions/main/actions/checkout-4.1.3,📦 dependencies;github_actions,2024-04-22T00:54:02Z,1,8b868e1e2109730a79468b5464fdf4686eb30815
+jandedobbeleer/oh-my-posh,4862,closed,True,all-contributors/add-Bondrake,,2024-04-20T18:13:10Z,2,4745c9c89035b77efc9021daee3aade4e2a8ac7c;bcd3784b6bf087acabb02c4da8c149b2e893d4f1
+jandedobbeleer/oh-my-posh,4861,closed,True,patch-image-export-fonts,,2024-04-20T15:41:46Z,1,c02b47c60215fa8e9252b5143e4eef429eac1bb3
+jandedobbeleer/oh-my-posh,4860,closed,True,saturday,,2024-04-20T07:35:31Z,1,d5407013549f2ace686e15a599a59fb3112c25ea
+jandedobbeleer/oh-my-posh,4859,closed,True,all-contributors/add-publicfacingusername,,2024-04-20T07:10:43Z,2,bf97cb206e7351a9f02dfbf6a354b8de8f9e52fb;8d1eec0937a83e2ac7a5a469e8d1649631cddb4b
+jandedobbeleer/oh-my-posh,4858,closed,True,patch-theme-nf-icons,,2024-04-20T01:23:46Z,1,2966250eca0e52fac7e1d935e2e56e3022b55223
+jandedobbeleer/oh-my-posh,4857,closed,True,fix/pulumi-workspace-path-sha1-calc,,2024-04-19T21:10:58Z,1,39cc21647c767ef8e7d1e2bf65cfbf85a94a665f
+jandedobbeleer/oh-my-posh,4856,closed,True,nightscout-HTTP-expansion,,2024-04-19T20:49:40Z,4,eeae05b463b4bdee29cded7db92a00ab62f350fa;88dd52927f092bcf3773e644d2b7cd9fb90bf9fb;eb66f018a8dc777f05dcfbd971270a5b44448309;faa37925ccd8816bafc53244bc7da47074b4d3ec
+jandedobbeleer/oh-my-posh,4855,closed,True,all-contributors/add-R00dRallec,,2024-04-19T18:59:03Z,2,2156d213d3eff285eb71d091564d598bf897b95f;1359f2bac0e480039becbc48c1f57a5adb2ac0ec
+jandedobbeleer/oh-my-posh,4854,closed,True,all-contributors/add-Bondrake,,2024-04-19T14:34:43Z,2,a92b9d0776e0585ff0bf205a8ea590261e740d73;9df5fa4549865ec50d7009e7c3c5b2cd36d99272
+jandedobbeleer/oh-my-posh,4852,closed,True,firebase-path-patch,,2024-04-19T03:14:27Z,5,d5c57b3438c231fe13e15a991523873105ad4771;ef5dbb50698d35f28c7e0992c7116bfa2c2234ac;ebaf0fe15fd999650de998b2b18a0c30c216ff18;27b3693f6cf9e143bd1f46da8d2ea6650d454d43;f8a0a221b70f9c06a95358cdf80c2e0e88df9122
+jandedobbeleer/oh-my-posh,4851,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.3.2,📦 dependencies;github_actions,2024-04-19T00:11:37Z,1,e3351f3fed4282261fd25dc904a3a078aad21d03
+jandedobbeleer/oh-my-posh,4849,closed,True,all-contributors/add-ivan-the-terrible,,2024-04-18T12:51:18Z,2,46af893d742d93e42cc702e4e7f517e99b97fa85;d6ad78fec70b664d6ad9b3930a88bca0e335923a
+jandedobbeleer/oh-my-posh,4844,closed,True,all-contributors/add-ivan-the-terrible,,2024-04-17T11:24:37Z,2,8409e8ef46d9630b132a4b5a4c82392167b874c5;98bcae2b4d89be5f1dd91ba68fff299f11f827f9
+jandedobbeleer/oh-my-posh,4843,closed,True,all-contributors/add-mountcount,,2024-04-17T07:37:23Z,2,89692db4cb2d401030625109a1d32d64f6171d1f;c5d07c96ef639feb8b8bde8b88408ef2a2cb8802
+jandedobbeleer/oh-my-posh,4842,closed,True,dependabot/github_actions/main/azure/login-2.1.0,📦 dependencies;github_actions,2024-04-17T00:51:30Z,1,91dd560a99b80e1a7df774c436e88b1b76d90c5a
+jandedobbeleer/oh-my-posh,4840,closed,True,firebase-segment,,2024-04-15T22:17:46Z,1,7d995847e5576ce1927e7333c54bcd1b5a8e96a7
+jandedobbeleer/oh-my-posh,4838,closed,True,dependabot/go_modules/src/main/github.com/pelletier/go-toml/v2-2.2.1,📦 dependencies;go,2024-04-15T00:58:11Z,1,72c3a89271d8e56a04836481aea13a4428f31637
+jandedobbeleer/oh-my-posh,4836,closed,True,patch-1,,2024-04-14T04:23:27Z,1,83fcb40f98bed72ef91753681e27bfc67f57c364
+jandedobbeleer/oh-my-posh,4832,closed,True,dependabot/github_actions/main/sigstore/cosign-installer-3.5.0,📦 dependencies;github_actions,2024-04-11T01:02:48Z,1,cc098858e1db9717ea0c2ad187fdeda6dbac4475
+jandedobbeleer/oh-my-posh,4828,closed,True,main,,2024-04-09T04:27:31Z,1,25f4d0247a50912685c2f87b84fbc4a0bb424b22
+jandedobbeleer/oh-my-posh,4827,closed,True,doc-updates,,2024-04-09T00:25:31Z,3,8159993489611416c36e15b3a80259c58d698259;0a21e5558bfdb18ab2804172c62e8ca8ba23ff91;f4e5053cae94d851907c4fc5d58464be46cc556a
+jandedobbeleer/oh-my-posh,4826,closed,True,svn-repository-name,,2024-04-08T20:04:51Z,1,ce93df09fac853977851e49838d98bf4d8e534f8
+jandedobbeleer/oh-my-posh,4819,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.19.0,📦 dependencies;go,2024-04-05T01:03:44Z,1,8690399725b01daad0380cfaaa383f5d8bc5bfd1
+jandedobbeleer/oh-my-posh,4818,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.17.0,📦 dependencies;go,2024-04-05T01:03:40Z,1,41bb7427553e24a3f708bbad896e9151420aa53b
+jandedobbeleer/oh-my-posh,4815,closed,True,format-path,,2024-04-03T14:17:34Z,1,2d68d066b7a6dff436d13b79891c46bb379550a0
+jandedobbeleer/oh-my-posh,4812,closed,True,fix-and-include-missing-schema-segment-properties,,2024-04-02T15:46:05Z,7,479ff9c8f79d2920315512a9e9a3e37f79a1c3d1;3e258d54be92ce4443942415fc4c9e4de0d020cd;b9aef9c1e2491183c1a486956764efb959afa7ef;eae9d809d44406e51b945046de4c65c5e00fdc94;c79c1a9e8f35575f1698c60b39ae6940fd658a3a;567bdb35437e57104b151926dcfdb459159bebf6;9e15fcb7aba9b7c4d3d10ac21b9a1639849c5764
+jandedobbeleer/oh-my-posh,4810,closed,True,dependabot/go_modules/src/main/github.com/shirou/gopsutil/v3-3.24.3,📦 dependencies;go,2024-04-02T00:40:03Z,1,7e5ad849e3e3e6c53fb03bc688545bb5aef66444
+jandedobbeleer/oh-my-posh,4807,closed,True,all-contributors/add-ivan-the-terrible,,2024-03-30T14:51:54Z,2,936575f5b733408c69a9911c64c40bfd3611fae4;454a25128380136fd2f9d3522b11dc7d2c99a34c
+jandedobbeleer/oh-my-posh,4806,closed,True,update-schema,,2024-03-30T12:32:37Z,1,e59779d3a77fae09ab6d35845e5ba5fc5b5e3a6b
+jandedobbeleer/oh-my-posh,4802,closed,False,dependabot/npm_and_yarn/website/express-4.19.2,📦 dependencies;javascript,2024-03-27T00:45:20Z,1,b19a7861dcc5025894a40d49a9f6e6da049aae78
+jandedobbeleer/oh-my-posh,4801,closed,True,dependabot/go_modules/src/main/github.com/hashicorp/hcl/v2-2.20.1,📦 dependencies;go,2024-03-27T00:39:22Z,1,394f0b8e0dd70f5d1bb6301a80ff695adaa7a419
+jandedobbeleer/oh-my-posh,4800,closed,False,main,,2024-03-26T16:48:31Z,1,7170da89d3b62fe40c89a2136415372c2a414916
+jandedobbeleer/oh-my-posh,4799,closed,True,patch-1,,2024-03-25T19:08:38Z,1,25dee2f7a2344bffdd557aa4c91f3c2da7bee535
+jandedobbeleer/oh-my-posh,4798,closed,True,format-gitdir,,2024-03-24T15:39:44Z,2,9e0252f34af895675aa06dcf591330d91ee9f06e;d3a7c0077510ca8fadc4753ae208e3eadca24c47
+jandedobbeleer/oh-my-posh,4795,closed,False,dependabot/npm_and_yarn/website/webpack-dev-middleware-5.3.4,📦 dependencies;javascript,2024-03-23T07:23:53Z,1,d74defaf0915990c0c484526599e11b157056670
+jandedobbeleer/oh-my-posh,4789,closed,True,dependabot/go_modules/src/main/github.com/pelletier/go-toml/v2-2.2.0,📦 dependencies;go,2024-03-20T00:41:12Z,2,7ceb4e7c34ca40881059b2c47d9b8047383c1d7e;3b194e070370b6bb6c23854d29f6eabbf600c9ec
+jandedobbeleer/oh-my-posh,4785,closed,True,fixes,,2024-03-19T07:29:47Z,1,85352ba3d8ac29532a936e46972d8bd767e4e6de
+jandedobbeleer/oh-my-posh,4783,closed,True,feat-node,,2024-03-18T18:54:16Z,1,3e35fd4963193eef2627fe17e32aff415c62a165
+jandedobbeleer/oh-my-posh,4781,closed,False,dependabot/npm_and_yarn/website/follow-redirects-1.15.6,📦 dependencies;javascript,2024-03-16T20:25:39Z,1,19ffed350a36b2b1bbe311d21995b00050b981a8
+jandedobbeleer/oh-my-posh,4780,closed,False,dependabot/npm_and_yarn/website/api/follow-redirects-1.15.6,📦 dependencies;javascript,2024-03-15T18:53:51Z,1,a08b461e70c80581add8e1964cb9c842e0971e86
+jandedobbeleer/oh-my-posh,4778,closed,True,fix-atomic,,2024-03-15T08:09:29Z,1,4f98045aaa90408a302f29db4ea6f35b6539da99
+jandedobbeleer/oh-my-posh,4777,closed,True,all-contributors/add-jreilly-lukava,,2024-03-15T06:20:59Z,2,7933e469a5bc7f067aee02c68b6b6346db67ea9b;d9086abf9b6a60475bb2213a5654f4e822baf448
+jandedobbeleer/oh-my-posh,4775,closed,True,upstream-icons,,2024-03-14T18:07:31Z,2,381b8e6cff1b5e6cdda54141b8c5d6eafa5ee57a;83f39ac0af54d1ccd333ad5a7bf9257a1a30394b
+jandedobbeleer/oh-my-posh,4771,closed,True,fix-spotify-2,,2024-03-14T13:42:36Z,2,418366d9c1a846ee7770aa84ba8386607d32f63f;b14ef296bf685e02d93ef76ec7b413d9cd228e81
+jandedobbeleer/oh-my-posh,4769,closed,True,all-contributors/add-lzecca78,,2024-03-14T07:48:17Z,2,681133b072072590f96e74a3c7fe81cbf8ed1f17;b7f85aaefcd5d2b38cb5c48df2c259f060c6de43
+jandedobbeleer/oh-my-posh,4768,closed,True,fix-spotify,,2024-03-14T07:28:32Z,2,cc7ef8beaec5671ae1549adea48078e2af1bcd97;7b56cc3ee94a62a6f13be7b1d327fd4f61ea1cb1
+jandedobbeleer/oh-my-posh,4765,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.0.4,📦 dependencies;github_actions,2024-03-13T00:41:28Z,1,3581dcef69cbc18c6d784e067eda963c9905cad3
+jandedobbeleer/oh-my-posh,4764,closed,True,dependabot/github_actions/main/actions/checkout-4.1.2,📦 dependencies;github_actions,2024-03-13T00:41:25Z,1,94bbc032ee42d92360098f0fee253c9906651b66
+jandedobbeleer/oh-my-posh,4763,closed,True,fixes,,2024-03-12T14:36:39Z,2,57fb79d322df92845bdbdde03f19a67d4f7f4197;631b35b2c043ccfb2990e45c54e2d79486f44e4e
+jandedobbeleer/oh-my-posh,4759,closed,True,fixes,,2024-03-12T08:50:13Z,5,e8007eec89417b598bdaa171ed44541914efaf4c;a1342a1a1254845b651397cede995fa3ac8afbdc;31da9a140f01d5e53a470c4fc8ce1b2e2748ef2d;fc918048ac465cee9867f5ca6aac016a6fac09e5;0598bf1012d53410e868ab89d161568fbecb64b5
+jandedobbeleer/oh-my-posh,4758,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2.0.3,📦 dependencies;github_actions,2024-03-12T01:03:24Z,1,6256ba78b5427dbc1ad34af0a2857104839b11ae
+jandedobbeleer/oh-my-posh,4754,closed,True,fixes,,2024-03-11T17:01:26Z,1,e2d5a068fe2ee81e7190346e46966a644233672f
+jandedobbeleer/oh-my-posh,4752,closed,True,fix-cfg-export,,2024-03-11T12:12:35Z,7,e5a0c55704590a1d2bcd0af7d2283898441b484a;adcd7ab9a2097d4b8e0bbae1200a0cef8661246a;52ce3de4f2a5e15dca9a9811b32f9088dacf61c5;5c02b943fdfade1c3001d4b70c47a5113e1b01da;dff1b393b02978bd004d9af23902a6f151277563;fff3b13c18006be942c2e5ec65a9ff51044412ee;a967cf3d83371fe3070500ba22bafdfb458dc38e
+jandedobbeleer/oh-my-posh,4751,closed,True,dependabot/github_actions/main/softprops/action-gh-release-2,📦 dependencies;github_actions,2024-03-11T00:43:00Z,1,fc83e8b9fcbd161bfd4eb3a2f86c4d3eb7794ebb
+jandedobbeleer/oh-my-posh,4748,closed,True,dependabot/github_actions/main/azure/login-2.0.0,📦 dependencies;github_actions,2024-03-08T00:26:50Z,1,4def7dda4a41ee421f7380b889ef00d0639237c7
+jandedobbeleer/oh-my-posh,4747,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/lipgloss-0.10.0,📦 dependencies;go,2024-03-06T00:51:17Z,1,cf771ba1949cd64576c406a270e63db16e852537
+jandedobbeleer/oh-my-posh,4745,closed,True,all-contributors/add-shravanasati,,2024-03-05T12:00:34Z,2,3d3f96c8b8a81d1737812f30d25fa13096e218cf;ff207353c10a50cd2584cbbca2bb7a217ae1342e
+jandedobbeleer/oh-my-posh,4744,closed,True,all-contributors/add-rockyoung,,2024-03-05T11:58:23Z,2,398fcb057acd39b071e00c0b357acba8ac2bf956;27664aed9f346b21fdd9359d85aaa487db3aeb0c
+jandedobbeleer/oh-my-posh,4743,closed,True,shravanasati/main,,2024-03-05T11:55:53Z,1,09f395eef62cba4ca5545d26676710513798e207
+jandedobbeleer/oh-my-posh,4742,closed,True,all-contributors/add-gergelyk,,2024-03-05T11:36:50Z,2,3500d087276fec5635612c4706c537f83ecd3be0;f41d253c77a0f03800fcc089239aba3424d8cdab
+jandedobbeleer/oh-my-posh,4741,closed,True,patch-1,,2024-03-05T09:20:10Z,1,270301e208b1261d775c06a50002af61cc509490
+jandedobbeleer/oh-my-posh,4740,closed,True,fixes,,2024-03-05T07:45:17Z,2,baea606061b7277ed06eb0db6aa7697399343b7e;dceea415acf6ec06b1ae61722c038838b7db232f
+jandedobbeleer/oh-my-posh,4739,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.16.0,📦 dependencies;go,2024-03-05T01:02:48Z,1,dc5ffc0d8f2b3b7c0e8232e18ffd27a479d9442f
+jandedobbeleer/oh-my-posh,4738,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.18.0,📦 dependencies;go,2024-03-05T01:02:44Z,1,fe79944eb4396fb38dd93e4b93060f848462acb9
+jandedobbeleer/oh-my-posh,4737,closed,False,main,,2024-03-04T17:47:56Z,2,acd93014350cd15a58357ba45838016a5edebf3a;33d970683d67b9f9b1a1696c78561903ff566f6e
+jandedobbeleer/oh-my-posh,4734,closed,True,dependabot/go_modules/src/main/github.com/shirou/gopsutil/v3-3.24.2,📦 dependencies;go,2024-03-04T00:34:23Z,1,5ea858f62268cb9018cf7f119646361e34252391
+jandedobbeleer/oh-my-posh,4733,closed,True,dependabot/go_modules/src/main/github.com/stretchr/testify-1.9.0,📦 dependencies;go,2024-03-04T00:34:16Z,1,654c4f66a336f0f57838f7015c9a2c0de9937c8b
+jandedobbeleer/oh-my-posh,4732,closed,False,main,,2024-03-03T10:17:46Z,4,d571149759493bd06084666e1ee0bbba409b4541;63e6f3280f27bb7e46df88fddc8936a411d9e64c;dd6837185a9caf213a4bdbc8c69d1c6c8f42b829;644201abbcecdaa4fb85f9fa35eca2060bd0195c
+jandedobbeleer/oh-my-posh,4730,closed,True,dependabot/go_modules/src/main/github.com/hashicorp/hcl/v2-2.20.0,📦 dependencies;go,2024-03-01T00:25:51Z,1,3dd7020d81e3da6cc1d1b443c368ad5e4dac798d
+jandedobbeleer/oh-my-posh,4729,closed,True,fixes,,2024-02-29T16:57:07Z,1,da9277107853443e22e0d8985cd1005deda4f107
+jandedobbeleer/oh-my-posh,4724,closed,True,make-pull4400-optional,,2024-02-28T13:37:20Z,2,dcdef3f30980727908ba23bcf8a2e52808b7525d;5afaa35e75e8f7f71c0fd2c48157b338693c3fc5
+jandedobbeleer/oh-my-posh,4720,closed,True,fixes,,2024-02-27T14:19:02Z,1,f7c1a6e65e62cc2303f781cf70b8f55551f43e28
+jandedobbeleer/oh-my-posh,4719,closed,True,fixes,,2024-02-27T12:41:05Z,2,7ed97181c483e22dc948930ac897d9b177c684fa;3ca096be9857746e78ae3a175860642b62e99286
+jandedobbeleer/oh-my-posh,4714,closed,True,dependabot/github_actions/main/TriPSs/conventional-changelog-action-5.2.1,📦 dependencies;github_actions,2024-02-26T01:04:40Z,1,bd5de62e3a15a579533a4c1b809a3c6725c21204
+jandedobbeleer/oh-my-posh,4706,closed,False,main,,2024-02-21T20:50:16Z,1,876430ac0ca7e943efc6564d4acc329cbe6641e3
+jandedobbeleer/oh-my-posh,4698,closed,True,fix-git-icon,,2024-02-20T12:43:22Z,1,040fc5631e121526b44f245ffe6a6233a3ed31b0
+jandedobbeleer/oh-my-posh,4693,closed,True,all-contributors/add-lucascosti,,2024-02-19T08:04:58Z,2,60bd139649cd2cf274e6b4350ae5c3bff359ac0e;6efb0300db64f7bfa364a0e16a69b855f1e41f78
+jandedobbeleer/oh-my-posh,4692,closed,True,patch-2,,2024-02-19T05:13:26Z,2,0b79efa56d9d88c334b161d6512b9407d577fb07;abdbb2c2adae389a730a61626b2f6a918574d069
+jandedobbeleer/oh-my-posh,4690,closed,True,fix-image-render,,2024-02-15T19:21:38Z,4,1d1bbbac345b81ff63edc7137d10f93d81b43082;a6eaf5a73609d7edddca675164678d5714c62c82;b9f525763748cde65878741373ca082ec5dfc6ba;e5dfb11e67d6b2c3133d0351429374bb077dd376
+jandedobbeleer/oh-my-posh,4688,closed,True,fix-image-render,,2024-02-15T07:49:33Z,1,a23c2d10cfc6c9a1b13c2c6dd4d618f6e2535b1f
+jandedobbeleer/oh-my-posh,4687,closed,False,main,,2024-02-14T21:55:54Z,2,1a846d9325d8cc77186c80a13a2bd0d4f9399dd3;ea0079a236207bcf30b519b952d5a9e60bbc00cd
+jandedobbeleer/oh-my-posh,4686,closed,False,main,,2024-02-14T21:02:31Z,2,33680214db53d5c284eaaea609b32ea34f6449f4;cc86e79ee76b8a4fa50db662142c428358283c4f
+jandedobbeleer/oh-my-posh,4685,closed,True,fix-image-render,,2024-02-14T20:47:57Z,2,099d4b1f8bd5d7093ecc54da737d4e243eb931a1;4c567c8be63f7e24a99425e3e12a05d2c31ef7fe
+jandedobbeleer/oh-my-posh,4684,closed,True,patch-1,,2024-02-14T02:54:13Z,6,098f76ecd23aafe92d8d9a5e5e68219ec11a7592;1b84b8afe4dc32d85819ea3739f31c34d0d1cce8;dcf6c0fb105e0d5aab5f84ddf93f1549489167b5;ae458c7a320646be859101d3d900998c468c80b0;73cabcfa8116e86dcccce741090a7997e9f9b780;8fec3611ff767a3321b612d92d69c1a8df06fce1
+jandedobbeleer/oh-my-posh,4683,closed,True,golang-upgrade,,2024-02-12T21:22:41Z,4,01aeecb4bce21f467bb85e395d0b33fddfe04960;bc87c2c16727e253723811d144642f4a84f372e9;a2e1e0f4dbfe97aa9e74adb361d4fad4f778fa64;f4bde292c5524f24e78090de1f0924c504e1181b
+jandedobbeleer/oh-my-posh,4681,closed,True,golang-upgrade,,2024-02-12T20:48:06Z,1,a6971853889675b791b8917f5daef00e7ee98912
+jandedobbeleer/oh-my-posh,4678,closed,True,golang-upgrade,,2024-02-12T16:34:05Z,1,73530f52b3f4836d34d45ffbf2a9fc58b050a6c9
+jandedobbeleer/oh-my-posh,4675,closed,True,dependabot/github_actions/main/helm/kind-action-1.9.0,📦 dependencies;github_actions,2024-02-12T00:07:03Z,1,7b182c43ac2b14049ffb571f607f95a6c708041c
+jandedobbeleer/oh-my-posh,4673,closed,True,dependabot/github_actions/main/golangci/golangci-lint-action-3.7.1,📦 dependencies;github_actions,2024-02-09T01:02:31Z,1,857073024fd70797a37b4e78827bd238686c1cdb
+jandedobbeleer/oh-my-posh,4671,closed,True,dependabot/github_actions/main/TriPSs/conventional-changelog-action-5.2.0,📦 dependencies;github_actions,2024-02-08T01:05:13Z,1,efa95958eaea275fd5a970c004c1b622470fe5f5
+jandedobbeleer/oh-my-posh,4670,closed,True,dependabot/github_actions/main/actions/setup-node-4.0.2,📦 dependencies;github_actions,2024-02-08T01:05:08Z,1,6939d9bcaf74d457648dc7caa5c681f5034359ee
+jandedobbeleer/oh-my-posh,4669,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.17.0,📦 dependencies;go,2024-02-08T00:53:53Z,1,c88d69f4a277ed1054c02caa4e337bdbedb75e42
+jandedobbeleer/oh-my-posh,4668,closed,True,dependabot/go_modules/src/main/golang.org/x/mod-0.15.0,📦 dependencies;go,2024-02-08T00:53:46Z,1,4450ae99998e021e42a7761bed2d1b6406c997b8
+jandedobbeleer/oh-my-posh,4667,closed,True,git-worktree-reponame,,2024-02-07T07:11:57Z,2,b047e9f1fa9d0654fd73cf6c649bf6ec65575092;a62a9819bac9bc5dc58b0714a1678a6014948154
+jandedobbeleer/oh-my-posh,4666,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.3.1,📦 dependencies;github_actions,2024-02-06T00:05:14Z,1,e6235a7a498d54275fe3c7260d3ed13bd7adf351
+jandedobbeleer/oh-my-posh,4664,closed,True,all-contributors/add-VEERT00X,,2024-02-04T13:52:51Z,2,e037a4d893f99dd0f73c8bb6d38312c3b7b2c55c;04973c26eed5d0c28fb414f66a537352e39566d8
+jandedobbeleer/oh-my-posh,4663,closed,True,VEERT00X/main,,2024-02-04T13:45:28Z,1,867e964d069edc3e85ef58c76d9883899ea6da75
+jandedobbeleer/oh-my-posh,4661,closed,False,main,,2024-02-03T16:51:18Z,3,2c0429cf876578b83de91c05df4750ae4638fae8;070b6760d31708a05cf2bfe89e151a8c37336686;829cba388fa19416fd33f6beaa1a316c857c0950
+jandedobbeleer/oh-my-posh,4660,closed,True,dependabot/go_modules/src/main/github.com/charmbracelet/bubbles-0.18.0,📦 dependencies;go,2024-02-02T00:50:20Z,1,f5a641bb3aef975118489b2ef71ea7e35cf5a533
+jandedobbeleer/oh-my-posh,4657,closed,True,dependabot/github_actions/main/sigstore/cosign-installer-3.4.0,📦 dependencies;github_actions,2024-02-01T00:51:26Z,1,5d85ceb642de92453e51396c8553d7668341feaa
+jandedobbeleer/oh-my-posh,4650,closed,True,feat/pulumi-segment,,2024-01-28T19:05:34Z,1,c797681bcda050af2f7ff0ec1a63f43d31ea99e8
+jandedobbeleer/oh-my-posh,4647,closed,True,fix-lt-gt-color-override,,2024-01-26T16:08:08Z,1,10f6c1ca6aec46eee3ed386d5a02d01730949a31
+jandedobbeleer/oh-my-posh,4645,closed,True,fix-git-modules,,2024-01-25T07:24:04Z,1,651d1903b29c45d379d78ff921123075ea14ae27
+jandedobbeleer/oh-my-posh,4644,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.3.0,📦 dependencies;github_actions,2024-01-24T01:03:19Z,1,55d9cf5153562b2385e9c484395324dfa73d15e4
+jandedobbeleer/oh-my-posh,4640,closed,True,react,,2024-01-21T13:20:02Z,2,8a92551cf022754a674bd4e0c2f8a1802b107911;f622d3b9a014d59981a8b5ad68b34240b3aa1216
+jandedobbeleer/oh-my-posh,4639,closed,False,main,,2024-01-20T18:16:33Z,1,867e907117c727b504b0c2a70d25e7da16c36166
+jandedobbeleer/oh-my-posh,4637,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.2.0,📦 dependencies;github_actions,2024-01-19T00:24:21Z,1,caf5e1df20c41f339ae3bec7cf782bba6bfd9acc
+jandedobbeleer/oh-my-posh,4636,closed,False,patch-2,,2024-01-18T04:27:34Z,1,ee45bb2301aa9514e9782932b23155cf9c58e362
+jandedobbeleer/oh-my-posh,4635,closed,False,patch-1,,2024-01-18T04:24:08Z,1,7dc7e6550f9209d53eaa91c47f922e5159ca3419
+jandedobbeleer/oh-my-posh,4634,closed,True,dependabot/github_actions/main/azure/login-1.6.1,📦 dependencies;github_actions,2024-01-18T00:06:30Z,1,9ba4b32a3a1fe594538a4f5beff9b528a1b35c6f
+jandedobbeleer/oh-my-posh,4633,closed,True,all-contributors/add-Daimonion1980,,2024-01-17T17:27:29Z,2,4666aef93f717a5723d829c5f11512cded40a958;16a49ab230c11c9a7e89fc85e283ab0340c05d61
+jandedobbeleer/oh-my-posh,4631,closed,True,all-contributors/add-Chris-Johnston,,2024-01-16T21:41:48Z,2,ffa40d49573d82025f5bd6c6209bef6b2d3408bc;73c16604bca19e8dfee2e26246ecb33e738f2935
+jandedobbeleer/oh-my-posh,4630,closed,True,patch-1,,2024-01-16T19:14:30Z,1,f1d1b7c6df582118d462b21c4c62edb0a61e396b
+jandedobbeleer/oh-my-posh,4629,closed,True,patch-1,,2024-01-16T15:33:03Z,1,21dc7d60cd4af9969073b9607732b71b84b52454
+jandedobbeleer/oh-my-posh,4628,closed,False,segment/react,,2024-01-15T20:07:12Z,2,7325b087ba60e2d788e4a678ed4a2c7d187d5024;b86c24c9bcd58a63a0712ca4d55dd416049fc726
+jandedobbeleer/oh-my-posh,4627,closed,True,all-contributors/add-srpmtt,,2024-01-15T18:48:27Z,2,133706c23ac6c3ecb2c03ba039085965cb2e41f1;788af66206461fb17c0e565b3d1513eee6ef6378
+jandedobbeleer/oh-my-posh,4626,closed,True,segments/ocaml,,2024-01-15T13:36:51Z,3,3dadd0493df87ef3827a807ee81d1912ebb68dea;2d27e818c7e66beccada15c8d782145de0a6051e;304bf7cd020aa0780591a8fed0911fe4a6014d9b
+jandedobbeleer/oh-my-posh,4624,closed,True,dependabot/go_modules/src/main/github.com/gookit/config/v2-2.2.5,📦 dependencies;go,2024-01-15T00:51:40Z,1,9d4329a77784ae9350aadfc84581805c47a60756
+jandedobbeleer/oh-my-posh,4623,closed,True,dependabot/github_actions/main/actions/upload-artifact-4.1.0,📦 dependencies;github_actions,2024-01-15T00:19:01Z,1,9ca6983c9d8c14a9ec22109c5ce7943ada213294
+jandedobbeleer/oh-my-posh,4620,closed,True,all-contributors/add-RiikkaDream,,2024-01-13T19:24:19Z,2,0a568b73d15e2a8f9e97d0acd82db9f06a06db3a;fbe059c803b5ee78622f8299e9db608a59e8181f
+jandedobbeleer/oh-my-posh,4619,closed,True,RiikkaDream/main,,2024-01-13T19:22:09Z,1,331e618ec67fcc9a54bbeb044a69ec7f347d1ed4
+jandedobbeleer/oh-my-posh,4618,closed,True,git-detached,,2024-01-13T19:16:23Z,1,c445b946e8c6fdf989e71e7d14667ce4b93f697c
+jandedobbeleer/oh-my-posh,4616,closed,False,main,,2024-01-13T13:47:19Z,1,88c3713eb871f59a4c2ada5eaf21437751b084ff
+jandedobbeleer/oh-my-posh,4614,closed,True,cache_version,,2024-01-13T10:28:54Z,3,f930281512ae3fbeb3ef1a29def0649405ec59b9;4288824186aae3c3ec9792bd6f34ff56580f640a;d8d98f976fe9b51e74677ab37d2dbe1f8703300b
+jandedobbeleer/oh-my-posh,4612,closed,False,theme/cloud-context-fix,,2024-01-13T03:21:49Z,1,38f0b31dc17514f202208152b10786eee50786e7
+jandedobbeleer/oh-my-posh,4610,closed,True,all-contributors/add-mfedatto,,2024-01-12T12:48:59Z,2,38b5e76e9be8da28f3406c85dbc06c7cf6b93845;ac744d17bd6a6331edd8318dde2eddc8da46a89e
+jandedobbeleer/oh-my-posh,4609,closed,True,patch-1,,2024-01-12T12:33:55Z,1,b7d6bcbdf04cd96c4c0b34818719f59b01b0922a
+jandedobbeleer/oh-my-posh,4604,closed,True,do-not-print-invisible-chars,,2024-01-11T06:50:21Z,1,598d79a7721ca1229730886dc2f8b0f8fd5d044a
+jandedobbeleer/oh-my-posh,4602,closed,True,fix-pipestatus,,2024-01-10T07:01:39Z,1,236d37e3fed65cedabdf10a37cacf4667b59d24f
+jandedobbeleer/oh-my-posh,4599,closed,False,dependabot/npm_and_yarn/website/follow-redirects-1.15.4,📦 dependencies;javascript,2024-01-10T00:20:15Z,1,e3caf5d7a480711f3502f762d2ef5085fc788921
+jandedobbeleer/oh-my-posh,4598,closed,True,dependabot/github_actions/main/azure/login-1.6.0,📦 dependencies;github_actions,2024-01-10T00:13:43Z,1,f080972fd8cdd9e8f5f5971045dda130a7b0cf53
+jandedobbeleer/oh-my-posh,4597,closed,False,dependabot/npm_and_yarn/website/api/follow-redirects-1.15.4,📦 dependencies;javascript,2024-01-09T23:20:07Z,1,e2d9632ea1b9881db601ed712180f3049c5d5271
+jandedobbeleer/oh-my-posh,4593,closed,True,dependabot/github_actions/main/TriPSs/conventional-changelog-action-5.1.0,📦 dependencies;github_actions,2024-01-08T00:33:04Z,1,ace968361cfc06faf39a007bd39cd0f27e64a4f0
+jandedobbeleer/oh-my-posh,4591,closed,True,all-contributors/add-kkk669,,2024-01-06T12:53:04Z,2,b27e9e728e00b42645261e7b67165146a0f3d537;632932ae2b060d74cd1e662e95d768fe08c23866
+jandedobbeleer/oh-my-posh,4590,closed,True,add-freebsd-supported-targets,,2024-01-06T12:11:23Z,1,4fc1461a94059f15b671f94cd440f231bafa39fa
+jandedobbeleer/oh-my-posh,4589,closed,True,fix-d-flag,,2024-01-06T12:09:23Z,1,e20ca91ae0f28156218b22edbb1060b9a6f0d243
+jandedobbeleer/oh-my-posh,4587,closed,True,freebsd,,2024-01-06T07:42:25Z,1,e17ee69028a38adf01ce8f0eb169245d35095ba1
+jandedobbeleer/oh-my-posh,4586,closed,True,installation-script,,2024-01-06T07:36:53Z,2,2afc3d26169d4d71878c19bc1d338ea13d04bd2d;763f2cf122a05cf86ee01fc6fe9d8551788aaabc
+jandedobbeleer/oh-my-posh,4584,closed,False,main,,2024-01-05T22:53:34Z,1,88be767fcf7e7debcd17a881148bfaa3bd1e642c
+jandedobbeleer/oh-my-posh,4582,closed,True,dependabot/go_modules/src/main/golang.org/x/image-0.15.0,📦 dependencies;go,2024-01-05T00:34:51Z,1,e75d9d163054d571486be4edd580f6ce4481fe03
+jandedobbeleer/oh-my-posh,4581,closed,True,dependabot/go_modules/src/main/golang.org/x/sys-0.16.0,📦 dependencies;go,2024-01-05T00:34:42Z,1,12a8fc666d95ec0ef49b386526db395caeb030d1
+jandedobbeleer/oh-my-posh,4580,closed,False,main,,2024-01-04T00:27:29Z,1,c16aa6d4f76ece71134894d304f002a2e79736ed
+jandedobbeleer/oh-my-posh,4576,closed,False,patch-1,,2024-01-03T08:03:43Z,1,ef1d8355f5dad51cc66d71662d4851b7070833e8
+jandedobbeleer/oh-my-posh,4574,closed,True,fix-hyperlink,,2024-01-01T19:33:35Z,2,82ff3fdfa74ffc1f8ce78f682a718b7b5e44dcde;c3595fe2ce4ff09523924d40615da123041ea774

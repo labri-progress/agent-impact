@@ -1,0 +1,284 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+tscircuit/pcb-viewer,349,closed,True,codex/remove-port-hints-on-hover,codex,2025-07-28T23:02:19Z,1,636acfa924171c903050ffd742d22119c6826f00
+tscircuit/pcb-viewer,348,closed,True,a1,,2025-07-23T20:00:23Z,1,e828b714ecb4375a9ca69eed479d63cb050fceea
+tscircuit/pcb-viewer,347,closed,True,cts,,2025-07-10T12:04:19Z,1,87de682038c768e282844baf7229967206c9c528
+tscircuit/pcb-viewer,346,closed,True,codex/add-measure-tool-button-to-toolbar,codex,2025-07-08T20:50:35Z,2,a777d38c5800548e8b8811aa485d221c8392a24c;e2f912028e155166be158b19c660bba29623dfc4
+tscircuit/pcb-viewer,345,closed,True,fix-devDeps,,2025-07-08T18:56:49Z,3,a06b2311aaedf4cd9bcc92fcd52ba30e8c6e0d04;36f7b93fc31e6cdca58bcc67c1bb511f68da8ae8;d88f82d442d41718127e965becacda1f7a679df6
+tscircuit/pcb-viewer,344,closed,False,renovate/tscircuit-props-0.x,,2025-06-24T23:00:36Z,1,08a6a55a20c0160bb465bd0abba00911897dd337
+tscircuit/pcb-viewer,343,closed,True,renovate/tscircuit-props-0.x,,2025-06-23T20:54:28Z,1,92025f7c7e2f81b9aa29cfaf5e6c67d6bd8220ba
+tscircuit/pcb-viewer,342,closed,True,renovate/tscircuit-props-0.x,,2025-06-22T17:09:28Z,1,f24b174905b0379a240b9031d9bcc3ca950cbcc1
+tscircuit/pcb-viewer,341,closed,True,renovate/tscircuit-props-0.x,,2025-06-22T02:00:18Z,1,c3de011e8f5478e4c8a3e9d95460ba05c54debdb
+tscircuit/pcb-viewer,340,closed,True,renovate/tscircuit-props-0.x,,2025-06-21T17:45:29Z,1,7b9f83b1cf6b6fe19b02bca3aa1cdedd61842003
+tscircuit/pcb-viewer,339,closed,True,renovate/tscircuit-props-0.x,,2025-06-20T07:02:57Z,1,0bbda1f8c10b00b904d07a631e74d266f1c58bf3
+tscircuit/pcb-viewer,338,closed,True,renovate/tscircuit-props-0.x,,2025-06-19T19:48:35Z,1,f24569faa7de5cb76635f170d1d1a1aeb058bba6
+tscircuit/pcb-viewer,337,closed,True,renovate/tscircuit-props-0.x,,2025-06-18T05:15:11Z,1,f2366d08ad7fead9ff09f3836be963c1b8258845
+tscircuit/pcb-viewer,336,closed,True,renovate/tscircuit-props-0.x,,2025-06-17T23:31:10Z,1,e481f940f0254d0dee8de4947fa4c6cbba5664ba
+tscircuit/pcb-viewer,335,closed,True,renovate/tscircuit-props-0.x,,2025-06-16T17:35:22Z,1,a7cce97b58a776d5b611e287231caae29ea93fa0
+tscircuit/pcb-viewer,334,closed,True,renovate/tscircuit-props-0.x,,2025-06-15T16:27:27Z,1,fa0ac2f4857392a0c200ffbe9cbbdbe85dacaf3f
+tscircuit/pcb-viewer,333,closed,True,renovate/tscircuit-props-0.x,,2025-06-14T21:35:30Z,1,c1effac6b468b3e094bfd0345be150b6c9d960b9
+tscircuit/pcb-viewer,332,closed,True,renovate/tscircuit-props-0.x,,2025-06-13T23:00:44Z,1,81471fbca6fa2a1a315333d63ad8a9774e343365
+tscircuit/pcb-viewer,331,closed,True,A1,,2025-06-12T18:28:01Z,1,28f677eb7a479284bd69433fcec7880fa0057d97
+tscircuit/pcb-viewer,330,closed,True,renovate/tscircuit-props-0.x,,2025-06-12T17:41:13Z,1,05fdf70591999682059f5036b051a1dbde0855f1
+tscircuit/pcb-viewer,329,closed,True,renovate/tscircuit-props-0.x,,2025-06-11T17:04:39Z,1,675591bd015487b234a1332d734b7568995f8298
+tscircuit/pcb-viewer,328,closed,True,renovate/tscircuit-props-0.x,,2025-06-09T19:06:58Z,1,91afa54b315370e77c71a1421ecf38f8a3dd8b81
+tscircuit/pcb-viewer,327,closed,True,renovate/tscircuit-props-0.x,,2025-06-08T16:27:34Z,1,790b9011e755e1e4e264d5f304c39f19f558a840
+tscircuit/pcb-viewer,326,closed,False,renovate/tscircuit-core-0.x,,2025-06-08T06:15:43Z,1,bdda746bc9fdea2857b8e5015c0b59d6754a166f
+tscircuit/pcb-viewer,325,closed,True,renovate/tscircuit-props-0.x,,2025-06-08T00:43:54Z,1,52eaa3f1dea931f99062db766b5fb4cab99728be
+tscircuit/pcb-viewer,324,closed,True,renovate/tscircuit-core-0.x,,2025-06-07T14:40:03Z,1,5293964e3d0a8c0213b69e8f65fc533c162084b7
+tscircuit/pcb-viewer,323,closed,True,renovate/tscircuit-props-0.x,,2025-06-07T14:39:58Z,1,6fe81afc3f067c76eed0386c272a9eb0170a8c73
+tscircuit/pcb-viewer,322,closed,True,main,,2025-06-07T08:56:59Z,1,768af108369db4b05aa62401b47b630fdb908527
+tscircuit/pcb-viewer,321,closed,True,renovate/tscircuit-core-0.x,,2025-06-06T19:47:51Z,1,f7a1336566af464ba3b171eba89c84c558f106a2
+tscircuit/pcb-viewer,320,closed,True,renovate/tscircuit-props-0.x,,2025-06-06T19:47:45Z,1,04f143709b3588d3c31ebd7e15b7d64ea9786576
+tscircuit/pcb-viewer,319,open,False,poly,,2025-06-04T18:33:14Z,3,877b59c4707857614be8a9426430053911097264;f6f15e75289e53a67c490e79f93eb1f438cca34b;51afacf4c6c33cea06766c0b6d323b22e31c4e68
+tscircuit/pcb-viewer,318,closed,True,renovate/tscircuit-core-0.x,,2025-06-04T17:58:12Z,1,86b9051fdf5bc1b3fe4cf0765a52bd3c6ec1aa88
+tscircuit/pcb-viewer,317,closed,True,AS,,2025-06-04T09:17:47Z,1,74b453a888215bcad0644ba8259301deb8fc8a3b
+tscircuit/pcb-viewer,316,closed,False,ANGF,,2025-06-04T09:11:35Z,2,21f2a7176aa1a0e501d0d521edbaccaf7ac46a22;8e7f707ebabe8d287da1d4e49f7fecb24aab00d7
+tscircuit/pcb-viewer,315,closed,True,renovate/tscircuit-core-0.x,,2025-06-03T22:08:56Z,1,0ead0d075ec1e4f59aa79803c4ae10896a747982
+tscircuit/pcb-viewer,314,closed,True,renovate/tscircuit-props-0.x,,2025-06-03T22:08:50Z,1,1db7c4decf6263e7e0b6fd28dad7a53664871671
+tscircuit/pcb-viewer,313,closed,True,main,,2025-06-03T14:49:19Z,3,110f58165adb93897615b492b62597d043373673;74db713c9ba0b0fd99d076d59a546d2cf9f6d6a8;35a3da149135d11d95a4744e64791e1ac4378903
+tscircuit/pcb-viewer,312,closed,True,renovate/tscircuit-core-0.x,,2025-06-03T04:55:40Z,1,696a5fe1bc455f737414fef7c74a01cde19afd94
+tscircuit/pcb-viewer,311,closed,True,renovate/tscircuit-core-0.x,,2025-06-02T20:51:57Z,1,f4e7ad7684dc4b8548ce16b8361da60195807850
+tscircuit/pcb-viewer,309,closed,True,T1,,2025-06-02T18:32:57Z,9,51b798f193743ee2542d54fa3b9cd400e5a6fbfd;77e705175c5ecccd5b4be380d692baf595c9f0af;8a6268ba68bc39d56bd54ed6ce7833d380653ced;eb83e40effb0f1c677043d3362c7709e7268c155;d3c4d73cb611fe8cb7d970827c0aaa7142032f3f;e673d6e16b7b8225a6d5ee3a09d27ad7fbdcc143;51302c4e18888efab5997d0400f1d94dc8f83505;0c049f7e443680f4de707402c6e924eabc1e8f68;255875b0098f679697fd586291e1952b6267f387
+tscircuit/pcb-viewer,308,closed,True,renovate/tscircuit-core-0.x,,2025-06-02T18:31:08Z,1,b6aac2e778a32301be8db642b41ee8e05acccef9
+tscircuit/pcb-viewer,307,closed,True,renovate/tscircuit-props-0.x,,2025-06-02T18:31:02Z,1,f015f2dacce1df669281bf4b3fe43b254f529dd1
+tscircuit/pcb-viewer,306,closed,True,renovate/tscircuit-props-0.x,,2025-05-31T18:12:46Z,1,f3643edd78a7e078d440cd14a4d98ca7cc712c45
+tscircuit/pcb-viewer,305,closed,True,renovate/tscircuit-props-0.x,,2025-05-31T02:49:09Z,1,00cbe104b80fe6d92fc175f132688a33c1d74e22
+tscircuit/pcb-viewer,304,closed,True,renovate/tscircuit-core-0.x,,2025-05-30T19:57:51Z,1,5d39e9486309f182df1ad5acaf6d203a059fec58
+tscircuit/pcb-viewer,303,closed,True,renovate/tscircuit-props-0.x,,2025-05-30T19:57:42Z,1,92c3e32753dd53a6367511358edb8c77df7dfab2
+tscircuit/pcb-viewer,300,closed,True,renovate/tscircuit-core-0.x,,2025-05-30T01:40:24Z,1,7682ec40e5057cc15090e8f5460b360a80754a5d
+tscircuit/pcb-viewer,299,closed,True,renovate/tscircuit-props-0.x,,2025-05-29T21:33:14Z,1,c5ac6c9da52b7a44729347d87b6767cc9f1c2399
+tscircuit/pcb-viewer,298,closed,True,renovate/tscircuit-core-0.x,,2025-05-29T17:06:24Z,1,b2307550f8c78c280e5b7ad6df84d7840fe6145f
+tscircuit/pcb-viewer,297,closed,True,main,,2025-05-28T16:11:56Z,3,152cb751748924a69a533d408aac13c9a59c6875;f0a20491eadb49b54f9f66ca6989058e57d3229c;941f4dc0fc946942969994f349a465b52ab3cd75
+tscircuit/pcb-viewer,295,closed,True,renovate/tscircuit-props-0.x,,2025-05-25T20:50:33Z,1,5814e4e51d6832808d654e18fe74a6ff4a45059d
+tscircuit/pcb-viewer,294,open,False,hover-group,,2025-05-25T20:49:53Z,2,97a74f18e9f6cb68883e57140d1505da64487223;7004f478f0f782e42c6a3a8f318c253a5963db25
+tscircuit/pcb-viewer,293,closed,True,sq11,,2025-05-25T19:49:59Z,1,b3fbae2e9f68aee32b60a8635b5d279d0b59234f
+tscircuit/pcb-viewer,292,closed,True,renovate/tscircuit-core-0.x,,2025-05-25T06:29:02Z,1,5b03425f9a47d08c38c36127b45db355ba30de82
+tscircuit/pcb-viewer,291,closed,True,renovate/tscircuit-core-0.x,,2025-05-24T17:29:23Z,1,64edc148ac1ec0b3546c9c10da4ebf2eeb4f4a88
+tscircuit/pcb-viewer,290,closed,True,renovate/tscircuit-props-0.x,,2025-05-24T17:29:17Z,1,905cd2b18e6d74b11b7f704ce57dad3fc0323666
+tscircuit/pcb-viewer,289,closed,True,renovate/tscircuit-props-0.x,,2025-05-22T16:08:22Z,1,e1ee28d1c794cf889121413c46787183a2257086
+tscircuit/pcb-viewer,288,closed,True,chore-c,,2025-05-22T16:08:03Z,1,f51f7140fb4296d296f5f42c90dd53789b39a67c
+tscircuit/pcb-viewer,287,closed,False,sq,,2025-05-22T05:00:56Z,2,507dda0977c35ebdb71d669034ea4dc69a1e61d7;0838ecd0e0eb43ef2560a4645c10f6c688643763
+tscircuit/pcb-viewer,286,closed,True,renovate/tscircuit-core-0.x,,2025-05-20T19:39:27Z,1,e76056273ddbb4c4403cf3d3c4a1c63f1943ddf6
+tscircuit/pcb-viewer,285,closed,True,renovate/tscircuit-core-0.x,,2025-05-19T16:21:17Z,1,95905c815a6415206cd41c8deb4e95aff623c601
+tscircuit/pcb-viewer,284,closed,True,main,,2025-05-18T16:26:05Z,2,11e460728f6a09add7668f557c97721c88c1a6db;254436261b4b6390099cbc0050fe287e055d03fa
+tscircuit/pcb-viewer,283,closed,True,renovate/tscircuit-core-0.x,,2025-05-18T14:32:47Z,1,85e7d15d144339aaf8aeebda42fae482aaaa4543
+tscircuit/pcb-viewer,282,closed,True,renovate/tscircuit-props-0.x,,2025-05-18T07:09:42Z,1,9f5ceaefa5713f39581a3abc9cd47c35d076f60a
+tscircuit/pcb-viewer,281,closed,True,renovate/tscircuit-core-0.x,,2025-05-17T18:14:27Z,1,2567e68c2e30af321d5c6132cefc59ceb5a0a4a7
+tscircuit/pcb-viewer,280,closed,True,renovate/tscircuit-props-0.x,,2025-05-17T18:14:21Z,1,d585aed1d775d595b999d0586a9ce5dd76b53332
+tscircuit/pcb-viewer,279,closed,True,renovate/tscircuit-props-0.x,,2025-05-15T23:53:34Z,1,117c41163074d74059da89945a2efacd72dadc64
+tscircuit/pcb-viewer,278,closed,True,renovate/tscircuit-core-0.x,,2025-05-15T02:22:15Z,1,96b282f8b5860dd3ea6182de913749daedcf2e1c
+tscircuit/pcb-viewer,277,closed,True,renovate/tscircuit-core-0.x,,2025-05-14T19:47:56Z,1,51a3c059c7cc24e3f9fdb04f343889f3a021e782
+tscircuit/pcb-viewer,276,closed,True,renovate/tscircuit-core-0.x,,2025-05-14T03:12:50Z,1,68b0defe04f9b7f3184f466eb8e37418b9ed43dd
+tscircuit/pcb-viewer,274,closed,True,renovate/tscircuit-core-0.x,,2025-05-13T05:39:49Z,1,efe2494b44738bc061a3753d047e3402111a5671
+tscircuit/pcb-viewer,273,closed,True,renovate/tscircuit-props-0.x,,2025-05-13T05:39:42Z,1,23372d77c6abe990b02e6ec5d3035d5df4ce6eca
+tscircuit/pcb-viewer,272,closed,True,renovate/tscircuit-core-0.x,,2025-05-11T21:35:03Z,1,e215c9047e61021be9e3e657310a64a4ec48d48f
+tscircuit/pcb-viewer,271,closed,True,renovate/tscircuit-props-0.x,,2025-05-11T21:34:57Z,1,ea0d60263ab1c7a93b6ef1224068b4e9c04d4ae4
+tscircuit/pcb-viewer,270,closed,True,renovate/circuit-json-to-connectivity-map-0.x,,2025-05-11T17:19:41Z,1,dc66f99b75124798c435642c095e4fd00b11ffc8
+tscircuit/pcb-viewer,269,closed,True,renovate/circuit-json-to-connectivity-map-0.x,,2025-05-10T18:53:47Z,1,c3211d5cbec65c01163a2d357aae35504b5e8892
+tscircuit/pcb-viewer,268,closed,True,renovate/tscircuit-core-0.x,,2025-05-10T15:02:08Z,1,ea1524be06bef208f42f1f028bcb8eb284dfd254
+tscircuit/pcb-viewer,267,closed,True,renovate/tscircuit-props-0.x,,2025-05-10T15:02:03Z,1,4934d2284180a7dece7adfb43e2533dfae324d79
+tscircuit/pcb-viewer,266,closed,True,renovate/tscircuit-props-0.x,,2025-05-09T22:00:58Z,1,2ed21723a7237b97be422c108ba05c200d727297
+tscircuit/pcb-viewer,265,closed,True,renovate/tscircuit-core-0.x,,2025-05-09T16:06:20Z,1,9a429d1615c98e8060913c9f757ae91b58b8de22
+tscircuit/pcb-viewer,264,closed,True,renovate/tscircuit-props-0.x,,2025-05-09T16:06:12Z,1,7329c8c2597c9b75ff8f96cbc25f544350737127
+tscircuit/pcb-viewer,263,closed,True,renovate/tscircuit-props-0.x,,2025-05-07T22:18:54Z,1,516143aae34db3a0f1c24243877bff7e951ef653
+tscircuit/pcb-viewer,262,closed,True,E3,,2025-05-07T17:31:26Z,2,984dc19ff5438e2cd91275693126a36066b892ac;c6d8c4ffd6e88138129554ee56fc4f7217bedf32
+tscircuit/pcb-viewer,261,closed,True,renovate/tscircuit-core-0.x,,2025-05-06T12:31:29Z,1,8f9d6d998fc0cc4bf696790093fd66b316af2c13
+tscircuit/pcb-viewer,260,closed,True,cs,,2025-05-05T14:52:48Z,3,422afec105e7dd01dd5a4a5cb1032ed9dbcd31bb;f787ddcd31cf20f79a7307f37fe7bffb652383fc;0c54784fcf40476df7bac54d3b19756d23a705f4
+tscircuit/pcb-viewer,259,closed,True,renovate/tscircuit-props-0.x,,2025-05-04T18:14:00Z,1,b600f908e51e10aedde71a5e51a1684dcb352362
+tscircuit/pcb-viewer,257,closed,True,renovate/tscircuit-core-0.x,,2025-05-04T15:09:18Z,1,721aa8cefa53493badf17b98007c5f218d9d9755
+tscircuit/pcb-viewer,256,closed,True,renovate/tscircuit-core-0.x,,2025-05-02T22:47:02Z,1,8b2cb55689d244fbf3cfef7ce15b641dd8dc36f3
+tscircuit/pcb-viewer,255,closed,True,fix/mobile-interact,🙋 Bounty claim,2025-05-02T15:00:36Z,4,35db705f63888c39bfb8b7c8a94d8aef4c87e80a;1e2ecbccd1634ed021672f67c12e20f6d1f04a61;cf821b25876a694158ce21d00ec9b80883fc412f;49af9d0a3a241f05903c4a149c779b9a32d98c75
+tscircuit/pcb-viewer,254,closed,True,renovate/tscircuit-core-0.x,,2025-05-02T14:22:55Z,1,5d3d62a026d53132b13aa70d3fdd0be7f00dcca5
+tscircuit/pcb-viewer,252,closed,False,e2,🙋 Bounty claim,2025-05-02T13:59:05Z,2,51f6fed0ddc75d2f8cd99b17063c29e468c8956f;a43846eb51567eee9fa3f5bc4f59fb1eaee8e999
+tscircuit/pcb-viewer,250,closed,True,renovate/tscircuit-core-0.x,,2025-05-01T14:54:31Z,1,fd3fef5cdd5f7098b16df9382e0682ca42d50099
+tscircuit/pcb-viewer,249,closed,True,renovate/tscircuit-core-0.x,,2025-05-01T01:44:51Z,1,a4b396f6772c2b5956d4f2538cb76c17459becc1
+tscircuit/pcb-viewer,248,closed,True,renovate/tscircuit-math-utils-0.x,,2025-04-29T22:34:07Z,1,6f9ad42215f365cd3901577e04d78809d92aacb2
+tscircuit/pcb-viewer,245,closed,True,main,🙋 Bounty claim;💰 Rewarded,2025-04-26T17:32:17Z,3,8cab0f8e9956b9c06ee909e794fd803d87463494;e0ab13363bd88e49507f71f6b91d985d0582f0e4;cb8f053dde674ec0725faa9d1ad325fe01011350
+tscircuit/pcb-viewer,244,closed,True,main,,2025-04-26T07:55:34Z,2,39edfb29829429bd75a1091cce120bf251a83d33;6e21aa0f65d808cb132f7ecbba27c359353b144f
+tscircuit/pcb-viewer,242,closed,True,fix/board-layer-rendering,🙋 Bounty claim,2025-04-24T15:38:32Z,1,ace1f8b1c9f1621b055fe4b42cb78037393cb033
+tscircuit/pcb-viewer,240,closed,True,renovate/tscircuit-math-utils-0.x,,2025-04-23T07:04:17Z,1,0c0918796981006471797ed5ae9f3b8cecb6aac9
+tscircuit/pcb-viewer,239,closed,True,fix/mobile-press,🙋 Bounty claim,2025-04-20T11:50:15Z,3,a8b56849fc0295d17b47d798dc4e6f575f2ddaaa;4626515ff3428a0e33e77722d272131ec145248b;4361cb7ffd1de042408cb86b59de49bc02e2af65
+tscircuit/pcb-viewer,238,closed,True,renovate/tscircuit-math-utils-0.x,,2025-04-20T06:16:42Z,1,897bdf4fd06e80885a315345b9a5763ac388e480
+tscircuit/pcb-viewer,236,closed,True,renovate/tscircuit-math-utils-0.x,,2025-04-19T06:42:08Z,1,4c99366af06639f23e52926b2c91828607ba5734
+tscircuit/pcb-viewer,235,closed,True,mobile-gesture,,2025-04-17T17:12:55Z,1,ca7a2f41ef14bb76c616abdfd5200feb5dd80605
+tscircuit/pcb-viewer,234,closed,True,mobile-gesture,,2025-04-17T16:55:05Z,1,c69fb8b2991922237b295896f386765bf12ea607
+tscircuit/pcb-viewer,233,closed,True,renovate/tscircuit-props-0.x,,2025-04-17T03:37:37Z,1,47c4a31c515c3922848524a85674aac62e8711e2
+tscircuit/pcb-viewer,232,closed,True,renovate/tscircuit-core-0.x,,2025-04-16T22:21:14Z,1,7d7e5443f26310305f5ade04089f3c488815e83c
+tscircuit/pcb-viewer,231,closed,True,edit-count,,2025-04-16T21:43:09Z,1,3f021f95de0ca481b9e5a5d14090fe92e4a4f58c
+tscircuit/pcb-viewer,230,closed,False,main,🙋 Bounty claim,2025-04-15T16:52:37Z,0,
+tscircuit/pcb-viewer,229,closed,True,update-lockfile,,2025-04-15T08:05:20Z,1,a11f43ebb3388aa6075d51b85f0d6a04ea1cd6ca
+tscircuit/pcb-viewer,228,closed,True,renovate/tscircuit-core-0.x,,2025-04-14T22:45:20Z,1,750c63177fb5e8b548cdf9c9c2d90523469fd25b
+tscircuit/pcb-viewer,226,closed,True,double-movement,,2025-04-14T13:37:17Z,3,6bd85cde63066f6e8146ae93bb9b859c5e1498c2;17faf0bc2c77f565f4b6954ce0d1d9a8bea90689;eab0b0985cff4c003f89b54a137803455a1c9f83
+tscircuit/pcb-viewer,225,closed,True,renovate/tscircuit-core-0.x,,2025-04-14T07:11:42Z,1,3114dfc02a5bc3a2a0fc8a999743beb3c70ad6c0
+tscircuit/pcb-viewer,224,closed,True,renovate/tscircuit-core-0.x,,2025-04-13T18:10:22Z,1,240f3397b9e9701f142ed18c60abbb1f71e2e2a7
+tscircuit/pcb-viewer,223,closed,True,renovate/tscircuit-core-0.x,,2025-04-11T23:13:17Z,1,2a545a3e501fcabca54a4d3e7972ce21bb4f35a5
+tscircuit/pcb-viewer,222,closed,True,renovate/tscircuit-props-0.x,,2025-04-11T18:57:18Z,1,e027dbf6a2204798b68cc4bc5307d52b76536958
+tscircuit/pcb-viewer,221,closed,True,renovate/tscircuit-props-0.x,,2025-04-10T17:09:31Z,1,765428c1b55e10548e2d6c557894be2c8201cae6
+tscircuit/pcb-viewer,220,closed,True,renovate/tscircuit-core-0.x,,2025-04-10T17:09:26Z,1,e35b4ce248f39caa606814b96f1fe0180a032d2e
+tscircuit/pcb-viewer,219,closed,True,renovate/tscircuit-core-0.x,,2025-04-07T22:49:14Z,1,7181a18726dbb6ef30cec39130e7b9a3b38471c7
+tscircuit/pcb-viewer,218,closed,True,remove-transform-animation,,2025-04-02T00:07:59Z,8,ad32b507ae46d6163b40180d4d8aede5fa98b013;24c0ca8d4e43cf230257214f62553c68de0bb44c;917bed3b04df07b0ac3b4595f19055e7c885648d;1a03fa121048f41aff28397dde20b697745053fe;0bbd759d72a949380dd8e644be78896d16a970ef;a410f882c116a0394a432455f22443178223225d;9ecb3e748baab8620e5e486e9ce16b9f6475acc5;2ce60e3db98828c3bb05233c0a863028574b74ae
+tscircuit/pcb-viewer,217,closed,True,remove-random-factor,,2025-04-01T23:31:33Z,1,611e0f27f4377c4dc492488b9e2d492d3d05a183
+tscircuit/pcb-viewer,216,closed,True,renovate/tscircuit-core-0.x,,2025-03-30T02:46:51Z,1,a69e84f3da634b2cbe2516a98144081e4dbe5a6b
+tscircuit/pcb-viewer,215,closed,True,renovate/tscircuit-props-0.x,,2025-03-29T17:27:46Z,1,e4eebc382520c005b9963c5d8eaf0171a056353d
+tscircuit/pcb-viewer,214,closed,True,renovate/tscircuit-core-0.x,,2025-03-29T17:27:41Z,1,b74f39dd94d9d2e47f69c9b9480f9fac75e3546c
+tscircuit/pcb-viewer,213,closed,True,renovate/tscircuit-math-utils-0.x,,2025-03-28T22:10:42Z,1,665ffee0975bb83868921830393d9283ad22e2b3
+tscircuit/pcb-viewer,212,closed,True,renovate/tscircuit-core-0.x,,2025-03-27T08:13:58Z,1,dc0272b675e63f779a219b5ad94e047acef7bbd4
+tscircuit/pcb-viewer,211,closed,True,renovate/circuit-json-to-connectivity-map-0.x,,2025-03-26T02:15:00Z,1,3727ad83f1149483031c6febdf48123ee5e5298f
+tscircuit/pcb-viewer,210,closed,True,renovate/tscircuit-core-0.x,,2025-03-25T07:53:46Z,1,78565fcfd62a2de3b1328f7ce674021fc16504b7
+tscircuit/pcb-viewer,209,closed,True,renovate/tscircuit-math-utils-0.x,,2025-03-24T19:11:25Z,1,19f9e2b0dce96406781d66512e797a4ca8dd64da
+tscircuit/pcb-viewer,208,closed,True,renovate/tscircuit-props-0.x,,2025-03-24T11:38:30Z,1,a7018bfb5bd56cd54a15da81792e635b4148e3f1
+tscircuit/pcb-viewer,207,closed,True,renovate/tscircuit-math-utils-0.x,,2025-03-24T03:50:29Z,1,21c6366baec0b680f688feb61808004b96fa0b77
+tscircuit/pcb-viewer,206,closed,True,fix-transform-state,,2025-03-23T21:18:09Z,3,52a3a26d9ea9b6a4b67a5642839946c9e645135f;13c5dee1945ae4bf2129977a74257b21c5479b63;a6c9287805b1b7bf037c48bbd302afbd3b9452e4
+tscircuit/pcb-viewer,205,closed,True,renovate/tscircuit-core-0.x,,2025-03-23T06:35:45Z,1,912ab1efe501c3fba8ba6ad406f8db74eef9cb3f
+tscircuit/pcb-viewer,204,closed,True,renovate/tscircuit-core-0.x,,2025-03-22T17:27:16Z,1,dbd9f5521a939a1f777946a9a209c951d1602f12
+tscircuit/pcb-viewer,203,closed,False,fix/bottom-silkscreen-color,🙋 Bounty claim,2025-03-22T07:27:15Z,1,7229ed25e386ba14badffee1deb8ceae80e0fa40
+tscircuit/pcb-viewer,202,closed,True,fix-default-transform,,2025-03-21T18:11:18Z,2,84c82174fe1f5a15da05e169a986f0e832332e85;3f0692808bf736111e5b7f9cba31466729d2eb20
+tscircuit/pcb-viewer,201,closed,True,renovate/tscircuit-core-0.x,,2025-03-21T12:38:32Z,1,b9d61363ab44a9709dd65b9a7a520f18c4e08adc
+tscircuit/pcb-viewer,200,closed,True,main,🙋 Bounty claim,2025-03-21T08:06:09Z,1,71b1377578a27ce51312d077547a038af6dd4714
+tscircuit/pcb-viewer,199,closed,True,renovate/tscircuit-props-0.x,,2025-03-21T02:43:03Z,1,64f3642f94657d55ad9e3bf077cb1539415b2a16
+tscircuit/pcb-viewer,197,closed,True,renovate/tscircuit-core-0.x,,2025-03-19T06:38:46Z,1,d94ab2934797090836f810cdea4aee30edf733a3
+tscircuit/pcb-viewer,196,closed,True,renovate/tscircuit-core-0.x,,2025-03-18T23:13:33Z,1,ada74f0d0f69e032300f254c33d3b6757d0f9ba5
+tscircuit/pcb-viewer,195,closed,True,renovate/tscircuit-core-0.x,,2025-03-17T23:08:53Z,1,18c6e3b402df9f7784f494f88cf3d946392656d9
+tscircuit/pcb-viewer,194,closed,True,renovate/tscircuit-core-0.x,,2025-03-16T17:39:35Z,1,bf540f311f29b85d606abc679410157e39081b99
+tscircuit/pcb-viewer,193,closed,False,main,🙋 Bounty claim,2025-03-15T20:38:15Z,0,
+tscircuit/pcb-viewer,192,closed,False,update-trace,,2025-03-10T15:16:27Z,2,0946366f89021f6057f092f89e707eaa28e099b8;40fd4e45b61c091f024931d5204b37b6a60470f7
+tscircuit/pcb-viewer,191,closed,True,main,,2025-03-09T21:23:11Z,1,c5bce318be3670f0aad1b1dbfad0cc7c2725377b
+tscircuit/pcb-viewer,190,closed,True,renovate/tscircuit-core-0.x,,2025-03-09T21:15:39Z,1,c44d827a449c457ecdc5c5be495e68e5e9b64af1
+tscircuit/pcb-viewer,189,closed,False,main,🙋 Bounty claim,2025-03-08T21:37:03Z,1,58392cd703c00315392d1fc90f0655f4bee6239a
+tscircuit/pcb-viewer,188,closed,True,renovate/tscircuit-core-0.x,,2025-03-06T22:32:34Z,1,a37e3de7dda5d9d02c186bcfafe592f28f3924cd
+tscircuit/pcb-viewer,187,closed,True,main,,2025-03-04T22:04:32Z,4,b7cf7845f66e4cd3ff535ea5b868fd83ba77499c;95e8af90febab0f1f5944e6684a73563d8c411cb;f9fe8714e4f17b36b9535d7c3a237c42a7bf14a0;98783ed0b3f432b69226842a4adf58b2f4964a31
+tscircuit/pcb-viewer,186,closed,True,renovate/tscircuit-core-0.x,,2025-03-04T21:46:20Z,1,cdb0d0df3e155a9b739a7455b8a8c631a23e61f1
+tscircuit/pcb-viewer,185,closed,True,renovate/tscircuit-core-0.x,,2025-03-04T01:32:17Z,1,8cbda98fc468d6b061cf8a7ba7e73d4d68684f61
+tscircuit/pcb-viewer,183,closed,True,preventDefault,,2025-03-03T06:10:02Z,1,a3716ab3a2ca60c012117d52d31874911edfcede
+tscircuit/pcb-viewer,182,closed,True,renovate/tscircuit-props-0.x,,2025-03-03T06:03:07Z,1,8eb59bf1b188144cfde57249a6c1ce8c7dbc9227
+tscircuit/pcb-viewer,181,closed,True,renovate/tscircuit-core-0.x,,2025-03-03T06:03:03Z,1,1c9e399f4768637da1e6226fd0779d3e30ce0f85
+tscircuit/pcb-viewer,180,closed,True,renovate/tscircuit-core-0.x,,2025-03-02T22:14:46Z,1,cb89ba62fde7f865b3b97089256630e62799a7c1
+tscircuit/pcb-viewer,179,closed,True,main,🙋 Bounty claim,2025-03-02T15:24:21Z,1,e26c12ce3494a7c84f382ff94491fd173eb031bd
+tscircuit/pcb-viewer,178,closed,True,renovate/tscircuit-props-0.x,,2025-03-01T03:01:43Z,1,e2a1a3507232ed826213c544385859776eb860cd
+tscircuit/pcb-viewer,177,closed,True,animated-autorouting,,2025-02-28T22:13:19Z,6,cd8d6a75b29e8265abb602b8d92114e478932c4b;7ec638ac3d58b33e5a222c2eb42ea2a582a5e6b3;41a152e3a8bdb44781b13d6ffe4287644563e17b;327730514e9ce07d7cdb87b0986c4496287c6956;8afdc6b131741fa4ad5e3816707c0226eae3bf56;6adf2e456e2bcd5a39544b5d2e85829816cbc571
+tscircuit/pcb-viewer,176,closed,True,autorouting-viz,,2025-02-28T19:57:37Z,3,198230def8594ad6b3da796d7871d280b232d145;487ae804e2cb3c28e6d75284d8343564fbd16b07;3f60928a3ab5a4f409e9de613cdad1b4bdaa0811
+tscircuit/pcb-viewer,175,closed,True,renovate/tscircuit-props-0.x,,2025-02-28T19:05:07Z,1,ee04d2c0455a3ce04437e9673d43eb79950ee3a2
+tscircuit/pcb-viewer,174,closed,False,fix/d-key-measurement,🙋 Bounty claim,2025-02-28T15:24:54Z,2,74963d007b26c05ad53bcf2ccf987b37337e5888;12a8e9be873ad6978fbdc0d3bb22d59d22cac59a
+tscircuit/pcb-viewer,173,closed,True,renovate/circuit-json-to-connectivity-map-0.x,,2025-02-23T02:44:53Z,1,396bc9a1b66dcdab437909c7e8607142b5d5efc2
+tscircuit/pcb-viewer,172,closed,True,renovate/tscircuit-props-0.x,,2025-02-21T02:29:39Z,1,b90e986f2c1ee92976568770cc7d7a806eec1728
+tscircuit/pcb-viewer,171,closed,True,renovate/tscircuit-props-0.x,,2025-02-18T15:09:12Z,1,00a6f973fc6853753868cf09c372a7c8e80c9991
+tscircuit/pcb-viewer,170,closed,True,renovate/tscircuit-props-0.x,,2025-02-18T06:50:04Z,1,dc3e88462355c546e66a427d6621743fcd060823
+tscircuit/pcb-viewer,169,closed,False,fix163,🙋 Bounty claim,2025-02-16T08:34:23Z,2,c89a04786ddc531151a4d642a8f40223324df023;ef59ec31e7a66d80e98107587782971bbe752a38
+tscircuit/pcb-viewer,168,closed,False,fix-measurement-key,🙋 Bounty claim,2025-02-16T03:23:05Z,2,078942dd90e9707f1b0ae712d1b0a7caee6bd03b;650dcf45349e5741c5a5d346846c0cce7507bf59
+tscircuit/pcb-viewer,167,closed,False,Issue-165,🙋 Bounty claim,2025-02-15T22:40:44Z,2,6c84d638187f3eef48b9d7613f8840b02cf1c345;dfe16ab97e0cd618654cae980981559af8b44cda
+tscircuit/pcb-viewer,166,closed,True,renovate/tscircuit-props-0.x,,2025-02-15T19:03:21Z,1,72d433b07e8305cc0115c665f0603c6562f98829
+tscircuit/pcb-viewer,164,closed,False,remove-disableAutoFocus,🙋 Bounty claim,2025-02-15T18:23:19Z,2,08616155c9731263d806a0ccf1fadaa49c9bb7ce;0d5f53bce4e0f07abba6cf15ddf75e282cbd09c0
+tscircuit/pcb-viewer,162,closed,True,renovate/tscircuit-props-0.x,,2025-02-15T03:11:11Z,1,c14b1e5f7ca4ce6d49a191f4d6c0cee896bf3c58
+tscircuit/pcb-viewer,161,closed,True,renovate/tscircuit-props-0.x,,2025-02-11T22:55:54Z,1,416242854955226d43705b0b6b959d3c8feca4b9
+tscircuit/pcb-viewer,160,closed,True,renovate/tscircuit-props-0.x,,2025-02-11T10:41:49Z,1,1feafa3f7e00edf448c1acb5dc0e733d9f95cf6c
+tscircuit/pcb-viewer,159,closed,False,fix-mobile-support,🙋 Bounty claim,2025-02-11T06:18:04Z,8,42c75c90f0bf73c9bbe85e082dbef2374362320c;7e89208791165844f8306660609afa1e5f6f6429;2967ff9242d9341b3c1734f545ddd66182099676;639cad5ba55a5516c8f52453e638afbd0547bf39;d3888c3b9b605bbf5edb38e68dd88a5d7f7e4b63;63927502be3b269625e8bbdc4c7312b45d8112ca;12bff9397fde39b8c49bbcd84bab3cff532d3841;589124b6a78cd7b85837bb38e25546019074c39e
+tscircuit/pcb-viewer,158,closed,False,chore/add-browser-ides,,2025-02-10T21:20:26Z,1,889a2c394de48344d955897224845247ede76620
+tscircuit/pcb-viewer,157,closed,True,renovate/tscircuit-props-0.x,,2025-02-09T21:06:35Z,1,26024034799725348cfd2bc975478c5a30f01ea9
+tscircuit/pcb-viewer,156,closed,True,renovate/tscircuit-props-0.x,,2025-02-08T17:50:17Z,1,5c1d09913f6ed80a2a9077bb98454e59cf51ee15
+tscircuit/pcb-viewer,155,open,False,feat/persist-selected-layer,🙋 Bounty claim,2025-02-08T11:16:32Z,1,cbb8e9a4946349cc3fef60310a49ddbca868a715
+tscircuit/pcb-viewer,154,closed,True,renovate/tscircuit-props-0.x,,2025-02-07T16:32:17Z,1,1c9de6ef6b5be48048580554557af7fedccf0cce
+tscircuit/pcb-viewer,153,closed,True,feat/disableAutoFocusing,🙋 Bounty claim;💰 Rewarded,2025-02-07T13:14:47Z,11,a805d204c30264174e0cf91f5acbd1c97e7f53c5;6f2874bbe67d89155724c66609b23a8c06024b27;ca0ba702f7ad49bd17f854c6d3480a9a71c78d1a;a5982b981d714d83acb8ba1911afdc41d1f19d21;4796d3262bf5fe17e59f3a9cb4a909fb2dc88425;84b6300e25e06069d8e97577b6ca1c3b9b0fb3b3;a4fcf84e34ffaded37cf411e278d806381aea2fc;fc4fdba1b0b1cc66873729aeb5e44df7847164b0;cfd7e51391387c0cafc950ae5e9b834faaefbc63;8acb96975ea40079b2e2ddb3e642a0ef19d568ab;f52f26e3e4f78df53acbf381f76853f3a7ab8a98
+tscircuit/pcb-viewer,152,closed,True,renovate/tscircuit-props-0.x,,2025-02-06T09:19:42Z,1,a1c01f771ee540d46707d3dafc702abfc605442d
+tscircuit/pcb-viewer,151,closed,True,renovate/tscircuit-props-0.x,,2025-01-27T08:44:00Z,1,0921e9770a1f18fcbee2d6e3cce8b22127ea6b0b
+tscircuit/pcb-viewer,150,closed,True,renovate/tscircuit-props-0.x,,2025-01-26T09:51:05Z,1,a41593afe3fb5fe5192f7122ad0e60af3dce050e
+tscircuit/pcb-viewer,149,closed,True,renovate/tscircuit-props-0.x,,2025-01-25T09:39:13Z,1,bf6b8bf1380394a5fe1977e9a32fc01664aa716a
+tscircuit/pcb-viewer,148,closed,True,renovate/tscircuit-props-0.x,,2025-01-25T01:05:08Z,1,845a6fb02cb575770c2484daf4676d10de74ffa5
+tscircuit/pcb-viewer,147,closed,True,renovate/tscircuit-props-0.x,,2025-01-24T10:17:20Z,1,4dff4dcb78802848d95f56fe6477eb0dac8dede4
+tscircuit/pcb-viewer,146,closed,True,renovate/tscircuit-props-0.x,,2025-01-23T21:16:51Z,1,81c66e5b8218c3ee77dc7d95509df3797fb62189
+tscircuit/pcb-viewer,144,closed,True,renovate/tscircuit-core-0.x,,2025-01-21T09:23:39Z,1,d4bdd154663af8eaaa21655400303968226c2853
+tscircuit/pcb-viewer,143,closed,True,renovate/tscircuit-core-0.x,,2025-01-19T21:33:17Z,1,1d81e68174e15db948c723e9ad5c917bdd75722a
+tscircuit/pcb-viewer,142,closed,True,renovate/tscircuit-core-0.x,,2025-01-19T09:08:19Z,1,d6ec117f589a27c041d59a32c1b6a32a1f3b422c
+tscircuit/pcb-viewer,141,closed,True,disable-hover-focus-default,🙋 Bounty claim,2025-01-18T07:17:52Z,3,b9e3e132337d6aa4f194ea070c0b82f46da90c77;5ce76cd8d64403a95d555fa16e465013f82e1908;424d564ea29c995cdaff91bb576b169ee4229793
+tscircuit/pcb-viewer,138,closed,True,renovate/tscircuit-core-0.x,,2025-01-18T00:33:38Z,1,cb76653ac5b4ffa73380f2d5b9e839ce5510deaa
+tscircuit/pcb-viewer,137,closed,True,renovate/tscircuit-props-0.x,,2025-01-17T09:17:58Z,1,21cb988d4f0029a91a2fb4978d5e2ea436947744
+tscircuit/pcb-viewer,136,closed,True,renovate/tscircuit-core-0.x,,2025-01-17T04:52:36Z,1,7147d2ad4c65fe3d94075af59d2d3ffcb0c19078
+tscircuit/pcb-viewer,135,closed,True,renovate/tscircuit-core-0.x,,2025-01-16T14:30:36Z,1,4f0ca92f79d2ef975a17a17d745e5fa0e72c4538
+tscircuit/pcb-viewer,134,closed,True,renovate/tscircuit-core-0.x,,2025-01-14T05:38:59Z,1,df0b831de93fd496c14d8eaa4a1c98a4832d6a95
+tscircuit/pcb-viewer,133,closed,True,renovate/tscircuit-core-0.x,,2025-01-12T16:37:08Z,1,0eaa861b28c6d3fc8cc4010f8c1f7bd197996bae
+tscircuit/pcb-viewer,132,closed,True,renovate/tscircuit-core-0.x,,2025-01-11T18:40:28Z,1,14afd785a73cc0102f79c1bd3759e7ebf3e591b1
+tscircuit/pcb-viewer,131,closed,True,renovate/tscircuit-core-0.x,,2025-01-11T05:57:05Z,1,ffd5282300f6ac9c1eb0e3675714cd61e2fad53b
+tscircuit/pcb-viewer,130,closed,True,renovate/tscircuit-core-0.x,,2025-01-10T22:03:35Z,1,fc6f173ea9b3c344e4f8d4902096ead45bc110be
+tscircuit/pcb-viewer,129,closed,True,renovate/tscircuit-core-0.x,,2025-01-10T05:49:12Z,1,928cdb9133f1d327162223d1aab3df4bedb79943
+tscircuit/pcb-viewer,128,closed,True,renovate/tscircuit-props-0.x,,2025-01-09T23:05:23Z,1,2d30d97d96ee3d031041215c489b4fbaf7ce61de
+tscircuit/pcb-viewer,125,closed,True,renovate/tscircuit-core-0.x,,2025-01-09T09:36:07Z,1,78464758cdc8f0b016c0d368423ca98b12a22c90
+tscircuit/pcb-viewer,124,closed,True,renovate/tscircuit-math-utils-0.x,,2025-01-09T03:12:58Z,1,c3166553660dfda586dc8446a84815c984a67f9a
+tscircuit/pcb-viewer,123,closed,True,renovate/tscircuit-core-0.x,,2025-01-08T08:23:32Z,1,07bb1ed3bbc84b511309b87e268c0faa53a9ff40
+tscircuit/pcb-viewer,122,closed,True,up2,,2025-01-08T05:43:01Z,1,5f4ba4302766ec59ddaf60fb67b737a061e6d918
+tscircuit/pcb-viewer,121,closed,True,tsup-browser,,2025-01-08T05:19:41Z,1,093caf7332803d444f0d9bcbe2067b05c47a434a
+tscircuit/pcb-viewer,120,closed,True,renovate/tscircuit-eagle-xml-converter-1.x,,2025-01-08T04:18:22Z,1,66f18e8f3000c3e31308cac0ccb21c97c3e8136c
+tscircuit/pcb-viewer,119,closed,True,renovate/tscircuit-math-utils-0.x,,2025-01-08T00:38:09Z,1,201d825f38b68680df416096f87ca4f2b631efd6
+tscircuit/pcb-viewer,118,closed,True,renovate/tscircuit-core-0.x,,2025-01-08T00:37:50Z,1,2b339b5b36d52b77df54b63795146eae73ed6250
+tscircuit/pcb-viewer,117,closed,True,renovate/tscircuit-soup-util-0.x,,2025-01-07T22:18:10Z,1,91f1d7ac21a4180ee3e20cb8b8ef44bbffe71470
+tscircuit/pcb-viewer,116,closed,True,renovate/tscircuit-props-0.x,,2025-01-07T22:18:06Z,1,e69914013821f71417cecd748ef45c67fd46dfc5
+tscircuit/pcb-viewer,115,closed,True,large-led-matrix-test,,2025-01-07T22:17:38Z,1,f001cb08a4befb47fda4b0b2bfef5e0b01d7697e
+tscircuit/pcb-viewer,114,closed,True,main,🙋 Bounty claim,2025-01-07T20:07:26Z,1,e5b89fac5b8169cd9c3d283ac2e61f9e1f659f48
+tscircuit/pcb-viewer,112,closed,True,renovate/tscircuit-eagle-xml-converter-0.x,,2025-01-07T18:46:01Z,1,7ead54a76208d1701f3b04ecf07885548d7a4b96
+tscircuit/pcb-viewer,111,closed,True,renovate/tscircuit-core-0.x,,2025-01-07T18:45:57Z,1,0b5a294ccdd94bea6e6648d723e196884c4944af
+tscircuit/pcb-viewer,110,closed,True,main,,2025-01-06T19:17:47Z,7,510de2afe969df19760513c885efa9fa763b58e7;bc70e567df819fcbfe158b02b51866f6f32bc0d5;1407955a54130f2bb90921b323ecd7e4197bedc5;ef2da533ca6b54617b09fec2e73f747fa5a619e8;2d22689a02d93016c4917ea3eb0e80433b632487;df488cde6715b728213a6a7e70daf048dfa03711;03d32913c679ee6e03cb5210992f70679d8aecee
+tscircuit/pcb-viewer,109,closed,False,main,,2025-01-06T13:39:10Z,2,510de2afe969df19760513c885efa9fa763b58e7;bc70e567df819fcbfe158b02b51866f6f32bc0d5
+tscircuit/pcb-viewer,107,closed,True,esm,,2025-01-06T03:42:18Z,1,28c31f38814a149d37acb16d95f7f0e7de32248b
+tscircuit/pcb-viewer,105,closed,True,update-conn-map,,2025-01-06T01:03:06Z,3,0279079e2c59b65bc8856d4bebf0b34f31aacac6;e9e43ec0a8a597e65988b30b6b6565ef3a3af4d4;7f070f80d8ea52c83adfa89d96769934898472e9
+tscircuit/pcb-viewer,101,closed,True,main,🙋 Bounty claim,2025-01-01T18:05:48Z,4,c208f5a4cf7df4abf91b4d00c2b20682202bd701;62032cec808391b9bf8ecf19996c292a69f5de10;f28f1d0c02c809d960574b3c6769e9b71f032dbc;7eafc535324a1f4e143d6f1fb8d66cc2ad67b420
+tscircuit/pcb-viewer,100,closed,True,main,🙋 Bounty claim,2024-12-24T15:31:38Z,1,5543eb4432fbd59b4f72a45992f2ec5b70e3afa1
+tscircuit/pcb-viewer,99,closed,True,main,💰 Rewarded,2024-12-22T21:11:28Z,6,f5584589d508ec52782aa01e1cd17db7d4d6f501;761e7329e0585f2f456b7958a6738234a774d0b9;bfb34855b02b36123bba6cadb516815281733b20;01921ded85f6410e8752e9d5f8b6783f7589b30d;864e30b3b7b0f918073a557dd62efcf5d7e58b5f;19785a4c6ad6a4fe4693b285bd2065bbb4d2c8d5
+tscircuit/pcb-viewer,95,closed,True,main,🙋 Bounty claim,2024-12-16T07:29:41Z,1,21d4ead4bea32daa311aa6ce144fd97a359e6a4d
+tscircuit/pcb-viewer,93,open,False,feat/rotation-move,🙋 Bounty claim,2024-12-13T19:35:25Z,2,32485533a133ed781379a50d65be743bb748fd1c;f714280019af6b9d48f009f6b8d136bb08c26120
+tscircuit/pcb-viewer,90,closed,True,main,🙋 Bounty claim,2024-12-10T08:39:56Z,1,3a9387070005a0d2d810b9a774e8170e0dce9adf
+tscircuit/pcb-viewer,88,closed,True,main,💰 Rewarded,2024-12-09T20:48:24Z,1,0cabd1352bdbd5e9ca49f5a4b7b3ba186b665a3f
+tscircuit/pcb-viewer,87,closed,False,revert-86-main,,2024-12-09T11:22:31Z,1,3b53c721ac9ce60b97e6f6c7db0e7687cb62a574
+tscircuit/pcb-viewer,86,closed,True,main,,2024-12-09T11:14:52Z,1,eaf7e4c5004f0e4f90385a2e8b50b680562baaca
+tscircuit/pcb-viewer,83,closed,True,main,,2024-11-21T17:00:41Z,1,8d2d053ce4a0fef23b817f5041a8f0974c80067f
+tscircuit/pcb-viewer,82,closed,True,main,,2024-11-20T20:31:12Z,2,b0ff44d4dae3aeb2064dd8beb31c859f5826c5de;9c9684adc30be5402eb46a6ae4e1f883aab10282
+tscircuit/pcb-viewer,81,closed,True,update-readme,,2024-11-18T00:20:57Z,2,4e19ce757317aac3ea8b23068e8e6e48e3904141;f9c900403fc6da8880340597f2685f79db2ef990
+tscircuit/pcb-viewer,79,closed,True,zindexmap,,2024-10-31T18:41:15Z,1,041be8df743cc4c774008026ed526ed49fcf6858
+tscircuit/pcb-viewer,76,closed,True,fix-path,,2024-10-18T19:53:50Z,2,05d2607309adec5251aa8e2fde90bd983c86d2f7;23d5341a2a12e776c8f348d7f9aa65b236236383
+tscircuit/pcb-viewer,75,closed,True,main,,2024-10-15T21:22:40Z,1,6081e2795f961d9991d18fc29e29defa50a52437
+tscircuit/pcb-viewer,74,closed,True,refactor/remove-builder,,2024-10-10T21:57:22Z,2,634d8fb3247817f68d4569b1b4804575ba13f928;df4eabcad493e3bd7a02a474ff509b4a6536f261
+tscircuit/pcb-viewer,73,closed,True,refactor/remove-builder,,2024-10-10T21:21:41Z,1,f8448fb025843be0c28558d595138fe059e5998b
+tscircuit/pcb-viewer,72,closed,False,revert-71-revert-70-core,,2024-10-09T00:04:58Z,1,aa6bb1bcd7fd4335d2276501d759b742f0f7d772
+tscircuit/pcb-viewer,71,closed,True,revert-70-core,,2024-10-09T00:00:37Z,1,368616995acd8e1277a58a694d6220987c6ca00d
+tscircuit/pcb-viewer,70,closed,True,core,,2024-10-08T21:22:52Z,3,ed6018f056ee6aabd2135a93f6451f34cc39f9d4;4ba5a17765a7423e5c991feb419f4b08bc748d8b;88ea30b66902247c8c8e3fd4849d82e651c161f5
+tscircuit/pcb-viewer,69,closed,True,main,,2024-10-02T21:27:42Z,1,254d4c5fc1e5fc1e172615a0c285732a09b1668b
+tscircuit/pcb-viewer,67,closed,True,main,,2024-09-29T05:30:14Z,2,c8ca2b584573dcc660b43a30fe672097d45acdcb;d2a881b8d35fafca00b0122f3c2eee54637bdea4
+tscircuit/pcb-viewer,65,closed,True,main,,2024-09-28T13:53:44Z,1,9a1dc70f773a5b60e41d0079114639d79d47a780
+tscircuit/pcb-viewer,63,closed,True,main,,2024-09-24T16:39:29Z,1,7c74d1cc71cdd5c6b35d9d4087e23234c52940b4
+tscircuit/pcb-viewer,62,closed,True,fix-holes-not-showing,,2024-09-21T04:28:29Z,5,ef25b2bfb1f758b8e2288f71560352e51f9fe1f5;7bea4f2df7628ec2d867ae70192b8076018bf79c;522cbdfb87d6917da6088bc1b41e40907645c922;0ba65c1e99f8f35a33bbe9d015436c3c628a0846;07240478d2036529d8bb6dc27a8faedb693d896b
+tscircuit/pcb-viewer,61,closed,True,main,,2024-09-18T13:37:07Z,7,e5ea1c6b39cebb3fa390f5fb53acc87bc6e19ccf;d5a312e25a778e815583df4635496c19b4538f73;872852ba2c7df4e7ffa5898b5f34337646dd4c0b;2611cffc4ccac37366c20901af9d81bb2f4ebd2c;db4fccc9b6a75713c47600d4f670353381dda7f6;43628ae9a0472fa978d873084878a010f9090f93;a9b5b86f3b0d3497693b5b0ce9c492f8c9a72435
+tscircuit/pcb-viewer,60,closed,True,main,,2024-09-13T20:24:45Z,2,1a6a3fe0e7cee13bb618f526714efde725370ee6;3c6f30682b8ce0b23f1ab468a25dc4df9dfbed3d
+tscircuit/pcb-viewer,58,closed,True,main,,2024-09-13T06:40:19Z,1,3de70c256b03b3f1d952e8c8766a1c3cb2bf5f66
+tscircuit/pcb-viewer,57,closed,True,main,,2024-09-12T14:37:18Z,5,de0b57b915e8f1791751f2dc03bbce72c2746ea8;5c11d2fb7cd973775c3135a38cf29606c4fb7224;ac69f11470bc3c0ecec780c7a372c56296fe3688;69e87ada662a3ae42762fe9dacfaa1503e532e96;804146dd359a38d81b36c626ded79d06c1118ccf
+tscircuit/pcb-viewer,56,closed,True,main,,2024-09-11T20:10:03Z,2,de0b57b915e8f1791751f2dc03bbce72c2746ea8;5c11d2fb7cd973775c3135a38cf29606c4fb7224
+tscircuit/pcb-viewer,51,closed,True,hover-highlights,,2024-09-09T04:05:52Z,1,35cba463cd016f13de3d410d460f9c7041fefcb5
+tscircuit/pcb-viewer,50,closed,True,toastfix,,2024-09-07T19:43:12Z,1,81ff46b70af229338d27b8c8dd994ab02322ba13
+tscircuit/pcb-viewer,49,closed,False,main,,2024-09-06T20:27:54Z,0,
+tscircuit/pcb-viewer,48,closed,True,feat/pcb_keepout,,2024-09-06T18:24:00Z,1,87e74f747e173a587c849300e6a2c6def93d72c0
+tscircuit/pcb-viewer,46,closed,False,main,,2024-09-04T16:45:39Z,0,
+tscircuit/pcb-viewer,45,closed,True,feat/pcb_keepout,,2024-09-04T15:29:36Z,3,e7c4f885ff8691ae726b680b624daccf3ac5dfbb;01f294f9b2b223c422f5f0aada118a0efb998a9a;db12d609cecd8439f018067587a14442fead39c1
+tscircuit/pcb-viewer,44,closed,True,fix/fix-trace-rendering,,2024-08-31T10:29:00Z,1,e3e91372cad422ec4b82540e34bf32373c0c2c75
+tscircuit/pcb-viewer,43,closed,True,main,,2024-08-28T17:34:39Z,2,e1d5108a23109368b93e4334c56b01ac1f31fa62;9f9c811563da4c811e382057cc123dcb009bd2c4
+tscircuit/pcb-viewer,42,closed,True,feature/render-inside-trace,,2024-08-27T18:58:45Z,2,d1f8fbe40e1744816791a63f9b90be03e01f80e8;8a65b79a21d7d5c77af3c91a2052702c49624607
+tscircuit/pcb-viewer,40,closed,True,feat/tracehint-for-plated-hole,,2024-08-25T10:43:30Z,2,333b3e706831da41b946f08ecc49f176179cd35e;71b66103e336fba033e82754aae95eef032fb0ea
+tscircuit/pcb-viewer,37,closed,True,fix/typescript-issue,,2024-08-16T19:30:40Z,4,58053e728a994f9e22036737aa959f0dda35ce7a;72ca1a835b8f454ff1cbc626cbaf9fa0d792f27d;c93aabbf8b82ffd316ef1fb29789ca5f4331148c;0c167b8535f22782cc9ab44ed0689a70db0f4041
+tscircuit/pcb-viewer,35,closed,True,fix/typescript-issue,,2024-08-12T20:44:21Z,2,d1bc8e6c1e1d7fb08079c7b5e13b0ebc83d5c49b;58e137c2e1e230db6d0c0d59d6d6fa83ec398864
+tscircuit/pcb-viewer,34,closed,True,fix/typescript-issue,,2024-08-12T20:09:35Z,1,2e4756a24d762bfffb5bf0edfc26b2a54d7ae1be
+tscircuit/pcb-viewer,33,closed,False,builder-upgrade,,2024-08-12T19:27:40Z,1,a3433893c201a7c8d7120e6c1d252f3bfdba9f16
+tscircuit/pcb-viewer,32,closed,True,fix-stroke-width,,2024-08-08T18:47:49Z,2,25a1fb6f6412d35c44ba73fbf4dddc1c870ded61;904fde6742914c34f0998ee71d08455c17f3df9b
+tscircuit/pcb-viewer,31,closed,True,ratsnest,,2024-07-28T05:38:27Z,3,51311d976640af0a7c7d0913fdbb5ce069cc297f;3dfbfdc08d268f1ad9edc4f296d24e1e53b0fc58;f5ff0633de587dea1e4b358d4bca133a0fdc59c9
+tscircuit/pcb-viewer,30,closed,True,aider-fix-issue-29,,2024-07-26T04:48:17Z,3,aa7eecca93dc4245cad15f36eb5e7f95e1b0174c;c06a79befa5b0f653bf7d01b31662374adde238f;6e2048a5a13a27385852f7f6c605919d3081d08a
+tscircuit/pcb-viewer,28,closed,True,fix-builder-import,,2024-07-20T05:29:04Z,2,b3dc9bc6e4053510ea8405ef52aed685b561a832;dc6f6e6d2418018bf54b98740ac7dffb10ed7473
+tscircuit/pcb-viewer,26,closed,True,fix-builder-import,,2024-07-20T05:16:59Z,1,9304a2f769b3a836b8d53eda261250141e819b08
+tscircuit/pcb-viewer,25,closed,True,port-aliases,,2024-07-14T22:44:23Z,1,616f9f3f8c0539e76c619153488f92e0c9107e4c
+tscircuit/pcb-viewer,24,closed,True,feat--added-pill-shape,,2024-07-04T16:50:46Z,1,2e6732616622d0d709c125046b91f4927fb2fa14
+tscircuit/pcb-viewer,23,closed,True,feat--plated-hole-oval-shape,,2024-07-01T21:22:25Z,3,c674daa0219e8ef724096a9cf2b07cfa6f013579;0aa97d22670c5db5cccf3b8e35a20595a3bf8c82;5371dc260103cc079c3bd5b22f654e07eab597db
+tscircuit/pcb-viewer,22,closed,False,feature--add-pill-story,,2024-07-01T07:27:54Z,3,345edc29cb4323ec7ae309ec528b31119684bee0;705a6d6ac7b23681c6d146ceeb7553e48ad85a54;6bb97ca4cddcfd0ef7a0f5b5e5401e891e9fbb1a
+tscircuit/pcb-viewer,21,closed,True,feature--add-pill-story,,2024-06-30T06:20:04Z,1,345edc29cb4323ec7ae309ec528b31119684bee0
+tscircuit/pcb-viewer,20,closed,True,fix/syntax-update-oval,,2024-06-29T21:13:41Z,1,fd83fe6fdc4f9daeb072670d7686d238279dede2
+tscircuit/pcb-viewer,19,closed,True,feat--support-for-oval,,2024-06-29T11:49:03Z,1,7b6a9f48ca9e81f380a5f670e1ce49f8d0089ecd
+tscircuit/pcb-viewer,18,closed,True,fab,,2024-06-08T22:04:11Z,1,2622bb1783bf0d20844694ce29ab5c7639a7609b
+tscircuit/pcb-viewer,17,closed,False,checkpoint-fab,,2024-06-08T08:49:22Z,1,9ca570535b34533436216034a726a651c20eddeb
+tscircuit/pcb-viewer,15,closed,True,silkscreen,,2024-05-13T05:12:20Z,7,74a58bb43d28872d60ff07a6e4f78c53551acf8a;06e7d6224472c0d32d468f1facce65c93f2f66fa;940ea20e21e343d491d9ea9b1ddab487e9d316d1;980466b0518a897e65f7119cce5743af3b23e207;1a8092aef19a4514d7f1885d5e70386dcdece4eb;746c0c3a372cbbcf07b881bd5bb79fdd7d8cda6d;9d274193f70489e7f3ef905502a76e498514e697
+tscircuit/pcb-viewer,14,closed,True,issue-11,,2024-05-09T20:04:47Z,1,c1a37a65f551c26831566a35b6de936ebb9358d4
+tscircuit/pcb-viewer,13,closed,True,tracehints,,2024-05-05T04:59:35Z,8,9f1c5c5a79af433576bbe4614b5d906af6048de1;3c87531012650034e0963b50c387e6fd93887867;c45b26a3952fe304f387b92abe4abcefbd6dd9d5;438ba2e9310d2608ab674f0f41fc535d69bfc5f0;897bf6b9806b8da50b8340dff047f1114786d4f0;d2c838c22e90c021e1816d2d56f0f36006068066;dbd64bfa03a237d7bfd0d3f2ffeb6e1c31e845d6;98dd10f02bfb006a86602a5975b65018ce89a93d
+tscircuit/pcb-viewer,10,closed,True,dragging,,2024-05-01T00:53:02Z,4,9c19d9af4bdf1731e933e329f778bc17f3824ab0;ce01ac4f1b889613ab67788301446ec819f401ab;7cffc93012dd44f0888e453f84b76b256f439d81;07d11853551dd6a3c6169cd8e310b28d39d54fef
+tscircuit/pcb-viewer,9,closed,True,v2,,2024-04-18T16:15:48Z,13,1e82054aaa3ce179a93e5105b3b82b08e123586f;5d5329c7b00dff23f4881dc560eb76f545f54719;2c1ae9f728ba84e1949d89d1b760118517f9d27e;f61660f50ab05c444db6fc57a833b3739581520e;38a35e77fe17f305726c41444a6861bfd580527d;62b21352fb9b6677b784a34fcdc64f4718cdd9fc;692dbe1cb6532a69001319c264072c74af82a8af;1027c24ca9712209b8a9f94d7efab7f947376742;040bcde570ebab20da5b8a3f94966db3d80c7b56;b0f9fc9938c72a64a685d399ef90811e7506ef0f;758542dbf6bf58533ecca5959e8e1124ec7fa0f6;eb26dec0e184c2a7276aa130e696d4d3e9da663b;626cf64a7c786c1b00da8fb590dfbd8468ae18d7
+tscircuit/pcb-viewer,8,closed,False,renovate/configure,,2024-03-19T13:44:13Z,1,95638ffe623936b6b9bc48bf4120b2475b678c5a

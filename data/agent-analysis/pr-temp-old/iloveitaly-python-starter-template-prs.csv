@@ -1,0 +1,7 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+iloveitaly/python-starter-template,7,closed,True,copilot/fix-6,,2025-07-14T13:06:33Z,2,05edcbb9c0e3c9087eaace1b4bf4fcf0e99879fb;f92a9e3df62b20aa621de136968dc327a6bb077b
+iloveitaly/python-starter-template,5,open,False,copilot/fix-fad326f9-2154-48d1-8a64-01fa38560326,,2025-07-14T13:03:28Z,1,18056040540fc4df91739a90c5b08738b3c6fb79
+iloveitaly/python-starter-template,4,open,False,railpack,,2025-07-14T12:54:47Z,4,02743efae1a13e55e12e71d239ed0d96f29ffd53;5d6938713732fca98a4ca57ebefd64a55a616083;51c797a294382f7975060c40fdd2da07edaae0de;96a2152b55626c32d783521bb8298b063af8b048
+iloveitaly/python-starter-template,3,closed,False,clerk-typing-fix,,2025-04-11T18:10:12Z,3,8b6a0f7c8c5113cd04e3359b3e04ee2647ee6281;7011586bfb806b4a7a1eaad90f100ff623052022;481a019af4e6620809476dc34d896163ce67e3c7
+iloveitaly/python-starter-template,2,closed,False,dependabot/pip/clerk-backend-api-gte-1.8.0-and-lt-3.0.0,dependencies;python,2025-04-01T13:26:01Z,1,f0725d2f9b03e47d98c73e9b6d0342cee01abf68
+iloveitaly/python-starter-template,1,closed,True,dependabot/pip/watchfiles-1.0.0,dependencies;python,2024-12-02T15:06:15Z,1,f70fb35e72b8cb949291f48b0b1d4f7708c605ea

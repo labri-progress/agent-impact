@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+cossistantcom/cossistant,3,open,False,dependabot/npm_and_yarn/packages/location/next-15.3.3,dependencies;javascript,2025-07-03T22:55:40Z,1,7e2cc0484edfbb6002eb1233b80cc13ab3369382
+cossistantcom/cossistant,2,closed,True,codex/add-websocket-support-with-zod-validation,codex,2025-07-03T12:48:08Z,4,9997f085ad656713f788c42f0f356da542ce11bd;4ed114ab2522c7786c24b7b259d2f47f86678096;ceb03b50272b1c686e7a73b359f253560709cdea;c721a8e362a225d1ac972f395cb238afd8f6a39e
+cossistantcom/cossistant,1,closed,True,codex/implement-bubble-→-window-→-input-components,codex,2025-06-28T13:19:16Z,1,24f4e7e7792e2c1c029d16a50f1a5e727d93e3a9

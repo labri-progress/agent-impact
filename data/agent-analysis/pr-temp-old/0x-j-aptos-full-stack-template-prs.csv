@@ -1,0 +1,6 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+0x-j/aptos-full-stack-template,5,closed,True,j/polish-ui,,2025-07-22T18:24:22Z,1,e83cd0e3acbbea5a6d0c4532fcd68231fdff08c2
+0x-j/aptos-full-stack-template,4,closed,False,codex/improve-frontend-aesthetics,codex,2025-07-21T20:41:58Z,1,f6e07734518dc457c5e14fc29eb290845cd29616
+0x-j/aptos-full-stack-template,3,closed,True,j/bump-indexer-dep,,2024-10-07T17:19:38Z,1,656b92daf217120026fff09a6dbbffc7f28ed2ee
+0x-j/aptos-full-stack-template,2,closed,True,j/add-analytics-page,,2024-09-23T20:27:53Z,3,c8ae0af311436c34aa69e35746302d6922a54de8;7baf27d0f154b4b344f0aac849e377c52d680818;d179e8c8718e80fc588071e60116d2c6a29ae2c8
+0x-j/aptos-full-stack-template,1,closed,True,j/point-2,,2024-09-20T06:59:45Z,4,51140c4657c07acb1328f411c6daf18eab161c3e;38f903517a4e00629284dc0cb462079b5464103f;a18cfbe019b0ff1feb5e785eb0401b98e5db90f0;49b2e671c7e52a60070410f06446c298786bdfa1

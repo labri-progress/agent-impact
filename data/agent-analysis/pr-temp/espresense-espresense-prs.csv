@@ -1,0 +1,416 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+espresense/espresense,1773,open,False,dependabot/npm_and_yarn/ui/types/node-24.1.0,dependencies;javascript,2025-07-28T23:50:21Z,1,d501355152bea17c16b3ffbe695e2c5d8f01c81f
+espresense/espresense,1772,open,False,update-ui-build-8d627a2af0e2fdcb74a2d99dc8194cf187607d4f,ui;automated pr,2025-07-28T23:20:24Z,1,b0576fa22c68c9a5526f954a26903698c53b851d
+espresense/espresense,1771,open,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.26.1,dependencies;javascript,2025-07-28T23:19:48Z,1,6b436bc374bcc27c408917befa8cf8a4ca11e499
+espresense/espresense,1770,open,False,update-ui-build-938d04f126c87905094ca9f5a5b7f77e8e19b87b,ui;automated pr,2025-07-28T23:09:37Z,1,78192116293329ed308858a71ff385cb5c0106c4
+espresense/espresense,1769,open,False,dependabot/npm_and_yarn/ui/svelte-5.37.1,dependencies;javascript,2025-07-28T23:09:02Z,1,442c219eb880d43a58be771965f69a17b35ab6f2
+espresense/espresense,1768,closed,False,update-ui-build-589a5816ac202dbc0fa4b3db8f56eec18d90120e,ui;automated pr,2025-07-21T23:10:56Z,1,8ea1d2a2acbba75e2589eab5b2cd6764c060861a
+espresense/espresense,1767,closed,False,dependabot/npm_and_yarn/ui/svelte-5.36.13,dependencies;javascript,2025-07-21T23:07:52Z,1,c16e1e659f69bf6a7874191ce0189bace070b72c
+espresense/espresense,1766,closed,False,dependabot/npm_and_yarn/ui/types/node-24.0.15,dependencies;javascript,2025-07-21T23:07:51Z,1,d51128a2324070b27ef18f284f80d6724ce72094
+espresense/espresense,1765,closed,False,update-ui-build-bf01c38b3ae758be40d02cec0a39e2e39be04f20,ui;automated pr,2025-07-21T23:02:38Z,1,ec634e5f99a3c084a8220419a72e668e90b1fbc9
+espresense/espresense,1764,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.25.1,dependencies;javascript,2025-07-21T23:02:02Z,1,13c4fda5f8a785834de6e8247d9c57432b751177
+espresense/espresense,1763,open,False,dependabot/npm_and_yarn/ui/svelte-check-4.3.0,dependencies;javascript,2025-07-21T22:58:24Z,1,a88aa0cdec9820628f4d432089f12074b4203b3b
+espresense/espresense,1762,closed,False,update-ui-build-251dc6b9f0d7a8f74908efd707ec26f1f6b498cf,ui;automated pr,2025-07-15T01:36:58Z,1,8bdb50b530204e240c65fa3af152a13902df1a83
+espresense/espresense,1761,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.23.0,dependencies;javascript,2025-07-15T01:36:24Z,1,e3bb6ac290accfc150bafe8d9aa00217f07e3e32
+espresense/espresense,1760,closed,False,dependabot/npm_and_yarn/ui/types/node-24.0.13,dependencies;javascript,2025-07-15T01:33:45Z,1,9dde9034d0625a449da7ec237729ad1907225b80
+espresense/espresense,1759,closed,False,update-ui-build-974ffef35ea4745ba0de9067a1d64d0133364c71,ui;automated pr,2025-07-15T01:22:34Z,1,f234f8024e2e8bbd5d0bcc814e41ed31132b9eaf
+espresense/espresense,1758,closed,False,dependabot/npm_and_yarn/ui/svelte-5.36.0,dependencies;javascript,2025-07-15T01:22:00Z,1,274e3da400669cc424124254e87fdaa0eaecef85
+espresense/espresense,1757,closed,False,update-ui-build-d78b608e7769ae17817513f788bfa85534de28be,ui;automated pr,2025-07-08T01:33:58Z,1,2149fa1cb23f48bf10495f6fbb494e53d44f1e27
+espresense/espresense,1756,closed,False,dependabot/npm_and_yarn/ui/svelte-5.35.4,dependencies;javascript,2025-07-08T01:33:23Z,1,8e6b740aa5898f8e3d516171a1387c2cba690022
+espresense/espresense,1755,closed,False,dependabot/npm_and_yarn/ui/types/node-24.0.10,dependencies;javascript,2025-07-08T00:15:27Z,1,c1dbd3c5031e52aa86ec4d558c45ecc3c33afa2d
+espresense/espresense,1754,open,False,h5vbca-codex/add-playwright-ui-tests,codex,2025-07-02T09:12:31Z,1,b37b13816c487975b631a3c072820edb87fd3cfa
+espresense/espresense,1753,open,False,update-ui-build-d1353fc4960b17065769d83f328a58e0aecf53d1,ui;automated pr,2025-07-01T22:32:19Z,2,d1353fc4960b17065769d83f328a58e0aecf53d1;c78e715335866fb8b488997d0cd35457c1538d35
+espresense/espresense,1752,closed,False,dependabot/npm_and_yarn/ui/svelte-check-4.2.2,dependencies;javascript,2025-07-01T01:06:20Z,1,34f3178caf457faf01002a7325c51028872f4ccf
+espresense/espresense,1751,closed,False,update-ui-build-0f88e8e35046ced3550b159180736b10a89b3d8b,ui;automated pr,2025-07-01T00:18:04Z,1,74756d5b013bae0c93c0db275f003c9011f012a6
+espresense/espresense,1750,closed,False,dependabot/npm_and_yarn/ui/svelte-5.34.9,dependencies;javascript,2025-07-01T00:17:33Z,1,e56ec548666c93f4c3a9601a98718e7600ec59a4
+espresense/espresense,1749,closed,False,dependabot/npm_and_yarn/ui/types/node-24.0.8,dependencies;javascript,2025-07-01T00:16:59Z,1,ebd9b185a7a3159066de59adbbf59202a3ba46b5
+espresense/espresense,1748,open,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.11,major;dependencies;javascript,2025-06-30T23:58:59Z,1,433d700df389a3d82f3ccab7cebe12be80a92bf5
+espresense/espresense,1747,closed,False,update-ui-build-2cbd63ebc770cb2f396317a0134292af981db198,ui;automated pr,2025-06-30T23:44:16Z,1,98617742399e80f5d68ad5a36791ff32ab749732
+espresense/espresense,1746,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.22.2,dependencies;javascript,2025-06-30T23:43:44Z,1,15f7fc0a7ecfc7ba84184feabf60befa2e3f20a5
+espresense/espresense,1745,open,False,update-ui-build-74c81b747124a47530436ef9ca45603f0cecdf93,ui;automated pr,2025-06-30T23:14:11Z,2,74c81b747124a47530436ef9ca45603f0cecdf93;f2ea4c910b553776c28adcc1c9b38f7b931cf1bc
+espresense/espresense,1744,closed,False,update-ui-build-b1b244b25f8a811ae0c36139a1c06c37fc119492,ui;automated pr,2025-06-29T19:42:45Z,3,08f7a80552a3e6ed574ad721f0dae39b4edd82af;a192c85ac2e251a1e12d0dc3a303ea189eb08335;156f5c9caaeb7cfc3324fb225c27389a4de281e9
+espresense/espresense,1743,closed,False,update-ui-build-5550840c0a312375cdeb620814b17b2d31e74348,ui;automated pr,2025-06-29T17:54:41Z,2,08f7a80552a3e6ed574ad721f0dae39b4edd82af;9c736a5c81b737a8ff0ce90e9b06f30b7756a716
+espresense/espresense,1742,closed,False,update-ui-build-d03235c320e437f9b550a565f204c77a9841ba1f,ui;automated pr,2025-06-29T17:54:32Z,1,de2c94213764f0850ba72472df7956f889cc9f72
+espresense/espresense,1741,closed,True,ifvt6n-codex/update-tailwind.config.js-for-v4,codex,2025-06-29T17:54:12Z,2,08f7a80552a3e6ed574ad721f0dae39b4edd82af;a192c85ac2e251a1e12d0dc3a303ea189eb08335
+espresense/espresense,1740,closed,False,codex/update-tailwind.config.js-for-v4,codex,2025-06-28T14:12:59Z,2,83a16ffdeae8cf9393795a0f6c1357cbc50d6de8;0193cd587f5e9b7b88279d5c4d85a4212ccf17d4
+espresense/espresense,1739,closed,False,2w00hh-codex/update-bluetooth-fingerprinting-format,codex,2025-06-28T01:32:04Z,1,8dc9107a08e04d7bc915ee26ddde366bbd7cbe77
+espresense/espresense,1738,closed,True,huviv3-codex/update-bluetooth-fingerprinting-format,codex,2025-06-28T01:31:55Z,2,55f98a2380250e60a692024b06f314fe69521a69;7bf626d22f2f68a00e46f22d47019bddcde8aa09
+espresense/espresense,1737,closed,False,codex/update-bluetooth-fingerprinting-format,codex,2025-06-28T01:00:31Z,2,ff9be800415cdfb92b4cef8c5c6088d4921815b1;640f3d0698ea8abe01b6111c5ad028c94d09cc1e
+espresense/espresense,1736,closed,True,update-ui-build-75c6913684a6e15f29d297123e50ca8b9cbb1cd1,ui;automated pr,2025-06-24T00:36:52Z,1,a849429c7186d63e8187bde41e8ea5bf9c908b1f
+espresense/espresense,1735,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.22.0,dependencies;javascript,2025-06-24T00:36:15Z,2,fa60bb56862e8a3d7489558873763d780129238b;1a8db22e369dd7f43adcd514be5beab32d0555cf
+espresense/espresense,1733,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.10,major;dependencies;javascript,2025-06-16T22:21:05Z,1,c896db0297c9873e350b294571936aebe88cbfaf
+espresense/espresense,1732,closed,True,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-5.1.0,dependencies;javascript,2025-06-16T22:17:29Z,1,e55ed7cbffee42e89ec1c84bb2fa6e4d2338e5b4
+espresense/espresense,1731,closed,True,dependabot/npm_and_yarn/ui/types/node-24.0.3,major;dependencies;javascript,2025-06-16T21:59:13Z,1,ccf90f12af2231ce7d25a70e870d0f02420a2381
+espresense/espresense,1730,closed,False,update-ui-build-dc661c86a89d845d531ddf6eeb8bf3f84159090d,ui;automated pr,2025-06-16T21:58:33Z,1,9cf8263fdb40844e1236d170105c348437e96ef3
+espresense/espresense,1729,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.21.5,dependencies;javascript,2025-06-16T21:58:00Z,1,c2d731d5bf16e6d6479c3dc9c1ebf37f53f71200
+espresense/espresense,1728,closed,True,dependabot/npm_and_yarn/ui/postcss-8.5.6,dependencies;javascript,2025-06-16T21:51:46Z,1,b7b48360c4eb01f7ca991dbacec0267174eb354f
+espresense/espresense,1727,open,False,codex/#1711,codex,2025-06-12T21:44:41Z,1,8cb0b3942f86fb038db2dac21031b0869a427de9
+espresense/espresense,1726,open,False,codex/add-playwright-ui-tests,codex,2025-06-12T21:20:05Z,3,5b747384b49d3c87bd6d3a91c271f980bce712b3;23eddac94089844e623f5c45c32545d48d04b70d;8b3cb9843abf1d906ffb6a96efb09f0f59091da7
+espresense/espresense,1725,closed,True,update-ui-build-92137d3c5b359a8b2cc2b40f86ad66aff5fb818a,ui;automated pr,2025-06-12T20:47:09Z,1,f8d5ffd99f868c3ce8a34a0773a4f1cbfb104c30
+espresense/espresense,1724,closed,True,codex/replace--with-null-in-stores.ts,codex,2025-06-12T20:46:35Z,2,1453e590f68b97d8d4ab97ff50a32bb6b415ceed;d67d5c7c0d6c1a0433f59704ced0b221b8cb9d00
+espresense/espresense,1723,closed,True,codex/extend-device-type-with-optional-fields,codex,2025-06-12T20:44:15Z,1,4aea3d812e69ce5afcb1782e7b99d29e3b5738e0
+espresense/espresense,1722,closed,True,update-ui-build-1000ea96e8090f5bea72aa66c309d422ba9a8254,ui;automated pr,2025-06-12T20:30:44Z,1,5d05b590595f921812fe1b96ff1848c7aae98b8f
+espresense/espresense,1721,closed,False,update-ui-build-70059d9260436f81705acf28ff0befefd9c52a83,ui;automated pr,2025-06-12T20:30:41Z,1,3fd7eab8b0b7b0ecb48d2dec9d318b4fd6756933
+espresense/espresense,1720,closed,True,update-ui-build-c683b57b1a237d03355b945f77a6daddcf5ab62e,ui;automated pr,2025-06-10T11:33:23Z,1,e1fbb699522f35cd270b54ca2a13634920b68f14
+espresense/espresense,1719,closed,True,update-ui-build-3ebe2fc3d48e9c8ed684652245418f4469caabc2,ui;automated pr,2025-06-10T11:29:28Z,1,dc0867eb3dd76be8c4376fa606ae3aef3daf8653
+espresense/espresense,1718,open,False,codex/#1709,codex,2025-06-10T11:28:58Z,5,c665de2ba1987fabb36ca24266977a5b592291e2;9b1a60d4040c7f940bb11aff6d122e2c3b987b18;d23f4d057138b4367fb717c5bfe249eea5397887;24436f046d0dfaca54aaf0a4e3d3476c36beba23;3ec6d52aba93adebfabe52ec24d5c3fc3751ed4b
+espresense/espresense,1717,closed,False,codex/troubleshoot-tailwind-4-upgrade,codex,2025-06-10T10:54:54Z,2,ac62b975d986c636be3feecaea6901afc637c2ff;57cb4c54d541e7bdbdd14962cbd1183a5fc73cce
+espresense/espresense,1716,closed,True,codex/new-task,codex,2025-06-10T10:41:21Z,1,fcfb4f9fe4668aeb68c98cb22b0abf61785167ff
+espresense/espresense,1715,closed,True,codex/fix-duplicate-releases-in-drafter,codex,2025-06-10T09:31:16Z,6,b8e39111cec1ab7c6e8fa7f418366c19142603c7;a9106563bed1a16dff4e77d0b1f4e695a302882f;b60a893bcbd7f533cf609e48f21d533d54fa06e4;21c1c6f3c1e88638cf6beabf0fa0f56c7aa298b5;236f06470ce510434b99326d7f9bcb9c624fb34b;2b352dedca6afeacadff64b2dbd4dd3ae8d48d39
+espresense/espresense,1714,closed,True,update-ui-build-b5e32a611f600732b6cd1855f6e2b1b550eb7009,ui;automated pr,2025-06-09T21:40:14Z,1,e4ee50507e232488150609758fa5529ad973fe80
+espresense/espresense,1713,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.21.3,dependencies;javascript,2025-06-09T21:39:35Z,2,45a0d4d26ba6b124b0a8476e46a859a0dccf8883;2b67d331d4a6ac89a1bedb478fda2d4c03aa8248
+espresense/espresense,1712,closed,True,dependabot/npm_and_yarn/ui/types/node-22.15.30,dependencies;javascript,2025-06-09T21:39:11Z,1,a641dc38433fb360f38cd0e98b82b48acc2bcfa8
+espresense/espresense,1708,closed,False,dependabot/npm_and_yarn/ui/types/node-22.15.29,dependencies;javascript,2025-06-02T21:34:29Z,1,d3f302ff8b37dee8126a3e452832af0c0978c651
+espresense/espresense,1707,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.8,major;dependencies;javascript,2025-06-02T21:34:06Z,1,7b6afa0e198443f3ba17a4c48c4b3cf6d4b1d4ae
+espresense/espresense,1702,closed,False,dependabot/npm_and_yarn/ui/types/node-22.15.21,dependencies;javascript,2025-05-26T21:50:13Z,1,bf3c4ac124abae0029952727f692736c8b48460f
+espresense/espresense,1700,closed,True,update-ui-build-48067d45fc3754e650771736007cd29c6f9a9194,ui;automated pr,2025-05-19T21:38:29Z,1,7529154ded2fbd1462eb248aba3d29dfa6dd5ac7
+espresense/espresense,1699,closed,True,dependabot/npm_and_yarn/ui/types/node-22.15.19,dependencies;javascript,2025-05-19T21:38:01Z,1,4a0090eb2563ff8524334b2ddf43a450398560f3
+espresense/espresense,1698,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.21.1,dependencies;javascript,2025-05-19T21:37:56Z,1,a8f39c414f4ee4a96b0ab1074d8bb499b862dc82
+espresense/espresense,1697,closed,True,dependabot/npm_and_yarn/ui/svelte-check-4.2.1,dependencies;javascript,2025-05-19T21:37:46Z,1,1204c60d11e8cf9d92b50cac76a866593b8f0029
+espresense/espresense,1696,closed,True,dependabot/npm_and_yarn/ui/svelte-5.31.1,dependencies;javascript,2025-05-19T21:37:37Z,2,046fbd0016e34c0757161f99e89ab63e23b9322c;eb8db9ddc8b575c0f204043cb25ac441761bcf95
+espresense/espresense,1695,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.7,major;dependencies;javascript,2025-05-19T21:37:31Z,1,751f5190595f05ce86fab6dd66fcbae1770e7552
+espresense/espresense,1692,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.6,major;dependencies;javascript,2025-05-12T21:18:19Z,1,1fa23bb2ad01a26ddf518b6c3a151e917a31b530
+espresense/espresense,1691,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.21.0,dependencies;javascript,2025-05-12T21:16:38Z,1,59be6fac7f140b4519a2f4a2683ca0879f9f923e
+espresense/espresense,1690,closed,False,dependabot/npm_and_yarn/ui/svelte-5.28.3,dependencies;javascript,2025-05-12T21:15:49Z,1,eef74ed6adb85b67a4d3aa4534c1e09bb0bd317d
+espresense/espresense,1689,closed,False,dependabot/npm_and_yarn/ui/types/node-22.15.17,dependencies;javascript,2025-05-12T21:13:19Z,1,1b79988a3be3d510422107433c34caac5702ea7c
+espresense/espresense,1685,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.5,major;dependencies;javascript,2025-05-05T22:54:51Z,1,faf5723a9aa05e2c58c17c8ee56aad497712e71e
+espresense/espresense,1684,closed,True,update-ui-build-7b486a1f8fe64fb03fda0679eadb63a6680e7c19,ui;automated pr,2025-05-05T22:18:16Z,1,3f72408e9d3a5bd12e2aa0c341959f372ccd36c7
+espresense/espresense,1683,closed,True,dependabot/npm_and_yarn/ui/types/node-22.15.7,dependencies;javascript,2025-05-05T22:17:47Z,2,80dfee5a718cf7d4a569de55a0d801f38339b21a;6a76623fdb61284520113cad00b6dc10bf90d926
+espresense/espresense,1682,closed,True,update-ui-build-3721e581c2ec70b60f68ae0050260f71b2e944a1,ui;automated pr,2025-05-05T22:14:39Z,1,d69fd07b5bafed79680574ad05e528b8884b4f1e
+espresense/espresense,1681,closed,True,dependabot/npm_and_yarn/ui/vite-6.3.5,dependencies;javascript,2025-05-05T22:13:12Z,2,7fe7025c26627f7b332fb453178fb6890d3ac60a;656283f902233daa29eac288f8f0967e336d1541
+espresense/espresense,1680,closed,True,update-ui-build-ccd8f807916b17dbe71bb957f35565239132d4e9,ui;automated pr,2025-05-05T22:11:57Z,1,673be752725d63596bf15b49e12483d0e412bfe9
+espresense/espresense,1679,closed,True,dependabot/npm_and_yarn/ui/svelte-check-4.1.7,dependencies;javascript,2025-05-05T22:11:26Z,2,43de71a103d8f59cb6063f51a2f5f8e1fd65f86a;567939be993b45364d9141d8739a5b319df4f1d7
+espresense/espresense,1678,closed,True,update-ui-build-c87ef346fc46ff229020f240e5ef5c3154de545b,ui;automated pr,2025-05-05T21:58:14Z,1,6f0c4ea5e2f0d08d633b889f3b02de197936ed68
+espresense/espresense,1677,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.20.8,dependencies;javascript,2025-05-05T21:57:44Z,2,c0bd7f609bc192041cceb87c20820cb7dd9762bd;c621340c87d40c48652be0464a10b9c618e0567d
+espresense/espresense,1674,closed,False,update-ui-build-dc5d544bd1a2a24b158d5fe023eed0be9da06399,ui;automated pr,2025-04-30T20:30:35Z,1,7fc2cdbc0fd3e2ffbaf5617cfa57601aeadb2dbe
+espresense/espresense,1673,closed,True,dependabot/npm_and_yarn/ui/npm_and_yarn-de653eece3,dependencies;javascript,2025-04-30T18:06:36Z,1,7c37ac25eccdbc9cc9f0e8068794335f24a243c4
+espresense/espresense,1672,closed,True,update-ui-build-baf9ad25d610e081e801b6430026613a2fd3a5f6,ui;automated pr,2025-04-30T01:16:36Z,1,0a60b703d7849151d304e19ee976baaef8d63b13
+espresense/espresense,1671,closed,False,update-ui-build-12c92b9f189032e6310f7031b64d9906e00bc4f2,ui;automated pr,2025-04-30T01:16:01Z,1,1e2b8825bae543d056b1bec9705cec4168ccd9d1
+espresense/espresense,1670,closed,False,update-ui-build-e0e1b64b9c6b74b4c1b0acec00270baa972ee40f,ui;automated pr,2025-04-30T01:15:37Z,1,ffe5864724c0f10fedf57b77473c6a702badc932
+espresense/espresense,1669,closed,False,update-ui-build-5eb2631147ae1c5fc1dadef2fbd531d5510f729b,ui;automated pr,2025-04-30T01:13:26Z,1,c536e137934aa0b522b5f95cfd5258acd1990bb3
+espresense/espresense,1666,closed,True,update-ui-build-dc7df76f3bf4fd8427b4b1a27e5f70cd838f3958,ui;automated pr,2025-04-28T22:39:02Z,1,3db1bd3333b60f4b0a86b7d8a66cd4aff7695033
+espresense/espresense,1665,closed,True,dependabot/npm_and_yarn/ui/vite-6.3.3,dependencies;javascript,2025-04-28T22:38:29Z,2,c3e0757d6c1bb5db9c486aeee33216878bee3800;4a66148d9361699394c15deac5309ffb3d930fe0
+espresense/espresense,1664,closed,True,dependabot/npm_and_yarn/ui/mime-4.0.7,dependencies;javascript,2025-04-28T22:21:11Z,2,bf817e93dd547bc14d1b058d48fc729093082397;c95d0e7a3542c5608f92452c906c8d099c5e176a
+espresense/espresense,1663,closed,True,dependabot/npm_and_yarn/ui/nodemon-3.1.10,dependencies;javascript,2025-04-28T22:15:10Z,1,952d19b37bd1e78ce98f4dd1631857fb439c4f04
+espresense/espresense,1662,closed,False,update-ui-build-30be2bf00b75e10e78d93f15e05444ffcb759c67,ui;automated pr,2025-04-28T21:56:13Z,2,0d24ba046e80d68abc2a1f7b25d14f2050453c78;20f0e60dab21cb601d9307c95ad9b1bbffca4991
+espresense/espresense,1661,closed,True,dependabot/npm_and_yarn/ui/svelte-5.28.2,dependencies;javascript,2025-04-28T21:55:08Z,1,0d24ba046e80d68abc2a1f7b25d14f2050453c78
+espresense/espresense,1660,closed,True,dependabot/npm_and_yarn/ui/types/node-22.15.3,dependencies;javascript,2025-04-28T21:54:56Z,1,cf67a0fe04eae8a5406f71630bfab8a9d00ce625
+espresense/espresense,1657,closed,True,mshilleh-poe-high-pin,,2025-04-27T04:34:31Z,3,2e9e5ec8579b9d0ee915c25e95c51bcbac85ef15;e8d0e9fb140945019beaef1def9fff1e4c7985ad;badde110b50cd8637c12645d44b93837258d2e69
+espresense/espresense,1655,closed,True,enroll-fixed,,2025-04-23T23:10:45Z,1,40ce7c7eb0ff5ea5bec98c1526d42c027afaa0e8
+espresense/espresense,1654,open,False,v2-nimble,,2025-04-23T22:15:05Z,1,b7e2a9fe3ebc84755f9e822a32fbf5c08075038f
+espresense/espresense,1653,closed,True,update-ui-build-f8ab7435e443446529ebdd6fd3d41b0e8efa854f,ui;automated pr,2025-04-21T21:19:43Z,1,9b86873f49fcef8ccc9ee7615af0e4cf855b9243
+espresense/espresense,1652,closed,True,update-ui-build-aeb392074c0669a40882e0dcac4beae5179a8d8c,ui;automated pr,2025-04-21T21:19:12Z,1,f4e510fad60de5d31d665c5bae610f69f69ea14f
+espresense/espresense,1651,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.20.7,dependencies;javascript,2025-04-21T21:18:44Z,2,1d0d307b3e99f362c9b4f2d1f619b571c8286a6b;00c2b69324caeba24f466d0a4bf1d88b4739e782
+espresense/espresense,1650,closed,False,dependabot/npm_and_yarn/ui/svelte-5.28.1,dependencies;javascript,2025-04-21T21:18:36Z,2,ee0f4bdf731aca6303e5bc3c95a649b3c5d882d6;6bb96dd93165a9df0d9462e8aeb18a129f5af4ae
+espresense/espresense,1644,closed,False,update-ui-build-cb7d6d83c154ceab0718a96994d6f6d95b6f6f8b,ui;automated pr,2025-04-14T21:59:59Z,1,2434e7f4b731f2ce7fd7bb452bf3b4bac15242bd
+espresense/espresense,1643,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.4,major;dependencies;javascript,2025-04-14T21:59:34Z,1,ca5665b890ce9e2387d1e542535b65a61af8cd91
+espresense/espresense,1642,closed,True,dependabot/npm_and_yarn/ui/svelte-check-4.1.6,dependencies;javascript,2025-04-14T21:58:26Z,1,e60be216c411d422ae6c86a9e1026b68d5f5ee7d
+espresense/espresense,1641,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.20.6,dependencies;javascript,2025-04-14T21:58:09Z,1,3c3f4f3d2520036fb0051ac4d6804456d6c4bbbb
+espresense/espresense,1640,closed,True,dependabot/npm_and_yarn/ui/typescript-5.8.3,dependencies;javascript,2025-04-14T21:58:08Z,1,8af4cdf3bbee9521ae5e54f9f1db9eec6643196e
+espresense/espresense,1639,closed,False,update-ui-build-c5895d484a2c11e0fc2437a2a0c03ef96ea00bd9,ui;automated pr,2025-04-14T21:57:46Z,1,76e04d2c4d8fb2b1e3783a0fb4ea09f00ad6a614
+espresense/espresense,1638,closed,False,dependabot/npm_and_yarn/ui/svelte-5.26.3,dependencies;javascript,2025-04-14T21:57:05Z,1,327055ab620a999924b2c3e49f2ad1c3a3efa8c0
+espresense/espresense,1637,closed,True,update-ui-build-bb23e5bed8a49f37c08204b2eb1d86094f73669d,ui;automated pr,2025-04-11T15:41:24Z,1,252fa71d67ee744238d197c6a9c8c899f824b366
+espresense/espresense,1636,closed,True,dependabot/npm_and_yarn/ui/vite-6.2.6,dependencies;javascript,2025-04-11T15:40:49Z,2,46498b6741b333fcb00c31df27dc96aa5d33ebca;af7fd1b42ef95cdb750c87dc10db010d52592149
+espresense/espresense,1635,open,False,tailwind4,,2025-04-09T00:10:57Z,3,017afac6fb8141d5f0335eb03953a5cadbee2145;56c258aa779e0838ab4484de1e4f317914ab4e4d;627639e47a673dfdae477c0ad0f56648ddd2402b
+espresense/espresense,1634,closed,False,update-ui-build-96937bb0495df04227710b1a6a8600adab3f7942,ui;automated pr,2025-04-08T23:28:01Z,1,c1fd2e17c250f63dff5bd4a299142aa951e8eaca
+espresense/espresense,1633,closed,False,update-ui-build-1a09e5c85a5b119ee703387c17117e5babe8e5ec,ui;automated pr,2025-04-08T23:18:58Z,1,f9026ead825d3b5d185acdd270f1885de6ad2211
+espresense/espresense,1632,closed,True,vite,,2025-04-08T23:00:12Z,1,86ef1ef12cc169fd0a6d0ff82f7d1c698ad42943
+espresense/espresense,1631,closed,False,update-ui-build-00ffdcd58b8f8116fe633543f512ade83fef69fc,ui;automated pr,2025-04-08T22:56:47Z,1,f1981c95e701eab34f728a18ea11fc8fa97b55dc
+espresense/espresense,1630,closed,False,update-ui-build-05304c62c7e4d28928d765f3a7d08069e004219c,ui;automated pr,2025-04-08T22:49:45Z,2,76ddb72fd83366f3e9cb2ea9eff8df2b2c959bbe;aaf9c87beae1bb57e735c326c34c4e4a215b6862
+espresense/espresense,1629,closed,False,update-ui-build-80e668303c53cbaf4ede7eac6024694c3ec12a41,ui;automated pr,2025-04-08T22:49:43Z,1,2180f3b225f706bf94cdc2bea741421b57547c16
+espresense/espresense,1628,closed,False,update-ui-build-05f15867752b06198ff5b66772b49fcb3b7f267a,ui;automated pr,2025-04-08T22:47:02Z,1,fd546b77a72151c9139b6d9a90b2d2a239813d8e
+espresense/espresense,1627,closed,True,feature/add_the_support_for_scd4x,,2025-04-08T16:17:23Z,1,85745e8f68fdd674ce049d8b270e7fdb8094f3cc
+espresense/espresense,1626,closed,False,dependabot/npm_and_yarn/ui/vite-6.2.5,major;dependencies;javascript,2025-04-07T23:40:40Z,1,d096196bd5b09f4224047f4bf2521b1d259c76d2
+espresense/espresense,1625,closed,True,update-ui-build-0c8ae70204865a6eafbbc908e44e99cf76cb1c42,ui;automated pr,2025-04-07T23:30:07Z,1,7e0c9a806b70698a06ab17d9d8d6f811c0be8f99
+espresense/espresense,1624,closed,True,dependabot/npm_and_yarn/ui/types/node-22.14.0,dependencies;javascript,2025-04-07T23:29:34Z,2,fab01c104e00f1a875ba1d551903cfd24be20233;30ba6e67031bee5f409fe5a390ceccec699cb2c5
+espresense/espresense,1623,closed,False,update-ui-build-ab0eb2cdbf7740b958d10807350320359456313e,ui;automated pr,2025-04-07T23:23:23Z,2,c66f1835865dbe3f3ad4fbf1ff8844254f2b2031;ad48dfdbdbe186e59c76daa8912352212cf65670
+espresense/espresense,1622,closed,True,dependabot/npm_and_yarn/ui/svelte-5.25.8,dependencies;javascript,2025-04-07T23:22:49Z,1,76ddb72fd83366f3e9cb2ea9eff8df2b2c959bbe
+espresense/espresense,1621,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.1.3,major;dependencies;javascript,2025-04-07T23:00:22Z,1,355e0005e7c99e18b6ba10bf57bb052250f13c20
+espresense/espresense,1619,open,False,master,,2025-04-06T16:07:07Z,2,4da985e1fd698c655a25c777f355631ec284cdf7;b1022500597960ab81a710b0dcafe7e40f233ffd
+espresense/espresense,1618,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.17,major;dependencies;javascript,2025-03-31T22:40:15Z,1,ef9d833271966d741592a4e78eb28cae762c02b1
+espresense/espresense,1617,closed,False,update-ui-build-269635dc443be4f474ad7c705ca9842c77b6d023,ui;automated pr,2025-03-31T22:22:16Z,1,f96c69d1a00ce9e7522876e95eed8529b7343812
+espresense/espresense,1616,closed,False,dependabot/npm_and_yarn/ui/svelte-5.25.5,dependencies;javascript,2025-03-31T22:21:46Z,1,7e403b5d429e99d3cb14645403d31bb4a5d0c75c
+espresense/espresense,1615,closed,False,dependabot/npm_and_yarn/ui/vite-6.2.4,major;dependencies;javascript,2025-03-31T22:20:48Z,1,78a3cd80cc68b8fa7ca67721b8044a5b0e788d66
+espresense/espresense,1614,closed,False,update-ui-build-b988ac469c24dc5f30b2accead2d78a763bfeda4,ui;automated pr,2025-03-31T22:17:21Z,2,5aa8bbc1e1ccb70cfc992bfa33d87947a35c90cd;3bffef86e3b00f73efa8783b71fe690485471de0
+espresense/espresense,1613,closed,True,dependabot/npm_and_yarn/ui/svelte-table-0.6.4,dependencies;javascript,2025-03-31T22:16:48Z,1,5aa8bbc1e1ccb70cfc992bfa33d87947a35c90cd
+espresense/espresense,1612,closed,False,update-ui-build-4e5fc2aba1cca6497f11aa8d7c4a49a686e6fb63,ui;automated pr,2025-03-31T22:15:02Z,1,e6c9a1d1b63be11ff589b684f8856e56a30a4d22
+espresense/espresense,1611,closed,False,dependabot/npm_and_yarn/ui/types/node-22.13.14,dependencies;javascript,2025-03-31T22:14:31Z,1,47396972874cb295142be58c44831640eee08c81
+espresense/espresense,1609,closed,False,update-ui-build-9e70d27484e4d163022a0fba86be05e172f31a43,ui;automated pr,2025-03-27T03:14:24Z,1,f588e0eb2513f8af3aaad06271047a25804ce0c4
+espresense/espresense,1608,closed,False,update-ui-build-4e88d05a68967ad3cf2a29fe57a3fe8f3bec3f11,ui;automated pr,2025-03-27T03:13:36Z,1,9a72a3976333462d0446968e1a6b62b090744a39
+espresense/espresense,1607,closed,True,name,,2025-03-27T03:09:42Z,1,ff1beadbaca627a2a63781eb074ea1d1c0a8a5aa
+espresense/espresense,1606,closed,False,update-ui-build-63f56dde2efe15d01afbd202d2873ffc04efbe5c,ui;automated pr,2025-03-26T20:11:12Z,2,0e8c55b5f69dddb801c5cfb48c9439229b3959b0;535e2234da68031aabc8beb410fe0f7fcdede59d
+espresense/espresense,1605,closed,False,update-ui-build-0bd7b1168068bc671096a70b95016ca7344cae33,ui;automated pr,2025-03-26T20:11:11Z,2,928cdc2a30dc14a48fc8926d6a011f161f23fa4f;6c45bf377caf11ac78997f7baff0118f1ee3f4be
+espresense/espresense,1604,closed,False,update-ui-build-2cd83dd8c3208c3b006e43afdd6faf9a44393c24,ui;automated pr,2025-03-26T20:08:47Z,1,1a1f16325c4d9cea1026faafeb8611bc41166339
+espresense/espresense,1603,closed,False,dependabot/npm_and_yarn/ui/vite-6.2.3,major;dependencies;javascript,2025-03-24T23:34:21Z,1,9afba54997b5a1028064227d87d48ee9ad0175bc
+espresense/espresense,1602,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.15,major;dependencies;javascript,2025-03-24T23:27:47Z,1,412f7f5a869a801f539cef4ed68ae21bcb81837f
+espresense/espresense,1601,closed,False,update-ui-build-bbbe20487de0d0d7eac785b3a1f4dd432113e6d9,ui;automated pr,2025-03-24T23:18:17Z,2,998bec792c2d3430f801cacf58efc19de90d2617;5ff5367e1c74cbb2fd566f91f21da658b8fb46d5
+espresense/espresense,1600,closed,True,dependabot/npm_and_yarn/ui/types/node-22.13.13,dependencies;javascript,2025-03-24T23:17:41Z,1,998bec792c2d3430f801cacf58efc19de90d2617
+espresense/espresense,1599,closed,False,update-ui-build-4d564ee63aebdbdba17c14c81c381df7c71b6fe4,ui;automated pr,2025-03-24T23:15:09Z,2,07dee33ac62aec190cc6d3a8c67a992c4d37898e;6c1de41534f7407077dd5ed9e2cb5674b65984bd
+espresense/espresense,1598,closed,True,dependabot/npm_and_yarn/ui/svelte-5.25.3,dependencies;javascript,2025-03-24T23:14:38Z,1,928cdc2a30dc14a48fc8926d6a011f161f23fa4f
+espresense/espresense,1597,closed,False,update-ui-build-54f5b0a24ba7a8a3f680e8ba0d5df95bad6b9593,ui;automated pr,2025-03-24T23:14:07Z,2,8d1f7904d6f34c3efa413e4c9621d4fe53460814;be33f5600d2911ea68729147e5ef4052121e7643
+espresense/espresense,1596,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.20.2,dependencies;javascript,2025-03-24T23:13:23Z,1,0e8c55b5f69dddb801c5cfb48c9439229b3959b0
+espresense/espresense,1593,closed,True,ds18b20-improvements,,2025-03-22T20:27:09Z,1,0793bbb9bcc748be366f23fc2a407381a4c75545
+espresense/espresense,1591,closed,False,update-ui-build-008d80d255269934e4cc4e6f5d59037b03bc47f5,ui;automated pr,2025-03-20T14:44:02Z,1,115a620e696b9bce99e25301cee7e2d200d1641d
+espresense/espresense,1590,closed,False,update-ui-build-cafc0d7892aecca00e47d609c4db2fdf7889051e,ui;automated pr,2025-03-20T14:43:42Z,1,ccfb9ad1d5bc043efc01b61a902f00dad39492c4
+espresense/espresense,1589,closed,True,http-updates,,2025-03-20T12:05:44Z,1,2664901e189caf898f957940c34ef7dc635050a9
+espresense/espresense,1588,closed,True,rssi-var,,2025-03-18T19:20:49Z,7,7f42ab8d48cd89387c0a500527e3778147708266;e381f5374162112907a46f473a36924f0d871bac;d3c6eac031cc8cbbf95003e8d3549f8cbf554664;f39172fc4bd73ff5cd66b961ddfc6bc17a85db56;b8ade652391521dfcd86cde094717ac176daf6e0;c9b32594163ac52c3d1f61dbc2cbe02b00402c7b;78a4a2892ed0beb9e7cb8206189d27fc8136ce15
+espresense/espresense,1587,closed,False,update-ui-build-cca2a430683f346c2e1dd109e7b3e58715af999c,ui;automated pr,2025-03-17T21:41:17Z,2,1c190dc83025c5cb0f9f19af9f0345603a3e8d9e;7ff61cd0104230186e597aba5244c123eb85bf14
+espresense/espresense,1586,closed,True,dependabot/npm_and_yarn/ui/svelte-5.23.1,dependencies;javascript,2025-03-17T21:40:29Z,1,1c190dc83025c5cb0f9f19af9f0345603a3e8d9e
+espresense/espresense,1585,closed,False,update-ui-build-3230aaae1065d2d79511d18d310edf8296f429f1,ui;automated pr,2025-03-17T21:38:35Z,2,6e5371ba5dc1f187169205d9eaecb34ca3934132;acae4c6991086187fb04a5f9deefaf46482f84f3
+espresense/espresense,1584,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.20.0,dependencies;javascript,2025-03-17T21:38:00Z,1,6e5371ba5dc1f187169205d9eaecb34ca3934132
+espresense/espresense,1583,closed,False,dependabot/npm_and_yarn/ui/vite-6.2.2,major;dependencies;javascript,2025-03-17T21:37:52Z,1,3e4f96d4ec4cdf0ce8377011b17cb94716159b4a
+espresense/espresense,1582,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.14,major;dependencies;javascript,2025-03-17T21:37:01Z,1,d8f261b8d427304a3b6369641bc4b9683dce0748
+espresense/espresense,1581,closed,True,ds18b20-improvements,,2025-03-13T09:24:20Z,3,244e4430cf5066f23946e414ecfd8f003e4df73b;72475483cafdf543b66029d66a6daaa9756786a2;5264fb176fedc7b1d3227e1336a23c43c84b8c40
+espresense/espresense,1579,closed,True,fix-variance,,2025-03-11T21:32:05Z,1,0033a7f14b5da62998fe40ab2be7d7ab0ea2e4d8
+espresense/espresense,1578,closed,True,pub-json,,2025-03-11T18:38:34Z,3,737a18e9d24ada64cd83c0138adf21147974c71a;a910b73834c512823c09941a192262e1f427788d;2357b46a3f89e68ae770f3570475080209f48d5a
+espresense/espresense,1576,closed,True,dependabot/npm_and_yarn/ui/svelte-check-4.1.5,dependencies;javascript,2025-03-10T21:47:59Z,1,ed94e3b9f6c59555792d998a1df82130e2779627
+espresense/espresense,1575,closed,True,dependabot/npm_and_yarn/ui/postcss-8.5.3,dependencies;javascript,2025-03-10T21:47:53Z,1,b870d31c2354dd4f8ef923db4dd3e9f171a0bc61
+espresense/espresense,1574,closed,True,dependabot/npm_and_yarn/ui/autoprefixer-10.4.21,dependencies;javascript,2025-03-10T21:47:48Z,1,f379ad21e7417286e8a28ee9fe1f891c21da7a96
+espresense/espresense,1573,closed,True,dependabot/npm_and_yarn/ui/types/node-22.13.10,dependencies;javascript,2025-03-10T21:47:42Z,1,69abf2f13057ae74132494320815ef669faa9993
+espresense/espresense,1572,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.12,major;dependencies;javascript,2025-03-10T21:47:36Z,1,c8c38819c7eb4a2c196aaa1c4b1d3fe9a8ef686a
+espresense/espresense,1571,closed,True,esp32s3-rx-adj,,2025-03-10T21:17:03Z,1,c82dbfea05404591fbec098d6f463a6744c65f82
+espresense/espresense,1570,closed,True,absorption-to-27,,2025-03-10T21:02:19Z,1,d5af201e4f787c34c26895582092590716eab4cf
+espresense/espresense,1569,closed,True,default-absorption-30,,2025-03-10T20:28:28Z,1,30cd629ee10cf9f47d9d08e4ea45ce80e1a85b73
+espresense/espresense,1568,closed,True,remove-pub-rooms,,2025-03-10T20:16:18Z,1,c341dabdcde615a7920147fc5356bdfa2f8d4398
+espresense/espresense,1566,closed,True,p75-rssi,,2025-03-10T17:48:48Z,4,193c8badfe00c07f8e6349cfc984f6480ced0576;f9a114daf487234cb0e4d9f1601e60b0449b9f4e;4825c349a2bc7ba97a32c7d72cc29c08d14503eb;0db12c6c3bc685f7fa1e9b031c53139d4d0ce046
+espresense/espresense,1564,open,False,feature/add_the_support_of_the_multi_locale_language,,2025-03-08T02:29:25Z,1,0f49c880e7361b68b5c146c28b1e2a193e24f066
+espresense/espresense,1563,open,False,improve-mqtt,,2025-03-07T21:27:11Z,1,17778585ec90195eb56c4a385a2d7cc58dff3a83
+espresense/espresense,1562,closed,True,update-ui-build-255b315d1baa5687c1d469a05ad514fb15f74ea6,ui;automated pr,2025-03-06T14:46:42Z,1,2d534d9c1bce12c2311dde1e93bbad41e3d2b94b
+espresense/espresense,1561,closed,False,update-ui-build-bec1a02b390563525912701703aadb61ca18eb28,ui;automated pr,2025-03-06T14:45:27Z,1,a4ca7065a614fbbaaf01209318dd2489d4cfab1b
+espresense/espresense,1560,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.11,dependencies;javascript,2025-03-06T14:45:08Z,1,03efe981464a8118f887c768602fe850cc99588a
+espresense/espresense,1559,closed,False,update-ui-build-ced04e0c916fe4fff3a97514840cca79b592e8ee,ui;automated pr,2025-03-06T14:43:26Z,1,92c8ad67d5230621c492fc538f3b059cf394fe0f
+espresense/espresense,1558,closed,True,save-led,,2025-03-06T02:30:37Z,1,69801ae16c9a1ad854dc6ad3706c6068473a1b3e
+espresense/espresense,1557,closed,False,update-ui-build-cbda86dfebe8ad859d8544202aa3cfad3aeaa0e0,ui;automated pr,2025-03-03T21:22:22Z,1,42546f5f6d7851151b4af599eb3fdafb3b4776d1
+espresense/espresense,1556,closed,True,dependabot/npm_and_yarn/ui/types/node-22.13.9,dependencies;javascript,2025-03-03T21:19:18Z,1,6582eec4528437985171e4a8a18a4ea6142f26bc
+espresense/espresense,1555,closed,True,dependabot/npm_and_yarn/ui/svelte-5.21.0,dependencies;javascript,2025-03-03T21:19:13Z,1,642d99c534798277afa8bc4bb3cd54d21ae60ef2
+espresense/espresense,1554,closed,False,update-ui-build-21dea4924699630dbfb0ab5c6cb492cf32704671,ui;automated pr,2025-03-03T21:19:08Z,1,388ffb70dd6623ca97dce0220218a87ca80b0233
+espresense/espresense,1553,closed,True,dependabot/npm_and_yarn/ui/typescript-5.8.2,dependencies;javascript,2025-03-03T21:19:07Z,1,30e15710066f2054da3da3df98e3d6010964a82d
+espresense/espresense,1552,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.9,dependencies;javascript,2025-03-03T21:18:54Z,1,b6e552def65cbdf6cc902cb462a3e9bc9564e6a5
+espresense/espresense,1551,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.17.3,dependencies;javascript,2025-03-03T21:18:34Z,1,53806d6bb77965bc7f151e8dab38ca0ff8a0a216
+espresense/espresense,1550,closed,False,update-ui-build-7bd815a50ef350b756ab105954f2aaa1a3cf2e9d,ui;automated pr,2025-02-24T21:29:28Z,1,176234580a1e6005b031b8d97423d13789d292c7
+espresense/espresense,1549,closed,False,dependabot/npm_and_yarn/ui/types/node-22.13.5,dependencies;javascript,2025-02-24T21:29:07Z,1,0e126af2134dadb1b1db967014ae71df7b729fb6
+espresense/espresense,1548,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.8,dependencies;javascript,2025-02-24T21:28:56Z,1,bd796c31b4739f0dec925d9313ff0a6efe2634f8
+espresense/espresense,1547,closed,False,dependabot/npm_and_yarn/ui/svelte-5.20.4,dependencies;javascript,2025-02-24T21:28:51Z,1,41decc75713f0fc90b0dfd6c53ed2ecfd26f2991
+espresense/espresense,1546,closed,False,update-ui-build-3387e7d21e20b99a5e0462451a74625fdca5fcf3,ui;automated pr,2025-02-17T21:47:09Z,1,747a9b8a035081f6ffa4bbf61edae14d3403c8ca
+espresense/espresense,1545,closed,False,update-ui-build-a68642dc2d8e9803d97a9b68d53418adc514423e,ui;automated pr,2025-02-17T21:43:53Z,1,6b44a4a1afa72648fd2087f3719473b1f29a4b43
+espresense/espresense,1544,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.17.2,dependencies;javascript,2025-02-17T21:43:44Z,1,a3dc52ed4cfa51a91c0aadda2ca7a192cba9f9eb
+espresense/espresense,1543,closed,False,dependabot/npm_and_yarn/ui/typescript-5.7.3,dependencies;javascript,2025-02-17T21:43:34Z,1,f68f7912edaf92c5264efba51d1f3e719f410232
+espresense/espresense,1542,closed,False,dependabot/npm_and_yarn/ui/types/node-22.13.4,dependencies;javascript,2025-02-17T21:43:27Z,1,c110e4ad317d26718c444389b7b71b7c3b95e809
+espresense/espresense,1541,closed,False,dependabot/npm_and_yarn/ui/svelte-5.20.1,dependencies;javascript,2025-02-17T21:43:19Z,1,6cd660f30e2ffeac3229ca97aa05c7726f10afab
+espresense/espresense,1539,closed,True,consolidate-ui,,2025-02-12T23:37:23Z,1,b15ff354d488723c70931f60e07c7cab443653f5
+espresense/espresense,1538,closed,True,consolidate-ui,,2025-02-12T10:17:45Z,1,243685251a5d0531d8697e4dca527f6021600051
+espresense/espresense,1537,closed,True,consolidate-ui,,2025-02-11T00:26:20Z,1,c9769b87f6d1f76f071d453c419b8a2611c1ec01
+espresense/espresense,1536,closed,True,dependabot/npm_and_yarn/ui/mime-4.0.6,dependencies;javascript,2025-02-10T21:13:45Z,1,ef1096a2b5d6746a455f8ebc8772777f83d9f17c
+espresense/espresense,1535,closed,True,dependabot/npm_and_yarn/ui/postcss-8.5.2,dependencies;javascript,2025-02-10T21:13:38Z,1,2f8a2cf5a85d33f5c4c40afa8bbc4a15c28b9d54
+espresense/espresense,1534,closed,True,dependabot/npm_and_yarn/ui/svelte-check-4.1.4,dependencies;javascript,2025-02-10T21:13:31Z,1,1973f1f7fd045d0112457d08ceb5ed16940a2764
+espresense/espresense,1533,closed,True,dependabot/npm_and_yarn/ui/types/node-22.13.1,dependencies;javascript,2025-02-10T21:13:25Z,1,96f58e8048d347812f8e8f3628a505d0c07730d7
+espresense/espresense,1532,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-4.0.6,dependencies;javascript,2025-02-10T21:13:19Z,1,b8410be66a97c4e3e13c632de39c6d6108e6cf08
+espresense/espresense,1530,closed,True,update-ui-build-a47db08ad00688a0e180bae04b6c37fbdf8d1e76,ui;automated pr,2025-02-08T21:17:45Z,1,5d80ba283f8c3d5fd072cf11d9e99d815f7e3e1a
+espresense/espresense,1529,closed,False,update-ui-build-68999c07075487fdad6f2be0ee8f16fcb416f559,ui;automated pr,2025-02-08T21:13:25Z,2,e60ca1f0d964693db70e35fc9c166cf156b4b478;1e987c6733d72d5a60a744e682c8facf2887fd3d
+espresense/espresense,1528,closed,False,update-ui-build-7ccee236cd89c0c0479e0b48bceae3cad0f274a0,ui;automated pr,2025-02-08T21:11:55Z,1,96ec7a383e551cf5b7fb5bbf77d05ef4d216a0d7
+espresense/espresense,1527,closed,False,update-ui-build-b41509419b43071f1bc0d36047a250d533a932f5,ui;automated pr,2025-02-08T21:07:04Z,2,ee897e6a8ebf4fe5d790108316402fd7b9eb0429;8ad27b79eb4547bff0ef6f1c1f4eadcda846cebb
+espresense/espresense,1526,closed,False,update-ui-build-419e4c9e5d4f52283ff6773e68303441aaa3dec1,ui;automated pr,2025-02-08T21:05:23Z,1,f18b8eb92d4d34465911ce034574d5814c260c5c
+espresense/espresense,1525,closed,False,update-ui-build-057beece557b90f0b52a22003cb10e477816d11b,ui;automated pr,2025-02-08T21:03:42Z,2,8c809af932186c642ae9ee2bcab39e280e6254b1;92b4e7ed5fca9b4c08a9c1bf98cdbd42924a01fa
+espresense/espresense,1524,closed,False,update-ui-build-885f94a4e45f4b8cb85500038b911177b6aaa0fc,ui;automated pr,2025-02-08T21:00:19Z,1,945c16ed280edda683762f8774d2d10be8388cb5
+espresense/espresense,1523,closed,False,update-ui-build-91e73b287c9059535d9d59664a4428bddbabf788,ui;automated pr,2025-02-08T20:56:44Z,1,57165d53380c46d0af5fa11d1c8dd6175c1ed836
+espresense/espresense,1522,closed,False,update-ui-build-37d0bea5f66598036f2c25ba028c733fbbfd28f9,ui;automated pr,2025-02-08T20:53:44Z,2,2032992030205620833ab5d6796990be6bcee0fb;380a80307fcd53e156c3801f15db79b00b532e22
+espresense/espresense,1521,closed,True,dependabot/npm_and_yarn/ui/svelte-5.19.9,dependencies;javascript,2025-02-08T20:51:14Z,1,a787e684fa6beb9e2c620a72cc5cb04fd7762602
+espresense/espresense,1520,closed,False,dependabot/npm_and_yarn/ui/vite-6.1.0,dependencies;javascript,2025-02-08T20:50:56Z,1,8cff9a4f84f50039e5c0f90cc1c0f3c3f0133eb5
+espresense/espresense,1519,closed,False,update-ui-build-a9c35b8231acbb97b786e26a2e9a611dfbe7deac,ui;automated pr,2025-02-08T20:50:47Z,1,5b3bca04a8f9bf75d96a882c5d7af0bb73f34bb3
+espresense/espresense,1518,closed,False,update-ui-build-12f1157e7400dc23f87ec41505797f68a60647e0,ui;automated pr,2025-02-08T20:48:44Z,1,50183c814e5c3da49a0f8fb418ccfe0bcab32f34
+espresense/espresense,1517,closed,False,update-ui-build-fa867ff082589db57ffe32d386d741c9b0aff5a9,ui;automated pr,2025-02-08T20:47:13Z,1,01b6511bcc78a7a12dc67613140aed028cc155e5
+espresense/espresense,1516,closed,True,fix-ui,,2025-02-08T20:42:34Z,1,acfb959151e204865d6de67515cb1006920beae0
+espresense/espresense,1515,closed,False,update-ui-build-a4503ca9610103132906be7d0287813f5f32e71c,ui;automated pr,2025-02-03T21:45:06Z,2,ceceed6b5fe0dc3875baaa877d544135adf4959f;db1ff5260c964873e6c24a3f7a6f3179ddb2ffac
+espresense/espresense,1514,closed,False,update-ui-build-43c05e72098e964a52e2d5239e32bd83ea6d1628,ui;automated pr,2025-02-03T21:42:54Z,2,f8deb45df498574b220cdbfa98dde53985c481cd;26f42798fcf85c53d563009bf49ae6bc2164dcc4
+espresense/espresense,1513,closed,False,update-ui-build-31976428e80bfb3a118c7862378a4be2ad4bc0d0,ui;automated pr,2025-02-03T21:42:40Z,2,d3630f63410492abc7acce7726519711ce110a06;cb8977002f7b8a0d4f2fa28993dd8c6f6e03463a
+espresense/espresense,1512,closed,True,dependabot/npm_and_yarn/ui/types/node-22.13.0,dependencies;javascript,2025-02-03T21:42:33Z,1,ceceed6b5fe0dc3875baaa877d544135adf4959f
+espresense/espresense,1511,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.17.1,dependencies;javascript,2025-02-03T21:42:26Z,1,f8deb45df498574b220cdbfa98dde53985c481cd
+espresense/espresense,1510,closed,True,dependabot/npm_and_yarn/ui/svelte-5.19.7,dependencies;javascript,2025-02-03T21:42:11Z,1,d3630f63410492abc7acce7726519711ce110a06
+espresense/espresense,1507,closed,False,update-ui-build-e4f31966cbcbe9da2ccbaa48de33bbabcf2fc291,ui;automated pr,2025-01-27T21:41:12Z,1,d6310d9735a087100a5dde3ef9e9b1c821c383de
+espresense/espresense,1506,closed,False,update-ui-build-678ea49662153082aecaba267c2d6460781920b0,ui;automated pr,2025-01-27T21:39:07Z,1,4b0a0c298dc6fa69277bc47bf095a155f7017cf1
+espresense/espresense,1505,closed,False,dependabot/npm_and_yarn/ui/vite-6.0.11,dependencies;javascript,2025-01-27T21:38:45Z,1,1e19751456213ef7dde2d621d923398e962aecc5
+espresense/espresense,1504,closed,False,dependabot/npm_and_yarn/ui/svelte-5.19.3,dependencies;javascript,2025-01-27T21:38:35Z,1,125af572c714940348672b71df8076f8828ce4b8
+espresense/espresense,1503,closed,False,update-ui-build-261da26715455a8d19c93d7610b6e90fef8a08ae,ui;automated pr,2025-01-27T21:38:34Z,1,825b0d9fd431b57c55b4ce843610551874b47005
+espresense/espresense,1502,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.16.1,dependencies;javascript,2025-01-27T21:38:32Z,1,223bdf420f0f1c5ead22bc0696d5d4af1b4b63ff
+espresense/espresense,1501,closed,False,dependabot/npm_and_yarn/ui/types/node-22.10.10,dependencies;javascript,2025-01-27T21:38:08Z,1,04d295b656917edaf06929c9d63d977d6fac8cc2
+espresense/espresense,1500,closed,True,master,enhancement,2025-01-25T17:52:49Z,2,d274b59257aeab879b57e4c3b8195cc5b72357ea;af15c07d453bfcd553ff75f33bbc0f996f4d12d3
+espresense/espresense,1497,closed,False,update-ui-build-0461ded274e1ba0e0213bb4d16d5b00d317996cd,ui;automated pr,2025-01-22T04:55:07Z,2,5c4376bd71dce3dde47fdb94ded5676e1788080d;bfff48e4bc5ba4828f0ec339f19d7c88f10fdc8d
+espresense/espresense,1496,closed,True,dependabot/npm_and_yarn/ui/vite-5.4.14,dependencies;javascript,2025-01-22T04:54:40Z,1,8c809af932186c642ae9ee2bcab39e280e6254b1
+espresense/espresense,1495,closed,False,update-ui-build-4679b7c9459914f0c3f0c9cf013fc80dbd89f14a,ui;automated pr,2025-01-20T21:18:33Z,1,281b3862cde18ead0ef31d710cd36a2af463015c
+espresense/espresense,1494,closed,False,update-ui-build-2f24a7ae44b073d5a48c96c7deb99be317edd79b,ui;automated pr,2025-01-20T21:15:08Z,1,3672a2c1c136254f9e10705c2b90af5ea01c7153
+espresense/espresense,1493,closed,False,dependabot/npm_and_yarn/ui/types/node-22.10.7,dependencies;javascript,2025-01-20T21:14:55Z,1,32df1b174c977d9d87c211348adc643797b7ce86
+espresense/espresense,1492,closed,False,update-ui-build-5ec0d6c4dc7c6a45ea8947b3e6e81893e9c68f46,ui;automated pr,2025-01-20T21:14:54Z,1,702e7c21d281e8f592d2a150b015c4f60185aa58
+espresense/espresense,1491,closed,False,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-5.0.3,dependencies;javascript,2025-01-20T21:14:40Z,1,f36af2ae23b08151fc1f262d6b95e20f71c488d4
+espresense/espresense,1490,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.16.0,dependencies;javascript,2025-01-20T21:14:33Z,1,3010d1210b7b7ee749dfd00851b06bb51747f764
+espresense/espresense,1489,closed,False,dependabot/npm_and_yarn/ui/svelte-5.19.0,dependencies;javascript,2025-01-20T21:14:25Z,1,ea4f4129d5c31ea40e9a264d02eabc9a98dadc32
+espresense/espresense,1488,closed,False,update-ui-build-ee25e15db8a41bd093c58624f51d8d438f0b5494,ui;automated pr,2025-01-13T21:36:08Z,1,e68dfba484e11159c6689fd742b31b0c3de2ff02
+espresense/espresense,1487,closed,False,update-ui-build-d2ad51f0bb4ec400f5d8206a34ca6eb85234c71f,ui;automated pr,2025-01-13T21:34:09Z,1,b53af7a9d2255ea8f020707b235978fa66124176
+espresense/espresense,1486,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.15.2,dependencies;javascript,2025-01-13T21:33:42Z,1,94c239f540904a3398a4080937dc7fb9edb01256
+espresense/espresense,1485,closed,False,update-ui-build-3ddc6a627f995332914bd41454409dcd507675b9,ui;automated pr,2025-01-13T21:33:36Z,1,06389fd609a52bc9377cbed455dfec5c44f97431
+espresense/espresense,1484,closed,False,dependabot/npm_and_yarn/ui/types/node-22.10.6,dependencies;javascript,2025-01-13T21:33:16Z,1,ff42c0eed1847e4bfbbf288181be5319a2b65489
+espresense/espresense,1483,closed,False,dependabot/npm_and_yarn/ui/svelte-5.17.3,dependencies;javascript,2025-01-13T21:33:08Z,1,1d5b91c2ba66eed0eaea0f0372b8b7990a2cc6e8
+espresense/espresense,1481,closed,False,update-ui-build-049ee75fc9ebf9720633af594544a791c86ffe4d,ui;automated pr,2025-01-06T21:33:36Z,1,46e4ab350726515038e77170f1982a45673d5f1b
+espresense/espresense,1480,closed,False,update-ui-build-f3cc226e8f56e3bbe31fdea0cef9ac4297509cc7,ui;automated pr,2025-01-06T21:33:08Z,1,d31eb4bde4cde7e511187ff396ea34b262d0f749
+espresense/espresense,1479,closed,False,dependabot/npm_and_yarn/ui/svelte-5.16.4,dependencies;javascript,2025-01-06T21:33:01Z,1,8fa9fe9813c30afe95ee6ef7c2b22cd83beb7c0a
+espresense/espresense,1478,closed,False,dependabot/npm_and_yarn/ui/types/node-22.10.5,dependencies;javascript,2025-01-06T21:32:44Z,1,aa22ce4244a95e80a5614e547265d6e3ea4990f9
+espresense/espresense,1474,closed,False,update-ui-build-ad97132380bc1ee1337b285bc79ac6678721a42d,ui;automated pr,2024-12-30T21:40:13Z,1,7f53e580fa696aed0b2d27aa4b8104a1892c1fb3
+espresense/espresense,1473,closed,False,update-ui-build-ee884587b3ee3b64f934d600ce1a92e297fd3594,ui;automated pr,2024-12-30T21:39:47Z,1,1e3fe138dc0f7634468a93980c82d405507f3bcc
+espresense/espresense,1472,closed,False,dependabot/npm_and_yarn/ui/svelte-5.16.0,dependencies;javascript,2024-12-30T21:39:43Z,1,b529e1e17c58d25161056823b4ad004bf0669764
+espresense/espresense,1471,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.15.1,dependencies;javascript,2024-12-30T21:39:20Z,1,cd9ef36f526b4bbb2cbd039ca113b823a47d1f2f
+espresense/espresense,1466,closed,False,update-ui-build-daddfe8649911c0519978be185e438fc259b28f7,ui;automated pr,2024-12-23T21:24:05Z,1,190ffaac3473bd7492b3190cfc76ffcc246d3460
+espresense/espresense,1465,closed,False,update-ui-build-67e6d8300ddd3cc8314ed6a4344f41b2ebef10c5,ui;automated pr,2024-12-23T21:23:21Z,1,2be50b84e6b8b6a088693c86e54897c0d89d7603
+espresense/espresense,1464,closed,False,update-ui-build-e51c9b5ec359ed08373207fb543a1c742943a45b,ui;automated pr,2024-12-23T21:23:16Z,1,981cdeebf161359dc5a6f56710287e7b37a51162
+espresense/espresense,1463,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.15.0,dependencies;javascript,2024-12-23T21:20:57Z,1,341b10fcb5da37e729438a38575d05b2ff44444b
+espresense/espresense,1462,closed,False,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-4.0.4,dependencies;javascript,2024-12-23T21:20:51Z,1,1a57c8673a6be52f4066a1c3bc7e577c6628d9c2
+espresense/espresense,1461,closed,False,update-ui-build-e3fe795b8c77f7c2bde569681d2e7b7e6b233494,ui;automated pr,2024-12-23T21:20:50Z,1,de6fa86335dbffcf756090d090c4b03438263928
+espresense/espresense,1460,closed,False,dependabot/npm_and_yarn/ui/svelte-5.15.0,dependencies;javascript,2024-12-23T21:20:41Z,1,ff51e4416734e88062facaa05f27b5a2662399bb
+espresense/espresense,1459,closed,True,dependabot/npm_and_yarn/ui/sveltejs/adapter-static-3.0.8,dependencies;javascript,2024-12-23T21:20:22Z,1,e60ca1f0d964693db70e35fc9c166cf156b4b478
+espresense/espresense,1458,closed,False,update-ui-build-f22c742fc91df46d53fa1796776a31dd1b10c669,ui;automated pr,2024-12-16T21:25:49Z,1,b9363eaecbe9f058a890e55de76303a9e246e6ad
+espresense/espresense,1457,closed,False,update-ui-build-cd398dd62c4e6190c62b3d18ee66bee2a4be19d9,ui;automated pr,2024-12-16T21:24:52Z,1,97e6e1ea029139cc6687ae86478d278b6c59b0b0
+espresense/espresense,1456,closed,False,update-ui-build-84fc67397bbb0d57d2723bfd641f49af82241b67,ui;automated pr,2024-12-16T21:22:37Z,1,a9d7db13621bdc1f857266e73e1d076b66210d06
+espresense/espresense,1455,closed,False,update-ui-build-ddd96faf35591b9588223d5e25657944d2e2db17,ui;automated pr,2024-12-16T21:22:29Z,1,3318865e184b0b32622155b1834c2a54a67374de
+espresense/espresense,1454,closed,False,dependabot/npm_and_yarn/ui/svelte-5.14.1,dependencies;javascript,2024-12-16T21:22:19Z,1,845e3c549781ba3701b9f8a043dfaeb21ac89a07
+espresense/espresense,1453,closed,False,dependabot/npm_and_yarn/ui/types/node-22.10.2,dependencies;javascript,2024-12-16T21:22:14Z,1,75e77730fac688e18c729ba7834ee7d7fa88ad08
+espresense/espresense,1452,closed,False,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-4.0.3,dependencies;javascript,2024-12-16T21:22:09Z,1,ea0a1714cebe0baf7251c78db45066bff28df005
+espresense/espresense,1451,closed,False,dependabot/npm_and_yarn/ui/sveltejs/kit-2.12.1,dependencies;javascript,2024-12-16T21:21:58Z,1,9be4f16996a725851677deb521e4bdac6b6ac0da
+espresense/espresense,1448,closed,True,update-ui-build,ui;automated pr,2024-12-11T21:04:19Z,1,0905cb3914106517aea62128094f2c6ac55829fc
+espresense/espresense,1447,closed,False,update-ui-build,ui;automated pr,2024-12-11T13:58:16Z,1,e9bab9e6242dfe1725591bcdbdbff168ec32fee0
+espresense/espresense,1446,closed,True,DTTerastar-patch-1,,2024-12-11T13:56:41Z,1,6911f627872b3299b2ee524c1c62f1fcc0c73692
+espresense/espresense,1445,closed,False,update-ui-build,ui;automated pr,2024-12-11T13:17:42Z,1,2c5a0f9fd4756f6b6c9d41470cfaa075520c967e
+espresense/espresense,1444,closed,False,dependabot/npm_and_yarn/ui/svelte-5.10.0,dependencies;javascript,2024-12-09T21:27:26Z,2,f6745661010b54e0ea68e8ccd5e655684e464780;0fb421b21b98d7d0381e4b6fa0345ccdb678d99c
+espresense/espresense,1443,closed,True,dependabot/npm_and_yarn/ui/svelte-check-4.1.1,dependencies;javascript,2024-12-09T21:27:19Z,1,4638ae5cc21eae8400884e1eb31f14c710d36a0f
+espresense/espresense,1442,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.16,dependencies;javascript,2024-12-09T21:27:11Z,2,d63a534f79e04553e83b64334b946d36fe3529d0;c83cb7a6e238d764ee0ead0401cb7423258bbb02
+espresense/espresense,1441,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.9.1,dependencies;javascript,2024-12-09T21:26:58Z,2,b09b5626cab389d73548a6725773a3e45b82f352;864c667ac204c0e63d7843f215d962429c36a584
+espresense/espresense,1438,closed,False,update-ui-build,ui;automated pr,2024-12-03T01:25:20Z,1,a7313a4af852a0169b0b2c72920a1966cfc12d99
+espresense/espresense,1437,closed,False,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-5.0.1,dependencies;javascript,2024-12-02T21:30:54Z,1,4e007deaa5ffc532ae6f8651a60d2519d51db8f0
+espresense/espresense,1436,closed,True,dependabot/npm_and_yarn/ui/types/node-22.10.1,dependencies;javascript,2024-12-02T21:30:47Z,1,ec3a5c26f9cdf2d207c9b751ef987dbba1f39078
+espresense/espresense,1435,closed,False,dependabot/npm_and_yarn/ui/vite-6.0.2,dependencies;javascript,2024-12-02T21:30:42Z,1,36233b41ceffc83dfa6b27bbfba3e49629ebda12
+espresense/espresense,1434,closed,True,dependabot/npm_and_yarn/ui/svelte-5.4.0,dependencies;javascript,2024-12-02T21:30:29Z,1,52ed796fcf224a9cad2e1756df08825e67e7682a
+espresense/espresense,1431,closed,True,edit-device,,2024-12-02T00:36:49Z,4,a475aac02fea70ce31e323c5f25a204f04801155;bf5a4a0cd7a4e8d68d9303b967d00d1bc9d13afe;52ae2988b153d933a0411c479d80866075707956;e7c389f5247485d8de5a9637080e59a396e2bb58
+espresense/espresense,1429,closed,True,dependabot/npm_and_yarn/ui/sveltejs/kit-2.9.0,dependencies;javascript,2024-12-01T16:41:30Z,1,c26a04064c11d535035e7054c7f9a62498284030
+espresense/espresense,1427,closed,True,dependabot/github_actions/peter-evans/create-pull-request-7,dependencies;github_actions,2024-11-25T21:37:03Z,1,1372549ad229f562337ca2dc8f508186feb2e2de
+espresense/espresense,1426,closed,False,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-4.0.2,dependencies;javascript,2024-11-25T21:20:32Z,1,f333336783f6bad3c00a4387cc290d3392d91f88
+espresense/espresense,1425,closed,False,dependabot/npm_and_yarn/ui/vite-5.4.11,dependencies;javascript,2024-11-25T21:20:25Z,1,fc2a32311f9814c72c70ce759ad951996e6cf2d9
+espresense/espresense,1424,closed,True,svelte-5,,2024-11-23T21:42:54Z,8,f29f80a6d9da2a21bf3d93afb88ad2b541861d13;963d2656c7d8f3144ce6924238ca08c47acba221;9b299082e246bb1debdd389a52ae8cdaa8f96707;b5f62e6805ac02389a474e252afc3215f43b731f;2186a76ce3b03da00d88821f2c2f2ca16d1f27f3;c5ccaf8e59beb89144cc5cf8c163b1e84666f7d4;3bc4db85a341811c3b3194338034f84e51fe4c76;fe5998e9a4a1985cf367664bf9f99c360973b9d5
+espresense/espresense,1423,closed,True,ui-build,,2024-11-23T19:32:54Z,3,ffcbdd7d5764ca1c90d18029d9243f157918df2d;ece2479e695c40e56510fe28202068211cac47dc;320248e05df1f8e5f4f205b638d2094759f03b21
+espresense/espresense,1422,closed,False,update-ui-build,ui;automated pr,2024-11-23T19:25:56Z,1,17eae3736c0da3152e4419ff8ac0c5348cf91778
+espresense/espresense,1421,closed,True,ui-build,,2024-11-23T19:01:53Z,1,2a4a7679685f64a297df8627f5f1bbacca66ea77
+espresense/espresense,1419,closed,False,build,,2024-11-23T14:51:39Z,1,fd21071acd096cb83e476820b268c5d32146d5bb
+espresense/espresense,1418,closed,False,dependabot/npm_and_yarn/ui/svelte-5.2.7,dependencies;javascript,2024-11-23T14:38:21Z,2,a7094b1dd04c666eb071491ce7137070fa62d22c;b83c73325dbfc6c1fc63bf54cdcd995a84744268
+espresense/espresense,1416,closed,False,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-4.0.1,dependencies;javascript,2024-11-18T21:39:53Z,1,4c2fcf84be4b13558add9e01f260d89a78f3a2b5
+espresense/espresense,1415,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.15,dependencies;javascript,2024-11-18T21:39:48Z,1,4fd2b53901ee93d262588e1943141be5092d5c04
+espresense/espresense,1414,closed,False,dependabot/npm_and_yarn/ui/svelte-5.2.3,dependencies;javascript,2024-11-18T21:39:34Z,1,88fd9b37a7d14cee7041507576e2a7eb4f83c147
+espresense/espresense,1411,closed,False,dependabot/npm_and_yarn/ui/svelte-5.1.15,dependencies;javascript,2024-11-11T21:03:12Z,1,e78c2ad0d69bb4075f7b33e7c8f72c7ad3f15ea1
+espresense/espresense,1410,closed,True,dependabot/npm_and_yarn/ui/postcss-8.4.49,dependencies;javascript,2024-11-11T21:03:05Z,1,3c7b6f0c4ebbf9f0da4298d9ece21b5c27ddb351
+espresense/espresense,1409,open,False,energy,,2024-11-07T23:15:01Z,1,797ce586aaa700f1abcf17387c9255df68f8e7b3
+espresense/espresense,1408,closed,False,dependabot/npm_and_yarn/ui/svelte-5.1.9,dependencies;javascript,2024-11-04T21:50:04Z,1,fbf6f8120839fb3aa558d3751db0ca72300b889c
+espresense/espresense,1407,closed,False,master,,2024-11-03T18:45:39Z,1,1c8523dd11facefdf7e63716001153e1f50b2192
+espresense/espresense,1405,closed,False,dependabot/npm_and_yarn/ui/svelte-5.1.3,dependencies;javascript,2024-10-28T21:17:22Z,1,350b3391a7a079da1cb5005c5f4b8a6c2f1ade04
+espresense/espresense,1401,closed,False,dependabot/npm_and_yarn/ui/svelte-5.0.5,dependencies;javascript,2024-10-21T21:07:53Z,1,8d43d79c7ec60c781f455f518b51b7998f9203d8
+espresense/espresense,1400,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.14,dependencies;javascript,2024-10-21T21:07:46Z,1,9aaa830c754a5b77ef8a5c2956757d97a3b77270
+espresense/espresense,1399,closed,False,dependabot/npm_and_yarn/ui/sveltejs/vite-plugin-svelte-4.0.0,dependencies;javascript,2024-10-21T21:07:34Z,1,aedad9786f6758b077d65e0d846e14ed3876aa45
+espresense/espresense,1397,closed,True,DTTerastar-patch-1,,2024-10-12T12:02:28Z,1,aacde3ee006298befa1472906d05d8ee8a10305d
+espresense/espresense,1395,closed,True,dependabot/npm_and_yarn/ui/svelte-preprocess-6.0.3,dependencies;javascript,2024-10-07T21:34:24Z,1,024fd28bcd48bc7885c9160967ea1ba9d6a7ebaa
+espresense/espresense,1394,closed,True,misc,,2024-10-06T03:52:30Z,1,6b6c933984907ab7ce783541f7d05ca5f05250fa
+espresense/espresense,1393,closed,True,remove-cruft,,2024-10-06T03:25:17Z,1,e967e984388c633a08c97ff4ecf6d4c81b17bad1
+espresense/espresense,1392,closed,True,remove-rollup,,2024-10-06T03:06:14Z,1,fd854c9cc32da244173a346fe7f77fcd5b654aad
+espresense/espresense,1391,closed,True,dependabot/npm_and_yarn/ui/rollup-4.24.0,dependencies;javascript,2024-10-06T01:41:53Z,1,196ed134482a949a390c0151f39a84e2af9958b1
+espresense/espresense,1390,closed,True,fix-defaults,,2024-10-06T00:28:04Z,2,ac4c412c0198f7df355c41506711bd47ec4f2410;8befc0b405fa2964cfb9f519943c0fe338ae0da4
+espresense/espresense,1389,closed,True,dependabot/npm_and_yarn/ui/rollup-4.22.5,dependencies;javascript,2024-09-30T21:06:39Z,1,5bdeb89accd94cade56f9aa3daa0aa855ff4c909
+espresense/espresense,1388,open,False,ENVIV,,2024-09-30T16:38:14Z,24,2a2ebe3057cfdc92557e3f4fde655784539efffd;b08c968a8195c6fe3d645817d235ebd1f05e8154;397dfe27ae342dc4162fd94f9e98f912a2351148;9680852a02ca0c89f2263d51dd4a6c7a2845af4a;999043e688652b171844834b0330431109262b23;0fa3a9dda80a530184245bf79f84ec8e65ddc15a;fc30c7d9c71d92513116670821f60ae4492cc630;b390c01c559969ec16d517237f57fccebfb4f8f2;cbc48f5e613b06031accfe62aece430f544bd5b8;1a8249d8c6385350b39b37d7d361b97300fd5013;88525fa723cffc1ac8a5a1fad984f9e21f5ea363;0d3de4c09313a5d6b58050911bee355784bc9375;6c618d28da7a85e8ad8ba4b84bc9a766571f5219;3d86a00c3b850835bebf6889cadbb9c3d03e9fd2;3d697d6e1e98b3e6e2b84c5a532cbc28519e7757;2fe98d57db1a8f844af370fccfb5f0e8f4e6d73b;9c29e189a0826397b894e7ca8a7f267c6a493b40;732525546ba75dbf056fc35985b835aefa31b1a0;f8b0a28206f13c8879e47293eece1c7168010511;5be18e176333d30f7e1aa291faba38334af550ac;b04eb73fdc1167a130f53a89620e0d82389496a4;1187ba326ba3a8badb79d501557d74c5aee5abec;4df81cdf7636c01932f714348f8ca5f109a637b9;96dc3beb6e336e4e4245b5022366c8cb1b397f09
+espresense/espresense,1382,closed,True,dependabot/npm_and_yarn/ui/rollup/plugin-node-resolve-15.3.0,dependencies;javascript,2024-09-23T21:29:32Z,1,b881745fa29150e7936c577f6c0eb8f8d0a707c0
+espresense/espresense,1381,closed,False,dependabot/npm_and_yarn/ui/rollup-4.22.4,dependencies;javascript,2024-09-23T21:29:27Z,1,6e4b0d73487023cf5e0b101a8fa7cfff218b991e
+espresense/espresense,1380,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.13,dependencies;javascript,2024-09-23T21:29:20Z,1,034650d089318b8a7868456626a8bae06f431e46
+espresense/espresense,1378,closed,True,dependabot/npm_and_yarn/ui/concurrently-9.0.1,dependencies;javascript,2024-09-16T21:52:34Z,1,553d9a25c82ac09a3f6eaa9d11e7ed87873ff7d6
+espresense/espresense,1377,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-3.4.11,dependencies;javascript,2024-09-16T21:52:29Z,1,241a984c139c3c666724f261be27f4c6a0cbe53a
+espresense/espresense,1376,closed,False,dependabot/npm_and_yarn/ui/rollup-4.21.3,dependencies;javascript,2024-09-16T21:52:23Z,1,e9b1a1079c3cf1ba99ae9d7b4595a9bca15f02fb
+espresense/espresense,1375,closed,True,dependabot/npm_and_yarn/ui/postcss-8.4.47,dependencies;javascript,2024-09-16T21:52:16Z,1,a1468dd4de71ded9d1274c6c5e59244d26a209ea
+espresense/espresense,1374,closed,True,mark-ota-success,,2024-09-14T15:49:07Z,3,8b2e9a5b080bcb541dd916943e4b5794308f7c09;bedc2ba88283fd73bcb02787d62257a54e690944;87c91208d26e2d76e100e9a611b63eb061a9dfdf
+espresense/espresense,1371,closed,True,dependabot/npm_and_yarn/ui/postcss-8.4.45,dependencies;javascript,2024-09-09T21:03:50Z,1,ad25aa8bfe0b003f6939d9d72c32865dd9a21491
+espresense/espresense,1370,closed,True,dependabot/npm_and_yarn/ui/cssnano-7.0.6,dependencies;javascript,2024-09-09T21:03:45Z,1,7c1f2aa04e1affadda3ad35e4ed7b6d4f4f6788c
+espresense/espresense,1369,closed,True,dependabot/npm_and_yarn/ui/concurrently-9.0.0,dependencies;javascript,2024-09-09T21:03:33Z,1,48af5b3ecbd643fa6d5f8df308d7d6435b5bdea6
+espresense/espresense,1363,closed,True,apple-watch-health,,2024-09-04T21:35:14Z,1,89cbc53d130313a1b4796fb24c47cb6413cff9a8
+espresense/espresense,1362,closed,True,dependabot/npm_and_yarn/ui/rollup-4.21.2,dependencies;javascript,2024-09-02T21:18:10Z,1,a9ff1d817d71bc49157c6cda434ffd49f6fe1262
+espresense/espresense,1361,closed,True,dependabot/npm_and_yarn/ui/postcss-8.4.44,dependencies;javascript,2024-09-02T21:17:56Z,1,de45cd8729c925a1ee272039580737049342a21d
+espresense/espresense,1359,closed,False,dependabot/npm_and_yarn/ui/rollup-4.21.1,dependencies;javascript,2024-08-26T21:45:53Z,1,3dcda9eab2291db6e44e075372bc0ff50f7f3154
+espresense/espresense,1358,closed,True,dependabot/npm_and_yarn/ui/cssnano-7.0.5,dependencies;javascript,2024-08-26T21:45:47Z,1,145674d1ecb60bf8b7b7430a243bcd693af388de
+espresense/espresense,1357,closed,True,dependabot/npm_and_yarn/ui/svelte-4.2.19,dependencies;javascript,2024-08-26T21:45:40Z,1,2115cde9e5b5dc98e6782be79773f2b0c06b2f9e
+espresense/espresense,1356,closed,True,dependabot/npm_and_yarn/ui/autoprefixer-10.4.20,dependencies;javascript,2024-08-26T21:45:34Z,1,649e02f9fe7d28f0901ecef7f22e8073c01b753a
+espresense/espresense,1352,closed,True,better-enroll,,2024-08-20T12:00:37Z,1,87295b327a14560dbf41aa786d3a0938dfadbde6
+espresense/espresense,1351,closed,True,better-enroll,,2024-08-19T22:04:26Z,3,f63ea4e5e8551dcdf126bb3fe16205a46ebee261;ec7759d1b3cc10c93e7b46c090f44c4092f53099;0ce2cb9887f48b7bf09000dbb7753e03b16b322a
+espresense/espresense,1350,closed,True,dependabot/npm_and_yarn/ui/rollup-4.21.0,dependencies;javascript,2024-08-19T21:20:07Z,1,0a46b16370bcc36dedfca32198125fc63491d899
+espresense/espresense,1349,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.10,dependencies;javascript,2024-08-19T21:19:53Z,1,264e10ee3eb2905f9094473acc2babb2c44083d7
+espresense/espresense,1345,closed,True,dependabot/npm_and_yarn/ui/postcss-8.4.41,dependencies;javascript,2024-08-12T21:44:43Z,1,29b8c8d1a9862b1d1988b0f8969fee2ec96f2e87
+espresense/espresense,1344,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-3.4.9,dependencies;javascript,2024-08-12T21:44:28Z,1,45d10962968cbbd17c71c0fd05ac50c307e666ba
+espresense/espresense,1343,open,False,master,,2024-08-12T08:11:52Z,3,1222ba8cc7f435ad3165fc45df4adef8d80ecbab;b28dbca99d68339472e38bde539f8ec7f1c5f13c;ac983b204d3578b5c4f4a447bb9dc6d8194c53a0
+espresense/espresense,1340,closed,False,dependabot/npm_and_yarn/ui/rollup-4.20.0,dependencies;javascript,2024-08-05T21:44:49Z,1,6fd7d14e33f773497ca13127205d5a2166979699
+espresense/espresense,1338,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-3.4.7,dependencies;javascript,2024-07-29T21:18:27Z,1,23dead07ff9830f2db25f4d2ffa2f06fef5c657d
+espresense/espresense,1337,closed,False,dependabot/npm_and_yarn/ui/postcss-8.4.40,dependencies;javascript,2024-07-29T21:18:11Z,1,8fca0e45f711ba2c55a7934c404d90f0607a0798
+espresense/espresense,1336,closed,False,dependabot/npm_and_yarn/ui/rollup-4.19.1,dependencies;javascript,2024-07-29T21:18:05Z,1,2dc0bb5341cb4cc1864d7dcaeb020b9e693cfa40
+espresense/espresense,1332,closed,False,dependabot/npm_and_yarn/ui/postcss-8.4.39,dependencies;javascript,2024-07-22T21:27:06Z,1,454fc1a886d26234348a5f3eaafdf06cee5231c6
+espresense/espresense,1331,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-3.4.6,dependencies;javascript,2024-07-22T21:27:01Z,1,3c05fbabb048775191a19c728f76024a63fb05d3
+espresense/espresense,1330,closed,False,dependabot/npm_and_yarn/ui/rollup-4.19.0,dependencies;javascript,2024-07-22T21:26:53Z,1,a6fb4c07a7e2834f0294600bab1c57b6a2ad4e0b
+espresense/espresense,1328,closed,True,dependabot/npm_and_yarn/ui/rollup-plugin-svelte-7.2.2,dependencies;javascript,2024-07-15T21:17:35Z,1,489b7bde61900997ed7ce2f40d70c9caaf52d569
+espresense/espresense,1327,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.5,dependencies;javascript,2024-07-15T21:17:30Z,1,aedddd3585a212695d1a16b813687254d532d1fd
+espresense/espresense,1326,closed,True,dependabot/npm_and_yarn/ui/svelte-preprocess-6.0.2,dependencies;javascript,2024-07-15T21:17:23Z,1,268849907e069dda6c044b2764bc068174419552
+espresense/espresense,1325,closed,True,dependabot/npm_and_yarn/ui/mime-4.0.4,dependencies;javascript,2024-07-15T21:17:13Z,1,b70b71e62bfb50b4526a8ef62150002ddcc70e6f
+espresense/espresense,1321,closed,True,dependabot/npm_and_yarn/ui/rollup-4.18.1,dependencies;javascript,2024-07-08T21:56:37Z,1,4d283e374df1b1b72e26deb96a6b6a24f8c831e3
+espresense/espresense,1320,closed,True,dependabot/npm_and_yarn/ui/cssnano-7.0.4,dependencies;javascript,2024-07-08T21:56:14Z,1,8eaefaed84157b4aca7e29a59213311d49002231
+espresense/espresense,1312,closed,True,dependabot/npm_and_yarn/ui/cssnano-7.0.3,dependencies;javascript,2024-06-24T21:50:39Z,1,754d86565ddf9be0f45a742ab02b4d6c84750c69
+espresense/espresense,1309,closed,True,dependabot/npm_and_yarn/ui/braces-3.0.3,dependencies;javascript,2024-06-20T23:04:48Z,1,d62d7957d9dd626abd2fba569741b60f28caad86
+espresense/espresense,1306,closed,True,dependabot/npm_and_yarn/ui/svelte-4.2.18,dependencies;javascript,2024-06-10T21:27:40Z,1,55627c20a8eed2166ee8ce42624dc649a90c814d
+espresense/espresense,1305,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.4,dependencies;javascript,2024-06-10T21:27:19Z,1,dbf3f2ce9da1a91b3fd3faab1d9624c221dc9f9e
+espresense/espresense,1304,closed,False,dependabot/npm_and_yarn/ui/cssnano-7.0.2,dependencies;javascript,2024-06-10T21:27:04Z,1,bb165ee5736764f9c44a8a738a474948a59e3502
+espresense/espresense,1300,closed,True,dependabot/npm_and_yarn/ui/postcss-load-config-6.0.1,dependencies;javascript,2024-06-03T21:28:58Z,1,24227ab7caacae000635fb249127b8dbdc52c207
+espresense/espresense,1296,closed,False,dependabot/npm_and_yarn/ui/svelte-4.2.17,dependencies;javascript,2024-05-27T21:57:31Z,1,e14219741ba6d65d5b9d706b9414dc718476dc5f
+espresense/espresense,1295,closed,False,dependabot/npm_and_yarn/ui/rollup-4.18.0,dependencies;javascript,2024-05-27T21:57:20Z,1,744950b8a948a1ab2c42f148aa18677ddc9a7cfa
+espresense/espresense,1294,closed,False,dependabot/npm_and_yarn/ui/tailwindcss-3.4.3,dependencies;javascript,2024-05-27T21:56:58Z,1,ebb7156c2a62130f3a11d15e1cda1c940ffa4736
+espresense/espresense,1293,closed,True,patch-1,,2024-05-24T02:49:44Z,1,34c16fb393f38b089e6acae206c1fe997b560e69
+espresense/espresense,1289,closed,True,dependabot/npm_and_yarn/ui/mime-4.0.3,dependencies;javascript,2024-05-06T21:09:01Z,1,c20da6451fcaff65cbe947f8d04a55bb7a0391f4
+espresense/espresense,1288,closed,True,dependabot/npm_and_yarn/ui/svelte-preprocess-5.1.4,dependencies;javascript,2024-05-06T21:08:55Z,1,5d1c72f2d20394da92f8c34d3b5dd07380472244
+espresense/espresense,1287,closed,True,dependabot/npm_and_yarn/ui/postcss-load-config-5.1.0,dependencies;javascript,2024-05-06T21:08:46Z,1,216aeb72eaf712ccd60b990f70c44258554c614a
+espresense/espresense,1282,closed,True,dependabot/npm_and_yarn/ui/cssnano-7.0.1,dependencies;javascript,2024-04-29T21:15:16Z,1,c4ea350df36759c9c2209bbd0409ecf492057aa6
+espresense/espresense,1281,closed,True,dependabot/npm_and_yarn/ui/rollup-4.17.1,dependencies;javascript,2024-04-29T21:15:06Z,1,883f61ae4cc15da59cc652f630ffcdbb151b8c02
+espresense/espresense,1278,closed,True,dependabot/npm_and_yarn/ui/svelte-4.2.15,dependencies;javascript,2024-04-22T21:33:11Z,1,d966d48c34a7f0397d1a01180b0b830e67afbe12
+espresense/espresense,1277,closed,False,dependabot/npm_and_yarn/ui/rollup-4.16.2,dependencies;javascript,2024-04-22T21:32:27Z,1,aee4027bb2fdcee620f5d83a3ea9e267fd885561
+espresense/espresense,1276,closed,False,dependabot/npm_and_yarn/ui/svelte-4.2.14,dependencies;javascript,2024-04-15T21:29:59Z,1,09e4c11ca6deffee1ccb79438bbd2f4360c12acb
+espresense/espresense,1275,closed,False,dependabot/npm_and_yarn/ui/rollup-4.14.3,dependencies;javascript,2024-04-15T21:29:36Z,1,b06bb6feca39056fcbde498c79bbfd063c2461a9
+espresense/espresense,1271,closed,False,dependabot/npm_and_yarn/ui/rollup-4.14.1,dependencies;javascript,2024-04-08T21:11:23Z,1,0bbd60c65f3975d17616393ef1384696d0599705
+espresense/espresense,1267,closed,True,dependabot/npm_and_yarn/ui/vite-4.5.3,dependencies;javascript,2024-04-04T01:40:03Z,1,fdcaf0d8033ebf0542aabf8697abe95c4e230b07
+espresense/espresense,1266,closed,False,dependabot/npm_and_yarn/ui/rollup-4.13.2,dependencies;javascript,2024-04-01T21:13:24Z,1,ec96db22c69ae8ffcd3c7aded317b6b1eba0d937
+espresense/espresense,1259,closed,True,dependabot/npm_and_yarn/ui/autoprefixer-10.4.19,dependencies;javascript,2024-03-25T21:13:19Z,1,f94dd13eb1bf69ab5c54d3e89b139b63ccde6d9b
+espresense/espresense,1258,closed,False,dependabot/npm_and_yarn/ui/cssnano-6.1.2,dependencies;javascript,2024-03-25T21:12:17Z,1,29b7edbd57215e8aa6050151669f0803193998ed
+espresense/espresense,1255,closed,False,dependabot/npm_and_yarn/ui/rollup-4.13.0,dependencies;javascript,2024-03-18T21:27:57Z,1,ac9bf2376862fbcc735af2a6ee54df63086d2977
+espresense/espresense,1253,closed,True,dependabot/github_actions/softprops/action-gh-release-2,dependencies;github_actions,2024-03-11T21:57:33Z,1,1c1057b99b05295c60f7904e27327f5161b38196
+espresense/espresense,1252,closed,False,dependabot/npm_and_yarn/ui/cssnano-6.1.0,dependencies;javascript,2024-03-11T21:52:44Z,1,7d039f775e97885b1d04f322eeb56585571116f7
+espresense/espresense,1251,closed,True,dependabot/npm_and_yarn/ui/rollup-plugin-svelte-7.2.0,dependencies;javascript,2024-03-11T21:52:19Z,1,cb857d98fc6c92889b700298cd515b9fcda54e26
+espresense/espresense,1250,closed,False,dependabot/npm_and_yarn/ui/rollup-4.12.1,dependencies;javascript,2024-03-11T21:52:04Z,1,2be75049de7263784ca75ac5d60fb4b00e93f82d
+espresense/espresense,1246,closed,False,dependabot/npm_and_yarn/ui/autoprefixer-10.4.18,dependencies;javascript,2024-03-04T21:49:54Z,1,77a259ac3ebd8e7178e1edeaf03381cf8b0e8f17
+espresense/espresense,1240,closed,False,dependabot/npm_and_yarn/ui/cssnano-6.0.5,dependencies;javascript,2024-02-26T21:21:09Z,1,462c05c70455aaed94ae9181331d5913b15f1592
+espresense/espresense,1239,closed,False,dependabot/npm_and_yarn/ui/svelte-4.2.12,dependencies;javascript,2024-02-26T21:20:54Z,1,f068ed928429c53f940914222d328de91900fbdb
+espresense/espresense,1236,closed,True,dependabot/npm_and_yarn/ui/svelte-4.2.11,dependencies;javascript,2024-02-19T21:15:39Z,1,5fbf7e5e2a08c4c13a066ab054b788a6259780d0
+espresense/espresense,1235,closed,True,dependabot/npm_and_yarn/ui/rollup-4.12.0,dependencies;javascript,2024-02-19T21:14:40Z,1,6f0b217deff3e72d4b5ea8ec22ea65fac619b349
+espresense/espresense,1232,closed,False,dependabot/npm_and_yarn/ui/rollup-4.10.0,dependencies;javascript,2024-02-12T21:39:09Z,1,3126176a48602add2852ee423abd3445b7189883
+espresense/espresense,1231,closed,True,dependabot/npm_and_yarn/ui/postcss-load-config-5.0.3,dependencies;javascript,2024-02-12T21:38:53Z,1,02d49178041ed8cf520a0e0b5fdab6e0dc848311
+espresense/espresense,1230,closed,True,dependabot/npm_and_yarn/ui/svelte-table-0.6.3,dependencies;javascript,2024-02-12T21:38:39Z,1,6dff4ae3f66fd1c5fc52990f8d5abadf2cf62a23
+espresense/espresense,1229,closed,True,dependabot/npm_and_yarn/ui/postcss-8.4.35,dependencies;javascript,2024-02-12T21:38:24Z,1,114bbce5cf3ce15ea4bf8fe0ac0ef5f1770db17d
+espresense/espresense,1223,closed,True,dependabot/github_actions/release-drafter/release-drafter-6,dependencies;github_actions,2024-02-05T21:50:30Z,1,69d4c82dfc338b2463d1cf06e6569f58c8f8f18b
+espresense/espresense,1222,closed,False,dependabot/npm_and_yarn/ui/svelte-4.2.10,dependencies;javascript,2024-02-05T21:38:15Z,1,e06bf10bb7b088510dce999bd338be161a081e3b
+espresense/espresense,1221,closed,False,dependabot/npm_and_yarn/ui/postcss-8.4.34,dependencies;javascript,2024-02-05T21:37:59Z,1,c4b6d8ee162a1900e5600b17fe2940f20a4d1d77
+espresense/espresense,1220,closed,False,dependabot/npm_and_yarn/ui/svelte-table-0.6.2,dependencies;javascript,2024-02-05T21:37:44Z,1,05b67e3c627e89336fa1391c8bb0956c3830a3e8
+espresense/espresense,1216,closed,True,dependabot/github_actions/peter-evans/repository-dispatch-3,dependencies;github_actions,2024-01-29T21:14:37Z,1,921a2d7eb83c783aff84a741d599fc9b3dec5c1b
+espresense/espresense,1212,closed,True,dependabot/github_actions/actions/cache-4,dependencies;github_actions,2024-01-22T21:05:35Z,1,8a824c29687619d841a7cfc13b0f5b54f326a9b9
+espresense/espresense,1211,open,False,ard-json-7,,2024-01-22T12:58:27Z,1,2793b18ffbd476468986b1dd5da7927da7d82761
+espresense/espresense,1208,closed,False,dependabot/npm_and_yarn/ui/rollup-4.9.6,dependencies;javascript,2024-01-21T18:51:52Z,1,1df38e28c35041d654e194b63ba3ea41b017d813
+espresense/espresense,1206,closed,True,bump-settings,,2024-01-21T01:22:09Z,1,e1de96b7ba2ddd82e11aa597c30e12a1f539d837
+espresense/espresense,1205,closed,True,dependabot/npm_and_yarn/ui/vite-4.5.2,dependencies;javascript,2024-01-20T05:46:38Z,1,ec042ba04e5d6c30c928f6bdc835e8efc01db9a8
+espresense/espresense,1203,closed,True,master,,2024-01-17T20:21:37Z,1,44d21f78462feb4e72109309250a29b068137c8e
+espresense/espresense,1201,closed,True,dependabot/npm_and_yarn/ui/svelte-spa-router-4.0.1,dependencies;javascript,2024-01-15T21:36:31Z,1,ef0b104645adfda0857f5968024866f963c15786
+espresense/espresense,1200,closed,False,dependabot/npm_and_yarn/ui/rollup-4.9.5,dependencies;javascript,2024-01-15T21:36:16Z,1,6ac8c0c0a6b813b4c1b3b6c61a205f3dd513e70c
+espresense/espresense,1193,closed,True,fix-c3,,2024-01-11T02:03:54Z,1,2c9275cf28fbbd212fc738bdd334b4f7256a4eba
+espresense/espresense,1190,closed,True,dependabot/npm_and_yarn/ui/postcss-8.4.33,dependencies;javascript,2024-01-08T21:56:32Z,1,ad73f7498d9b6de1015d57fd98ae4aeb11fe5b97
+espresense/espresense,1189,closed,False,dependabot/npm_and_yarn/ui/rollup-4.9.4,dependencies;javascript,2024-01-08T21:56:24Z,1,cac8e7301b02190269b100147097f68627fa80ab
+espresense/espresense,1188,closed,True,dependabot/npm_and_yarn/ui/cssnano-6.0.3,dependencies;javascript,2024-01-08T21:56:05Z,1,ddf0c511f8242852ab3ee61ca0b2599b5a130510
+espresense/espresense,1187,closed,True,dependabot/npm_and_yarn/ui/tailwindcss-3.4.1,dependencies;javascript,2024-01-08T21:55:41Z,1,2214fee355cd0fbfd67f331b03c86a79160c4ab9
+espresense/espresense,1186,closed,True,est-poe-32,,2024-01-07T23:39:15Z,2,0de0acb380bd2bfc867fddb0a3516639545a9101;69274ff5e876d1bdf79c19132ccf8715b11e1b71
+espresense/espresense,1178,closed,False,dependabot/npm_and_yarn/ui/rollup-4.9.2,dependencies;javascript,2024-01-01T21:43:20Z,1,925f9400ee9321d647039c60c16827b5036558ed

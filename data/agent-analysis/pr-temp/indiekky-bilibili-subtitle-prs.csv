@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+indiekky/bilibili-subtitle,83,open,False,patch-1,,2025-06-05T11:32:59Z,1,87e64494acf97ba4b5c71888c45801c1cbba4e08
+indiekky/bilibili-subtitle,77,closed,True,feature/time-format-enhancement,,2025-05-04T08:47:22Z,1,b0107c49594b25d7bd43ce2f9b9dac094e459f1f
+indiekky/bilibili-subtitle,76,closed,False,master,,2025-04-30T05:04:56Z,6,e900b11f058f0c6cb164656dc83a7fc305e11919;f9d2e3abe821ca4df258368744423fc3302042e8;548e6f83d8a8a30a6f45c2a34b66244e536b1694;0f429766f601ee161dc02f6c9f00c6cde56996dc;959cc785b59ac2ad858bfd8744c026e552c43db8;f428afebfc95fd3ca298028237c44f1c7a7ded82

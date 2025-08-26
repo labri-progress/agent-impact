@@ -1,0 +1,295 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+googleapis/java-storage-nio,1629,open,False,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-08-01T21:39:32Z,1,0331a712fb1f02fa0304dc3b8d1e5fdd8a21a613
+googleapis/java-storage-nio,1628,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-07-29T22:15:07Z,1,40ef0ba970faf37edec6464156218b11ae1b6442
+googleapis/java-storage-nio,1627,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-07-29T20:15:24Z,1,0dca9881906cb871e0a884218b5688f8fb614633
+googleapis/java-storage-nio,1626,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-07-29T18:11:51Z,1,0ee0b861e8ee199da60ea1acf249d37dcd89135f
+googleapis/java-storage-nio,1625,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-07-25T21:56:20Z,1,c47b26a50e9fddb11a03af7bc1e367c527dbe61b
+googleapis/java-storage-nio,1624,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-07-23T10:42:45Z,1,2dcc4d6f8b0e09d3eb950fdf0436cba951147e33
+googleapis/java-storage-nio,1623,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-07-23T00:00:28Z,1,d1b031913bd92d11592bfcef78ebc01d0265f3d8
+googleapis/java-storage-nio,1622,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-07-16T21:26:25Z,1,b2d3cd4f7ca7bbdf979d088e8189469a44423789
+googleapis/java-storage-nio,1621,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-07-14T22:31:29Z,1,4d9d7ec6b836e09dc307def5f02a587518ae2e2f
+googleapis/java-storage-nio,1620,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-07-14T16:36:14Z,1,269555f2c37b719ea5b71ac2153b50cd838dfc47
+googleapis/java-storage-nio,1619,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-07-11T20:30:25Z,1,e0feddbca6d015248a092b0c606ef9da78ca2d69
+googleapis/java-storage-nio,1618,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-07-09T17:14:46Z,1,a2c917e1eabd6711381c20b53a24a26a7d709dd5
+googleapis/java-storage-nio,1617,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-07-08T23:45:47Z,1,b847afa31e4135025b1a638a5778e7e986729aeb
+googleapis/java-storage-nio,1616,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-07-03T14:29:11Z,1,e653df53f63df5a3ab87d86ec5a4d191a17bec5f
+googleapis/java-storage-nio,1615,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-07-01T21:01:47Z,1,9a2c11fe89b6e188f246e04275074890f7f34374
+googleapis/java-storage-nio,1614,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-06-27T22:44:29Z,1,b8e6622a49b2c05c57a8fbe9dd48d41343be5512
+googleapis/java-storage-nio,1613,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-06-27T17:23:21Z,1,66e839c4d0e9bf62d2aacf4f90fbb322e3ed7e48
+googleapis/java-storage-nio,1612,open,False,protobuf-ci-v4294,api: storage;size: xs,2025-06-27T16:22:54Z,3,374353748fa9433c5c867c43f34d8a53cbb986bf;65be13699b77d65fc6dba396c56c93d628c5bcae;01fb56cd98ff72a8b6d4da0f8a6a10ab9cdfd623
+googleapis/java-storage-nio,1611,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-06-24T18:33:30Z,1,e3581e25b8a40ee779a9475f7f202092ee496bc8
+googleapis/java-storage-nio,1610,closed,True,main,api: storage;size: m,2025-06-21T01:32:42Z,1,42baddbab343ffa5f27c6e4d3a0cb9c1edfffa13
+googleapis/java-storage-nio,1608,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-06-19T00:01:46Z,1,9bcf0bd306894244eec2b4182184fc9031a3a302
+googleapis/java-storage-nio,1607,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-06-16T23:40:32Z,1,0890f1d43eb789e7740f68122294d035403ff9e3
+googleapis/java-storage-nio,1606,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-06-13T15:47:04Z,1,03b138734b2ecbc7b0a6a3604e11266bba37fccc
+googleapis/java-storage-nio,1605,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-06-11T00:10:06Z,1,db022de6f20653d8e877256333b04675819e2323
+googleapis/java-storage-nio,1604,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-06-10T11:55:47Z,1,d5c2b9d9caf4e53547cd843eb11ba82a3adad013
+googleapis/java-storage-nio,1603,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-06-04T23:30:47Z,1,12522e8bd67980c804030551ef15e68315ff70ac
+googleapis/java-storage-nio,1602,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-06-04T22:27:26Z,1,68e3044c2a734fbe9a6b0dcb39c730ed74a521c6
+googleapis/java-storage-nio,1601,closed,True,renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x,api: storage;size: xs,2025-06-04T22:22:42Z,1,7b07b8187367c80a1279d060333f6ed68e4f8fa2
+googleapis/java-storage-nio,1600,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-06-04T21:44:00Z,1,51329d1fb4c0f50dcc99d3543243fc7053747ada
+googleapis/java-storage-nio,1599,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-06-02T18:30:08Z,1,39c49b602fd5dfbf302dd717b102a1ba2f07d9d8
+googleapis/java-storage-nio,1598,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-05-31T14:36:12Z,1,5a8b566b20f8d191228173b69dde587989669ff6
+googleapis/java-storage-nio,1597,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-05-28T18:28:25Z,1,6c85dfff4562d50a8fd587bdaa0a8969d3d769ad
+googleapis/java-storage-nio,1596,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-05-26T10:05:48Z,1,ccb9c51055b3c9d258f7ef3b888e7bc334eae534
+googleapis/java-storage-nio,1595,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-05-22T21:14:08Z,1,46d03db397c78b6dcc3be87c171f7467c325b0cf
+googleapis/java-storage-nio,1594,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-05-20T03:43:29Z,1,cb156ea7cf1aa10503175d15a08a334a8eb930d8
+googleapis/java-storage-nio,1593,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-05-19T21:45:32Z,1,dbd121d2b75ee6ccad8b5c6b687fbe93c7b3857f
+googleapis/java-storage-nio,1592,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-05-19T20:59:27Z,1,7c6559723f74758f140c7fef5dba3fd772df211e
+googleapis/java-storage-nio,1591,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-05-19T16:13:29Z,1,f58dff9fbb690cedfee69aa00363cf5cc06d52fd
+googleapis/java-storage-nio,1590,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-05-14T12:53:51Z,1,91374634c9c6bf197e63b395b56b14e2a9a9abe8
+googleapis/java-storage-nio,1589,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-05-13T23:22:42Z,1,af8b335fd953d1ade470750253f345af76b2c7dd
+googleapis/java-storage-nio,1588,closed,True,format-code,api: storage;size: s,2025-05-12T15:16:49Z,1,fe535b43bd14860a99f48d94fa74d4009c1b3bc8
+googleapis/java-storage-nio,1587,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-05-10T02:18:58Z,1,d57d3cbc85e31d936b60c431a2036b0a13364e08
+googleapis/java-storage-nio,1586,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-05-07T04:00:43Z,1,c21ec35a53c42d21f5ef525dbc53be789a80abfd
+googleapis/java-storage-nio,1585,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-05-06T21:54:48Z,1,aafbd8029b5ed678669dd3431d63a2cbef0c0f92
+googleapis/java-storage-nio,1584,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-05-06T19:51:00Z,1,1a32b74bbc321551c9e824ee7d41560b781743f7
+googleapis/java-storage-nio,1583,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-05-02T23:37:19Z,1,8bcf8de15d9bed52edca702fb4788d7f9c7dfd07
+googleapis/java-storage-nio,1582,closed,False,protobuf-4.30.1-RC1,api: storage;size: xs,2025-04-30T02:07:18Z,2,0c9ba106a08a04af746d144064941bf341cc71a9;97a824617e5ad726b17a5a6d5201ae0f8cf0eae1
+googleapis/java-storage-nio,1581,closed,False,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-04-28T22:30:30Z,1,a65ab919c88fe045217ec1083443c7599d60e7d6
+googleapis/java-storage-nio,1580,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-04-25T09:38:30Z,1,464c34323178c1063a64bbd4ea9d42264c887918
+googleapis/java-storage-nio,1579,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-04-25T00:52:39Z,1,c7a9343edf38bc9ec2510b3e373a0958731e73ff
+googleapis/java-storage-nio,1578,closed,False,release-please--branches--main,api: storage;autorelease: closed;size: s,2025-04-24T19:14:36Z,1,4ce2e3bda5d5e8eca93ce729619f6f690ed0c0a1
+googleapis/java-storage-nio,1577,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-04-24T16:00:24Z,1,9964e8f446c0f744f8e747d0afb474d39fbb92e5
+googleapis/java-storage-nio,1576,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-04-24T03:32:43Z,1,f4ab90f96978b73ddd9f739a9022255cdc9b15ed
+googleapis/java-storage-nio,1575,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-04-24T03:32:40Z,1,51577caeebeab87c0873ef5be3f4ed85ab45f3b8
+googleapis/java-storage-nio,1574,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-04-23T22:26:39Z,1,ddad49577fb51cc89e2d5d76b29e398f11790600
+googleapis/java-storage-nio,1573,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-04-23T19:58:31Z,1,711a183ad4ce6e53083f5d7dea41797d0dae5b09
+googleapis/java-storage-nio,1572,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-04-19T06:05:49Z,2,8dc1708bf3a81ecf29bf59b7c4ddbb1889288e84;922e8877161ab7e6c740772986cf31769cd9da1a
+googleapis/java-storage-nio,1571,closed,True,introduce-graalvm-c,api: storage;size: s,2025-04-16T20:34:11Z,3,51a67e73141eaf32063f7c9585e153cb9b528b71;748fa316b322e278147ad72ac01c9e5935889e9a;804f35431c6291bb2b16e37808cd13882bf3f9be
+googleapis/java-storage-nio,1570,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2025-04-08T19:29:43Z,1,97f5ce1481132c3ee3929eba97734d4283b0300b
+googleapis/java-storage-nio,1569,closed,True,renovate/org.ow2.asm-asm-commons-9.x,api: storage;size: xs,2025-03-29T22:51:20Z,1,884cabd14320507b78bd6ea17bcf425fe435be42
+googleapis/java-storage-nio,1568,closed,True,renovate/org.ow2.asm-asm-9.x,api: storage;size: xs,2025-03-29T22:51:17Z,1,bbecbc45650f23cccdf330ccdb7779963610a70f
+googleapis/java-storage-nio,1567,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-03-29T01:51:58Z,1,428b07eb9f8776d2fc1e783fa7549be4455578c4
+googleapis/java-storage-nio,1566,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2025-03-26T00:31:39Z,1,462153b438a8978bda0cdc8bd91e9bc0ffd32a86
+googleapis/java-storage-nio,1565,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-03-21T15:22:59Z,1,cbd196d0f0934a43c32f211b0f7010cca1da2374
+googleapis/java-storage-nio,1564,closed,False,protobuf-ci-4.29.x,api: storage;size: m,2025-03-20T13:03:21Z,4,007a8c1fbefab5e6b4cdf5bd9615e1bd37cce470;d081474084387aa55bb00f1afa26ab89e8e185c2;914a76625ae621290ed24481ac33a0ab30698038;44b711fc74b9b457a2683dbc099ded3d062477aa
+googleapis/java-storage-nio,1563,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2025-03-20T02:29:15Z,1,f115aa05d8bda01eadddeb0adcb91c4b8f40096b
+googleapis/java-storage-nio,1562,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-03-19T17:47:22Z,1,760c02970690f3c7091a19a09524d96963a1b2ba
+googleapis/java-storage-nio,1561,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-03-19T10:04:56Z,1,d15b517317e93ae62964c7341dbfe632225589c8
+googleapis/java-storage-nio,1560,closed,False,protobuf-ci-4.29.x,api: storage;size: xs,2025-03-18T18:33:57Z,1,77d3e7670ee3e8350e6f62cb4319c8da28c77fb9
+googleapis/java-storage-nio,1559,closed,True,centralize-graalvm-config,api: storage;size: s,2025-03-17T17:47:15Z,10,726a3eee4c8afff54a63456cdbe04bd15efa53f2;9c42473b5eb2202c5f2964362af161b9812a354c;66acaf001e1cd636e89e5b235af60e3234f91712;550ac167640f76ca9f944b660bbcb6907db724fd;5912eef3ca6a521065210dd4d881a8509036842a;9f045538682d4edc3bbe3589f80d5301aa1fbb18;94f5a77c81eab1a7c2697971cf4e0b81645ffe4d;66fd89ec54074d333be0c733b57ee1a7c9d61b78;83ffd7a81c51159b46fd0f06bbca97d2fac694d9;1473afe9b72e308528af93ee24ea5f8d9976fbd0
+googleapis/java-storage-nio,1558,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-03-15T01:50:17Z,1,0957b715b81cc31f39f9ffc441507f47237de4e8
+googleapis/java-storage-nio,1557,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-03-14T21:26:56Z,1,93acc97ad320bc418032b0454b237652428b81ae
+googleapis/java-storage-nio,1556,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-03-14T20:01:25Z,1,c08cc74112dfb0217016d21dce3bf67e2d554515
+googleapis/java-storage-nio,1555,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-03-14T03:13:28Z,1,38089dc827f4413159bf8dad41cc6872648c03c0
+googleapis/java-storage-nio,1554,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-03-12T08:02:06Z,1,f3eea08a9e56c1cc094a8e0f3e65b486900bd561
+googleapis/java-storage-nio,1553,closed,True,renovate/node-22.x,api: storage;size: xs,2025-03-11T19:47:57Z,1,eb9d51a68eb4458e82295f60f001edfa2b1f0806
+googleapis/java-storage-nio,1552,closed,True,baah-codeowners,api: storage;size: xs,2025-03-06T18:59:10Z,2,39b9106265ddc0617b3b98d29e89138a647b6dd2;f309a0786e3edd14289dfd68d6aa9dc40bec6528
+googleapis/java-storage-nio,1551,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-03-03T18:37:27Z,1,62c0b9cf822fa7c75f48ec9a33efecaca5cf6383
+googleapis/java-storage-nio,1550,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-03-03T18:17:47Z,1,7a73e63b51a6e454f05bdc7f68ea15ba7be26850
+googleapis/java-storage-nio,1549,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2025-03-01T14:30:23Z,1,1106ecf4aa95ddcd90cbfe87ffb51b93c186cd70
+googleapis/java-storage-nio,1548,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-02-27T04:34:42Z,1,cc0b52726bef99caa8b644307aaf75fa777951c0
+googleapis/java-storage-nio,1547,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-02-26T23:27:25Z,1,b119f3cabb7b9664c4ea8294a98166195feb407b
+googleapis/java-storage-nio,1546,closed,True,gemini-config,api: storage;size: s,2025-02-26T23:08:29Z,1,efde0e8e0f109081a41315ea20eab679c6c7c0e4
+googleapis/java-storage-nio,1545,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-02-26T22:02:46Z,1,032985585e4fa3159dd76166e8475683c9d1db7f
+googleapis/java-storage-nio,1544,closed,True,renovate/org.apache.maven.plugins-maven-deploy-plugin-3.x,api: storage;size: xs,2025-02-26T22:02:43Z,1,76be6e41b88ed4b9e9e07a97f51c5179567cc75c
+googleapis/java-storage-nio,1543,closed,True,release-please--branches--main,kokoro:force-run;api: storage;autorelease: published;size: s,2025-02-26T16:21:21Z,1,52c602949ab0b0c5ef74db3d36b15ad3762286ef
+googleapis/java-storage-nio,1542,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-02-26T01:46:07Z,1,66947823ab36614f3c5e1a5e23af5a8c016743c7
+googleapis/java-storage-nio,1541,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-02-21T23:54:11Z,1,a9158571d1c52407d2a09887200a2afbc799ee5d
+googleapis/java-storage-nio,1540,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-02-13T20:09:05Z,1,8e5db4b6e5d9c126a7367f6c7fde78f25614aac1
+googleapis/java-storage-nio,1539,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-02-13T19:03:28Z,1,c11ca4cb19a525b777be8e49854eff5b2ed6b614
+googleapis/java-storage-nio,1538,closed,False,retain-content-type-on-copy,api: storage;size: s,2025-02-13T10:26:57Z,2,23f776c78a2c79d22d98138912d075d24bd4bca6;939c79f41f7cace5bde98323259e1732b6d16ba6
+googleapis/java-storage-nio,1537,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-02-12T18:40:51Z,1,471286933389bdbf19601965de307f31343070c1
+googleapis/java-storage-nio,1536,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-02-11T00:45:00Z,6,4b1b593ba59ab77c69c3eadf4c9e3053333a2818;f56c2dc2205a9c2b0f14f8acf1401c4968dc883d;4e252025f21716dbdbbe051977c1a6e49dd81b1b;b50d8b8c03c35e1ace202086ceba3586ebd19e2c;835d8ed8c2d77bf04883023f830d37c664fcfcc2;66207fde36162dd0d12b1e1181e62f1d0be3895c
+googleapis/java-storage-nio,1535,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-02-04T18:42:07Z,1,a10a9cdbfa2039c811da67c2960392c07f37c6d5
+googleapis/java-storage-nio,1534,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-02-04T01:17:58Z,1,c0191079472ef1f216ee3620b4c5d85e6f5c81a0
+googleapis/java-storage-nio,1533,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-02-03T22:07:49Z,1,ae28ca2c867bd7b656769c07fdbd6470270dd523
+googleapis/java-storage-nio,1532,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-01-29T02:37:55Z,1,a7f3965e51a8daf96c45cf90250d8a460f353720
+googleapis/java-storage-nio,1531,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-01-28T19:27:30Z,1,c35e56061d23ecf64f8b0941f4d21533c568d9e8
+googleapis/java-storage-nio,1530,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2025-01-28T16:40:30Z,1,ab1a96320495d35ba6ef62416c1630626de8a66c
+googleapis/java-storage-nio,1529,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-01-28T00:27:01Z,1,29d82372859156bd895264c1d1146ace8a86bffb
+googleapis/java-storage-nio,1528,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-01-28T00:26:58Z,1,fd5ad6a4bc4b017c3fcf0963444b2fb4d78588b1
+googleapis/java-storage-nio,1527,closed,True,fix-1526,api: storage;size: s,2025-01-27T22:20:26Z,1,eae43e580ad04debaa0c34f953590c6ba52bad39
+googleapis/java-storage-nio,1525,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2025-01-15T21:06:53Z,1,6d22dc7c8bb03d616f1167ca703be4c8ec634101
+googleapis/java-storage-nio,1524,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2025-01-09T04:13:33Z,1,22508fccd6f0c3f60064c83189684b62bc2a3c89
+googleapis/java-storage-nio,1523,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2025-01-08T23:31:57Z,1,b68927a22d4098d9983020334530647c66c2b6c6
+googleapis/java-storage-nio,1522,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2025-01-08T21:38:00Z,1,8e6b3257c8d5ad68e9173eb0565a3df030a74767
+googleapis/java-storage-nio,1521,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2025-01-08T19:29:39Z,1,68fdbaf01a999f01ede769203d8b7ecb83eab0ad
+googleapis/java-storage-nio,1520,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-12-17T16:48:18Z,1,e0ca95d3fe8d17fa83f05b7b6b0bf94ab0488f5f
+googleapis/java-storage-nio,1519,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2024-12-17T01:48:22Z,1,85ba7d73cb75748f6bee7a843a9b97feacdfe60c
+googleapis/java-storage-nio,1518,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-12-16T17:39:27Z,1,6757dc45aba1b1e840e78f98fa3223c013c2bd97
+googleapis/java-storage-nio,1517,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-12-13T08:48:28Z,1,9270e3c03b417752202d069bc84c4b6274fc63f2
+googleapis/java-storage-nio,1516,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-12-13T03:19:43Z,1,81bddb7f0537f0132c185631e7c6a002ee1c12a5
+googleapis/java-storage-nio,1515,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-12-13T01:47:26Z,1,cf445ab0a932c7f5a1afe18a381f2bd5f472d6da
+googleapis/java-storage-nio,1514,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: s,2024-12-13T01:46:25Z,2,e9f42c2a3c3ac2a3db059db99dd6067257bdda0e;49d42817ebe6e0921b0b227e6c0fb03fa4207207
+googleapis/java-storage-nio,1513,closed,False,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-12-12T20:13:37Z,1,d4766b1ac62b2b7523f0f503843bcce92df82b26
+googleapis/java-storage-nio,1512,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-12-11T11:01:13Z,1,a14bc41d363faea196b0ce21d9e8b7287866ef47
+googleapis/java-storage-nio,1511,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-12-04T20:50:46Z,1,17da00a3bb19cc6d3fa2b44fc71e3496b81ca524
+googleapis/java-storage-nio,1510,closed,True,suztomo-patch-1,api: storage;size: xs,2024-11-28T05:37:13Z,1,4ba9ac7577578d299ccf41c83a56950d003d20d7
+googleapis/java-storage-nio,1509,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-11-20T21:56:32Z,1,c702078ab38739043ad16a44c67098ae1aa13f03
+googleapis/java-storage-nio,1508,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-11-19T23:44:43Z,1,a66dea50eb98299c8244230254b298662996e9e0
+googleapis/java-storage-nio,1507,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-11-19T18:14:37Z,1,559f652854e0bfed9fbe9527d0319e5b6c1c3804
+googleapis/java-storage-nio,1506,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-11-19T15:37:44Z,1,26e9b95a805722c242da0106b43bdaee58743f3f
+googleapis/java-storage-nio,1505,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-11-19T03:20:20Z,1,46be0721136eb206e2b1c6592b4741e7789293bb
+googleapis/java-storage-nio,1504,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-11-15T04:49:05Z,1,df163a4f58491dcfe54db5dee5c51eb2a4aff707
+googleapis/java-storage-nio,1502,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-10-31T22:55:42Z,1,5c87d95e0fdb696ac7ff1686ade51b39918470fb
+googleapis/java-storage-nio,1500,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-10-29T21:58:03Z,1,135ff768c727500ba5e617133b639315887ed6a6
+googleapis/java-storage-nio,1499,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-10-29T19:35:12Z,1,544f25bf692c12aaac293dc1bbe21d37c196cd6d
+googleapis/java-storage-nio,1498,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-10-26T00:37:12Z,1,76ca042465f987adcbbe877f93cba4382008c062
+googleapis/java-storage-nio,1497,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-10-25T22:27:40Z,1,59878b9639d66226a2aa065c25e3d5be51ecdd87
+googleapis/java-storage-nio,1495,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-10-23T21:04:21Z,1,02e1a87a437f49584f5503c81250022e10de7427
+googleapis/java-storage-nio,1494,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-10-23T20:49:44Z,1,58b486f66b0a305567fff63e3acde2f3311340eb
+googleapis/java-storage-nio,1493,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-10-23T19:59:04Z,1,361345f5ae950451413858139eafba248ba231b4
+googleapis/java-storage-nio,1492,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-10-15T16:33:17Z,1,3441ad147951eb9d68fe69a15be38572bd40ead0
+googleapis/java-storage-nio,1491,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-10-13T10:45:21Z,1,9ffa170c41843ed385d48c5a6cc3e1c5b3a1fa66
+googleapis/java-storage-nio,1490,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-10-09T21:12:11Z,1,0c4de016efaabe94572d50ce5b0b0e7aa5b87f65
+googleapis/java-storage-nio,1489,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-10-09T18:04:57Z,1,c932dbe0f126c794cabf67f221777befce39e9a5
+googleapis/java-storage-nio,1488,closed,False,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-10-08T22:07:23Z,1,0bee563cdc0a871da79a43b848e38bb0fd7986fa
+googleapis/java-storage-nio,1487,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-10-08T19:45:42Z,1,a83a2026e7d78445ec0503b7d90c71e38074327c
+googleapis/java-storage-nio,1486,closed,True,renovate/org.ow2.asm-asm-commons-9.x,api: storage;size: xs,2024-10-06T12:02:19Z,1,00569af4e22cc9f2b3d67cebd8ec17974e2dd499
+googleapis/java-storage-nio,1485,closed,True,renovate/org.ow2.asm-asm-9.x,api: storage;size: xs,2024-10-06T12:02:18Z,1,7893c84a3a06ac31519d122e90594a38d6736238
+googleapis/java-storage-nio,1484,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-10-05T01:34:57Z,2,31f41cf20c658817d0ade9742fff6466bf7fc7f7;d39de67028f418bef5ea7e72c96e614ee6a70d70
+googleapis/java-storage-nio,1483,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-10-03T15:57:55Z,1,84139ffe8bf3d744845617725c6c815301f076f5
+googleapis/java-storage-nio,1482,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-10-02T00:12:15Z,1,a4fdf8e38e9c78ae62f20b61842e142710089b2c
+googleapis/java-storage-nio,1481,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-10-01T20:43:50Z,1,4a9cded4b64c0a6dcaa9fa2ca2207c917e473d2d
+googleapis/java-storage-nio,1480,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-09-30T22:05:52Z,1,0327bed6c6d6f37430fd84b17c741d7eb9ad2574
+googleapis/java-storage-nio,1479,closed,True,fix-sample-check,api: storage;samples;size: xs,2024-09-30T19:50:10Z,1,60d26671591e380a0cfbaffaf84ec1e2697437bc
+googleapis/java-storage-nio,1478,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-09-29T09:03:32Z,1,1a1cd25d2f4e800b4b2266569519dbc4edafadcc
+googleapis/java-storage-nio,1477,closed,True,renovate/ubuntu-24.x,api: storage;size: xs,2024-09-26T22:56:57Z,1,6aad990a490b8aa0a1210a56306689ac87f0b75a
+googleapis/java-storage-nio,1476,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-09-26T22:56:52Z,1,513fd0a69cd5abc5c0f4645ed8904d4eb22ddde3
+googleapis/java-storage-nio,1475,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2024-09-23T21:20:51Z,1,a7627a0165f2367e7e16fcdffd90d39468a77be1
+googleapis/java-storage-nio,1474,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-09-23T20:25:38Z,1,32e1c5cf39331ff5f147b1ca055e03913fbf7cda
+googleapis/java-storage-nio,1473,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-09-21T11:20:32Z,1,c4e8e85c94d5585570f4154cffb2fb0674f3a212
+googleapis/java-storage-nio,1472,closed,True,renovate/com.google.cloud.samples-shared-configuration-1.x,api: storage;samples;size: xs,2024-09-18T22:27:28Z,1,b71b8ed9235eec1723e5e103ed02d4226739bd40
+googleapis/java-storage-nio,1471,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-09-17T22:51:33Z,1,4c56e72157cbda67dbb77cfab3421d31dfc16251
+googleapis/java-storage-nio,1470,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-09-17T19:47:49Z,1,92bfb0a0144be4d065cd45d0ad98ae17fb3eb204
+googleapis/java-storage-nio,1469,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-09-17T15:55:09Z,1,db83b18c0be33b3eaa71277a7236c37e8ac20d9c
+googleapis/java-storage-nio,1468,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-09-16T22:10:18Z,1,97365c23438c949a2f0673f482808ef0a6aa4752
+googleapis/java-storage-nio,1467,closed,True,chore/disable-owlbot,api: storage;size: l,2024-09-11T17:15:04Z,2,db12777d11fdfae56df68b656f65173a11c8fde3;9a66a334c70854b4ac361a9be927c0da22444c51
+googleapis/java-storage-nio,1466,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-09-10T01:12:18Z,1,cfccad602bed8ce872448f8d61f8905e18863c9c
+googleapis/java-storage-nio,1465,closed,True,minimize-initialize-at-buildtime,api: storage;size: m,2024-09-09T00:57:04Z,6,50ca4bcaf30e74074ec948edc752657976e6df19;65f34845702ef4d910322c98b0c366ec04379c6f;9a713d674ea584424f419b41fa7f1cfe47cebadf;4ebd16a6e6e9328caefe2805a6d32e719d2bfbe4;5660854a5713476a898e079b6a387c64e4784995;fb97392175df96f44b1f1a0c0e6cf184bb913000
+googleapis/java-storage-nio,1462,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-08-28T01:08:10Z,1,e019dbcd7c677b544d9dad63ee88dba1fd950725
+googleapis/java-storage-nio,1461,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-08-26T20:44:11Z,1,47b1f84aa3d1882a1512c6ed25bca316350169eb
+googleapis/java-storage-nio,1460,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-08-25T11:12:09Z,1,8dae0fdf56fea0d0bc7cf57cd85b9fa1f70de11b
+googleapis/java-storage-nio,1459,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-08-22T01:55:14Z,1,c52699f60d914838e9f62bad1ddea07fde0bb991
+googleapis/java-storage-nio,1458,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-08-21T21:11:31Z,1,ddb72a077ad65e4c79d1459dc41bd09728c8b32b
+googleapis/java-storage-nio,1457,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-08-19T21:49:45Z,1,dc084729156779b275548968ed44208db7a48989
+googleapis/java-storage-nio,1456,closed,True,renovate/org.apache.maven.plugins-maven-deploy-plugin-3.x,api: storage;size: xs,2024-08-19T14:59:39Z,1,bc8606e2a9b56e415708707e80878b6a7be9ded1
+googleapis/java-storage-nio,1455,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2024-08-17T01:55:26Z,1,371956c01f7fa57faab2dc31affd387d0ef61c38
+googleapis/java-storage-nio,1454,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-08-16T22:50:36Z,1,1e7c78b74d70b6c092ec34668e2a79648ddc8b81
+googleapis/java-storage-nio,1453,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-08-13T23:01:50Z,1,c7bf4811f20612075d91cbd856651dddc3b21f99
+googleapis/java-storage-nio,1452,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-08-13T16:21:00Z,1,c5fc2d55fea6b03b6a0f505908bbf67b20dbcf74
+googleapis/java-storage-nio,1451,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-08-13T12:56:25Z,1,412dea270fda39fbe4f3e1ce190146a83c337129
+googleapis/java-storage-nio,1450,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-08-13T12:56:23Z,1,ac1f692cd80a363b35e7f72521e65fcb82d1dcad
+googleapis/java-storage-nio,1449,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-08-08T15:10:27Z,1,5af94b97bee7a906dfa8a70d030200a9f36cc4d2
+googleapis/java-storage-nio,1448,closed,False,test-graal-21,api: storage;size: m,2024-08-08T02:26:35Z,22,7ab65333e26724e275d4cf09195fc6cdf78529e5;265eaa93b2f610464daf788af1919a06f057aafa;f79157ecd4a6d96c6efa54e9ba633eb9a4e66fb1;cb907c4f4995760f13c6b4edfad6e9ef4d173987;e3e979007493c93744357919fea616e942cf8212;8fcfc7e17f8fda603a8c277e4aa2d4782a0edbc7;452fd2e4665859b2e06775a6e757f22607b51331;c3f359116d37f9f115adc46c0992cb5321c76d42;649940594bc45d72b3e3122d89a69b9d43d5d388;dbdc8eeacb23901407a53c5a05ca1d2001867056;398781821c8d26a1185e967b2f7e5fb7c05b2cb4;944a3e21ff221bb8f7788d4ced0f821126fa91cd;00f2809d5b13b0ee9a654daf3210c0a3fa8fa7b2;52f3454ab88d2194105c7af0c61324f70a7f40e3;c135238a8f582eba14f544c41bb617a3c78be658;615abe66002163a4620ff1f66a5a51b02a32e6f6;eb6b7e6bed306173a84d452714c3f442f9753e76;f947fee7fcf9311a793efabc78ff5d3f8d6d4738;1af03387938393ab57d272b5d4db0dd5c8aa1e51;7dd791e0f0630899a0f26ed8d71c90c1af13a745;5a9feb1a1d8192573c032fc5986242d84bc8a66c;1169fbbece01695ae528c5ff5ffed6f3cb17b6a0
+googleapis/java-storage-nio,1446,closed,False,fix-graal,api: storage;size: xs,2024-08-06T15:56:08Z,4,24ded2ec0282cd0d4ca6cda5b5d60268cb9ba8de;5142a08ff2cbd846488ae6facb43c436c157eba3;0e5b2159790de04815ff7057380bab843097782f;1c5340ddd6ef51539aa79d97ae89ab8fdfc04b01
+googleapis/java-storage-nio,1445,closed,False,sydney-munro-patch-3,api: storage;size: s,2024-08-05T20:58:04Z,12,033f0371809f74ff7daa5ae4590814d0a13ec0ab;92a98ff202b9d66701bf3c71fbfdea0bf6cc379c;a911bb2e800c2aa2146c0e8e6b2242a3155fe1db;d6c959ccf6c47b95af090f273a7e66aef470eeb1;1e9111b8f99efd37ce4e5281ffe0955f921ff236;afc18e80c8574ab17085a3ed30a00db757eb9bea;eda98c2b8f792aed3da6dbeaef110093ae05a7c9;2ec01aa282eda02275cb02fe8da3afd974feb52c;b4b56fa286f6920064d8225a9a6673dcf55450ae;f34a7b602b4906363e1be3597e25e177a1afb771;8e0f008c65be7e322b514b94bbb41b7ed1acd192;08d1c42cbebc44001678c288b5dbfc95386304e6
+googleapis/java-storage-nio,1444,closed,False,sydney-munro-patch-2,api: storage;size: xs,2024-08-05T20:32:13Z,1,5348ed3044323c453e2c854f485a6f1ac17d2b33
+googleapis/java-storage-nio,1443,closed,False,sydney-munro-patch-1,api: storage;size: xs,2024-08-05T17:04:27Z,1,26e53542e32f856e43efb344330029573f988a37
+googleapis/java-storage-nio,1442,closed,False,renovate/org.mockito-mockito-core-5.x,api: storage;size: xs,2024-08-01T16:40:53Z,1,7334846d9a646595f91c7c8251c528361cdc0484
+googleapis/java-storage-nio,1441,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-08-01T16:21:40Z,1,328356430d9c9916d47304dd76283e04b4d8a62e
+googleapis/java-storage-nio,1440,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: s,2024-07-26T01:13:39Z,1,d0923d30778fa4a1c0cc1e2bbbcef518dd871938
+googleapis/java-storage-nio,1439,closed,True,nio-bom,api: storage;size: m,2024-07-24T15:28:58Z,2,14c889f645f1af0374c1248bdb5ec68ca7581ee2;75bc05364eb42de24ff1e63cab2548afa317bec8
+googleapis/java-storage-nio,1438,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-07-11T09:59:17Z,1,63d490a55bf6934bab8a4ee822326259065e5776
+googleapis/java-storage-nio,1437,closed,True,release-please--branches--main,api: storage;autorelease: published;autorelease: failed;size: s,2024-07-09T21:10:56Z,1,3e455e09768c8a6ca5ea825602584165cd1d6497
+googleapis/java-storage-nio,1436,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-07-08T19:53:00Z,1,16cb0e54beed00c855d6ed0b2eb6b130003f536a
+googleapis/java-storage-nio,1435,closed,False,retain-content-type-on-copy,api: storage;size: s,2024-07-05T18:33:48Z,1,23f776c78a2c79d22d98138912d075d24bd4bca6
+googleapis/java-storage-nio,1433,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-07-02T09:40:40Z,1,16c6bf4f98b47972d39f948f4f5464f76196d595
+googleapis/java-storage-nio,1432,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-06-27T21:54:30Z,1,fe22046acf5166adf613fa8c0377c829fbf02d76
+googleapis/java-storage-nio,1431,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-06-27T18:43:50Z,1,8bf8710214b5cec69d1326d35f740e5f04fa7a6c
+googleapis/java-storage-nio,1430,closed,True,renovate/com.google.truth-truth-1.x,api: storage;size: xs,2024-06-27T15:36:28Z,1,3a1dffbc940ae837665b041cac72adddca420d84
+googleapis/java-storage-nio,1429,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-06-27T08:05:21Z,1,a79fc273001c15f65bca9d31206bac3be8baf2a1
+googleapis/java-storage-nio,1428,closed,False,test_protobuf_upgrade,api: storage;size: m,2024-06-25T21:27:20Z,5,1bce1f303a1827c7e7129cb1082e735c0c43b1bf;ca6b62022ce37406b97c98efaadc4103b84282cd;2d64a20ce935ac1d38bdb376a42d3c102cf0f633;537eece1b11f13ade2e5f20a5675ce8857d6a7ce;ec8f655bd17f550821289b170c781865f3954637
+googleapis/java-storage-nio,1427,closed,True,fix-1424,api: storage;owlbot:ignore;size: s,2024-06-25T16:13:27Z,2,a645997839b7974d50e74ad2f4a8ab065c8478a3;b9b15a2dfacfb6241df60eda37c8f77745b24d51
+googleapis/java-storage-nio,1426,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: xs,2024-06-25T15:30:09Z,1,4a16d03c863fa4ebcc967d02cde5f7b852834486
+googleapis/java-storage-nio,1425,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-06-25T09:37:06Z,1,1d936d70b7c1705b9b966a9fffd912c7ee9450cd
+googleapis/java-storage-nio,1423,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-06-18T23:24:51Z,1,0912e4b005a1dcfa0b2b1ce1ea40bd32b5f62ffe
+googleapis/java-storage-nio,1422,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-06-17T17:13:05Z,1,2f83895d0a8fbdaebb1f853eed087a2891e57b90
+googleapis/java-storage-nio,1421,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;owlbot:run;size: xs,2024-06-13T01:24:24Z,1,8a2d3fe28b06a3fda900bfe26354abcbd7634a89
+googleapis/java-storage-nio,1420,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;owlbot:run;size: xs,2024-06-12T03:19:45Z,1,e901f8c539f0611b5be4537fcd28468b2d7f673a
+googleapis/java-storage-nio,1419,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-06-11T23:57:38Z,1,cabeb8f77ed77452b94e956468ef3f381eed6eb5
+googleapis/java-storage-nio,1418,closed,False,diagnose_pr_1414,api: storage;size: m,2024-06-11T02:32:12Z,4,87dbbc58f07a937044c5aec7e1eed05f82241a25;bb382f895eca30667587ee05ae0cd7064d9a8a46;839843a985e59d2d2a22c01e4ac86919899e2430;30f9e756a15dac1fb9154f9140636bc8f02e7281
+googleapis/java-storage-nio,1417,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-06-07T01:41:22Z,1,6cc76fc96d4d57577fee017bd52621d2a4049cb4
+googleapis/java-storage-nio,1416,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-06-06T22:09:17Z,1,e4a0dc1a0ad370bfd4531edd285a10c4b1cc12a9
+googleapis/java-storage-nio,1415,closed,True,owl-bot-update-lock-72f0d373307d128b2cb720c5cb4d90b31f0e86529dd138c632710ae0c69efae3,api: storage;owl-bot-update-lock;size: s,2024-06-05T18:36:42Z,1,3c3d4e2e0e82e58bacabf1222f0354cf474c4ff0
+googleapis/java-storage-nio,1414,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: xs,2024-06-01T06:44:09Z,2,87dbbc58f07a937044c5aec7e1eed05f82241a25;9c8451edefc82377c017e6f5b5f5d729a8416a61
+googleapis/java-storage-nio,1413,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2024-05-31T22:22:15Z,1,49f7b835012c7c320c9932b4c07dc94a7e23e256
+googleapis/java-storage-nio,1412,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-05-29T15:39:21Z,1,0135c82caa5fac1b5a5769a5d3c1f591fd86eb38
+googleapis/java-storage-nio,1411,closed,False,main,api: storage;size: l,2024-05-28T15:09:16Z,13,0893bcb9e6d035505fa55545732d3a483a3f19e3;3abd16cbdd7a3f02aa04300ad127a8e8c75803cf;bf32a8e21154a0d3bc0a7f9ad1c86958bed64977;1f860c626ff77401396a8443f7e5159ecfe0d1b4;cecedaf48f55e902d39d8657d092d73889ad5b6d;60cc44fdd7af0581e723eb6fac97bfded2756377;4922d8312c373cf1b4f1cc2aaf817993691e0f8e;151873a610e55f02c583d58615a04c4a2c4d98f7;869e660bfec290146005d1b269af60c2345b3018;15e6a55557011155b05a8c9fc3e4ab3ef5750a1b;45d05f1b4fe7837194f126e951dbfd39532278ab;291786395977df53c8f818bb0b1e245490a32859;b6a906213d9248de382d5aff5695cc1396f75921
+googleapis/java-storage-nio,1410,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-05-28T12:21:05Z,1,673459e6db5c83360c6dc014aef39abdb7fc15b5
+googleapis/java-storage-nio,1409,closed,True,renovate/org.sonatype.plugins-nexus-staging-maven-plugin-1.x,api: storage;size: xs,2024-05-27T19:13:09Z,1,575da0067a2db285074d769461d1baf7189aba86
+googleapis/java-storage-nio,1408,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-05-23T19:25:54Z,1,c055b63a18e5d05c00c626e4120ab8950891469b
+googleapis/java-storage-nio,1407,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-05-23T15:22:48Z,1,0e10428fd000c007c746dade08864196a7cfc827
+googleapis/java-storage-nio,1406,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-05-23T00:14:13Z,1,2dec01309b39b9364dfffe5349018f3ccc1aa5f4
+googleapis/java-storage-nio,1405,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-05-22T19:51:26Z,1,e2e34da03d00f4a6844d1a394386241355ba85f3
+googleapis/java-storage-nio,1404,closed,True,renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x,api: storage;size: xs,2024-05-19T23:52:51Z,1,14e37dd2e0f342dec6a2c8bb695f1f67658623c2
+googleapis/java-storage-nio,1403,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: xs,2024-05-16T19:21:47Z,1,f74181d5a5aaf97175521dba530a42f3fd4df659
+googleapis/java-storage-nio,1402,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-05-10T00:37:08Z,1,23c762cf8e6e9c480388e0e3b945ebac60d6721c
+googleapis/java-storage-nio,1401,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-05-09T21:17:22Z,1,3083e92dbe7ccccb86533202659e36d4dbd635f0
+googleapis/java-storage-nio,1400,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-05-09T17:54:15Z,1,a3998522e5281897424a0f76824bef706f32c6d6
+googleapis/java-storage-nio,1399,closed,True,owl-bot-update-lock-68ba5f5164a4b55529d358bb262feaa000536a0c62980727dd05a91bbb47ea5e,api: storage;owl-bot-update-lock;size: s,2024-05-09T16:36:10Z,1,366e6c5fbff7685d5d2cfd62899cdf7e06b75fc6
+googleapis/java-storage-nio,1398,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-05-09T16:14:26Z,1,d5ef68cdc92c6976f22177dbb430d6afbffadd23
+googleapis/java-storage-nio,1397,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-05-09T16:13:31Z,1,0d8fb260b2a5d3be8f6aeebf64a60020b8a943d4
+googleapis/java-storage-nio,1396,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: xs,2024-05-03T00:57:16Z,1,a35ac77aab58c35b4ed04e253938fda31187841e
+googleapis/java-storage-nio,1395,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2024-05-02T16:05:43Z,1,4a8f7cdaddf1adf3485e1932400c72cf3561a5c5
+googleapis/java-storage-nio,1394,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-04-30T16:31:52Z,1,e8432e1973ce1a9ca3f5e0af78d172722248cd2e
+googleapis/java-storage-nio,1393,closed,True,renovate/org.apache.maven.plugins-maven-deploy-plugin-3.x,api: storage;size: xs,2024-04-29T08:05:02Z,1,a8674cfd33f0e0b5ea7f87341f309c3a322f53bb
+googleapis/java-storage-nio,1392,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-04-19T21:56:36Z,1,389d41617407f48baced1181a87776ddfaf93918
+googleapis/java-storage-nio,1391,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-04-19T19:17:44Z,1,e575b8d178f01e38587a0be3a8a6ea846aad6695
+googleapis/java-storage-nio,1389,closed,True,revert-shade,api: storage;owlbot:ignore;size: xs,2024-04-19T18:19:47Z,1,57ba95608fcdb5817e4cdc16722102d65b2ff7d8
+googleapis/java-storage-nio,1388,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-04-19T17:28:30Z,1,11c2defae674a6882bc49a2d9ce7c814467e536f
+googleapis/java-storage-nio,1387,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-04-19T11:17:59Z,1,1a90e3eed02480b1aa9746b6874d5a4adbddbbdd
+googleapis/java-storage-nio,1386,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: xs,2024-04-18T23:05:40Z,1,6b85e7e3d65e4c5fdac8fb65ae04f8051426ff19
+googleapis/java-storage-nio,1385,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-03-29T04:09:45Z,1,60a4e897fabc5ec35ac6a1c085bffbd6207cf6a8
+googleapis/java-storage-nio,1384,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-03-29T00:45:00Z,1,138749bf659daa43220cf23a4d43aff2af7ecde9
+googleapis/java-storage-nio,1383,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-03-28T21:07:02Z,1,4d7433ea81390a17acdca488b8d4708fea4e037d
+googleapis/java-storage-nio,1382,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-03-28T17:12:06Z,1,6364166851574cce185518955a9410b60a775952
+googleapis/java-storage-nio,1381,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-03-28T15:24:43Z,1,c74d43fe9a898fa3e71db54113ccad389ba5e84e
+googleapis/java-storage-nio,1380,closed,True,chore/add-unmanaged-dependency-check,api: storage;size: s,2024-03-25T14:56:02Z,2,ac82b5ee42965265906ba9e9940746092d82eed6;a3bc9933660026e3d51f69ee52fdcc7d9cc3d1bb
+googleapis/java-storage-nio,1379,closed,True,renovate/org.ow2.asm-asm-commons-9.x,api: storage;size: xs,2024-03-23T19:38:39Z,1,1796915a50f9bd2446d99b633df419e6ac357a2c
+googleapis/java-storage-nio,1378,closed,True,renovate/org.ow2.asm-asm-9.x,api: storage;size: xs,2024-03-23T19:38:37Z,1,a4ac7b632808a22b0910cc72da98e05aec7f9d36
+googleapis/java-storage-nio,1377,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: s,2024-03-16T02:06:20Z,4,d32690db159efc97d81786d46651b5b916ca0136;6cb44d10e54b14fb416c0257c85af496f0373c9b;2127d75aa4ab12d3b65f853c83a46bd760a6e437;5baead1c1afb98f5ff257a38607b075f3f7f5552
+googleapis/java-storage-nio,1376,closed,False,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: xs,2024-03-15T22:49:05Z,1,5a47ca2d8274cfefc87cfdf0f7c2246aef6898e1
+googleapis/java-storage-nio,1375,closed,True,renovate/com.google.guava-guava-33.x,api: storage;size: xs,2024-03-13T22:53:13Z,1,e5a99d20dbb591561d4c5fc3e7d89f912bbe1f36
+googleapis/java-storage-nio,1374,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-03-10T13:26:41Z,2,f9a19ad9a37d99c75882ff6cb2ef99d0df12fb14;3bdf77cff31e9fa06302197c95ba04feaa6aafc1
+googleapis/java-storage-nio,1373,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-03-08T01:57:55Z,1,a843ad7f615b13816c15820e37bb019f1bd25697
+googleapis/java-storage-nio,1372,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-03-05T22:52:43Z,1,dea14d3124c1ed0bd2f30a6e90bde6b7405fe6d4
+googleapis/java-storage-nio,1371,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-03-05T19:27:41Z,1,b36b5519fc029d581efa2faa9b1098c4cee637c6
+googleapis/java-storage-nio,1370,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-03-05T17:57:16Z,1,a4bd4d5980370bcccc77ba1fce4e846be7f861d1
+googleapis/java-storage-nio,1369,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-03-05T16:48:01Z,1,a2bade6069ac4d3acee5a5e7c8f0e5de7ea2f775
+googleapis/java-storage-nio,1368,closed,True,shared-deps-placeholder,api: storage;size: xs,2024-03-04T15:07:59Z,1,ecca3a226a02d4262310d0fa51a78b375e0ac1b3
+googleapis/java-storage-nio,1367,closed,True,renovate/com.google.cloud-sdk-platform-java-config-3.x,api: storage;size: xs,2024-03-01T02:25:50Z,1,f3bdc1f221e3b6b093a475de981f676cabd1cdb2
+googleapis/java-storage-nio,1366,closed,False,renovate/com.google.cloud-google-cloud-shared-dependencies-3.x,api: storage;size: xs,2024-03-01T02:25:47Z,1,ab3c42e210f6852ba6a50e0b3f2a08ccd0cc9be6
+googleapis/java-storage-nio,1365,closed,True,renovate/com.google.truth-truth-1.x,api: storage;size: xs,2024-02-29T23:28:25Z,1,73aecc6ae3a1c0874898e83a10aadfb6ec7a4fcd
+googleapis/java-storage-nio,1364,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-02-21T22:49:07Z,1,5522bd386e722bd72ddf82629d333c6ebc38ce54
+googleapis/java-storage-nio,1363,closed,True,renovate/org.apache.maven.plugins-maven-shade-plugin-3.x,api: storage;size: xs,2024-02-20T21:11:02Z,1,1f9104eb957c88c0002833b3ec4b7d47d4ec50de
+googleapis/java-storage-nio,1362,closed,True,renovate/com.google.truth-truth-1.x,api: storage;size: xs,2024-02-16T18:50:56Z,1,58100f88923511452af1a06fd8fb767757fb637d
+googleapis/java-storage-nio,1361,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-02-15T00:24:19Z,1,b981d2ba6dd4fedefb064746b4ba981471cdf98b
+googleapis/java-storage-nio,1360,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-02-14T21:06:44Z,1,f0515792ca1727afdea8d35ee33bcfea0ed83811
+googleapis/java-storage-nio,1359,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-02-14T20:34:40Z,1,2dfe8e482a796b06f4a46a73cf0209f4a6a5c681
+googleapis/java-storage-nio,1358,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-02-14T19:05:27Z,1,35f22d4154de4feb1e9ebd1109c8270995d81c87
+googleapis/java-storage-nio,1357,closed,True,atomic-graalvm-updates,api: storage;size: s,2024-02-14T16:12:25Z,4,cda477a1ee445f72c0b06d48fb81d83efa9139c4;6d77874ab43dfb2a131bb2b40c3acef5e343d5c9;09cfc9454cea25837c53f774fedfc60a53bb040f;f17c2cde6c4758375eb16d98957fd753e8a25048
+googleapis/java-storage-nio,1356,closed,True,renovate/com.google.cloud-google-cloud-shared-dependencies-3.x,api: storage;size: xs,2024-02-14T01:59:21Z,1,315645cc331ebe14057abc5a8614c1f4a33e7b8e
+googleapis/java-storage-nio,1355,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-02-12T22:06:32Z,1,472ed549959e3c306acc912a7c71a835d9764430
+googleapis/java-storage-nio,1354,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-02-12T09:51:00Z,1,137598b0b2f937b127e098fd2781fa4be125485d
+googleapis/java-storage-nio,1353,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-02-08T23:02:17Z,1,c593ba7f7599840c0b127d90f5de478759b1534d
+googleapis/java-storage-nio,1352,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-02-08T19:26:42Z,1,98e45caf260275dbf82cd6187e6b1f2c034139b2
+googleapis/java-storage-nio,1351,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-02-08T19:08:32Z,1,8358dcc7e959a15c032923cd4746fb0234a64669
+googleapis/java-storage-nio,1350,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-02-08T13:59:26Z,1,832d27922e86669e3aafbc320056d0eb9d8b9e2c
+googleapis/java-storage-nio,1349,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-02-08T00:45:41Z,1,a2ca2381dcb747725e04d5b06963729087ec9ca5
+googleapis/java-storage-nio,1347,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-02-04T12:54:05Z,1,97fffa0afb9715957f5d7739b681e4cbcfee061a
+googleapis/java-storage-nio,1346,closed,True,renovate/com.google.truth-truth-1.x,api: storage;size: xs,2024-02-02T23:08:37Z,1,da0db25bd8a3885c280f739e8f41db0ac5f03f40
+googleapis/java-storage-nio,1345,closed,True,renovate/com.google.cloud-google-cloud-shared-dependencies-3.x,api: storage;size: xs,2024-02-01T04:38:33Z,1,0148abd86b30367cdd88ac3e537599c8e2044788
+googleapis/java-storage-nio,1344,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-01-29T20:34:50Z,1,e02a71cfb397e9a7238aa661857eaab0f942eb2f
+googleapis/java-storage-nio,1343,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-01-25T18:41:23Z,1,eff0e2d4cc2214dea0d9a2c53f785057a8670b9f
+googleapis/java-storage-nio,1342,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-01-25T17:42:16Z,1,115ccc8cb50b403010965c62f8b9d8c4da84953b
+googleapis/java-storage-nio,1341,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-01-25T04:50:24Z,1,b0206c05bee0c879394a9d6f258a0ef10c79654e
+googleapis/java-storage-nio,1340,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-01-25T00:44:23Z,1,c195b18ab144b3c63205c408b7ea94a5657bfeab
+googleapis/java-storage-nio,1339,closed,True,renovate/com.google.cloud-google-cloud-shared-dependencies-3.x,api: storage;size: xs,2024-01-25T00:03:31Z,1,7e6e391d330700ae58b4aa69194d7772bddf0b67
+googleapis/java-storage-nio,1338,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-01-23T21:04:00Z,1,df3e35bf755618418472446a6eeff705b09e3d5f
+googleapis/java-storage-nio,1337,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-01-23T18:44:17Z,1,fe71087e0c9b86fc4f6fa0fedb8451692c7559ad
+googleapis/java-storage-nio,1336,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-01-22T23:47:58Z,1,2f7f22d696e3242e82abf30756534761e9bd7e12
+googleapis/java-storage-nio,1335,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-01-22T19:16:38Z,1,c13d89439ecb4ad7cc32e25652a9dc6674e46049
+googleapis/java-storage-nio,1334,closed,False,renovate/actions-setup-node-4.x,api: storage;size: u,2024-01-22T14:44:29Z,2,4843c6afe4d7cd516d8dcd4a2c41c97e0fe9e157;ff49135d47bb41658ee2034d749776f9b59f787a
+googleapis/java-storage-nio,1333,closed,True,owl-bot-update-lock-a6aa751984f1e905c3ae5a3aac78fc7b68210626ce91487dc7ff4f0a06f010cc,api: storage;owl-bot-update-lock;size: s,2024-01-22T14:19:05Z,1,82b76b4666fb7369b72bde33d0d03e0611ace410
+googleapis/java-storage-nio,1332,closed,True,renovate/com.google.truth-truth-1.x,api: storage;size: xs,2024-01-19T22:08:22Z,1,fd58d6cfc8c216d12f9c19854b6bfbaecf58ff02
+googleapis/java-storage-nio,1331,closed,True,renovate/com.google.cloud-google-cloud-shared-dependencies-3.x,api: storage;size: xs,2024-01-19T08:01:03Z,1,36fd11d855a26ebc3b6b0407dfa04e2560492eec
+googleapis/java-storage-nio,1330,closed,True,renovate/com.google.cloud-libraries-bom-26.x,api: storage;size: xs,2024-01-17T00:02:57Z,1,582866910fd0c9c1b79f157e14b049aff5a4d0a7
+googleapis/java-storage-nio,1329,closed,True,renovate/com.google.cloud-google-cloud-nio-0.x,api: storage;size: xs,2024-01-11T23:10:26Z,1,95f785caa884c687c4094cf38f69cd2dc2b0d4d3
+googleapis/java-storage-nio,1328,closed,True,release-please--branches--main,api: storage;size: s;autorelease: snapshot,2024-01-11T19:24:53Z,1,a5ee7fe92e7d21f4fadd83fa3753062175399b56
+googleapis/java-storage-nio,1327,closed,True,release-please--branches--main,api: storage;autorelease: published;size: s,2024-01-11T18:36:47Z,1,eaf5af5a3bd5ce21ca7f79ce48d7ab36264f77f2
+googleapis/java-storage-nio,1326,closed,True,renovate/com.google.cloud-google-cloud-storage-2.x,api: storage;size: xs,2024-01-10T04:50:00Z,1,221810dfae76240ed8d8bb91f4536b7252e44499
+googleapis/java-storage-nio,1325,closed,True,renovate/com.google.apis-google-api-services-storage-1.x,api: storage;size: xs,2024-01-09T19:30:29Z,1,f5853771dc550d9c9b9a48eda828bf51cdcbc944
+googleapis/java-storage-nio,1324,closed,True,renovate/com.google.cloud-google-cloud-shared-dependencies-3.x,api: storage;size: xs,2024-01-05T19:39:25Z,1,850c136264f6a671e3ef5865e5298e46e414f81d

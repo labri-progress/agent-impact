@@ -1,0 +1,16 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+berenddeboer/cdk-rds-sql,51,closed,True,test/db-speedup,,2025-07-09T04:24:11Z,2,74bf337135e5254dc142e840ebdfe284eb6283c5;eee0f7abfeb5cdb89f1fdfda88ba24860eccec1f
+berenddeboer/cdk-rds-sql,49,closed,True,feature/iam-authentication-support,,2025-07-04T16:38:17Z,2,41ca4836ae6bb5e98aa76bfdf96e6297e2e72250;00d7c10cc68525d241860e5024f22aa6f690b741
+berenddeboer/cdk-rds-sql,38,closed,True,feat/set-ssl-by-default,,2024-09-21T01:17:08Z,2,b67946d7990af8ac98d4423a7c6ba8f8ae8bdf81;290469db4f5378bc6512bca2ae872517cc25d6da
+berenddeboer/cdk-rds-sql,37,closed,True,feature/schema-role-issue-36,,2024-09-17T07:51:12Z,4,e22f1fe6f5bf93f24ac2829b5ba32fc8fa66668e;b6a0d3281dc7d23a94b122d82884fb4f43f0cc9f;9c23d068173a04a53212f38b4592071e95279746;e0a2f00104e1b1fb1f441700514ddc2c34e143d0
+berenddeboer/cdk-rds-sql,35,closed,False,main,,2024-09-12T06:34:11Z,4,381a8b9221b8ff7f7ff14f3030f3ef2ca51d9906;c39fb4e385707f1537e3bb292b947f3598bc9e19;f67eb0a8f705b88d618794f5d686734cd8df80a0;e4d83a8f4f98b001203b9a5588a7b0a72fd21d7f
+berenddeboer/cdk-rds-sql,34,closed,True,main,,2024-09-11T11:18:22Z,1,c9186d348883c4c95554baf4f4d3431acea71e2e
+berenddeboer/cdk-rds-sql,31,closed,True,main,,2024-09-10T18:07:29Z,1,bb779dde3d24a77533661cfc7dbddc5aa93fec1b
+berenddeboer/cdk-rds-sql,26,closed,False,feat/add-improvements,,2024-06-22T23:42:14Z,3,73590a99613224a02ad5175be08ebf5ab79ddca1;306027ae52d76faf151a69ef4048c5c6991282ce;7d6b258b2b721084b7cbbd2a57468e9df1273d26
+berenddeboer/cdk-rds-sql,25,closed,True,feat/add-support-rds-postgres-instance,,2024-06-21T22:20:01Z,1,24d6e8cdba3c16b648b501f9af814c340c1acb33
+berenddeboer/cdk-rds-sql,24,closed,True,feat/sql-rollback,,2024-06-13T14:31:09Z,3,d491b6282203f1d99e6b6bf5439ea2f88e016c1e;6d5f04b27688c57082e6b6979cafa8e8ed1f2a2e;7fb5cd4c2c4acb732ed3b32a723773e2311e1a92
+berenddeboer/cdk-rds-sql,23,closed,True,fix/drop-role-with-permissions,,2024-06-12T20:04:53Z,4,0424a3b5b84c0a8f5f865e63a8c50d57358549c9;953ad2855f2f49e77a60faa226708fa73d130243;be696fd159bfc232d42dcc03d434a741d3e7a294;bbe4927dde77f9b92bd1b2a2c89ca4f621ba9215
+berenddeboer/cdk-rds-sql,21,closed,True,fix/circular-dependency,,2024-05-23T17:02:37Z,1,00153d0a9e4051ae67d718d7552e7387ee69c096
+berenddeboer/cdk-rds-sql,19,closed,True,fix/role-no-db,,2024-05-23T15:20:58Z,1,7fa7102a175728e3353f64ad65bec68d1c82977e
+berenddeboer/cdk-rds-sql,17,closed,True,feat/lambda-customization,,2024-05-22T18:17:51Z,3,037d9002388ca63d5307647b62895bcda88a977b;c6dd0d856f08fe8383587d0973e4c56b7821a410;c6c52d22566dad5498f482ab16fc4851b1518e66
+berenddeboer/cdk-rds-sql,15,closed,True,refact/add-logging-for-secret-retrieval,,2024-05-09T17:14:40Z,1,158a25b7cfae305d7ee9b6370590cb12c039f74d

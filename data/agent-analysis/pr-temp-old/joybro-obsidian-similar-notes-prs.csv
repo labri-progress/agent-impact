@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+joybro/obsidian-similar-notes,13,closed,True,fix/store-data-in-plugin-folder,,2025-08-01T05:40:55Z,1,1be9c92b60f5b1fbc1f14be8fba90a832cb85496

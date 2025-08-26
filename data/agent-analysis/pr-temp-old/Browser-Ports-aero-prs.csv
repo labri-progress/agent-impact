@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+Browser-Ports/aero,10,open,False,fix-1,,2024-12-19T01:02:58Z,1,fd0be2310848cb155d33295edf3ca715b4796ad4
+Browser-Ports/aero,9,closed,True,dependabot/npm_and_yarn/src/AeroSandbox/all-deps-371899b2c6,dependencies;javascript,2024-11-05T01:56:17Z,1,79bd144254d7b86155136d4d16b6b2246eccf047
+Browser-Ports/aero,8,closed,True,dependabot/npm_and_yarn/all-deps-0ea6d48451,dependencies;javascript,2024-11-05T01:55:44Z,1,810bb271d7e38a9ad9072eaa851f72ffba79d2db
+Browser-Ports/aero,7,closed,False,dependabot/npm_and_yarn/src/AeroSandbox/all-deps-678b0b8d35,dependencies;javascript,2024-11-01T11:55:06Z,1,b6f12332a510a606235f6b784e39351c25294db8
+Browser-Ports/aero,6,closed,True,dependabot/npm_and_yarn/src/AeroSandbox/oxc-parser/wasm-0.32.0,dependencies;javascript,2024-10-21T07:40:26Z,1,fff9f4a8f65309584e929a5c5aeca7b42b16458e
+Browser-Ports/aero,5,closed,True,dependabot/npm_and_yarn/types/serviceworker-0.0.101,dependencies;javascript,2024-10-21T07:40:05Z,1,98de9d0626ecf5fe9d955f0148a8e18857cf4af3
+Browser-Ports/aero,4,closed,True,dependabot/github_actions/actions/checkout-4,dependencies;github_actions,2024-10-21T07:39:18Z,1,6a4174634ad078f47a39894d510c276c79d4cce5

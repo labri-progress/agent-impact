@@ -1,0 +1,6 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+gindemit/unity-rlottie,36,closed,True,codex/update-github-action-files-to-fix-deprecated-artifact-action,codex,2025-06-08T15:00:23Z,1,a4498c85a3bd25bd3b5461e87135b14db8ee7286
+gindemit/unity-rlottie,35,closed,True,codex/create-project-documentation-for-codex,codex,2025-06-08T14:43:39Z,1,619eea81bda9be000e912bbeb9855535a7fc796f
+gindemit/unity-rlottie,28,open,False,refactor/image_initialize,,2024-03-04T12:19:31Z,2,596e9e3290a667b6ccafb3aea877ef92616e306c;93ec8126334f1fb0002763700fe17c9c907d7def
+gindemit/unity-rlottie,24,open,False,remove-unsafe-dll-dependency,,2024-02-02T00:14:58Z,1,785ac092da293769da54adcac1d1745e6bf1d810
+gindemit/unity-rlottie,23,open,False,monobehaviours-async-update,,2024-02-01T23:26:22Z,1,1c9a77aacf7f335887b6a74bf315566b447da058

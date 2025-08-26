@@ -1,0 +1,6 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+islomar/my-notes,5,open,False,dependabot/npm_and_yarn/oreilly-react-fundamentals-2024/react-vite-project/vite-6.3.4,dependencies;javascript,2025-04-30T18:53:10Z,1,c666c1688772f6448b6486d29fe1007c0e042da1
+islomar/my-notes,4,closed,False,dependabot/npm_and_yarn/oreilly-react-fundamentals-2024/react-vite-project/vite-6.2.6,dependencies;javascript,2025-04-11T15:11:48Z,1,f73ed464b429144459b1e96343a26cf47ba88fe4
+islomar/my-notes,3,open,False,dependabot/npm_and_yarn/oreilly-react-fundamentals-2024/oreilly-react-exercises/8-slideshow/rollup-4.39.0,dependencies;javascript,2025-04-08T09:39:42Z,1,9073f9794d4b2ddaa69f84b6cd47c75a2cb1de50
+islomar/my-notes,2,closed,False,dependabot/npm_and_yarn/oreilly-react-fundamentals-2024/react-vite-project/vite-6.2.5,dependencies;javascript,2025-04-04T15:35:45Z,1,184e711b0d670a9a34082eaaaa5834ec5ab93d75
+islomar/my-notes,1,closed,False,dependabot/npm_and_yarn/oreilly-react-fundamentals-2024/react-vite-project/vite-6.2.4,dependencies;javascript,2025-03-31T18:39:08Z,1,51cc490e8cd72a24e15c47db5e5867950994da15

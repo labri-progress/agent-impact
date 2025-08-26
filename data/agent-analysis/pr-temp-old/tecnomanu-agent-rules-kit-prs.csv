@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+tecnomanu/agent-rules-kit,9,closed,True,codex/revisar-instalacion-de-rules-en-stacks,codex,2025-07-11T15:22:08Z,1,a5d84a2e74a62ed368b00e87e46165d75479a921
+tecnomanu/agent-rules-kit,8,closed,True,codex/revisar-formato-de-globs-en-.md,released;codex,2025-06-16T13:00:11Z,1,0e45d84cbd2c281ad254e885378bf6008f897595
+tecnomanu/agent-rules-kit,7,closed,True,codex/agregar-stack-nodejs-mínimo,released;codex,2025-06-16T12:53:25Z,1,1f4cd4ca45ab6b296b46fba72081770c5a78958a
+tecnomanu/agent-rules-kit,6,closed,True,codex/reparar-reemplazo-de-root-en-documentos,released;codex,2025-06-16T12:36:45Z,1,9a4d750dd2acd6f70b23b08f13e988ac638a5bbf
+tecnomanu/agent-rules-kit,5,closed,True,codex/test-and-adapt-cli-for-rule-installation,released;codex,2025-06-09T20:06:24Z,2,fe0fa6f59c9ea621f871e972710598bc5628e70b;9bf83370a0b2574acd4d053a7f092cbd1a6d928e
+tecnomanu/agent-rules-kit,3,closed,True,fix/generic-service-temp,released,2025-05-29T01:14:30Z,2,2bb0f31ee9b7d2c0390114fa2b4fabc26c6bd5cd;80e103bd851d56edc0e6ebd14557bf7658f28723
+tecnomanu/agent-rules-kit,2,closed,True,feat/add-react-nextjs-versioned-rules,released,2025-05-25T01:16:50Z,3,02e0b418f8271eea996446312fc7aeae7781c75b;5f420b6c287854edb8f6a589af884b557839cf84;d9e47371bd24466ff39381c3190c95014bb3ba2c

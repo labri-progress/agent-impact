@@ -1,0 +1,5 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+whtoo/how_to_implment_pl_in_antlr4,5,closed,True,docs/sync-readme-20240625,,2025-07-23T04:27:50Z,2,278c98a9168adae17e3ea76221140855fb21532d;d1e9907cc3499960c64f89b798485bcfb90006a1
+whtoo/how_to_implment_pl_in_antlr4,4,closed,True,ep19-fixes-phase2.5,,2025-06-20T15:50:09Z,2,848e4deae23df16a3c84b75be4b4042b7d9c0bd1;abd752eb29b5dbf0466cac37c7fc5111cf71a607
+whtoo/how_to_implment_pl_in_antlr4,3,closed,True,ep19-fixes-phase2.5,,2025-06-20T15:05:20Z,1,2a53a507686f07580ebf24bdd760c27fcc25e3d4
+whtoo/how_to_implment_pl_in_antlr4,2,closed,True,fix/ep19-struct-issues,,2025-05-21T05:13:26Z,1,6f717b44dd999adf6fe284ebccfa34be1d9fa37c

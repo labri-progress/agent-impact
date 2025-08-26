@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+DustinDoan315/trading-simulation-app,3,closed,True,cursor/update-database-schema-and-fix-sync-issues-57c8,,2025-07-07T03:30:12Z,5,7bc1d7166b921eb8f4debe52e1290baa790802e7;3ef822521c61b8d7b54014418d9b8a1c38b4a515;a023292963db6f0469cfbeadbead5981a17396a1;a17a3bd2410787d35a1cf8a78f8ee75a1757fea8;2fbb7616b81ef4648d8e1c10ceb4461e9301f82c
+DustinDoan315/trading-simulation-app,2,closed,True,cursor/create-additional-screens-for-ui-flow-3a31,,2025-07-06T11:37:16Z,3,bb353bb4ae540d11694411f45c06a01e6cdd2338;8b18cc6438d1f32063308793c6e955f99caf5cd3;faa61f77d17c4079bde84a497bf42f1180a8740d
+DustinDoan315/trading-simulation-app,1,closed,True,dev,,2025-05-15T06:10:28Z,1,6a188bbf52d10cb12b09b7d0541cba3f3dcb81e9

@@ -1,0 +1,158 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+cloudwalk/hermes-mcp,214,open,False,feat-streamable-http-headers-propagation,,2025-07-28T20:13:57Z,10,9bf78ddb4a1c49a645cf402d3ca7fcaafb57749c;81904bbdd7ea3667be1dba71f199783885ad8897;238f0e954cca1ba355eb5153e3e276f16bb42af1;9d1d76564d24c8fbba0593279b30ffcc7a5b245d;127799066fda28c760f26b201500144787eeccf0;6fc7ff979c30da40f128d0da22c470a198cd99dc;8c85abef165c3aa7cf44b919a9f93a39fc4a69bd;de0c67b2c1f77d364cca809d49a6c13539f9fa9c;116a38ac3c79843b31ed2ee4533c6d9f5eb8bb58;1165de0d2a8946bfa07a1f16fade5015dfdd7ad9
+cloudwalk/hermes-mcp,213,open,False,fix-readme-instructions,,2025-07-26T13:59:47Z,1,9f59d0fc19a822d506c06636e8b17378f810c0ee
+cloudwalk/hermes-mcp,211,open,False,main,,2025-07-26T05:28:40Z,1,5151eca788d3068c496d58fc053b1c34dc214ac6
+cloudwalk/hermes-mcp,206,closed,True,fix/inspect-frame,,2025-07-23T15:14:45Z,2,b7eddf0bf750d1968f1ce95df01f78dfb7bb17b4;1b8b6f63ecef2fff563bcc68fbf9c871bd291a8f
+cloudwalk/hermes-mcp,205,closed,True,fix/transport-protocol-version,,2025-07-23T13:03:32Z,1,5af79bec1a99b4cec5fdf165a54b9a181053a10a
+cloudwalk/hermes-mcp,204,open,False,release-please--branches--main,autorelease: pending,2025-07-23T12:57:52Z,1,480438aeca7a69c6a91b7f7df0ea9fe2512407fc
+cloudwalk/hermes-mcp,203,closed,True,chore/streamable_http-cli,,2025-07-23T12:56:08Z,2,a475969fb0a81a6bf986a651e39c6a55eb2f0664;1d2ae06d035688968417753f10d8e3a7801f585a
+cloudwalk/hermes-mcp,201,open,False,feat/authorization,,2025-07-18T19:35:02Z,5,cc188f46834fcfb3d1a6858a2a50f7e940c67db9;60f31cbae173bf1e64aba70a82935c601d9caef2;26fbfa44f9693b2480dcbf29c1f13c93b99fcfa6;d44bbcc790d59c9cafed7df83aa9d69210ae2f06;1ccdfaf85741552282399120179c949c6ca37a46
+cloudwalk/hermes-mcp,200,closed,False,release-please--branches--main,autorelease: pending,2025-07-18T15:53:59Z,2,17ebd023395c44cf5a1b5d57894d504f7b4bb4bc;d70ec1e3da339fb2cf03b458f4bd34f38b665155
+cloudwalk/hermes-mcp,199,closed,True,feat/better-dsl-for-arrays,,2025-07-18T15:42:48Z,1,ef056893a1d9a63e6f933b46be9a7ff745341c41
+cloudwalk/hermes-mcp,198,closed,True,dependabot/npm_and_yarn/priv/dev/session-manager/npm_and_yarn-1083d179d6,dependencies;javascript,2025-07-18T13:21:32Z,1,223c5953e324ad5b37a7e67422dae13a2eabe75c
+cloudwalk/hermes-mcp,197,closed,True,config/hex-publish,,2025-07-18T13:15:49Z,1,2fd7c18bea2844516b6b78d6413bc2c737c4a5cb
+cloudwalk/hermes-mcp,195,closed,True,feat/tools-resources-links,,2025-07-17T16:19:11Z,2,73009b6835ad16a39c2ecba26f8d3c3b714f8eff;a46ebecec80c41641f62bbab97f41e657c9fcde3
+cloudwalk/hermes-mcp,194,closed,True,feat/tools-output-schema,,2025-07-16T16:27:47Z,4,20ae0c942f77ad07f3164a9cbbe2d0a1d6c2111c;e973db22f7000e469de4afc08e1d93f2e24da517;e56778ac120c38d5a85ca68d83564d66079246ea;21277db25c7ded391e172520646c8d5b021f9a3a
+cloudwalk/hermes-mcp,193,closed,True,feat/resources-templates-list,,2025-07-16T15:33:09Z,2,48d39a8bb1191827aae715c65ca282276b7a1e30;8bdc09a07517fe5e5c5d5e8eec232f6a03330b98
+cloudwalk/hermes-mcp,192,closed,True,config/ci-multi-version,,2025-07-16T13:43:19Z,7,8b0d64c45c003bfbfe047abfcc2d9009b17add78;7eacbecff366d1164bf9c67f664dcccaf9078289;53474b93eb65761d00cb32aae75a3563d206c2c3;7515f5153ea2cf59a86bd1a27023ef71fe10dd6a;448e682b8efa1eef4a1789f91cfb7c1f3b31e919;70ae56dcea619dd844ed4bb68550eacc09dd8b6e;3b245897e505a981311c331552e931ad5f06a567
+cloudwalk/hermes-mcp,191,closed,True,release-please--branches--main,autorelease: tagged,2025-07-16T13:39:21Z,1,fa7a354dd403bb80e70e5000a9a9f89c4ccd9263
+cloudwalk/hermes-mcp,190,closed,True,chore/redact-assigns,,2025-07-16T13:37:52Z,1,5d26522baca0058bf3b8c4bdb3217a34dbfdca6d
+cloudwalk/hermes-mcp,187,closed,True,chore/deprecate-sse,,2025-07-14T22:13:51Z,5,9f06e77ff1aa2fd0da1b12574655bb509ec16975;92614917ca5ccfbcbb751d4fb9700f1b5adf0e1e;5f9f2e3b21623d697dc85b3531fad8740366ea64;16b0ae2ec56af30eb45ffe8e2c05c5e090059016;272c80f662b943d51c7ef829ff0984635a75aa71
+cloudwalk/hermes-mcp,186,closed,True,config/load-tests,,2025-07-14T21:42:22Z,2,567c792a7c5069f1728a2ae2279eae4055352761;3b0fa20d83ee53569aa943d043dbdfff28f3a38a
+cloudwalk/hermes-mcp,185,closed,True,refactor/server-base-async-handler,,2025-07-14T21:15:42Z,5,fbc25baf57450fd14f22f4562ad964c4187852ce;04fac045979dd067065f605949dac670c2b3e4ec;8a5f0ea02a23c69aee57ded998d8cfdaccb6f543;658387bf46165b89f4eac683c9e5198b6d08139a;d9670a5ab64caa802d2810c780ea89368d2840f8
+cloudwalk/hermes-mcp,184,closed,True,release-please--branches--main,autorelease: tagged,2025-07-11T20:36:26Z,1,d358d001a0067ee34cdc67920c137eb7cae7456b
+cloudwalk/hermes-mcp,183,closed,True,refactor/remove-batch-request,,2025-07-11T20:28:41Z,2,8ef43d78d9293a76a9c248596990d24f2340ae21;6c78b82d12166be85bef65442cc64f594aba5ede
+cloudwalk/hermes-mcp,182,closed,True,chore/allow-customizing-server-timeout,,2025-07-11T13:21:00Z,2,53fd4c519d33eaaa05b0b06478f77dac06015204;d5039c244de46477dbd18facbc36df8b4267fb13
+cloudwalk/hermes-mcp,181,closed,True,chore/components-uniq-by,,2025-07-11T12:54:43Z,1,d384f145e41e787fad122a9e2bcc3ede71fde0bb
+cloudwalk/hermes-mcp,180,closed,True,fix/do-not-allow-duplicated-server-frame-components,,2025-07-10T19:26:37Z,1,2da30e46f98ff21403bf3a883f24cba12723a4c8
+cloudwalk/hermes-mcp,178,closed,True,feat/server-missing-features,,2025-07-07T23:38:09Z,1,0a2ff60e731662b9201554b579b534bc2b456438
+cloudwalk/hermes-mcp,177,closed,True,feat/mcp-server-pagination,,2025-07-07T21:02:10Z,1,29b978f3118569a996536fb52519417e901c0e54
+cloudwalk/hermes-mcp,176,closed,True,refactor/notification/sampling,,2025-07-07T16:34:03Z,2,6fbae10711550f6667b383b997d6cccc8857a693;defd6552c6344d64c4aee6cab50a51a1e792055c
+cloudwalk/hermes-mcp,175,closed,True,chore/add-llms-summary,,2025-07-07T16:15:48Z,1,50b95c7c50edab84695609732b6635ead5f3eb3e
+cloudwalk/hermes-mcp,174,open,False,feat/client-refactoring,,2025-07-07T15:50:44Z,4,c7c0c643474dc29a59bde02352702c4064898ca7;0d1337e077781248d041d0f2cc92918ce3aae4d8;d2b99d4887c4eff5bfb5f2c2bac2cef7156a79e2;5f9e0dda0d3e075056b1109282d84678c54c39b3
+cloudwalk/hermes-mcp,173,closed,True,feat/server-sampling,,2025-07-04T20:52:13Z,3,7643dd9ba1b07cdcac07567e34fb7f60c35d554a;b050311f1d2acd0c3457634803865773f8f9422f;cb601cdeb024faab837bcfc63a4618864faeec24
+cloudwalk/hermes-mcp,172,closed,True,refactor/interactive-json-input,,2025-07-04T20:05:44Z,2,7643dd9ba1b07cdcac07567e34fb7f60c35d554a;4313c1c839380fe81d62786afdea409143b7437b
+cloudwalk/hermes-mcp,171,closed,True,release-please--branches--main,autorelease: tagged,2025-07-04T17:26:25Z,1,40f629275f104396436f09388a38e9ec53cb9ea8
+cloudwalk/hermes-mcp,170,closed,True,feat/client-sampling,,2025-07-04T17:25:15Z,1,fc6f5bcd9685c852b454cbce844b839b96833f2f
+cloudwalk/hermes-mcp,168,closed,True,chore/docs,,2025-07-02T15:57:39Z,2,0aee6bfae0fbcd79f06ba242e0de01ee9decd4b1;a902f59f76ab06db0a23fe90d252fc3ec9280c3e
+cloudwalk/hermes-mcp,167,closed,True,release-please--branches--main,autorelease: tagged,2025-07-01T20:41:59Z,1,7fea3842ed740c44770986aa3847a695465050ea
+cloudwalk/hermes-mcp,166,closed,True,fix/corretly-send-client-notification,,2025-07-01T20:40:31Z,1,d2d8e2d5742695583ad0a1d722732db4feeda3eb
+cloudwalk/hermes-mcp,165,closed,False,release-please--branches--main,autorelease: pending,2025-06-30T22:57:37Z,1,8d6dd0f850cd768754e2d6635560301fce780cec
+cloudwalk/hermes-mcp,164,closed,False,release-please--branches--main,autorelease: pending,2025-06-30T22:20:51Z,1,bfaf2cdba254b20f65cd9b0951fb8e0e666b2c24
+cloudwalk/hermes-mcp,163,closed,True,fix/include-frame-helpers-module-component,,2025-06-30T22:18:25Z,2,542d91f0bf6fa395be8854209e40d39ab57a6825;49c0e8cf117424e19b63538cc47a3e92e87522f3
+cloudwalk/hermes-mcp,162,closed,False,chore/ci-matrix,,2025-06-30T22:06:06Z,1,e4f4409ea5d148150819fbb05920109de3e178bd
+cloudwalk/hermes-mcp,161,closed,True,release-please--branches--main,autorelease: tagged,2025-06-30T22:01:06Z,1,58e75f9f460fbdcd291509fe834d5a8a0b82c822
+cloudwalk/hermes-mcp,160,closed,True,fix/correctly-parses-peri-number-constraints,,2025-06-30T21:59:46Z,1,6180d429af8b063b4d93ad18dc3cad347c9118b3
+cloudwalk/hermes-mcp,159,closed,True,fix/interactive-http-accepts-header,,2025-06-30T21:53:10Z,3,4bc3442d634a02ddf54498107e89321dd444aea2;17605c0f1c0b805fffd7d80ab92c2f395f5117b8;c83ff7c0812ea6d4c35df0a04f3b516743696527
+cloudwalk/hermes-mcp,158,closed,True,release-please--branches--main,autorelease: tagged,2025-06-30T20:56:14Z,1,b4fd898053fac4a776e2e7e9aa599d435e058e53
+cloudwalk/hermes-mcp,157,closed,True,fix/logging,,2025-06-30T20:08:28Z,9,41d552dc6296d264570f0ff588b2ae920a4095d6;5a72cb9dd8393607050decfd9d1b1bb4693cef7c;e5aa1794d839cb733be862e2be7ea000b5962481;29f70d6bade1fcda4ffc856b9ebcd48a6f43d928;c45879795261d8edebee0cc41c29be7660e3bb4c;9e4dbf6c0509b30756fba618a05ef11abedf5c07;acaede72b1f7ff03f9e39c464c3fc754e3d96efc;1c5cbb47e1c279e3dc685044ee7b2cb18612a152;50dc49803c52f1b4212b6fbf5d7c8e551761530f
+cloudwalk/hermes-mcp,155,closed,True,fix/prompt-resource-server-encoding,,2025-06-30T13:40:51Z,1,45d4c72f032cd6f231af625ef7305c3a43694a1e
+cloudwalk/hermes-mcp,154,closed,True,fix/improve-runtime-components-schema-def,,2025-06-28T14:18:28Z,3,84b5b06d17bab4af9d5a4a3fa183aa9070303b29;b765cbab2c963c913a46382f7418e63e6fdfffd0;892ed5ce6e4bbd804f9c2f078fdf468076231f14
+cloudwalk/hermes-mcp,153,closed,True,feat/runtime-server-components,,2025-06-27T20:35:23Z,2,5672b9f4bb9cb5b3cba8955faa393b7a3958ebc2;0b5b688f3a8d33f64a115e6585f93c9117e66b56
+cloudwalk/hermes-mcp,152,closed,True,refactor/simplify-server-modules,,2025-06-27T12:07:45Z,9,ffc879867e230953ac36765e5327439aeb79261d;90864dda4ac9a6375f68312743484a3d99b3c781;98e58583fb8a6578baa9804b3620779d64a770c7;6fa246a4b5db7ebbd26214b403d2e8c787300b5c;0ef521a6e89ea26c1b156d36f0542da9fb0eed20;0d7ab7f836a7c22a1fded9fb5d3f5664648e4dce;68b61cee691e048a144e8ef05beaa5518a9f3e2e;ccc902e44063fea998426e058608f08fc560294e;35ae76d0ed40f370304af201357f1a8b577bae99
+cloudwalk/hermes-mcp,151,closed,True,fix/server-behaviour,,2025-06-26T20:00:01Z,2,ffc879867e230953ac36765e5327439aeb79261d;90864dda4ac9a6375f68312743484a3d99b3c781
+cloudwalk/hermes-mcp,150,closed,True,release-please--branches--main,autorelease: tagged,2025-06-26T19:34:56Z,1,a4440b46ebb8ef2e6d7a5d1c3397fe2fc8f3d6e5
+cloudwalk/hermes-mcp,149,closed,True,fix/allow-override-handle-server-callbacks,,2025-06-26T19:33:19Z,1,e3343f2ac068fb0499fc30f41d4f431f2173eb68
+cloudwalk/hermes-mcp,148,closed,True,chore/update-documentation,,2025-06-25T20:52:11Z,3,cdebb1cf52118778fb777863ab9fc8aa8e3e57ec;60fe65fa64dc8c307d1bed089e175926a6c736a0;749f0ddc0851bcfecea3a16fe49dcdfd8a86416c
+cloudwalk/hermes-mcp,147,closed,True,release-please--branches--main,autorelease: tagged,2025-06-25T20:28:10Z,2,67b357d12ba0845705003373345e308897280f5c;e1c68fa633fe943b86b2a40b6ecb38b068178e12
+cloudwalk/hermes-mcp,146,closed,True,fix/145,,2025-06-25T20:24:49Z,1,cdebb1cf52118778fb777863ab9fc8aa8e3e57ec
+cloudwalk/hermes-mcp,144,closed,True,release-please--branches--main,autorelease: tagged,2025-06-24T15:19:52Z,1,c3042027e0aae37d6a4a98dd7b5a32e8669464a0
+cloudwalk/hermes-mcp,143,closed,True,fix/session-expiration,,2025-06-24T15:18:41Z,2,ea13776e8d02f15e9cde253d8d39ad14c86b0459;6ed01a033b53e90e85e4210748986f2e69368b4c
+cloudwalk/hermes-mcp,140,closed,True,release-please--branches--main,autorelease: tagged,2025-06-23T13:13:58Z,1,3c17333b7bcb86935ea4606a4af0ef64cb522b60
+cloudwalk/hermes-mcp,139,closed,True,fix/include-formatter,,2025-06-23T13:12:50Z,2,d3f3bfb6986c8e4a2058f7376bb3912bf79e8899;575449cc747b82148a95b1605129719e052986fd
+cloudwalk/hermes-mcp,137,closed,True,refactor/cleaner-peri-integration,,2025-06-23T00:28:43Z,2,dd5ea6ccdeda1349e066e4662d1236f0451f69bc;73e6ea0917f626de8fb75edb4d354b7642dccea0
+cloudwalk/hermes-mcp,136,closed,True,release-please--branches--main,autorelease: tagged,2025-06-22T23:32:14Z,1,f585de5d48d006bfdcc47b8d8f2f1d1bce39c37f
+cloudwalk/hermes-mcp,135,closed,True,fix/handle-notification-server,,2025-06-22T23:27:43Z,1,4b5c49418b2b12905b9c695a23d5e3f5b5257d8d
+cloudwalk/hermes-mcp,134,closed,True,fix/client-streamable-http-impl-error,,2025-06-21T21:02:15Z,4,e8708e682d5867a2586698c8c1e975b5a0546149;8bcf508a4d1f2fd8d5c2d618e62006fdda3d1afa;cd06ff645d77294b0e8877adebfb46f5c728fd4d;efa7da4551fa6d7f207cbe342c0792a43db63617
+cloudwalk/hermes-mcp,133,closed,True,release-please--branches--main,autorelease: tagged,2025-06-21T19:49:04Z,1,2ebb67c0ab5fcc9e5d630b879934ad95b99026e7
+cloudwalk/hermes-mcp,131,closed,True,fix/allow-callback-based-server,,2025-06-20T13:54:58Z,2,f6f133c8d60c4cf5b9c2d1120dba2fbdfd5c574d;d185b32a284d955391b059b3ac3f8f881808ac68
+cloudwalk/hermes-mcp,130,closed,True,bugfix/hardcoded-registry,,2025-06-19T22:07:50Z,1,8cd753725f582f18e2cf3c9fef7b7529df838783
+cloudwalk/hermes-mcp,129,closed,True,feat/missing-notifications-handlers,,2025-06-18T21:57:23Z,3,2bde2051484b50cfb51837f0e2b6a8c4d10789f4;a550855d09d252fd11bedd90265ea55f3b8de121;c13996d81281a6e5b0dbff390763cc96f51662d7
+cloudwalk/hermes-mcp,128,closed,True,zoedsoupe-patch-1,,2025-06-18T21:34:43Z,2,0ace59e340a80f3ecf1cdc2e39074be5e5e9c9ac;78bb2351441aa698910827ec006455773b2d15cf
+cloudwalk/hermes-mcp,127,closed,True,feat/tools-annotations,,2025-06-18T21:31:19Z,3,c19b1b05570143446498eea7c1a0a6db836d8da0;cfb0dd29f6350f360f4d4cbaa929affaeb52a972;bf19144937a4d59dd42cc97bb557cfc8656fb32e
+cloudwalk/hermes-mcp,126,closed,True,update/peri,,2025-06-18T20:03:06Z,1,40c87248731797311988e695cc6171ace5f18334
+cloudwalk/hermes-mcp,125,closed,True,feat/support-batch-operations,,2025-06-18T15:25:55Z,7,bc6ed342e9b45e58509a2781575b2c0dce437bb9;873b3b9574d53359688464c2957ba5fccc58fe97;a81d79589d04da7943e8fb2bdf968eb33ddb338c;e1e3851612365121dcb8325626890bd45cb37ce3;d6aa907ff4dae9548c5afd942f4f18f06d321a44;f691a5f299453622404e6dd7f135a8e92a9fc09e;2c03800fac1dcf03cac0af6dbf53c5b4a9ba1d4c
+cloudwalk/hermes-mcp,124,closed,True,release-please--branches--main,autorelease: tagged,2025-06-18T01:41:45Z,3,c5efb7dbce98c97af33c04c8222abcb48c7486c4;f7d2418c621b7f20af00ebb31d4d07be44be6a69;b7d036b289ae257cfeb33290f1dbe2d5b00e36b1
+cloudwalk/hermes-mcp,122,closed,True,doc/update,,2025-06-13T16:01:33Z,1,9a87bc9f23e9ec0b0553ad515dc021e76360caca
+cloudwalk/hermes-mcp,121,closed,True,fix/allow-enum-type-json-schema,,2025-06-13T15:48:41Z,2,3010d9f3f50eeaaa66758664238a6ead5e81d8ac;5ae8d0858e49bf5705d53bb872b2d2d7de32e14c
+cloudwalk/hermes-mcp,120,closed,True,release-please--branches--main,autorelease: tagged,2025-06-13T14:32:17Z,2,55c952eba39ac9f36001ec9232b370c869715e50;b36ee27c3fa5fd60d3d2854a9e7acb42aba44312
+cloudwalk/hermes-mcp,119,closed,True,fix/escape-macro-client,,2025-06-13T14:31:49Z,1,1597fd1e3f8542af87fe95e8b3b0dc2235aedd90
+cloudwalk/hermes-mcp,117,closed,True,fix/allow-registering-name-to-client-supervisor,,2025-06-12T14:05:42Z,1,a500ba9f982ce79b4635a1257e5941b8498f4978
+cloudwalk/hermes-mcp,116,closed,True,release-please--branches--main,autorelease: tagged,2025-06-12T13:59:05Z,1,8e1a451536c32886537df33c2bb9764f865ed41a
+cloudwalk/hermes-mcp,113,closed,True,cm-independently-configure-logs,enhancement,2025-06-11T23:09:20Z,1,db7aac9d303cb82049e7eaee6847e3ee15d38737
+cloudwalk/hermes-mcp,112,closed,True,release-please--branches--main,autorelease: tagged,2025-06-11T15:41:13Z,1,a01276f3c974c7d8f6a30094b67674c2507f6178
+cloudwalk/hermes-mcp,111,closed,True,refactor/client-higher-level-implementation,,2025-06-11T15:40:11Z,2,1bf5d44657248f690523d880a363c554b52d7787;2632fe8dd9d60fb6edeaf4e5dfee49d21b185ade
+cloudwalk/hermes-mcp,110,closed,True,release-please--branches--main,autorelease: tagged,2025-06-10T19:04:50Z,1,e2e1709e66e618c8d35fa51a3f18de6ea87c8c0d
+cloudwalk/hermes-mcp,109,closed,True,fix/hermes-start-on-releases,,2025-06-10T18:59:56Z,1,3a6a03303d272ebc36bdb1b0be91f32166d7f517
+cloudwalk/hermes-mcp,108,closed,True,chore/release-please-extra-files,,2025-06-10T18:40:00Z,2,cb9eefaafb3021972fcc55ced8e5e72f94ad6272;4cfc3c0e43bd7e4c3d44ad86a88ed23f5928463c
+cloudwalk/hermes-mcp,107,closed,True,update/deps,,2025-06-10T18:32:53Z,1,8865b70b33725d90beb0d7dd55ee08c701e1ae52
+cloudwalk/hermes-mcp,106,closed,True,feat/inherit-conn-assigns-on-frame,,2025-06-10T18:26:53Z,2,11a9d373f505dc762017d55595c481b2c8d44c96;c597715cd6c951a83ab1c92356de8c3edc93a93e
+cloudwalk/hermes-mcp,105,closed,True,fix/issue-96,,2025-06-10T15:53:55Z,1,bb8fbe29879ff6add5551d0698eaf3107ccd7420
+cloudwalk/hermes-mcp,104,closed,True,release-please--branches--main,autorelease: tagged,2025-06-10T15:35:40Z,2,cc291b28766205e65980e61a07f1229ea829373f;4dabb4a2736d3a7655519bd036ae787d04508358
+cloudwalk/hermes-mcp,102,closed,True,feat/legacy-sse-server,,2025-06-09T20:45:34Z,6,3b4b83f55360bf9ab974b9ab8db1bd9600292f8d;beaa8acc38d98d420fcd1883d32f416137636b3e;d92d18e9e2d6a119afcf0042a22b7d9b60d7e59d;4dda5f2b9d24d154cc8a894d4e5b8fcdd7d8cf1f;1502f033eb63e33922e1f619e935c5768faa5ad7;b4bd58b81b0bdeab42e41c608452cbfbc4472353
+cloudwalk/hermes-mcp,101,closed,True,feat/support-batch-operations,,2025-06-09T19:25:35Z,2,2319b8de8690d210a719a96bc2d65f8d195d2bab;cc58cb68a38427b1704fd5b683c9cb7a82e62a23
+cloudwalk/hermes-mcp,100,closed,True,release-please--branches--main,autorelease: tagged,2025-06-09T17:26:05Z,1,25d073751ef246d32edc12f8e8c9dc75172555ea
+cloudwalk/hermes-mcp,99,closed,True,feat/allow-json-schema-fields,,2025-06-09T17:22:20Z,2,83dfeb04dc136205a16c21e57cf2e20ce75fae92;4c1612dc0459ce6761f2185bff22a5e9b762ee8f
+cloudwalk/hermes-mcp,98,closed,True,chore/release-please-files,,2025-06-09T15:36:39Z,2,5cd3a0c1e2e0cec4fb72998bf82e2e948faff34a;dd177f02e6ad06ff2e7ab7d88137e1596bcf3b0a
+cloudwalk/hermes-mcp,97,closed,True,update/elixir,,2025-06-09T15:29:54Z,1,98acbe61507fc4ece322569c84134bc8b2b2dba5
+cloudwalk/hermes-mcp,94,closed,True,feat/allow-custom-registry,,2025-06-08T22:29:12Z,2,85622a3b47f563120195a169b15d836ae4269de2;ddc44d99e1f124b25a20cc5edb87487653c9e17e
+cloudwalk/hermes-mcp,93,closed,True,refactor/tests,,2025-06-08T22:24:51Z,13,c0ddffca10fcf3639ee0df5942bff0a360132979;30e173832aed85caac5b6359a0839689431586b8;d9a697f4482b466afbe181197b33ce74401dc85a;a48decec62fb0cffc273e5606edd84083c200658;aa74ae5f5e21374174c125d2ffdf6f848039edc5;73ac864ad179098e0a912041b8d63f576c46a497;a688771f9e3414ff299e87eed03c137d53837e0b;d5805610f031dee4908e2f899000efb5bbc3fbe3;f4b9bada5dd749089111af7f298d54e60fe731e2;5072cb0de775755578af36dabf016d40f4f2fe8e;8979ab0195c7c9cab1e26cbdbd8160ed7cc53f4e;d5d0d2788103e582ab1d4cf9bbc836738000ed76;ff42aa6fcb6ed51ce84c4c996099b4ca68a2bfff
+cloudwalk/hermes-mcp,92,closed,True,refactor/mcp-server-components,,2025-06-08T14:38:49Z,1,e5e2ae8911de11ee3e549a2809d20fe746edf9a1
+cloudwalk/hermes-mcp,91,closed,True,feat/mcp-server-components,,2025-06-07T08:25:39Z,6,694f4d6a0b81dfa0eafefe7ad726e452360d10d9;5120754b49da95bcfe64bdc789c6a27a153566df;f0d8dadfc42e769f9194e60932b43d7a59ed7165;0bda5a97abb1f833f3874d299f8f7639013d12cb;8c60aba55ca392fc52b8ba907283911ec881b4f0;f348a5ca8f90b09173ceae12a9c04ac5edd152cb
+cloudwalk/hermes-mcp,90,closed,False,fix/tests,,2025-06-06T21:46:46Z,4,315464c16b8cc392b2d64daaaa7f7d9dba4d203f;75639ada4aa154d39bf61ea2fa8ad5cef9cb1eac;737e06bf69a86a12955c1d8a879a94383aa1258a;d1a8ce66c5166f3e9f3a7e8785eb3bd3a6d8e2bd
+cloudwalk/hermes-mcp,89,closed,True,release-please--branches--main,autorelease: tagged,2025-06-06T16:25:15Z,1,bbbaf6253f2f6d4ccfa4b694520a1e0382e82500
+cloudwalk/hermes-mcp,88,closed,True,fix/plug-parsing-twice,,2025-06-06T16:24:18Z,4,677fafd3480758462b2feff45531ed394266ea22;fe39b864c046b0f65151d3de1d66f4fe1a26e655;1e6e5728f841e36e9dad860bcf7016ed650b5a83;89f565742ffcf9a3ea789619f315deaa80c8fbba
+cloudwalk/hermes-mcp,87,closed,False,feat/client-higher-level-implementation,,2025-06-06T13:38:10Z,1,0cf6ecf374565ada6f4d7156868b4749d4db5cc2
+cloudwalk/hermes-mcp,85,closed,True,fix/base-mcp-implementation,,2025-06-05T21:57:00Z,11,e9f0bc005a13e89c5b57b39867299ad90b13e007;d535980b2ad42c409bc8091a089dac9a072ea9f0;31f0d17b12c58b24b6efa8422be88a42e202ca92;08cce8929f778a6818ac6522ab17364cbb3502fb;cae5cbb904227863ba487a7de368c7b2a517191f;e0f3a26ddaa9d58c61072dde969528af0f1d9a13;54e284fd8b7b7e81542924535be5035c161496ed;26a42f584a2d822efa36f81e2eaf8e3fe463411e;191362f19066a6141dab6097dbfabb89dd201472;9115e5ad308c772a29d9f830addfaf08c0172ccc;84741cb45b8ff0b5b075640a6bf66ef702a50b25
+cloudwalk/hermes-mcp,84,closed,True,feat/higher-level-mcp-server-v0,,2025-06-05T00:18:27Z,2,45d1b722bccd756f4b8a1f28c5d37a00261dc5a9;1ff675b215c3db4ee6fe8f8999b6fc5acd17f6ec
+cloudwalk/hermes-mcp,83,closed,True,feat/client-new-spec,,2025-05-29T05:15:57Z,8,d517de7ba21181d3cf9956d0cd99c35a39ffcff3;c430927db5fa2bd61b3184c14ec8d287149707f7;e44e68eb18c7786743fe53ab5c8c24264f99b104;be557ba50cbb3f8bff0807a514b3f59035041336;30310312781030e38efe48ab4c053b6ff9f29f17;bfec98e3721321bfbc61515f7d101bf0391d21ae;5384b4efa697e6c31b7c40bbfd9143cddc14e7fe;14e8ed7cfd0fb40df8c884e6cb7a4e1236747802
+cloudwalk/hermes-mcp,82,closed,True,setup/auto-release,,2025-05-26T19:45:43Z,1,27df5e685961ddbb824c741ea77d911237683590
+cloudwalk/hermes-mcp,81,closed,True,setup/auto-release,,2025-05-23T20:15:15Z,3,9794e04088b29f66738885931d84a005959a2711;2aea7fbf573cf753a0e5d06801562b66b2913730;daa74dbf3843a3e9ef14554c8e6de2b7cd99e99f
+cloudwalk/hermes-mcp,80,closed,True,release-please--branches--main,autorelease: tagged,2025-05-23T20:07:00Z,1,485f8f1bf827cd45cc5d3d4367b0d0294f2f0052
+cloudwalk/hermes-mcp,79,closed,True,setup/auto-release,,2025-05-23T19:57:51Z,1,9794e04088b29f66738885931d84a005959a2711
+cloudwalk/hermes-mcp,78,closed,True,feat/handle-internal-logging,,2025-05-23T16:44:38Z,1,0e313dbc17950285294d948cfeab9bf38e0ee365
+cloudwalk/hermes-mcp,77,closed,True,feat/low-level-mcp-server,,2025-05-15T19:27:52Z,15,2755cd93a6d679b5ff6095ca123766e1f3e94a36;df8d00fbc02859a9385e987d0642053eaca909af;fd1b96673dcf5b41b5aa8612e0b3048644f1d303;dd00ce52fd4b009d8060f74578e1ae6f50f3af4b;6a019967dea77e34bc07949757363697afc53374;d44d19a7be644554d1e232cf8d52ee4c57e0b4f9;b9558bc83b152ca53d14b372ef34293823f82ac4;bd154ce16c7d035a1d952c9b183d9cbd69b78a3e;0de790025cc36180e32212e7ed4689ebc1b6076d;2592676afb551218d96733ebc5e2d92a6c3bee05;eb6c609910f49cf79f048d4450585b83ae3aaffd;84936f53f4ccb8b5d7d73c3293772d93dadc2fa5;5b3f411fc28819677defada88609294152dc20ee;53b66d846f1797ec3e1d444d18026fc45f7246b0;74d0977007f289522ab5451ed7b4087d867ea2ef
+cloudwalk/hermes-mcp,76,closed,True,chore/websocket-should-be-optional,,2025-05-15T15:27:39Z,2,8a9bc4a2676a42ebab4b0010aa02a7bb5d0caf41;1c45c55a5e7f0520b5275240b464416ed163c7e4
+cloudwalk/hermes-mcp,74,closed,True,fix-typos,,2025-05-06T16:53:38Z,1,9c6502e5bddf807bac2be43a4243a9c661c0342f
+cloudwalk/hermes-mcp,73,closed,True,feat/client-roots,,2025-05-06T14:18:52Z,5,08182584a63f94377cd0169b17753b59348a5143;af8d77bdeae36328e39d5950d0352ec9e2dc622a;fff0342db3461e78517c3f2d197e0253d33c6b83;038f2b72e7318d9b051a0e2d4a2332393aa7cd0d;b12872fc931ccec8c01c17e0b716e76939b12ee3
+cloudwalk/hermes-mcp,72,closed,True,feat/client-completion,,2025-05-02T15:06:15Z,3,215588b8cb010cc42e01009d718d55e64ba187df;ff9806509d2b549e5c7be4965ae5e5f4ca70a9e6;5e93c624b3b713719cc969ad0e16da4eb10ec94d
+cloudwalk/hermes-mcp,71,closed,True,feat/handle-timeout,,2025-04-24T20:34:57Z,1,f44993931f42f0e4ba406457c839c794c4c7424b
+cloudwalk/hermes-mcp,70,closed,True,feat/websocket-transport,,2025-04-22T16:49:06Z,6,941d054ccde402737beddc55859eea6d54debfa1;cd4d6959983a309355a284b68b7b4fa364d8e512;a43e3bfd06cf2f2654f0d34753c9e468c51786b3;e1fc25c78e32ec74ddaf2db465970b509a8f6ebb;140b73a6af602659a05f022526fa057330918f09;5e42e8984b325365c533531b2da5d4ac9af11055
+cloudwalk/hermes-mcp,68,closed,True,feat/improve-logs,,2025-04-17T21:24:23Z,5,cfe56a58a2ffdf8b0e5cc51a66c9e03e1248d2eb;301ac8d974addf7755267988b80c20615e219d65;554aa00288d834ad1ae4c80f9f46c20a01962ada;07abb2ce573f3f211b2e465efa3959d8adeedba3;710184fe0e2aadbf30a3b5c358490687ecb8527c
+cloudwalk/hermes-mcp,66,closed,False,genserver-timeout-opt,,2025-04-17T16:08:21Z,7,c9fde1949646cdb6e1bb88cb6bd351f0a91802c3;49a62dd0104f4f62f0041a564925ce5ec0bab0ce;b853e7b53fd26052801ef9eccdc44ec7e567badf;b5ead490c775f8864403ad378c9fd5dd601630d9;ba3bd8b48b80173e5b8c1fdea5466de09e93f816;c66b4a61deb1a051745755f4fdbdba2eb415bb94;bbf470880a9239918dc52e14a8d68b38e70042d1
+cloudwalk/hermes-mcp,65,closed,True,fix/handle-sse-ping-events,,2025-04-17T13:33:17Z,5,f052f08f588030a5030187f52d75d0b0eca2fafb;fcd09b1288e2d71ff1247280a51658d6bc6abb05;58d1428220a071226bde2d01b10a03211f3d6263;ef69afa92ab11e00a5c1a3287ea426bebdda97c6;25d851e8b86f7689663862d0b26e9c655e4750e1
+cloudwalk/hermes-mcp,64,closed,True,fix-uri-merge,,2025-04-15T21:03:33Z,3,2f0b27e2a1b92ec37c4d18c6b00fb0c4c0646a61;1e704afe85f26bfff23062df3c90ad662a1ee3dc;52b38906384aa29b899d74db91c2fe7de99bb8a2
+cloudwalk/hermes-mcp,62,closed,False,feat/better-input,,2025-04-15T14:19:36Z,2,fec832a98a48150bbd2774f4bb527089c1a4ad3e;9e9b6512959ea7a3a0727c904be87f77570a9ef2
+cloudwalk/hermes-mcp,61,closed,True,feat/show-internal-state-task,,2025-04-14T20:37:33Z,1,4007ce377d63dcadef32421e0f95809ce76c2225
+cloudwalk/hermes-mcp,60,closed,False,fix-uri-merge,,2025-04-14T02:59:36Z,1,2f0b27e2a1b92ec37c4d18c6b00fb0c4c0646a61
+cloudwalk/hermes-mcp,58,closed,True,fix/dialyzer-ci-cache,,2025-04-11T18:08:50Z,1,87fd0d6127ef8c7fbc44e7d091a44a2069d82235
+cloudwalk/hermes-mcp,57,closed,True,feat/pretty-print-tool-arguments,,2025-04-11T17:58:03Z,2,1aaaa2351dacb38398de40852d53ceabab213cfc;9be73d9e87c5a80b2a73bb36c5f677b831da8ffb
+cloudwalk/hermes-mcp,56,closed,True,feat/operation,,2025-04-10T15:22:30Z,2,df134feb34160a987e927335ad0d6f90fe801d77;fb053bd7146445bf653d33304ddf0eecef1b170b
+cloudwalk/hermes-mcp,55,closed,True,fix/client-reinitialization,,2025-04-09T21:34:28Z,1,4c3961f367c2f8433b82aa5d5f7a92eb662e3189
+cloudwalk/hermes-mcp,54,closed,True,feat/telemetry,,2025-04-09T20:25:31Z,4,467cb680c2128b40d0e9e9bef1bdf8510d240c3d;c065d9e9ee17d875b28ed4f2b3a8356a4c9ec09f;6e5a8742c4dd3a5f9f147d469d3ec22dfdba7cee;e5a327bccda9dc2f872283cac3613337627a352d
+cloudwalk/hermes-mcp,53,closed,True,feat/roadmap-mcp-spec-upgrade,,2025-04-09T19:44:05Z,1,93ed147b6ba8cc13da9099176342fa086c66daee
+cloudwalk/hermes-mcp,47,closed,True,readme_tweak,,2025-04-09T17:16:22Z,1,9a64a840af43106961c5b8535cad9fda4da93269
+cloudwalk/hermes-mcp,45,closed,True,add_changelog,,2025-04-06T13:16:09Z,1,c955d49adebbaf9c3032969a10c6704974d0c159
+cloudwalk/hermes-mcp,43,closed,True,fix/avoid-duplicate-termination,,2025-04-02T04:04:21Z,3,6643dc0137c4d1aefeb414f9b3406457e4a32162;88e4c084e7cf169c44be27558044e824b737a31a;6eddd5e5641d79405398b6c6eda7455b09860a9d
+cloudwalk/hermes-mcp,41,closed,True,doc/update-old-pages,,2025-03-28T01:24:43Z,4,80ac31c2ef24a499142549983b1cc002de2f85ad;5bf7de0cecbbb81f2e36030754a65d19413f7aee;7a4e27805bd2f6ef0f50d48a530b49b082b2feac;c4824d87ebe432767c635304b2e898f6872637f6
+cloudwalk/hermes-mcp,39,closed,True,fix/improve-cli-compilation,,2025-03-26T23:02:02Z,1,847beff7983479220eda8ff332a2bd02e346fd61
+cloudwalk/hermes-mcp,38,closed,True,extend-naming-schema,,2025-03-26T22:08:38Z,6,82c04860806c5fc27b45afa4f4a2e75917025266;24a7d912db7b4c27965e1ef796b958269d369b73;4af1787ffd1d3d70e9c5f22514f5256b46285372;aa29081fcc74b132245f25603fac30b4b1f30cff;bc1b1b8b8ec349d0f34e3b18046c5a997e16faf4;107d8c30546b303e607151e3ebbc705ad1a7b8c4
+cloudwalk/hermes-mcp,37,closed,True,feat/cli-improvements,,2025-03-20T22:24:01Z,2,3c48531371c6cdd217900180536f4c8ed1e79be1;d01588f8873e2a4e20d0bf0cc8dac2a7453860ea
+cloudwalk/hermes-mcp,36,closed,True,feat/improve-sse-path-handling,,2025-03-20T20:31:31Z,1,82dec7643ffaa64d7d7e7823abc4739fbe18670d
+cloudwalk/hermes-mcp,35,closed,True,feat/request-cancelation,,2025-03-20T01:11:44Z,3,fa422d1b7f74ef6e5bf53d1f4ad778d519238430;92206f79885818e4f8f0de4c6ef26b2dd1036bcd;d7de77995a5578ae70b71e087e4bceeb5d716ce2
+cloudwalk/hermes-mcp,34,closed,True,feat/improve-mix-tasks,,2025-03-19T21:51:28Z,8,0c31b3f7ae89de575e86113971210a4bd9ed1ded;df90162738afc43554b2489b5c1eba3fe3509218;cf56340b70319a135b0490225f4af78987b3a995;22efb70a63c98445209b29f47e9a2f4b6826446b;f647a6a96438cd86f18386cf4d1cdc329a774ab7;7e91ba6ddb78a9c9efe3289ab22d583770478d47;b955f6a483aa30692a66fa9e6cfe23869e9d3144;25e30f3ca0d9c1c411ce64ca365afcf47bd7f82b
+cloudwalk/hermes-mcp,33,closed,True,fix/error-handling,,2025-03-18T19:37:48Z,1,99537e2bfc4c8e21a21f502d03091035580a5fb8
+cloudwalk/hermes-mcp,32,closed,True,test/standard-api-result,,2025-03-18T15:26:05Z,1,e1cd0ffd5092408a3166cefe0844cda552abb624
+cloudwalk/hermes-mcp,31,closed,True,feat/client-state-management,,2025-03-18T14:28:06Z,2,0a9794c2ef98088af0a7d6e3483f56cd34bd83ed;2e9e444ef4d453210af2c3d81faa5e977990f356
+cloudwalk/hermes-mcp,30,closed,True,extend-naming-schema,,2025-03-15T02:16:13Z,1,82c04860806c5fc27b45afa4f4a2e75917025266
+cloudwalk/hermes-mcp,28,closed,True,feat/mcp-domain-model,,2025-03-13T23:42:56Z,3,fe80b8ebf58198673a23cfe021c3ef5ef40819c7;29f2b3077a8f3f3ea9d0f218f098ee4800565ede;41791d6b43eaf945354ad9ac743be3e40b73d853
+cloudwalk/hermes-mcp,27,closed,True,feat/implement-logging,,2025-03-13T01:12:57Z,2,ace725260221af99f871374c16e10578ff4f1b20;e23f983f50c4533949cc0c65ecbc37b04d51ae1c
+cloudwalk/hermes-mcp,26,closed,True,feat/progress-notification,,2025-03-13T00:38:01Z,4,b02991a1e59468f097ed74430e22d5e604022c7f;864957eb72869826a29734428b9734251ab3d46a;f66b1f433149570ddaa8d57947cf0e480c510f40;fb6a66cd06b5e0a5da5f84dd06cb69ff13e3c1de
+cloudwalk/hermes-mcp,25,closed,True,feat/improve-sse,,2025-03-12T15:58:41Z,1,f6a780f7dd3d8f565d5976b62095793b8282bf0a
+cloudwalk/hermes-mcp,24,closed,True,feat/multiple-transports,,2025-03-12T15:07:17Z,1,ea7372a99083dc6ca993185457b9b0f5473b3469
+cloudwalk/hermes-mcp,20,closed,True,feat/sse-tests,,2025-03-07T22:06:13Z,16,5985db021bc5a717f3c812374459350464e8500d;19582cbe59f56e827b011d686f9bc165faac1b16;08ad7480d943fbd22fd291b20836ea454f3aac08;a18f8ea1f23c5484373e10839043080d73d884ce;832bdbe1b84c70c7b9a9fb45db423386b1aac92b;82e1731600dc4da7c6adbd36302f8a5b7419856f;b2d73f58ab5ab7b8eee70e24032582b9dbdb9327;dfda0b991b3ebd9c455b5a7e28cef6c4f4af0732;3be3e26d0dbcf217e1efd9509906e8856956b4a3;fe248f38cee99cd6f1a27bf310713c5c874af36e;654a603b053bf614b6c505f24125982f38e34862;41e9a1b6aa5d95bb63d4070db703fc0694654936;e7257a7386c784ca39c80a27521128d5477acdab;8e5b091b566ec474cd2fc06df6dccbc1a6e5d1b7;9cd2564d57c697e02ad6346e86927f19797370b7;b205694a10a82b497657e580bf404ba4de74bb7a
+cloudwalk/hermes-mcp,19,closed,True,feat(client-sse)/support-path-customization,,2025-03-07T21:13:16Z,5,48e3e9baf11552ac70a0761ac967bcff08b6c93a;fb912fcea38d7dff28f911a4dbeed90fac37799a;2808ae34ab57804ac10151426a3e0b5026178af8;8eed66690484f2b9ed08eae1535afdf795eb95b1;9e6cc5d7b8e6e3c4df32b4bf0417cbddef9bb6d4
+cloudwalk/hermes-mcp,7,closed,True,feat/http-transport,,2025-02-26T21:21:46Z,6,2f628731767bbedb25a937ca0c0f531b2084dffb;51ec89725167da420762f2fa8cc6c29be51d876d;e8dcefe423587a5c2319214a695c724dce0f8d3c;2098af284d5394c28dc87320530da24b0f80ec60;d65aba2d76ad65f49cc28118ea6fed1c65215304;fa5d3aab6cd90eda8a6b15ad4a1069cc9ab64441
+cloudwalk/hermes-mcp,6,closed,True,feat/client-interface,,2025-02-24T23:58:59Z,4,e425a36fa301a92b5e3c47b7f655c73afce16f6c;c852f7e864101de5ff8fb3b36cec9759f8af6232;ec0a09c0b9606b3c53a882794100c395d602ab94;4225426cf33618c8c2252080bea9624d6580edd4
+cloudwalk/hermes-mcp,5,closed,True,feat/message-parsing,,2025-02-24T22:40:50Z,1,a36e325060586e5bf7d0b2e286056c6c9d19e25d
+cloudwalk/hermes-mcp,1,closed,True,feat/stdio-transport,,2025-02-24T00:37:34Z,12,d51ca637a712e15ba9195dd0226574298ee6a86b;5c7cf77e190a3edcfc7cfb332abe7011e679be2c;cbee2263f10957bbf26a95b05aee6ab017dcaf56;efca029b8b9b747c2d735ffd309d8a2e9cbad8a3;955f8b69422e53a9e3e2189fa5a25875863cfc33;c8d68bcb665b55c18b40704978ce2786351387e1;310ad36f17a4dcbdfebc6b6c5cc4f5703625b9f7;1c76730c6410535b27c87faad01ad4c2d520574e;e5a9eab1090cec68d47315f5c51023f2bb4afd61;69a10fe9d3bb7d86ba38aca6f006f219b4c57b8b;b6046600c80a8ba0457f8f428dfbac8de0f7f696;41d80045e7d0c82b0d890863bfb6e2e7155cf47e

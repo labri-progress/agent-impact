@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+tobagin/karere,11,closed,True,main,,2024-11-02T10:37:00Z,1,b2670292b70691edba13b9ea6bf8c8c8865c7dc6

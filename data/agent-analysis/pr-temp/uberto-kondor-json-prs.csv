@@ -1,0 +1,13 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+uberto/kondor-json,29,closed,True,main,,2025-05-06T18:56:44Z,2,da8434e9ab1bfad67605b38b701a1f19dd21b7cc;58d9da887d0b48ac146d3f72333fba428a4d6bea
+uberto/kondor-json,28,open,False,JAnyAsArray-and-JListIgnoreFailures,,2025-04-30T07:52:00Z,1,9cffbdde100fc7609e75784e3578f3769a514175
+uberto/kondor-json,26,closed,True,jrepresentable-cons-throws-to-outcome,,2025-04-08T22:33:12Z,1,5eedfa3e8a5d42214a86dc0ee224ae15579335c7
+uberto/kondor-json,25,closed,True,bool-short-functions-for-jboolrepresentable,,2025-04-07T16:27:24Z,3,1cb34384f14fc5c6b8d52e1fc8effd2fc7ca01ee;d237f2e04465bed7ae6ef873cfb35ecaf58ad5e1;5c067a89908e90be8d400162ca273232a21ac14f
+uberto/kondor-json,24,closed,True,kondor2jackson,,2025-03-28T13:30:06Z,1,0d29f7beb8f46a94a5c61c0a5c9f50a1893eba55
+uberto/kondor-json,23,open,False,default-value-for-sealed-class-konvertor,,2025-03-21T14:34:16Z,1,300a05d8409ea5fa725ba44ee09f8ea0b6b02dd1
+uberto/kondor-json,22,closed,True,main,,2025-03-21T13:56:55Z,2,783258fe1dd87390cb2da2ab93e02d68e0cb43b6;d136448d1c966cef84dca3d29895ba6510fc35df
+uberto/kondor-json,21,closed,True,main,,2025-02-16T10:35:29Z,4,c16a53e58fed675ec990dd68e581d7cb4b130d2c;bdddf9d68ae64f40409b9b05bd90dbd51c884379;bc5c3189a5cf928c3dce45ddeb3f59101b8f6895;d48f8482baa29d38cbeaa103bf1135c00859bd85
+uberto/kondor-json,20,closed,True,uuid-converter,,2024-07-23T15:48:01Z,2,2ee03cb7abc6d4b2445161f156539373c437f968;5da807bc4edb8b7fe423c99ff88552a1391081a6
+uberto/kondor-json,19,closed,True,float-converter,,2024-07-23T15:47:09Z,1,ce6e646518a3a4620e313b79f73f731960781a13
+uberto/kondor-json,18,closed,False,use-gradle-kts-and-version-catalogs,,2024-04-27T11:35:28Z,1,f3f95b16de5825c707af934133dd77b8a07fe083
+uberto/kondor-json,17,closed,True,main,,2024-04-12T01:07:11Z,1,6a21c5f3929de097b7a0c5348c3c2a34cb6c19a8

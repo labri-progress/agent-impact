@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+nostur-com/nostur-ios-public,19,closed,True,main,,2024-08-26T11:56:04Z,1,14cf9e08a3cff4f3685b5d499aae2505ad3f4fb2
+nostur-com/nostur-ios-public,18,closed,False,remove-shitcoin,,2024-08-18T14:13:47Z,1,df54db291605ad073880fdabcf5586ba33dc40a2
+nostur-com/nostur-ios-public,15,closed,True,typos,,2024-02-20T18:17:14Z,1,8e5fe63dc38b6400a43beff53ba5603967407686

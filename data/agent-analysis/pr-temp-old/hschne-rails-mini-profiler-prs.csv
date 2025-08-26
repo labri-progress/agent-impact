@@ -1,0 +1,16 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+hschne/rails-mini-profiler,251,closed,True,25-06-use-importmaps,,2025-07-10T08:17:53Z,1,116d1c9b6df2e3f3decdb22045389fced051777f
+hschne/rails-mini-profiler,244,closed,True,25-06-remove-pagy-dependency,,2025-06-14T11:55:01Z,2,2ed36a9fc76dab8f8df40b395e47ded96a745f94;fc20838b4ae94373996bbec8f5d36c09783a9ec5
+hschne/rails-mini-profiler,243,closed,True,25-06-remove-inline-svg,,2025-06-14T08:55:09Z,1,bd8d95a8ae240db0026c354ae0125da9da3d8f52
+hschne/rails-mini-profiler,242,closed,True,25-05-update-for-rails-8,,2025-06-07T08:44:23Z,6,f2e36cdeddba95a6b511595af78efa048bc7e72f;9964c9271cbb61bc7c54f424bac39478f3173113;3c132d4ad96fb66d8906662dc0d772169792828a;f73ad9367ad35135ac020f4ccde5da072e94c83c;98d4208753fe9f5bf20459bb0fb9bc6795e4c7cd;efcb7b10b51675295a6d638baa0ef0e796721842
+hschne/rails-mini-profiler,240,closed,False,24-07-update-to-new-rails-versions,stale,2024-07-27T14:57:55Z,6,b02ee3302293ac4a4213d106f9df99476187d3ab;161e772ad73191073dca30cd773ee8da35669b92;1b8b90a9eb69e46dbd431f9019a4cf55b50ce4fe;35be1bba8a022b0a82c3bbd025f83bd77c84da68;f4a80c07426a09d65cc635b0062d533e685db036;8669f21f8704fbc928fea76ddcf437d06bae20da
+hschne/rails-mini-profiler,239,closed,False,dependabot/npm_and_yarn/multi-5a796cd6e7,stale;dependencies;javascript,2024-07-27T14:54:28Z,1,656466298d949e3b995a4b54002fd02ba2543b77
+hschne/rails-mini-profiler,238,closed,False,dependabot/npm_and_yarn/socket.io-4.7.5,dependencies;javascript,2024-07-27T14:54:21Z,1,000c35ec42e4385be4e057d5bcd93e48979c191d
+hschne/rails-mini-profiler,237,open,False,release-please--branches--main--components--rails-mini-profiler,autorelease: pending,2024-07-27T14:48:41Z,1,5954fd29b9d3254e2a813a12fc43e2d2907ccc63
+hschne/rails-mini-profiler,235,closed,False,dependabot/npm_and_yarn/braces-3.0.3,stale;dependencies;javascript,2024-06-17T12:37:32Z,1,15503e5f9e79391187914d4aaad5696fdaf2ab2d
+hschne/rails-mini-profiler,233,closed,False,release-please--branches--main--components--rails-mini-profiler,stale;autorelease: pending,2024-03-18T11:59:22Z,1,12f2e950aa12db47fc12e2c97622cf74ddce8b39
+hschne/rails-mini-profiler,232,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.6,dependencies;javascript,2024-03-17T00:16:04Z,1,894c54dd3d5d7b25e09233c36e766c2eefe967f7
+hschne/rails-mini-profiler,231,closed,True,dependabot/npm_and_yarn/ip-2.0.1,dependencies;javascript,2024-02-20T19:32:59Z,1,787df2916522a54d47c8db8bbda3d83d85d17c86
+hschne/rails-mini-profiler,230,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.5,dependencies;javascript,2024-02-07T15:25:51Z,1,1ec0e43a96e1646bc495e462be74724ff1f7cef8
+hschne/rails-mini-profiler,229,closed,True,dependabot/npm_and_yarn/axios-and-browser-sync--removed,dependencies;javascript,2024-02-06T15:41:30Z,1,e8780551b386d9fa844125f6f0a8ae48a649d434
+hschne/rails-mini-profiler,228,closed,False,dependabot/npm_and_yarn/follow-redirects-1.15.4,dependencies;javascript,2024-01-09T17:30:05Z,1,376555b280cdfc186c1318df2b4cb280f3894c46

@@ -1,0 +1,13 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+cinemagoer/cinemagoer,539,closed,True,patch-1,,2025-06-26T01:21:06Z,1,42dbfdb70deb61026c93329b255adb2f59cf9109
+cinemagoer/cinemagoer,538,closed,True,country_of_origin,bug;http,2025-06-19T05:57:41Z,1,42cea7d2eb7f400f13470f100d9d364f8bfc70e6
+cinemagoer/cinemagoer,536,closed,True,tv_reference_fix,bug;http,2025-06-12T23:56:24Z,1,e179de6f6fee2ecb9178285e81ad4508ce50bcb5
+cinemagoer/cinemagoer,533,closed,True,master,,2025-05-26T14:30:58Z,2,bec808168e16dd91d8ddd806d08330754a3ac65b;f38f6da2f8fbcf3776ecc2e5bf02f2bad36a3827
+cinemagoer/cinemagoer,532,closed,True,uyar/modernize,enhancement;installer,2025-05-19T13:07:16Z,15,0adb749d4fda0658525d645ef89802e0d4f099e7;0c7260ac6743c36573aaa2640ea025d70063ab58;fdd2d0001e53f817f60e0857a66932d2b27fa4c5;3613689026cc7f6d08da8fe0b22426b6647d2a0d;4961db1fec8c274bea8264e186f9e9f8d8c46d3c;fe74e9d4061039326ac5cc56517598cc8bfbeb5c;caccaf0aaee8c3f3da02d0bc33051431cf9cf58e;04c4efa8652d62582a79ccdc89f1ea865127ea4d;48a9906f50c44a414bf4aef6845e8c2b9d3dc584;5efd90c9af7e93fdbb2734557c99759d39990613;87a07f2c82505eb7003fd0b614d7115c46f5d7ba;5d2040d7331aa721480f583068165022885fcfd3;cb53760ed639b6472ccf91c539190bba76c2764e;13160e32a298c45f17255b8ea22d4d5e943a7532;56cc8c8adf0644156bc887ebb89d8574fe3e15d7
+cinemagoer/cinemagoer,529,closed,True,master,,2025-04-23T15:36:49Z,1,a91cc243f3fd8a0af2dbfac91b3fb39ade7cb9a2
+cinemagoer/cinemagoer,524,closed,True,fix/episodes-parsing,,2025-01-20T04:31:11Z,2,01146c2a65cf55fbc996ab692d290e73779bad4c;02179c09b8dbe9589fdbc2efa70060c626bc7bb3
+cinemagoer/cinemagoer,515,closed,True,fix469,,2024-08-15T20:35:39Z,1,410a379be9532df5bb51d49aa16266bd5c03974c
+cinemagoer/cinemagoer,514,closed,False,fix-parse-top-250-movies,,2024-07-16T20:56:21Z,1,ab1854c662a02a23e99ddd2f865a9008b9174b64
+cinemagoer/cinemagoer,503,closed,True,fix-season-episodes-parser,,2024-02-06T08:44:15Z,1,824e7d0b713f3743da859996f3ff30b96a7e0a79
+cinemagoer/cinemagoer,502,closed,True,patch-1,,2024-01-18T15:04:12Z,1,5dfe93a009012b943a7c27e75ec32ff912769698
+cinemagoer/cinemagoer,501,closed,False,rashvand/fix-get-movie-episodes,,2024-01-14T08:42:03Z,1,d9120f74c2f371a2577ffd8961850f054871db0a

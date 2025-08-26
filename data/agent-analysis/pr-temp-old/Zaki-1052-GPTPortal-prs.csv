@@ -1,0 +1,14 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+Zaki-1052/GPTPortal,37,open,False,dependabot/npm_and_yarn/npm_and_yarn-0d7ef37a24,dependencies;javascript,2025-07-18T02:32:20Z,1,4b212699003e207146d8ef0803ac7a14463b5765
+Zaki-1052/GPTPortal,36,closed,True,codex/replace-qroq-with-groq-in-code,codex,2025-07-13T10:28:55Z,1,d140a7258e65e45ec652603b39ccb29ddc6c9386
+Zaki-1052/GPTPortal,35,closed,True,codex/locate-and-fix-an-important-bug,codex,2025-07-13T10:17:12Z,1,74f3eb8eec0cd541ef71157657064d1d201abd0c
+Zaki-1052/GPTPortal,33,closed,True,dependabot/npm_and_yarn/npm_and_yarn-635549cd29,dependencies;javascript,2025-06-05T05:11:18Z,2,bb9c2e8a77af0ece689f024204e1388f7e8b0a68;fb516af045948c509eaaf29697322f5b1ec65cd7
+Zaki-1052/GPTPortal,32,closed,True,dependabot/npm_and_yarn/npm_and_yarn-bd946f3737,dependencies;javascript,2025-05-25T12:05:39Z,1,89708237f8290cdeddb79618199c9d6d8b81286e
+Zaki-1052/GPTPortal,31,closed,True,add-claude-github-actions-1747994866950,,2025-05-23T10:07:59Z,1,9042d69a454661bea63a218535894a00a752538e
+Zaki-1052/GPTPortal,29,closed,False,dependabot/npm_and_yarn/npm_and_yarn-9423f4c335,dependencies,2024-09-21T03:15:59Z,1,ba8fd709736bd4f169ab4860d78190267850b143
+Zaki-1052/GPTPortal,28,closed,True,dependabot/npm_and_yarn/npm_and_yarn-1d3c33138b,dependencies,2024-09-06T20:01:16Z,1,d21a61672846149060a55f268b59551df0cb9d38
+Zaki-1052/GPTPortal,18,closed,True,dependabot/npm_and_yarn/express-4.19.2,dependencies,2024-03-29T19:42:26Z,1,519051cbab10b5333c08e9ed946a39f79d1a8e29
+Zaki-1052/GPTPortal,16,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.6,dependencies,2024-03-15T18:44:43Z,1,00e2a6419d0b97a140210b8db35662dc3c812fd9
+Zaki-1052/GPTPortal,8,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.5,dependencies,2024-02-02T00:03:59Z,1,52dd7c6d73b45da86ffe9c5296bc58075df0444e
+Zaki-1052/GPTPortal,7,closed,False,pr/6,duplicate,2024-02-01T23:53:04Z,5,0ffa51581d0862cdfd42c7f76d6c05305f8477f6;731269f25378065c22099c0df47b0b6f0a7a9042;24b16495614dcbe502d6afb1fbc9ad0606c57e23;8abe86930a71b08b8ad43e08aed8706352ab2ef4;be2739964d7e4b138c593ae8734695bd86b74702
+Zaki-1052/GPTPortal,6,closed,True,main,enhancement,2024-02-01T21:37:59Z,4,0ffa51581d0862cdfd42c7f76d6c05305f8477f6;731269f25378065c22099c0df47b0b6f0a7a9042;24b16495614dcbe502d6afb1fbc9ad0606c57e23;8abe86930a71b08b8ad43e08aed8706352ab2ef4

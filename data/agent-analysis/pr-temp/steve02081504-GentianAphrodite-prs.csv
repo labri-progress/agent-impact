@@ -1,0 +1,10 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+steve02081504/GentianAphrodite,16,closed,True,lazy-get-files-from-net,,2025-07-23T08:03:04Z,4,e707c3c3f6f5b2adfd9d9dc1bd2735b47686557a;08a70bac54cc017a11a1c19e5190907e352d25a5;2f9d2727ba69d0eddc25e5d4d160d31455dab1d0;a45a7db37ef38c66e663baf1015e8c8631d00095
+steve02081504/GentianAphrodite,15,closed,True,tgbot-impl-html-split,,2025-07-07T03:10:37Z,2,d55d9e9b62f6b14d9533dd6be3b7e540352fc5b7;3a75c9ba3b0a9fd5b02515edb09cca644998a529
+steve02081504/GentianAphrodite,14,closed,True,refactor/bot-core-complexity,,2025-07-06T02:02:47Z,1,ff711ff7f7eec4014698b72bbef4fb0197303be7
+steve02081504/GentianAphrodite,12,closed,True,codefactor-refactor-botcore,,2025-07-05T16:57:04Z,1,eeb2d3cabe9b9ab5cbe31c73f484bc7e2c4a3049
+steve02081504/GentianAphrodite,10,closed,True,fix/telegram-complexity,,2025-07-05T16:48:03Z,1,5e995bf7a301abd91dc7f57567813f8c16661e3e
+steve02081504/GentianAphrodite,8,closed,True,fix/telegram-interface-refactor,,2025-07-05T16:25:31Z,1,838eba9252624043dd9f6c0312bf6cdf15d838e5
+steve02081504/GentianAphrodite,7,closed,True,fix/codefactor-issues-and-refactor,,2025-07-05T16:22:15Z,1,8d0bbda796741542fa31b695bf74867d6fc01347
+steve02081504/GentianAphrodite,3,closed,True,fix/circular-dependencies,,2025-06-07T12:41:59Z,1,b88d1d063dfad239b9de1a132b0607d8cd651a3a
+steve02081504/GentianAphrodite,2,closed,True,feature/group-owner-check,,2025-05-29T11:45:30Z,3,fcd78d83c62ec58830090e1714339a1ee31c4a63;afad1652a528ccdb40837b9bf34cde1b88dced22;c9c55ce8c3988e2c7ce9a9fe2abea4d74a54c746

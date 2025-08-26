@@ -1,0 +1,81 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+vlm-run/vlmrun-node-sdk,87,closed,True,sh/fix-security-warning,,2025-07-29T15:37:18Z,1,dee588cc5c69f34f27cf0d203aef1fffef89fb82
+vlm-run/vlmrun-node-sdk,86,closed,True,devin/1752858635-update-max-tokens-default,,2025-07-18T17:07:26Z,3,f0cc7807817fdc10f47d02bbecd9544960a00037;08672af5d535e385ea6cc7d5a1d2ea2fe9b70ebe;48b5c93caa0dda592a1ff7185f2a3002df049869
+vlm-run/vlmrun-node-sdk,85,closed,True,devin/1752663778-bump-minor-version,,2025-07-16T11:03:43Z,2,d3d80ce7cbce82fe74d0ef20e960c82787128c7d;ec854acc853f333b9cb929310f6895ba825ca29b
+vlm-run/vlmrun-node-sdk,84,closed,True,dsy_remove_console_log,,2025-07-11T00:09:10Z,2,179e08451076a50c7709b307050f7b2083ebfdea;b1d79f9ac2f4f58d65447cf7c492dd83db3996c6
+vlm-run/vlmrun-node-sdk,83,closed,True,devin/1752136952-implement-hub-methods,,2025-07-10T08:46:05Z,5,31c3c406b6803354aafe07fe77de7a4ba45449b9;761b7129834bb8c416330395fd766f33356ce25b;2048e91cfe15080e157f5bc27868d1635afaecf5;46f3f9f00fde6df7edff91a3364756e9adc1de3f;4f277339ef511721a2d473c72bc5372c2a79c29a
+vlm-run/vlmrun-node-sdk,82,closed,False,devin/1720540967-tsup-bundled-build,,2025-07-09T16:03:57Z,2,23f86cc917424592ca55740eb98485ed5a7d856b;8300b723bbd195bd3cb944ab9d18704e5bdc1749
+vlm-run/vlmrun-node-sdk,81,closed,True,devin/1750706377-implement-execute-method,,2025-06-23T20:47:01Z,5,5d41905d9a24c5b2bba00e45032db2d04218ec7e;f6280e4de1f4b1e64bcdab19702cf704d539024f;b7e2075c110d3651c91bc92efa453ad7a9abc928;a7a48c5f8492fddb0ab0f0960444cf33604e150d;f94c5bcd5ada70c21433096f3bb16a8c132ac7ab
+vlm-run/vlmrun-node-sdk,80,closed,True,sh/update-feedback-endpoint,,2025-06-16T19:01:51Z,6,0b52b537d6f6b8a0e1fd1b18fff51dd326ba6ac8;9c087e52f890f7e12f1dc38403277e290f17e1d8;b735dbec3d7b564c375456addfc651d707064701;e04c6fa0669a624f8a87a63515bfa14bdeb8b143;d7b3f1779d322e82aabd222d8aff0c1032383ef1;f98d50e74ea4d387d6cc6845d2594bc2434fe579
+vlm-run/vlmrun-node-sdk,79,closed,True,sh/package-lock-update,,2025-06-15T18:08:18Z,1,80892c8a81bd08c9e78daa681c024f330c69dfc8
+vlm-run/vlmrun-node-sdk,78,closed,True,devin/1750009807-add-feedback-tests,,2025-06-15T17:52:00Z,1,1a56a76d7e61cc5c0ca3ff4ec7c2df74f0d9b4cd
+vlm-run/vlmrun-node-sdk,77,closed,True,sh/feedback-endpoints,,2025-06-02T17:03:27Z,1,7cbc4a7c20f5d5166093daaec5c71f212f704bbc
+vlm-run/vlmrun-node-sdk,76,closed,True,sh/add-integration-tests,,2025-05-29T22:04:31Z,2,5f226d125ffb332f36acdac1b5544612f0b1a18d;a37ba788550ffbd593b8169d1cad4a10a1060087
+vlm-run/vlmrun-node-sdk,75,closed,True,devin/1748479561-port-python-pr102,,2025-05-29T00:54:03Z,3,f6e312f834f32825163ec438248edf00b409094f;6f4e7901aac8c2404553798f88818c9a9f194f1b;f82b6a1ce629e608d94be275f4883f038f9b9c0a
+vlm-run/vlmrun-node-sdk,73,closed,True,sh/add-domains,,2025-05-15T13:28:42Z,1,8fe086b3c0f7255f75895e606affeb790da8783d
+vlm-run/vlmrun-node-sdk,72,closed,True,sh/timeout-retries-default,,2025-05-11T15:55:30Z,1,46eca37768fc8de1df83269c8c5fb07906e53d1b
+vlm-run/vlmrun-node-sdk,71,closed,True,sh/fix-multipart-upload,,2025-05-08T15:26:38Z,1,fb9e2779056839037335eae8c8c78e0d42fadd14
+vlm-run/vlmrun-node-sdk,70,closed,True,devin/1745911238-improve-exception-handling,,2025-05-08T13:34:01Z,1,1fcd42d5fa3748eddd8d3d50fda2722ab617c1a6
+vlm-run/vlmrun-node-sdk,69,closed,True,sh/add-image-test-case,,2025-05-08T13:07:44Z,1,e714a7811098b9c515cb05de289fa5515f935a7e
+vlm-run/vlmrun-node-sdk,68,closed,True,sh/add-agent-endpoint,,2025-05-06T16:34:58Z,1,5cb2f47d0684760bece6e48179e380b578c95032
+vlm-run/vlmrun-node-sdk,67,closed,True,devin/1745911238-improve-exception-handling,,2025-04-29T07:34:39Z,2,e47fe8767edd741923734e168d7ae7d7494cba4e;9f328f03c400a31cbd004ec15e762dc1223e4901
+vlm-run/vlmrun-node-sdk,66,closed,True,sh/add-schema-endpoint,,2025-03-07T13:13:56Z,1,db2326e522fa2d389733bdc57ea82445e17dd4d2
+vlm-run/vlmrun-node-sdk,65,closed,True,sh/gql_support,,2025-02-27T17:21:57Z,1,034ef07bba74953fe300c2461649abddd571c0cf
+vlm-run/vlmrun-node-sdk,64,closed,True,sh/gql_support,,2025-02-27T16:38:42Z,1,512183af5d56b91be3bb471404a69df8a6a33d7e
+vlm-run/vlmrun-node-sdk,63,closed,True,sh/add-definitions,,2025-02-26T17:06:22Z,1,0b8dc334cdde9c5c2585e9dd5ac2302c1d1b5e19
+vlm-run/vlmrun-node-sdk,62,closed,True,sh/add-confidence-tc,,2025-02-25T12:42:37Z,1,567ce26d7b08d9abb3cf65da439b69790a123ce7
+vlm-run/vlmrun-node-sdk,61,closed,True,sh/hub-endpoints,,2025-02-23T14:14:56Z,2,dea7938d8364e6d2f7df4083ecb1c5bf43384233;658197b4acea5c4e5d43efae1d55a181d27358de
+vlm-run/vlmrun-node-sdk,60,closed,True,sh/add-dataset,,2025-02-20T15:09:11Z,1,57349550e2072cd317f9e5258551e3b2c2f2c6d4
+vlm-run/vlmrun-node-sdk,59,closed,False,devin/1739913616-fix-changelog-imageprediction,,2025-02-18T21:21:08Z,1,d59c44d95b67dc13c2c2aac0a209adcd7ff37acc
+vlm-run/vlmrun-node-sdk,58,closed,True,sh/add-dataset,,2025-02-18T14:43:17Z,1,720fb8f631198f14182a175e981e66982f1b5662
+vlm-run/vlmrun-node-sdk,57,closed,True,sh/add-finetuning,,2025-02-17T13:56:40Z,1,a5537a0ac192fdd9102580343d628cc352be8678
+vlm-run/vlmrun-node-sdk,56,closed,True,sh/add_zod,,2025-02-13T21:21:45Z,4,e8a2478209eff2fcc05f422f6d9655a040e8e4b1;0c6054a01ba24f5eb9a85016a8f2328b930a79d2;5999b469d801d3fbb76070ed20b285429f22257d;647fd4bb8a731cd035fef21b1cf25517ecd8bb58
+vlm-run/vlmrun-node-sdk,55,closed,True,sh/add_zod,,2025-02-13T20:53:07Z,2,1a1851e301ebcb510bb6cf7f92ad56fc2b4cb38c;199f1bea6bb58e0396f62cf76b7d6f008bae6eeb
+vlm-run/vlmrun-node-sdk,54,closed,True,sh/add_zod,,2025-02-12T20:47:46Z,2,58b0526254909a267c668b6c2e9e9ce7bf66eb02;692979dfd0aeed04266761b9b569e9c4b17ce60d
+vlm-run/vlmrun-node-sdk,52,closed,True,sh/add_zod,,2025-02-12T15:58:50Z,3,310734266fad01428d64e805aeb32b184f357bea;cc42a75627571d1be17a4e0f43d972fa54323232;e6627bfc557c7474a81281835c32e1f08ed4cddb
+vlm-run/vlmrun-node-sdk,51,closed,True,sh/add_zod,,2025-02-12T15:28:46Z,2,a10543b9ed273193206f62335dd2b2ee6c5cd8c1;80402a320e6940abde43084d17b69cc111b4df80
+vlm-run/vlmrun-node-sdk,49,closed,True,sh/add-web-endpoint,,2025-02-10T16:57:58Z,1,0442ebd2f04c4676c8ac7426d44e0d6e8af87acd
+vlm-run/vlmrun-node-sdk,48,closed,True,sh/enhance-integration-tests,,2025-02-10T16:57:44Z,1,b333f54059463b2ed64cf92ad5939f7283bae3a0
+vlm-run/vlmrun-node-sdk,47,closed,True,sh/fix-fs-for-react,,2025-02-07T18:52:51Z,1,11215d6ee0e7ce5a7b7f5d6801a61562cd50c7be
+vlm-run/vlmrun-node-sdk,46,closed,True,sh/add-metadata,,2025-02-05T15:13:14Z,3,ae3ae53834d0d4efc49b8e18b547e7fb4820b3e9;b74299f3c20c8c29290fbb1175545bd64aaf7708;606adfa10bfcb0ea1d5384959c42bff0803e5ec3
+vlm-run/vlmrun-node-sdk,45,closed,True,sh/rewrite-sdk,,2025-02-04T20:17:53Z,1,23cfdd5f4dcd10898c81a49509a7bcbb0189dbd5
+vlm-run/vlmrun-node-sdk,44,closed,True,sh/rewrite-sdk,,2025-02-04T19:17:14Z,4,8bf4d1572f4349c0177e85f8490fae864a214b5f;a02618c3e3b4ba94566aa8ae678e19644c3beab3;e180a363c6dec6684b7ffa91f0c5bbe6b16b9323;1df32ab0dd4ee1ce1eb115269e9d8bb022d5656f
+vlm-run/vlmrun-node-sdk,43,closed,True,sh/rewrite-sdk,,2025-02-04T15:10:56Z,1,f7f9c8e9f9dcdd2fca9d2a94641532512e51ffa6
+vlm-run/vlmrun-node-sdk,41,closed,True,sh/rewrite-sdk,,2025-02-03T14:09:31Z,2,457f911bc88911fa0fd3213f82e361dbfe6b82ae;c715f3190485b337d7eb41f81ccc76ffc380038a
+vlm-run/vlmrun-node-sdk,40,closed,False,revert-39-sh/rewrite-sdk,,2025-02-03T14:08:17Z,4,457f911bc88911fa0fd3213f82e361dbfe6b82ae;b4ee28698f7f9c85d5d76149701135dcbaaa9e14;d6b5093e6555cd32eee79dce5315801c2bd08031;b5b51f5d8ab6d677e8395d7ec1076c5b1087ef43
+vlm-run/vlmrun-node-sdk,39,closed,True,sh/rewrite-sdk,,2025-02-03T10:17:49Z,2,457f911bc88911fa0fd3213f82e361dbfe6b82ae;b4ee28698f7f9c85d5d76149701135dcbaaa9e14
+vlm-run/vlmrun-node-sdk,37,closed,True,sh/api-key,,2025-01-31T16:21:10Z,1,abb108db9dcca1069085e8f4fcd8db76f3c90e6d
+vlm-run/vlmrun-node-sdk,36,closed,False,devin/1738335435-update-auth-params,,2025-01-31T14:57:59Z,5,50594ce81802db4814672599a6ab6b37a9dcfc2f;c1d6d93d9ac378f02c7e63df1932902b24603a35;48e3c694f01397175d0f9df10ee0d3c9415c53ce;2c01b7f4fc9c2614292099385d28ea7e58545717;339659a95b5f6195393ad2bc9c4ff13b1b056cc6
+vlm-run/vlmrun-node-sdk,35,closed,True,sh/update_endpoint,,2025-01-31T13:49:47Z,2,ef12456640ab2e7a0d2f28e82094e606fa7ff607;e0819c856a8e484743bf0d3b1f60b3da085204f5
+vlm-run/vlmrun-node-sdk,34,closed,False,devin/1738075020-add-test-suite,,2025-01-28T14:37:20Z,6,16b46cba482c6f7fceb9fd3038ffc5861815b6d6;86a6dfa3a27be38497c4d1aea3d9bceb787a86e0;ff3f22734afc7fc85ffe008f4fa4c531f958dce7;96db3b77d33efba7f06615374f353cb42fd9ef45;4d57c1ba3951ad5a44610109193e3577725c6af5;89ab5da4347fd3954ea90bf5b2b7dfc20281f2e0
+vlm-run/vlmrun-node-sdk,32,closed,True,sh/cleanup,,2025-01-20T14:21:18Z,1,61591f129d336967f9d2211e3d74029de253a3b3
+vlm-run/vlmrun-node-sdk,31,closed,True,devin/1736778007-update-readme-structure,,2025-01-13T14:23:19Z,3,206687d241e3cb3fb28b3940e024b3fa29d065dc;417778292c78906dd5b5bb6263c52f3bb48cf3b8;78ffe10a19eecf863d89e1ffbc8b6b1786fc0bf4
+vlm-run/vlmrun-node-sdk,30,closed,True,sh/add-vlm-embeddings-model-type,,2025-01-10T16:21:05Z,1,96b4c08ad7e85c585ad51547ef6455015ae1ed1e
+vlm-run/vlmrun-node-sdk,29,closed,True,sh/update-version,,2025-01-09T14:15:16Z,1,af7cbfb7184bc9a01320a865ae16b7dd84e03e94
+vlm-run/vlmrun-node-sdk,28,closed,True,devin/1736430866-update-version-to-0.1.3,,2025-01-09T14:07:01Z,1,fbf6f7da0c9823d1e9666c7165fa53a409607c77
+vlm-run/vlmrun-node-sdk,27,closed,True,devin/1736430866-update-version-to-0.1.3,,2025-01-09T13:55:24Z,1,33ddcedeb28f7eac960a32c18e3bb9de7a741357
+vlm-run/vlmrun-node-sdk,26,closed,True,devin/1736428803-workflow-update,,2025-01-09T13:20:53Z,6,f993170aea771edaac188601256fb39211542778;9e0ef63081ce0dd9c309556a52eff5245916ba8f;84dff99eb8d61c0eb1eb7a3ad15abd34b867fd37;bb9531d32efa07e34bd9995412b2789a143cec9a;84353ce553b9c18cc798cca08c6533f4645bb345;ccc9112e7b53d2e632fe507b40cf540cdf421f82
+vlm-run/vlmrun-node-sdk,25,closed,True,chore-internal-codegen-related-u,,2025-01-09T11:43:18Z,1,81245234ecaae32d2c69cb45c530ad71724e51b0
+vlm-run/vlmrun-node-sdk,24,closed,False,generated--merge-conflict,,2025-01-09T11:42:01Z,1,744b01e9dae3d30e2dc290a06319ced53b59eed2
+vlm-run/vlmrun-node-sdk,23,closed,True,chore-internal-codegen-related-u,,2025-01-09T11:41:50Z,1,657f434b6f97276eb60636a592cf4fbd2a8d730b
+vlm-run/vlmrun-node-sdk,21,closed,True,sh/auto-release-on-merge,,2025-01-08T17:10:29Z,1,e0c6a5538c7283df679f7362a450b3e8785d79b2
+vlm-run/vlmrun-node-sdk,20,closed,True,sh/auto-release-on-merge,,2025-01-08T17:04:34Z,1,9c30e837cab593ea459d328d98a6109b7162c124
+vlm-run/vlmrun-node-sdk,19,closed,True,sh/test,,2025-01-08T16:07:24Z,1,f62bd3672332a61a8944ca4377f596f992913c71
+vlm-run/vlmrun-node-sdk,18,closed,False,release-please--branches--main--changes--next--components--vlmrun,autorelease: pending,2025-01-08T13:33:28Z,8,77fa90dcb191663be5c90ae9861ae6419d76037f;b486bd573fde0807137e109a9a56ebf8ca3f6348;9915c6fbf2e40a4eb01027ef579292b654107ce1;619a1d7286de20641848fa82e143da4ddcd5493b;773ac433130c85f8bd3aabe41766227010ae01c5;494280df1f0d84549599a4c348af2c17c4b66a44;01200f9e66b50af85a59f7fecd38b4506630b0e1;6c046708b44d3830d9cf170a771a52bc0bb8398b
+vlm-run/vlmrun-node-sdk,17,closed,True,release-please--branches--main--changes--next--components--vlmrun,autorelease: tagged;autorelease: pre-release,2025-01-07T11:36:01Z,2,52aa16767d5e3343cf3e34994dc95fc2fe580c76;b3e3a293435b59aeac6773b4226e98af653807c0
+vlm-run/vlmrun-node-sdk,16,closed,True,chore-client-simplify-unknown-nu,,2025-01-07T11:35:35Z,1,4e0f4d9d3c43ff932df7890e47d6d48ada0c1ac8
+vlm-run/vlmrun-node-sdk,15,closed,True,chore-internal-version-bump,,2025-01-06T15:02:12Z,1,01e32ce30d110e021844b298e08d3f3ce8b9cc7e
+vlm-run/vlmrun-node-sdk,14,closed,True,release-please--branches--main--changes--next--components--vlmrun,autorelease: tagged;autorelease: pre-release,2025-01-05T15:35:55Z,4,d4f46aab78c38e816a24db9886a4341c388d1a13;a0af40a705b34f19527e1400ddd7b75d002fe071;eb53ebf9dfcb0126efc9046c599a3d10f84cbe14;8fbbc0c80e4a38d865c7d14f7b753a2bb9f13d4b
+vlm-run/vlmrun-node-sdk,13,closed,True,sh/update-classname,,2025-01-05T14:51:30Z,2,6d9a43facb31a66fe0babca6c6ebb6fe3426eee8;f74e80a20a50077723b741296110fc72d70f3b29
+vlm-run/vlmrun-node-sdk,12,closed,False,sh/org_node_publish,,2025-01-04T10:22:17Z,1,5bf77d75686809ec79b836f09f82bdb214114af8
+vlm-run/vlmrun-node-sdk,11,closed,True,chore-internal-version-bump,,2025-01-04T09:05:02Z,1,813918f42e363c86662815b1bf87ff7fb19d3241
+vlm-run/vlmrun-node-sdk,10,closed,True,release-please--branches--main--changes--next--components--vlmrun,autorelease: tagged;autorelease: pre-release,2025-01-04T09:02:49Z,3,b1e100a83ed4a281b9c3dcd30d0786eea10f88c4;959d196b34d968d96ead6d6ab6598818ad47b309;6625b7df6b08d11050db032e13f79e5ccb5621a5
+vlm-run/vlmrun-node-sdk,9,closed,True,chore-update-sdk-settings,,2025-01-04T09:02:26Z,1,f820b235607fcfedb62ff7259e0f6a11c15fde0c
+vlm-run/vlmrun-node-sdk,8,closed,False,release-please--branches--main--changes--next--components--vlmrun-node,autorelease: pending,2025-01-04T08:59:50Z,2,b1e100a83ed4a281b9c3dcd30d0786eea10f88c4;992f601059c0da1e16791262e33a8a3fe23b99ef
+vlm-run/vlmrun-node-sdk,7,closed,True,chore-update-sdk-settings,,2025-01-04T08:59:28Z,1,cdeacd62e3793993b5f5fcddf8e0a542ec15964f
+vlm-run/vlmrun-node-sdk,6,closed,False,generated--merge-conflict,,2025-01-03T17:50:53Z,1,057d3e3e9d4665a2196ddedcb201a4231498ad3c
+vlm-run/vlmrun-node-sdk,5,closed,True,chore-internal-version-bump,,2025-01-03T17:50:43Z,1,9190f552c7f9c8f12450e6f68e47d88f5a6ce658
+vlm-run/vlmrun-node-sdk,4,closed,True,release-please--branches--main--changes--next--components--vlmrun,autorelease: tagged;autorelease: pre-release,2025-01-03T17:40:52Z,3,c372d79e19803ef3f414aaf384251e23fda841f9;8f325664c346eaec39a9b8ab6539207fcaab9002;53f15cfa836372f2f405a120192c1a0fe10dc808
+vlm-run/vlmrun-node-sdk,3,closed,True,chore-update-sdk-settings,,2025-01-03T17:40:33Z,1,dbc0bd81d984c7b8981e450b0dbc19b81cf01f47
+vlm-run/vlmrun-node-sdk,2,closed,True,release-please--branches--main--changes--next--components--vlm,autorelease: tagged;autorelease: pre-release,2025-01-03T17:36:32Z,2,d5f00599abd7f8d9b24ddfa051d41444c1c14b2d;9af72144e339e6a00be4a5156145482b55d42f0e
+vlm-run/vlmrun-node-sdk,1,closed,True,chore-go-live,,2025-01-03T17:36:13Z,1,c5d3ca40849c0fe99fedadfb014b421fff5133b0

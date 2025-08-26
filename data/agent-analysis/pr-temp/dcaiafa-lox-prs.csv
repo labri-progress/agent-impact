@@ -1,0 +1,9 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+dcaiafa/lox,8,closed,True,dc/normalize-bug,,2025-07-19T19:27:34Z,1,d201a17d57806e9ee4e0e4e046916f2bdf501639
+dcaiafa/lox,7,closed,True,release,,2025-07-02T04:52:26Z,1,76c2263be52953777f5e13088fb8a9ec5fbe3751
+dcaiafa/lox,6,closed,True,pflag,,2025-07-02T04:35:03Z,1,0772e83fa7b72fc00033e99d82180a9b045f385a
+dcaiafa/lox,5,closed,True,release,,2025-07-02T04:33:54Z,1,53dc39e69b651136e44d7bb2de6f6f38017d6544
+dcaiafa/lox,4,closed,True,readme,,2025-06-28T22:07:28Z,1,3660fd7dac19293c834a83be4d91e9d37fab0f5e
+dcaiafa/lox,3,closed,True,bump-loxlex,,2025-06-28T21:48:06Z,1,f7ec74c6e665e4dd98e8e678c998e5454f83e2cf
+dcaiafa/lox,2,closed,True,ci,,2025-06-28T21:10:37Z,1,83caf4eda8247445f88208bd4acd3e7db8f2f87e
+dcaiafa/lox,1,closed,True,non-greedy,,2025-06-28T19:48:07Z,1,86812041b6f01181acc670e082b8f761e6ccd5c7

@@ -1,0 +1,13 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+ephes/django-cast,184,closed,False,dependabot/npm_and_yarn/javascript/vite-6.3.4,dependencies;javascript,2025-04-30T18:14:28Z,1,583b4b571d7173e9e913093a84cd2f8475f55a24
+ephes/django-cast,183,closed,False,dependabot/npm_and_yarn/javascript/vite-6.2.6,dependencies;javascript,2025-04-11T14:34:00Z,1,57e4dd0a0f95acec5cc2dff5eb4a337a70527e98
+ephes/django-cast,182,closed,False,dependabot/npm_and_yarn/javascript/vite-6.2.5,dependencies;javascript,2025-04-04T14:52:41Z,1,3dd454057f3c60a2cedbc187bd5892bdfe76b112
+ephes/django-cast,181,closed,False,dependabot/npm_and_yarn/javascript/vite-6.2.4,dependencies;javascript,2025-03-31T18:06:19Z,1,d9cf73e65aabf7326528da0983a4b62980119409
+ephes/django-cast,180,closed,False,dependabot/npm_and_yarn/javascript/vite-6.2.3,dependencies;javascript,2025-03-25T15:12:29Z,1,eb8578c4075a29a901228469fdea2ac9db332112
+ephes/django-cast,174,closed,False,dependabot/npm_and_yarn/javascript/multi-68064eaf46,dependencies;javascript,2025-01-21T20:45:20Z,1,3de5914e64a0c02e950f244d17498140e06a7589
+ephes/django-cast,169,closed,False,dependabot/npm_and_yarn/javascript/nanoid-3.3.8,dependencies;javascript,2024-12-14T13:58:05Z,1,10c2310edf66a49ce3b71364d5842fa3ed306a32
+ephes/django-cast,166,closed,False,dependabot/npm_and_yarn/javascript/rollup-4.24.0,dependencies;javascript,2024-10-13T08:55:49Z,1,53e84b5b21fd21410f34e6e7e8f6cae47fecbc8e
+ephes/django-cast,163,closed,True,dependabot/npm_and_yarn/javascript/vite-5.4.6,dependencies;javascript,2024-09-17T19:00:57Z,1,1df4275157176ce44b98cb282a942a3b840cd16b
+ephes/django-cast,151,closed,False,dependabot/npm_and_yarn/javascript/ws-8.17.1,dependencies;javascript,2024-06-18T23:57:59Z,1,269257fce51c972f3930b735f01d4a737b3cf40f
+ephes/django-cast,127,closed,False,dependabot/npm_and_yarn/javascript/vite-5.2.6,dependencies;javascript,2024-04-03T16:55:54Z,1,8dc0efb30bd5b22181f4418e8c8b40c31ead1316
+ephes/django-cast,119,closed,False,dependabot/npm_and_yarn/javascript/vite-5.0.12,dependencies;javascript,2024-01-19T22:20:16Z,1,affe325b7bbce802eca0fc27f5a4bd70bf9eb0c6

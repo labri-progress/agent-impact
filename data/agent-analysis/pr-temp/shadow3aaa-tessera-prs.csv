@@ -1,0 +1,12 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+shadow3aaa/tessera,24,closed,True,dependabot/cargo/tokio-1.47.1,dependencies;rust,2025-08-01T13:38:32Z,1,684710a6bcfaa161446a9ddfe477c7ab60fcd5df
+shadow3aaa/tessera,20,closed,True,dependabot/cargo/tokio-1.47.0,dependencies;rust,2025-07-28T18:32:27Z,1,77eef8a37671196ca763ff37eaa9d64a6b0362e4
+shadow3aaa/tessera,19,closed,True,dependabot/cargo/glam-0.30.5,dependencies;rust,2025-07-28T18:32:22Z,1,dba48a355397cad109f143a08db069d87fc735fa
+shadow3aaa/tessera,18,closed,True,dependabot/cargo/winit-0.30.12,dependencies;rust,2025-07-28T18:29:02Z,1,17282587538d58f63fe3c0351fabe7bdef897208
+shadow3aaa/tessera,14,closed,True,build/nix-flake,,2025-07-25T07:49:20Z,3,48bf61735c58067216d16b2c1d41608b421350a9;3c9cbdf29a00ec907145be0bf06e5f3144f14b46;cbe658a3460e102d50bf6095cee368505c4f9ef6
+shadow3aaa/tessera,10,closed,True,patch-1,,2025-07-23T17:21:02Z,1,2cdb8685fdbd41ec57ab7388ab5c04f71defea12
+shadow3aaa/tessera,8,closed,True,chore/example-split-lib-bin,,2025-07-23T16:48:18Z,2,c5e8bd64215101a30153c625b9f805b524866740;0869a6e1cd6e1d36d6c8a68ac6ad7f74f136ec79
+shadow3aaa/tessera,4,closed,True,dependabot/cargo/rand-0.9.2,dependencies;rust,2025-07-22T14:16:29Z,1,9aab014b10d7416285029e19fa2b89e7267b880a
+shadow3aaa/tessera,3,closed,True,dependabot/cargo/ndk-sys-0.6.011769913,dependencies;rust,2025-07-11T13:33:40Z,1,7dd43cbf2dff516098ff7fbbf2b87ab5df92f5b6
+shadow3aaa/tessera,2,closed,False,dependabot/cargo/wgpu-26.0.0,dependencies;rust,2025-07-10T13:53:07Z,1,a81b53019b3659ca4183ed1e9d48805094c7f473
+shadow3aaa/tessera,1,closed,True,dependabot/cargo/image-0.25.6,dependencies;rust,2025-07-08T05:11:07Z,1,b7cf338a687b2d997069e1fd77859d3d9f9ff20e

@@ -1,0 +1,7 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+mmmeff/outline-mcp-server,12,closed,True,add-host-configuration,released,2025-07-10T20:34:54Z,1,4a346bd01bdfab8dd2ce4668fa1add81d19e917e
+mmmeff/outline-mcp-server,11,closed,True,add-host-configuration,released,2025-07-09T02:11:57Z,1,578abbd3e7a1d4d1f18b35981652bb370f804ce2
+mmmeff/outline-mcp-server,10,closed,False,add-mseep-badge,,2025-07-08T04:42:15Z,1,589eec6d61d18f21ac594fe0bff4b290aeaf6b4d
+mmmeff/outline-mcp-server,9,closed,True,patch-1,released,2025-07-06T18:38:46Z,1,e770a2439f90006aff81f0c4c5c673aa02fe7236
+mmmeff/outline-mcp-server,8,closed,False,cursor/build-a-desktop-extension-for-dxt-d067,,2025-07-05T01:09:42Z,1,b1132b92f3831b5ae76af1fe53b98a0b88cd0879
+mmmeff/outline-mcp-server,1,closed,True,patch-1,released,2025-03-18T15:56:25Z,1,7c671335673e0224d1d84fbc8063f7e2b81a1767

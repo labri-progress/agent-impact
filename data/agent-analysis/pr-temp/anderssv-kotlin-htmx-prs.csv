@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+anderssv/kotlin-htmx,4,closed,True,devin/1749244419-add-postcss-implementation,,2025-06-06T21:19:39Z,3,11a3be3d495c771dfcb7b785f10082a2ddd3e50f;3386742f6c6c38d22d3f5f21c65c5ef1a7704a1d;b423a879b81c5a9d22cfcda5b826ac23991bbaeb
+anderssv/kotlin-htmx,3,closed,True,devin/1749243901-reusable-selenium-setup,,2025-06-06T21:08:49Z,1,5f2bc37dd7465a1abe483845c3379443ec9350a0
+anderssv/kotlin-htmx,2,closed,True,devin/1749243050-fix-selenium-tests,,2025-06-06T21:00:45Z,1,4a5d63873dfbc2abfa271edb2ed2b8f9aa87bb67

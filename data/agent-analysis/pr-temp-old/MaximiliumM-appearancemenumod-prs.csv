@@ -1,0 +1,16 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+MaximiliumM/appearancemenumod,57,open,False,codex/modify-amm-isunique-check-based-on-usersettings.experimental,codex,2025-06-24T15:15:06Z,1,3c4dab48b461572d2ee55dc22526d83e6f4ba5fc
+MaximiliumM/appearancemenumod,56,closed,False,codex/extend-equipment-system-with-radio-buttons-and-checkbox,codex,2025-06-11T08:22:44Z,1,24511ad0abd52798f680c88632c996bc78b06659
+MaximiliumM/appearancemenumod,55,closed,True,codex/create-weapon-filter-popup-with-categories,codex,2025-06-10T18:02:17Z,1,fa000d5d45716f28f90f735d6de304a8dce07cb8
+MaximiliumM/appearancemenumod,54,closed,False,codex/add-favorite-toggle-and-reorder-presets-dropdown,codex,2025-06-10T15:16:08Z,1,ba03e1b1ac99557b50e4255cb0ed35b6bf3d3dcb
+MaximiliumM/appearancemenumod,53,closed,False,codex/audit-and-localize-all-hard-coded-ui-strings,codex,2025-06-08T21:53:04Z,1,515a1a858decc9dfad181f13920542b7b5bd7993
+MaximiliumM/appearancemenumod,52,closed,True,codex/enhance-props-savepropposition-for-screenshot-data,codex,2025-06-08T20:29:45Z,1,95ee50ef50ec04d6676d93d77c15327a838f22b1
+MaximiliumM/appearancemenumod,51,closed,True,codex/add-smart-frames-to-props-system,codex,2025-06-08T19:08:21Z,1,7c7f8033a6ca224c75e77c0aeebb6d5a2dd096b2
+MaximiliumM/appearancemenumod,50,closed,True,codex/extend-tag-filter-functionality-to-collab-locations,codex,2025-06-08T19:06:53Z,1,400bbdb3957d33bb3023fb01416f25bfe348f9fa
+MaximiliumM/appearancemenumod,49,closed,False,codex/add-move-up-and-move-down-buttons,codex,2025-06-08T09:31:57Z,1,4d8496e8ec4788ca725c435fb9e6482e6d1ead1c
+MaximiliumM/appearancemenumod,48,closed,True,codex/implement-collab-locations-mode,codex,2025-06-04T17:18:19Z,1,3b64cc82f6f8f7485286212360f2fef042685d34
+MaximiliumM/appearancemenumod,47,closed,True,codex/add-teleport-buttons-to-director.lua,codex,2025-06-04T07:54:27Z,1,37e627ef0603dd7c0b49ffa4f0df4d2ff7a35d0e
+MaximiliumM/appearancemenumod,46,closed,True,codex/create-readme.md-and-agents.md-files,codex,2025-06-04T07:14:29Z,1,3eed7fc0f5ffac8fd337d95764ac7a3567956f3d
+MaximiliumM/appearancemenumod,45,closed,True,codex/find-and-fix-important-bug,codex,2025-06-04T04:41:46Z,1,c0205f888be17c9d75528b70ac24c920c6a0a55e
+MaximiliumM/appearancemenumod,42,open,False,main,,2024-04-02T23:45:56Z,1,028af68cb6473c25c27bc061db190ac0215c7945
+MaximiliumM/appearancemenumod,41,open,False,prevented-exception-on-missing-prop-pack,,2024-03-25T11:26:09Z,1,687e692f6db92a5fb681e9510d1e7264324fa7d3

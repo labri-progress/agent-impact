@@ -1,0 +1,10 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+bfirsh/jsnes,459,closed,True,dependabot/npm_and_yarn/webpack-cli-6.0.1,dependencies;javascript,2025-07-27T02:47:57Z,1,3ccdf77a27ecb37dcef61ffbf6bf76f46ab6238a
+bfirsh/jsnes,458,closed,True,dependabot/npm_and_yarn/eslint-config-prettier-10.1.8,dependencies;javascript,2025-07-27T02:47:51Z,1,92dd7c9183adb8ba3e7917b6b0ff93e1562d6cc5
+bfirsh/jsnes,457,open,False,dependabot/npm_and_yarn/eslint-webpack-plugin-5.0.2,dependencies;javascript,2025-07-27T02:47:46Z,1,34e6d46884dee33875217adaaf07f6b47624113c
+bfirsh/jsnes,456,closed,True,add-typescript-type-checking,,2025-07-26T21:42:26Z,1,f6f132dcbab343d8c8a55791f4f1fd943adb1c66
+bfirsh/jsnes,455,closed,True,migrate-to-npm,,2025-07-26T20:37:15Z,2,93cddc393b95479e05ad36ff0806ad15dcb0335c;f75ddabc3f95d30ba1b3f2338fc3506375e27010
+bfirsh/jsnes,452,closed,False,master,,2024-08-22T04:34:26Z,4,850b69a6b6d96b783caf736310471b4eee971a50;1557db237d3cb82ae24c6b48c0e5728778ea8207;e6edb0664a42150b4c0f8683ab23e1c68ac2bfdb;1667b31ff1b7ea9f4eb0b95761f3fc63b9238d4b
+bfirsh/jsnes,451,closed,True,fix/instructions,,2024-05-04T21:19:08Z,2,c40006e212c67369c615f47b2ea69fc0575c1e86;a526a7a103d292b26bcf6dfb3a2fee94dcbb4e58
+bfirsh/jsnes,450,closed,False,test/cpu_spec,,2024-05-04T21:16:04Z,1,c40006e212c67369c615f47b2ea69fc0575c1e86
+bfirsh/jsnes,449,open,False,patch-1,,2024-03-26T04:36:44Z,3,7d057259a6526f449b9772b0a2bbda173acb86f2;940c4871742409248d2e01b522777ae4d2cec415;7692c32f480f22d69e765acebbd33c2c6e3af5be

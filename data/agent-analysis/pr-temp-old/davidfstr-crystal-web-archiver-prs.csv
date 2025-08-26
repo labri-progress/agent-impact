@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+davidfstr/crystal-web-archiver,212,closed,False,dependabot/pip/pillow-11.3.0,dependencies;python,2025-07-01T18:37:11Z,1,25610550bf6712085447bb5dffc1f6e1db6002fc
+davidfstr/crystal-web-archiver,209,closed,True,dependabot/pip/urllib3-2.5.0,dependencies;python,2025-06-19T05:49:37Z,1,4f6d580882ced626491322211513b59119cd9a76
+davidfstr/crystal-web-archiver,206,closed,False,dependabot/pip/setuptools-78.1.1,dependencies;python,2025-06-09T00:37:53Z,1,ae7b38da4869c9b1f940f1d66fc99b4590b44715
+davidfstr/crystal-web-archiver,205,closed,True,dependabot/pip/setuptools-70.0.0,dependencies,2024-07-15T18:25:12Z,1,ae20727ff4da78390827d2e315cfff133229cb26
+davidfstr/crystal-web-archiver,204,closed,True,dependabot/pip/certifi-2024.7.4,dependencies,2024-07-05T23:43:54Z,1,ff68c459d1cccb4e51d8aed8c96c0cba7a37c54b
+davidfstr/crystal-web-archiver,197,closed,False,dependabot/pip/tqdm-4.66.3,dependencies,2024-05-03T21:20:48Z,1,fc53d9692f82d5e284f8d8a19fe7ed5eb9456ed9
+davidfstr/crystal-web-archiver,196,closed,False,dependabot/pip/pillow-10.3.0,dependencies,2024-04-03T16:29:05Z,1,f1206a0cc0fe18e06b8e856221daca5119654acb

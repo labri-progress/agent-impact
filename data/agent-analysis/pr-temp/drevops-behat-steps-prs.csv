@@ -1,0 +1,196 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+drevops/behat-steps,426,open,False,renovate/all-dependencies,,2025-07-23T07:27:42Z,1,f1ab0dffe3ae57cd18988ebac7933e9c0d2a4f29
+drevops/behat-steps,425,closed,True,renovate/major-all-dependencies,,2025-07-05T18:06:36Z,1,2403b3262ff1ebc62978cff0d6ecbf9120d25fee
+drevops/behat-steps,424,closed,True,renovate/all-dependencies,,2025-06-19T03:40:55Z,1,494b8c843c102073c5e89de951b6c96bcd5d17fd
+drevops/behat-steps,422,closed,True,renovate/major-all-dependencies,,2025-06-07T14:43:09Z,1,c5079c37975491f7910ab2061e5a806d5fa9e3fc
+drevops/behat-steps,421,closed,True,fix/traits-pipefail,PR: Needs review,2025-05-29T08:16:57Z,1,b472b092efc512f7c3503def19c6765ff2d9ba75
+drevops/behat-steps,420,closed,True,feature/416-delete-term,PR: Needs review,2025-05-28T13:48:58Z,6,00c4eca93c717981d989ec11d782019b77d26a1e;c0439f8a52c3736f44d4d02158c4088108ccf44b;383e824bb2f35061c201e16e4e6449c82341f3f4;0220bb41f50458b3beafea23283a0adb8493e4ab;5bd318a5e62f80897841c0fe5731d794f6f4d948;4317b7999f7714dbfcb06bb82c068ec3bd11333c
+drevops/behat-steps,419,closed,True,feature/413-after-element,PR: AUTOMERGE,2025-05-28T09:13:10Z,18,454a0087472374887665a860ac79e504aae1ebac;9c60f8c810b69e34532bca85d29f0021a2d9ee94;ff573a1b0e1a3367df453eaef255be6d078c48d3;836a018eb0309bd9cd40c47ceffa7e76eccf39e7;7c939b10d2a11702162ad721702b70b510f4a032;7d90f895940ad42c669a1de3284104c534301562;d924551cabc29718a71eaf45d8be0ba1bb0c2516;9b6e49b246b43a18ef4c7a81a471768cdb924ba4;5a004e68c0bee2fb55d5aa5dc6dba46e6ac89839;a38343038d7812dce7435d7fa8cbc7be6dd3264b;96468187e32602169a4f49a9ca3a37e034ce37b5;abb77322e874a66f4ba7514bc869c2ea180dfd9c;63449ff96c9a354a1700a95461adef120a3e232d;0a193ea48b28d5eef47b247e741a3714c268f36e;cc758b27f6a70338cb90a4764435959b0b5e63fb;45291a5028aaf27db619daf700ca8f2a4f327fc3;2fb931a3212b8406f065405873fc963830dfd426;fc323f983a25c6dff08a780e551991558b198d57
+drevops/behat-steps,418,open,False,feature/272-js-errors,State: In progress,2025-05-27T06:15:09Z,1,7f810b5eb137b8fe7bbe9542e9e8b33aab5c204e
+drevops/behat-steps,417,closed,True,renovate/all-dependencies,,2025-05-24T15:18:00Z,1,2dd54437739bed6b585ccfc58d86902f5945efc0
+drevops/behat-steps,412,closed,True,feature/411-behat-disable-browser-validation,,2025-05-21T22:04:50Z,1,fb599d0ac4ce6fa6c86080f8a7cac415475fd463
+drevops/behat-steps,410,closed,True,feature/407-query-parts-assertion,PR: AUTOMERGE,2025-05-20T06:28:26Z,2,33c5b0a5a9bfb5bedab27b2cc75205b5be16da6b;39fab22d27f871fb6197db5f55f857bb04e1f53c
+drevops/behat-steps,409,open,False,feature/406-datetime-handling,PR: Requires more work,2025-05-20T05:15:29Z,1,2316f40e40fffdcd02ef84d18481125021efa78e
+drevops/behat-steps,408,closed,True,feature/399-revisions-support,PR: AUTOMERGE,2025-05-20T03:23:59Z,2,14de755c7b7ad0a47f426e78652ab5e15d9822b8;fe2e0bb06fff725c3b5060eab28ddac218ef783c
+drevops/behat-steps,405,open,False,feature/272-assert-no-js-errors,PR: Requires more work,2025-05-19T05:27:47Z,2,1aa0fced13438e42a5474603650e799e94cb2507;5696e81d3ec1f4b7f3f2bb40808c97e86e9425cd
+drevops/behat-steps,404,closed,True,feature/remove-dots-tests,,2025-05-16T23:47:22Z,1,7a78094b501f4a26a7de610dfc45dd21d1b94a8d
+drevops/behat-steps,403,closed,True,feature/fix-pathtrait,,2025-05-16T23:13:51Z,1,638b0fdcbf49b719b30d6a2d342f81fd676c67dd
+drevops/behat-steps,401,closed,True,feature/fix-fieldtrait-namespace,,2025-05-13T23:35:36Z,1,cd199f96865a542bd82305d15b4cdce4e51e54a4
+drevops/behat-steps,400,closed,True,feature/add-ensureCheckboxIsChecked,PR: Needs review,2025-05-13T10:29:17Z,2,14d449cce4d380930bff4d5227b6e6a5b6c03f2b;82146396a64be73ed675fb49170574203195d650
+drevops/behat-steps,397,closed,True,feature/expose-steps,,2025-05-06T21:29:00Z,1,597b34e1ceceadcc016109e9021bdf5010bbc684
+drevops/behat-steps,396,closed,True,renovate/major-all-dependencies,,2025-05-06T02:07:50Z,2,2b1bb960e970485da5bd3eab3d352c78ffc7bcd2;cd73b014e72e3277a3c263ba508b314301ae9757
+drevops/behat-steps,395,closed,True,feature/move-docs,,2025-05-06T01:48:47Z,3,be2335a3d163b697aeb6f78177aa1d7dbed75bb9;3d5499d7a7fe24e23de1d668103d9adc85dfa0cc;a0854793d4bb6f43f6060642f18ac3849c510e45
+drevops/behat-steps,394,closed,True,feature/update-steps-table,,2025-05-05T23:13:14Z,1,0d4825a87ab447f49db6224e28649d340567e0f1
+drevops/behat-steps,393,closed,True,renovate/major-all-dependencies,,2025-05-05T14:47:48Z,1,328841fcc0817b79d485a167537bd37f46c62f1a
+drevops/behat-steps,392,closed,True,feature/add-drupal-namespaces,,2025-05-05T06:21:48Z,1,f9ff59c8f28b18fe2a362c7b329b1dbe0dd3d2ab
+drevops/behat-steps,391,closed,True,feature/remove-aliases,,2025-05-05T00:57:38Z,1,bc4ba31bba097ddfdba83d565aab15022390e61c
+drevops/behat-steps,390,closed,True,feature/update-trait-docs,,2025-05-05T00:16:34Z,1,30108fd933f832f8b85fb96bba4e8ed8881afeb3
+drevops/behat-steps,389,closed,True,feature/add-info-docs,,2025-05-04T13:16:30Z,1,5485adfe8483fbb01441852cf684c7813b9eb791
+drevops/behat-steps,388,closed,True,feature/merge-trait-user,,2025-05-04T12:27:15Z,1,a0298f9aa84ba824ca9428d372c9ff8fe8efba0e
+drevops/behat-steps,387,closed,True,feature/merge-trait-select,,2025-05-04T12:02:06Z,1,02ef0e6cfa1aefa203c7e0305cb1d5191f0f8277
+drevops/behat-steps,386,closed,True,feature/merge-traits,,2025-05-04T10:05:40Z,1,182410e2dd15b923af6db74c60f11966bc33c87b
+drevops/behat-steps,385,closed,True,feature/fix-tags,,2025-05-04T09:08:13Z,1,ff0886f15eeb0f3cb6c18d49c721380aa99a760a
+drevops/behat-steps,384,closed,True,feature/add-unit-tests,,2025-05-04T05:05:57Z,1,ea39e62c535eadccb3582cd7450a4464699687a4
+drevops/behat-steps,383,closed,True,feature/docs-generator-tests,,2025-05-03T11:00:42Z,2,38ce9b4dc8cbf41835c4607a4a95abe7b9a70b77;cfb3cd5d234f6fe098db2e2d83f5a83052e1a9d9
+drevops/behat-steps,382,closed,True,feature/cleanup-hooks,,2025-05-02T19:47:05Z,1,c528c07d7067bb2874d929628ca10312a8e8556b
+drevops/behat-steps,381,closed,True,feature/fix-tests-order,,2025-05-02T06:34:50Z,1,20287e9d7107b96dfadc421ce8fd608bd3224b79
+drevops/behat-steps,380,closed,True,feature/319-add-d11-to-ci,,2025-05-02T01:01:34Z,2,f90f0886de09b9a7fc3af6012b24e3490f1d67ff;bbc00cc5b8f801468f5d03effc417c2f319c025f
+drevops/behat-steps,379,closed,False,feature/319-add-d11-to-ci,,2025-05-02T00:32:03Z,2,e43b58038d2209ed04653ce8b74d643389e9f40a;7809219f0284c38d94fee54dfefa969d9199eaa2
+drevops/behat-steps,378,closed,True,feature/reformat-docs,,2025-05-01T21:46:13Z,1,43832906d1e6e800e9bffbfb4d590de10ed0854c
+drevops/behat-steps,377,closed,True,feature/319-add-D11,,2025-05-01T08:05:13Z,1,31b368633487181204b17c1f47a0e8ba341f7861
+drevops/behat-steps,376,closed,True,feature/367-update-BlockTrait,,2025-05-01T03:26:45Z,4,ab9d6283a3a5c29aaca28cefeb6cb15d9adfda61;ae4e0291b9fc4d01cfb3c9aab9bbb411a7b1bf4a;73a9ebf85fc9e3ce3962ed3d94325bd63340db17;e675bda6141065b81bf0e73d14993914ba17c84a
+drevops/behat-steps,375,closed,True,feature/368-update-BlockContentTrait-language,,2025-05-01T00:19:25Z,1,ee8fa68a93dbd6fe5f800fe12e1b1772fd4e4b9f
+drevops/behat-steps,374,closed,True,feature/368-update-BlockContentTrait,,2025-04-30T10:43:44Z,2,8dce94991b7a820a74565c1377ffcf697e24e7fb;e6668612e129594d4ca93709fb9d3b99c4f31494
+drevops/behat-steps,373,closed,True,feature/fix-definitions,,2025-04-30T07:58:28Z,1,1ca34f7822b30ccf48d733dd706af910aa2db0a4
+drevops/behat-steps,372,closed,True,feature/302-update-VisibilityTrait,,2025-04-30T06:17:01Z,4,c58363eea345b3b08647ab26c36d721767bee7bc;0587fe2dd8450ae5b559df721c5aebbe82a2bf86;a89e556afc68b4ceeb2f000efde1d71e0c44bc77;dfa0114ebe97f58c114b7a46960d6f2c02394efe
+drevops/behat-steps,371,closed,True,feature/update-docs-comments,,2025-04-30T02:39:02Z,1,abfbd7c222eef6f16b3c5917a7bedaa08dbc0bd7
+drevops/behat-steps,370,closed,True,feature/remove-jstrait,,2025-04-30T02:06:17Z,2,6e68b9d21326afeb4bc151ceb25b13b50b107f82;2c492950cd2f458c3ce6c109a70fe61747b195af
+drevops/behat-steps,369,closed,True,feature/fix-prefixes,,2025-04-30T01:19:03Z,1,2121305b96f37119d86dd808fe6140531003db84
+drevops/behat-steps,366,closed,True,feature/update-3.x-from-2.x,,2025-04-30T00:35:30Z,1,021ac480f4e8042fe6d08ec01c5a1d3eb154ee96
+drevops/behat-steps,365,closed,True,feature/update-D10-fixture,,2025-04-29T23:49:30Z,1,febfaaa35f9d04519a8f44d50227840c46203bf7
+drevops/behat-steps,364,closed,True,feature/299-update-SearchApiTrait,PR: Ready to be merged,2025-04-29T22:29:37Z,1,7ff2f81dfda6d9bea67fdf71c9e6de58511368f7
+drevops/behat-steps,363,closed,True,feature/292-update-MenuTrait,,2025-04-29T04:04:23Z,1,3340e3556a86c7530e3800bbccdbac3424b34256
+drevops/behat-steps,362,closed,True,feature/284-update-EmailTrait,PR: Requires more work,2025-04-24T06:00:08Z,8,b385b3f254dfa1c7963e52b42f69087e958e7cd1;59683a8eedbe897756a61d4ae996a2e0f51ae3fe;442eac39ebe2d4a6bd6460a6c81842d98d2b82e6;b786267665222914c493d9f27e4c459969351bea;733de36d80feabf6ece25714c09d9dcc46c025e8;8a3479d1155591ad34c024f0ac7c40b374119ddf;70dcbb15deadb8e8da03f81b6f27f4b430d76f9b;6171d69b9c26f7b8349eaef5b5e9a40037cf52f9
+drevops/behat-steps,361,closed,True,feature/298-update-SelectTrait,,2025-04-23T07:09:34Z,2,b2ef335200ef22267f4373baad986023936f5311;606bfd479914732f62ea1bfad60459ffadb590a8
+drevops/behat-steps,359,closed,True,feature/291-update-MediaTrait,,2025-04-21T02:29:32Z,5,c5b52c4aac149f9be9e59723a83a7e292e23cf79;0505fad28683e8f0802e22fdb128b7216fdf3f60;010b9128975329457ede0356d17b38a8cfbb6b48;af3470ef5778652e49085b7be0231a1f2cf45e7c;bdb74d5972f19a1ca5143e679e46e8fe63e7dcb1
+drevops/behat-steps,358,closed,True,feature/288-update-JSTrait,PR: Requires more work,2025-04-21T01:56:54Z,1,c5b52c4aac149f9be9e59723a83a7e292e23cf79
+drevops/behat-steps,357,closed,True,feature/287-update-FileTrait,PR: Requires more work,2025-04-18T00:58:12Z,5,22a8f703a10a50b3fe08707c6c40c0c0c6c5307f;e6c4feb6dbb3b2358a04a9174551c6ab7b9df272;be49f7727ea0c9e3eee383cbfb8e77aede1381ab;cabe5e67fbb46cb6b171fc8176402ec01159f9fe;b6dc402f9298e3ff1a99d67d6313e38e2a7e4739
+drevops/behat-steps,356,closed,True,feature/280-update-CookieTrait,,2025-04-18T00:36:43Z,1,22a8f703a10a50b3fe08707c6c40c0c0c6c5307f
+drevops/behat-steps,355,closed,True,feature/286-update-FileDownloadTrait,,2025-04-16T00:13:34Z,6,87c3c00619d83a78347c1405a4e0bd1b7cb282ce;852230396b8c323945d0916fac65ecaea870f9ce;a40d1878eb25ee1e1c3d0186d2623ad0809c9506;219ba73964544d23fd2ffa4cf6a7dea2a62b2abf;4f686af2222f6d3eed927f02c5c1da782d4c3fc6;32393b8e7f03ab7aea550af4eb0ea06d88fbfb43
+drevops/behat-steps,354,closed,True,renovate/all-dependencies,,2025-04-11T12:37:32Z,1,39476e2314b07927ee8e280b3660c8885c5fc19b
+drevops/behat-steps,353,closed,True,renovate/all-dependencies,,2025-04-11T06:53:34Z,1,9728c172dfe40055b3f6ae1ea6c8ce91817a6694
+drevops/behat-steps,352,closed,False,fix-file-name,,2025-04-09T06:44:21Z,6,68c768b754d6b18ad8d67ce857522635315c3554;6cb40fbb9dee3b8c8644df30d164e127f5f66834;87a48912da135884502e2429f5a80605471aa4de;a14a1c53a260570fad505255e7b4368c449dafb9;2efad4906f57e73737e21accd38f00541714ba58;d66e593727068b4195e994cda99a111e5dc61676
+drevops/behat-steps,351,closed,True,feature/285-update-FieldTrait,PR: Requires more work,2025-04-09T03:06:31Z,2,43bad6a56e59e1deb8c9dc5443e7e1f84a553e91;5e628be5807fd3bab8e827a981c50b362da87e25
+drevops/behat-steps,350,closed,True,renovate/major-all-dependencies,,2025-04-08T14:22:15Z,1,80abdde654fe415f618feb3ee7628049093f8692
+drevops/behat-steps,349,closed,True,feature/290-update-LinkTrait,,2025-04-06T01:39:13Z,2,45caaab751693522339ba2d9a844054b3ea73e62;de5f59651b4c5ac2947482e35e8e2ca7765d03d0
+drevops/behat-steps,346,closed,True,renovate/all-dependencies,,2025-03-29T05:43:08Z,1,d4464151303745bbee1bfc58ebdc428e96093b20
+drevops/behat-steps,345,closed,True,renovate/all-dependencies,,2025-03-28T06:51:37Z,1,b09541e4176586dbc3791527e9dd23c686659d39
+drevops/behat-steps,344,closed,True,renovate/all-dependencies,,2025-03-27T12:44:06Z,1,3a7333be783fc3499516cea40ce98cacf9c29cd9
+drevops/behat-steps,341,closed,True,feature/fix-wysiwyg-multiple-fields,,2025-03-24T09:11:26Z,1,fa9cf22dcfa01acd025899cfdb84c6ed705ca3e1
+drevops/behat-steps,340,closed,True,renovate/major-all-dependencies,,2025-03-24T02:38:08Z,1,7bb315f7a2a8b2413493ae15c1deb64d9dab7f32
+drevops/behat-steps,337,closed,True,feature/add-block-trait,PR: Needs review,2025-03-23T03:29:35Z,8,265fc768402f3409676348ef5842d665b1cff956;f002ba31a2010dbf611be9aaf43e35e9701688a4;f3b2b0d5ee4042532aebb7f813cbf4520f01e5b9;23287b4d02724e410ac4b553d14edb21f8955570;313de7f1745453f37646d2a285ab51feac815bce;c8c8437b942881a7ecdcec6e4615be6dee2a2997;7e0eebfcf2e43f92aeeecfd0cbb86041ab452d17;71ad0aca574ac2da4fa2fbe349c679c503a69914
+drevops/behat-steps,336,closed,True,renovate/major-all-dependencies,,2025-02-23T14:01:54Z,1,758e62dd0711a29725b417bbff393751ab4b8c4a
+drevops/behat-steps,335,closed,True,renovate/all-dependencies,,2025-02-20T05:50:06Z,1,b29dc1f3bc5864218018100c2b9cd99c35c8c7b2
+drevops/behat-steps,334,closed,True,renovate/all-dependencies,,2025-02-20T03:14:48Z,1,ba5d186d06b13a99c734ed3554c04e0397de51eb
+drevops/behat-steps,333,closed,True,renovate/major-all-dependencies,,2025-01-21T18:58:42Z,1,6000ed79f38cda48c8ce7ee6ece4b742490c129a
+drevops/behat-steps,332,closed,True,renovate/major-all-dependencies,,2025-01-21T08:59:35Z,1,d61983766dc93fc97415fb628f9a57dbc0ea9935
+drevops/behat-steps,331,closed,True,renovate/major-all-dependencies,,2025-01-21T00:31:10Z,1,725ffd90ce1bcf38b4601889dd13e85b49a2b9a4
+drevops/behat-steps,330,closed,True,renovate/all-dependencies,,2025-01-19T09:46:27Z,1,5726ffe125e879e6b24beeba4c174af0284eb0cb
+drevops/behat-steps,329,closed,True,renovate/major-all-dependencies,,2025-01-10T21:21:27Z,1,94b65e07b836b626cf04f331400bd8bc6aa35528
+drevops/behat-steps,328,closed,True,renovate/major-all-dependencies,,2025-01-07T12:33:44Z,1,9fd714ca6c15d233c9a44b15e825db5b088d4d1b
+drevops/behat-steps,327,closed,True,renovate/all-dependencies,,2024-12-16T10:27:16Z,1,635d817341268152827875bd5200b97b382d48f0
+drevops/behat-steps,326,closed,True,renovate/all-dependencies,,2024-12-16T06:42:39Z,1,48cc6454e198256f73a27e0ac8d68c4e6b2317a9
+drevops/behat-steps,325,closed,True,renovate/all-dependencies,,2024-12-02T03:42:16Z,1,c56886cf5bc9da2be830dd576ea919530210e330
+drevops/behat-steps,324,closed,True,renovate/major-all-dependencies,,2024-11-27T07:26:59Z,1,7218b3c60d23ad31958e758692ffbf224592339f
+drevops/behat-steps,323,closed,True,renovate/all-dependencies,,2024-11-27T04:30:31Z,1,0d4ef02fe90553e2580241b6c89473f8f47c8069
+drevops/behat-steps,322,closed,True,feature/move-steps-docs,,2024-11-23T02:12:21Z,1,a5fead6300ba26bc03c45c4b9b781e2496fb0c7a
+drevops/behat-steps,321,closed,True,feature/update-fixtures,,2024-11-23T02:02:52Z,1,1d674213f4d369b4cd6289853888cad89c92beeb
+drevops/behat-steps,320,closed,True,feature/301-update-UserTrait,,2024-11-23T01:30:59Z,1,0ea9905db753a5d3a5e073e6c543f5021e4c3205
+drevops/behat-steps,318,closed,True,feature/add-docs-generator,,2024-11-06T01:48:15Z,1,d26b84530cc537e847879e8919179359dc6f0905
+drevops/behat-steps,317,closed,True,feature/279-update-ContentTrait,,2024-11-05T20:58:13Z,1,9cdcd1c1bbb4c573c5ddf57ee8810c5ecde95309
+drevops/behat-steps,316,closed,True,renovate/all-dependencies,,2024-11-03T22:51:05Z,1,9d33e53a08a5700fab0e8eb08cc0056cb4898e20
+drevops/behat-steps,315,closed,True,feature/296-update-ResponseTrait,,2024-11-03T07:46:49Z,1,bbd3a7b921eb10284f74cc08ed825b112379d29e
+drevops/behat-steps,314,closed,True,feature/300-udpate-TaxonomyTrait,,2024-11-03T05:07:26Z,1,a64b816658a57f97f46c0031b6523f99edd14e3e
+drevops/behat-steps,313,closed,True,feature/283-update-ElementTrait,,2024-11-02T21:56:18Z,1,0f142fb8a58e6e35707f31325d68cbfec0c59748
+drevops/behat-steps,312,closed,True,feature/282-update-EckTrait,,2024-10-30T23:56:56Z,1,a732addcf7f67fb5bb281d9b1d248d5cd31ed9b8
+drevops/behat-steps,311,closed,True,feature/297-update-RoleTrait,,2024-10-30T11:10:22Z,1,5b4e41dc9d81c37b17355ef89bd8035db27222b1
+drevops/behat-steps,310,closed,True,feature/289-update-KeyboardTrait,,2024-10-30T07:22:33Z,1,da0d57cb7ca5746aec54006912bb7b84585b812b
+drevops/behat-steps,309,closed,True,feature/299-update-SearchApiTrait,,2024-10-30T04:27:50Z,1,448fbea993431457af9aed57ab6ece35091dc2a5
+drevops/behat-steps,308,closed,True,feature/293-update-MetaTagTrait,,2024-10-30T02:30:00Z,1,9f2ef68cc25e31379ca3a56e7caf892711ece401
+drevops/behat-steps,307,closed,True,feature/281-update-DraggableViewsTrait,,2024-10-30T00:47:12Z,1,95bbe193d13c29572016fcd49bfeea5e4cdbbe34
+drevops/behat-steps,306,closed,True,feature/295-update-path-trait,,2024-10-27T01:16:44Z,1,cedc076eed4fe6cacd4e0cc12c17315d29536edf
+drevops/behat-steps,305,closed,True,feature/303-udpate-wait-trait,,2024-10-26T22:30:40Z,1,18fa57467502d7771777f37b2569c40766671608
+drevops/behat-steps,304,closed,True,feature/294-update-paragraphs-trait,,2024-10-26T20:30:54Z,1,d768eba9bc2d6516df70a5a209900db73871dab1
+drevops/behat-steps,278,closed,True,feature/reconcile-dev-reqs,,2024-10-25T20:11:23Z,1,929e83a4c73cf0280d7ebdaaa91474fe7079f1b8
+drevops/behat-steps,277,closed,True,renovate/major-all-dependencies,,2024-10-24T14:34:10Z,1,7ca6cd71ae4594f8e98b8d605aa8bd6039509d29
+drevops/behat-steps,276,closed,True,renovate/all-dependencies,,2024-10-21T03:20:18Z,1,8d9964170616f875bf575fd3849026f553f812d6
+drevops/behat-steps,275,closed,True,renovate/all-dependencies,,2024-10-21T00:07:20Z,1,94df85d1365e903db8262eb6c42bf8d3111633d1
+drevops/behat-steps,274,closed,True,feature/update-test-steps,,2024-10-21T00:07:15Z,1,df44fb26cd4ca94fd01c289f5726f97b0390d401
+drevops/behat-steps,273,closed,True,feauture/add-cookie-trait,,2024-10-19T08:14:28Z,1,ca3bc2d3c05bcfa26ba0d80631f46cec7d5282b7
+drevops/behat-steps,271,closed,True,feature/gherkin-lint,,2024-10-18T01:50:40Z,1,2f398566546338dbce088b0cf304517d091eef41
+drevops/behat-steps,270,closed,True,feature/gherkin-lint,,2024-10-18T00:03:23Z,2,189bd86bf1d4df980e5b11276e6c737be1bd06bc;ffd7174293e11f7d33087aa3e3e26aff2e2c8c8c
+drevops/behat-steps,269,closed,True,feature/fix-email,,2024-10-17T23:01:56Z,1,4e33dd75914910e1eeef7febd1f3c34eda27441d
+drevops/behat-steps,268,closed,True,feature/simplify-email-trait,,2024-10-17T22:35:12Z,1,e2fc66f778dab05ab142021adb1997919dd5c3f1
+drevops/behat-steps,267,closed,True,feature/switch-to-chromium,,2024-10-16T23:25:49Z,2,3c6fe89d54cf63c1ae8d98a247d0eca7db3ea990;0bd50c0c884d3a4af1a1bc340b44b6dce89172a6
+drevops/behat-steps,266,closed,True,feature/fix-coding-standards-oct-24,,2024-10-16T21:57:50Z,1,882c9f9f73fca07e1029e42c88c0674644cf1551
+drevops/behat-steps,265,closed,True,bugfix/email-trait,,2024-10-10T08:43:44Z,4,b07100a47d4a6980047a3ec373306dc20c8687f0;2e302883f0b717f9581953a782a3b3b4186a6ddc;58e0f26ef37635e18f48bfdccde1917be77157b7;749aaac0d123fb734034fc39cfec6fd16105d216
+drevops/behat-steps,264,closed,True,renovate/all-dependencies,,2024-08-28T03:31:17Z,1,96764d41c50ecd5e861565f9df0287ef5102f441
+drevops/behat-steps,263,closed,True,renovate/all-dependencies,,2024-08-27T03:20:22Z,1,0cbdf3d3a6205cbc15b701f21411d19c659c01ba
+drevops/behat-steps,262,closed,False,feaure/update-selenium-standalone-chromium,,2024-08-05T04:32:50Z,2,6a4876e51ce4d051fde49aae1d56f19d188fd4f2;d90a2164d4c667fbe3a755d64e9505596fe72bb9
+drevops/behat-steps,261,closed,True,feature/metatag-trait,PR: AUTOMERGE,2024-07-31T09:06:06Z,3,27252442f94ee83e1c71b06c7921f3fa7b79f93f;c91460f496780e7ca635bbcf2fb7b3a1993c89fc;27b32d4845ed419cc70d94da83ef4ed20269e053
+drevops/behat-steps,260,closed,True,feature/element-trait-assert-attribute-value-wildcard-pattern,PR: Requires more work,2024-07-31T08:03:58Z,4,be634c4cfdfb990d3fa69ccc0146b2f6e4b862d6;d2fae1e35213c7283ecbd986ec68d09533c8f721;6a3203faa4b5d362399d4961ad78c2f0ddfeab84;67e46529f40e6cbd837594ce4a9d7c73dc57f2ca
+drevops/behat-steps,259,closed,True,feature/no-throw-error-deleting-non-existing-menu-items,,2024-07-31T07:28:13Z,1,f66a65a7f71acf9f5d82d1880c10eb531dcdb6b5
+drevops/behat-steps,258,closed,True,feature/support-color-field,,2024-07-31T04:58:12Z,2,fc9ca9a64022e7163ae219e0a1c7cd126d63863d;63723df0550273e540ec971ed619130bd9a156d7
+drevops/behat-steps,257,closed,True,feature/scroll-to-element-step,PR: Requires more work,2024-07-31T03:20:19Z,2,1293b22dce368ae161435b1df329d8e4988a54f0;520bf3d7f8d3a451a20f58cf83e6782a2b0c2329
+drevops/behat-steps,256,closed,True,feature/set-last-access-user,PR: Requires more work,2024-07-31T02:55:42Z,5,63a9eb78c51caebc48b95ad925b5daafdb9d43cc;6ec8b8818648db860ee5d4b809d15d470b9b25f4;f87f9bbd17e3f71e8d3c7c017542146fff79eed0;a56c2efd17c5051c568207a474104435283a92bb;b90d70faf8d643cd381345fe29780604d5a51a9b
+drevops/behat-steps,255,closed,True,feature/update-readme,,2024-07-30T07:39:25Z,4,ffda93733d5a4268741d6009ea319d2deb629aa9;fbcd0cba8dfeeb9d5019ad2ac85843c575dc00fd;04c92678c9e7163c8fc479ad88c06a7199169bfc;29edcca443a50af7f1bb205f5d2b2f5c4088cba1
+drevops/behat-steps,248,closed,True,feature/increase-test-coverage-part-2,,2024-07-29T07:42:39Z,5,6108d5e696e392c4e6b27b01f12d32de06dce252;cc0ec670bbd0f62a2374e157c059ba3e7003dbba;be83134b639d181c562a95f2c104d50bb32ec44a;950887f543e71de835c7805ce621d753fc9b3d96;e8576f048b30a25d99ca9027371b89c7e7072266
+drevops/behat-steps,246,closed,True,feature/increase-test-coverage,,2024-07-24T07:10:58Z,18,b8631938d479d59ebc7653f2dc2a216d5bcf5261;754b952a5d1b705f0c02d3a8ceb6f1bf6df3952c;7573e78f303285a694e1ee0917fcec9f5210b93c;2eec3bdfbf4974124997a7f3b1c9b97ab8e3f611;f2d972980aca1b55adba26a74b5332eabaa33b9c;69300f24cb8f8fb7d338dd869043e27de4d8e008;96197d1bee11417746ee3f50733bbad0f95b382d;707b3b77f3d1016f6d8f626a04a08122d76cb18b;d4226b397aa8e37ae7869fc92b5526d62a357027;181fb187c487fda9681bc8a799d58829d2c228f2;71fc408f274a0777972943bbddb35ad1be5eee80;b69b3347595d98c117da7842f28a30d52f842f3d;b8ef8dd891a8fe9ac9d5807eef8e0a6a41122820;98fb45073b93aa36a45fbac439adc8992e31d9a9;ad0b87e075240de938ae2e9b39fde04108dcf70b;8648294337f60f6f5d02a20756a84d9d260849c3;df8da06a56496b3f6b160ebb15b8b3d3ced03264;610ba1b8aa54baa2918f593fe6e0d42ccac6acf9
+drevops/behat-steps,244,closed,True,renovate/all-dependencies,,2024-07-18T23:40:41Z,1,56f43e5493cca430823300e29bd46aa20d713715
+drevops/behat-steps,243,closed,True,renovate/all-dependencies,,2024-07-18T06:22:07Z,1,c5cfcb3043480ac015d7e8849ca0df10f29e71db
+drevops/behat-steps,242,closed,True,renovate/all-dependencies,,2024-07-18T03:41:20Z,1,8c83386c6abe213b6da5fff70b9806f2c80db046
+drevops/behat-steps,241,closed,True,feature/relative-time-not-specificed-seconds,,2024-07-08T07:56:51Z,7,83dc664ac5f9a025cd2677f784f9b8283e103878;2bf2458702ae7df499b7446e76592954581c4fc9;7086de37fd2d3e558b7ca2e5c1b1dfa25aedfaad;18d7366346e2845af0f34ad7de9f3eb18b9fece7;def2175b8260ebf5c224b5dde9193b3901c50755;890e42a7bab1dfff830cd6f65c523e2d9ebda18e;f44be30f970142f0bbb6cd19938dc74bdd145eb4
+drevops/behat-steps,240,closed,True,feature/fix-override-trait,,2024-07-04T08:03:07Z,4,13e99b746795509cd04c48cb4575607109aec2f9;ba11b111d2851b34779d72c43796b75a4fe64a12;c166d42113d83cbe8c8e35239a1d08b75c406e19;7c4bd0c5b1bb25bff167a045fe1e4291e54fe3b1
+drevops/behat-steps,239,closed,False,renovate/major-all-dependencies,,2024-07-04T07:48:33Z,1,1f1ac7119166aedf9e75d6fb74396e4227495d0e
+drevops/behat-steps,238,closed,False,renovate/all-dependencies,,2024-07-04T07:48:19Z,1,f8701b6ef1a9d2e271e45406a0749a83ffd1ffa5
+drevops/behat-steps,237,closed,False,renovate/toshimaru-auto-author-assign-2.x,,2024-06-26T01:21:13Z,1,e555c64ce3968e940abb400734ca2086b8631590
+drevops/behat-steps,236,closed,True,renovate/uselagoon-php-8.2-fpm-24.x,,2024-06-13T09:21:22Z,1,71e997f1d34a7540beba68c208399073bd925438
+drevops/behat-steps,235,closed,False,renovate/uselagoon-php-8.2-cli-drupal-24.x,,2024-06-13T09:21:17Z,1,b6cdd60cb6db6c93aa20757dfa92f0b5e5e84d17
+drevops/behat-steps,234,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-06-13T03:43:44Z,1,a19e7e4cd3f03b7e551de41421fc3ae2dd94b090
+drevops/behat-steps,233,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-06-13T03:43:39Z,1,e74a09701ded9908c0a94beac39762b3f3639d1f
+drevops/behat-steps,232,closed,True,renovate/uselagoon-php-8.2-fpm-24.x,,2024-05-17T10:53:30Z,1,becc1f2f98ecff96bcae1cd320ff0fc5d1ef6abd
+drevops/behat-steps,231,closed,True,renovate/uselagoon-php-8.2-cli-drupal-24.x,,2024-05-17T10:53:26Z,1,7ce298764d85aed766a93f9ce2ba054373dc74b9
+drevops/behat-steps,230,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-05-17T02:28:04Z,1,f61b5ed6b6500e4b9491d116f48f5b7f0d407fcb
+drevops/behat-steps,229,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-05-17T02:27:59Z,1,c382a0ce15c0ba172aeee3f14e84e5e73bf20b99
+drevops/behat-steps,227,closed,True,renovate/uselagoon-php-8.2-fpm-24.x,,2024-05-01T13:44:09Z,1,12270e69f2a37bdf70f66ceb82f97fc65750f704
+drevops/behat-steps,226,closed,True,renovate/uselagoon-php-8.2-cli-drupal-24.x,,2024-05-01T13:44:04Z,1,0b320c8c368964a16e3634fd0bcb2e0f67a8c82a
+drevops/behat-steps,225,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-05-01T09:17:06Z,1,8e5aa924a32974b413bdfc0bd06e2939879ee6e2
+drevops/behat-steps,224,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-05-01T09:17:01Z,1,8252559434d56a226bdfcbcc42067f1d21dedd56
+drevops/behat-steps,223,closed,True,renovate/uselagoon-php-8.2-fpm-24.x,,2024-04-29T06:26:37Z,1,e595957325ad8d21d84b80ffdc0bbeaea2ee8bd5
+drevops/behat-steps,222,closed,True,renovate/uselagoon-php-8.2-cli-drupal-24.x,,2024-04-29T06:26:32Z,1,c83cb3e5ec045ce65164952a3ff4591e76f83bcf
+drevops/behat-steps,221,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-04-29T04:13:42Z,1,b9eb5285c9979b277854e9afe1852406504db342
+drevops/behat-steps,220,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-04-29T04:13:38Z,1,4d4a31e3294980b5424e03c36322b01cbb69e11a
+drevops/behat-steps,219,closed,True,feature/212-fix-profile-page,,2024-04-26T07:52:04Z,1,b1a01bab7ea30c2e6b495346742fae139ecab04c
+drevops/behat-steps,218,closed,False,renovate/seleniarm-standalone-chromium-123.x,,2024-04-26T07:14:00Z,1,3c903859a235eb47eb4ecbd04964fca65453177e
+drevops/behat-steps,217,closed,True,feature/216-decomission-d9-test-fixtures,,2024-04-25T20:58:27Z,1,27fca2195ae1c30bc45da53b47375a9c949744fd
+drevops/behat-steps,215,closed,False,renovate/selenium-standalone-chrome-124.x,,2024-04-25T04:56:37Z,1,caeee690fc01756853a3333a7ccbb8e62b879279
+drevops/behat-steps,214,closed,True,feature/update-drupal-10.2,,2024-04-25T04:56:28Z,1,7eb7241262da650759ebbc75a830e1bd877a4b08
+drevops/behat-steps,213,closed,True,feature/196-add-code-coverage,,2024-04-25T03:32:59Z,6,1380414b7204bca5f76bd1e2d1b60e70f0875c9e;bfa0b1b901d8e6b55e28919e3bc0621835bb5c9a;d3f405f93cc73fd6514a2cdbb0acac50bba1cea6;8bd0ef99dec817bfa57fe86e216d7762d05bf595;8e56ebe36f54da701e23817807d4ea8da128af8e;fabbfe9272d7762f739723fe2405bc91c35cd5d4
+drevops/behat-steps,211,closed,True,renovate/drevops-ci-runner-24.x,,2024-04-19T03:47:48Z,1,26b8074fd2179e7a55f7af2cb8791aa03fd4119a
+drevops/behat-steps,210,closed,True,file-uuid,,2024-04-02T01:18:18Z,3,9f1914d9e7cf6c493212e43ed5961a7e703404ac;33a7ed7fecceef8b04709220d4018c66441e266e;159ef23c9bd3cb272a4817c666770178ab8430c6
+drevops/behat-steps,208,closed,False,renovate/selenium-standalone-chrome-123.x,,2024-03-28T05:16:18Z,1,dc065d4fbe88b66156dd2258fb56a738e26a77b5
+drevops/behat-steps,207,closed,True,renovate/seleniarm-standalone-chromium-123.x,,2024-03-27T09:55:56Z,1,8e1bbfb2f9188e165bdcc55b5130915058d89dc1
+drevops/behat-steps,206,closed,True,renovate/drevops-docker-wait-for-dependencies-24.x,,2024-03-27T02:20:46Z,1,14bdd52caaf6b6db30c6ceec45e696ee21ffece2
+drevops/behat-steps,204,closed,True,renovate/uselagoon-php-8.1-fpm-24.x,,2024-03-25T00:48:21Z,1,5b732399cefbe0eb6d071c8126af4b436e82ea23
+drevops/behat-steps,203,closed,True,renovate/uselagoon-php-8.1-cli-drupal-24.x,,2024-03-25T00:48:16Z,1,aa82f02d2135e1e9fc906eecb17f6e194f87ba4c
+drevops/behat-steps,202,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-03-24T21:43:07Z,1,99298caf840521baa9647e9aa68b5d17444163e6
+drevops/behat-steps,201,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-03-24T21:43:03Z,1,c52cf68416c19f3ee2fab106cc8c88474a2893f2
+drevops/behat-steps,200,closed,True,renovate/uselagoon-php-8.1-cli-drupal-24.x,,2024-03-20T03:31:48Z,1,ad553751735912961ba772702e6c939738e82fd3
+drevops/behat-steps,199,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-03-20T03:31:44Z,1,c183b5185dd6b4ccf58af80d5143b6138d969af2
+drevops/behat-steps,198,closed,True,renovate/uselagoon-php-8.1-fpm-24.x,,2024-03-19T21:44:00Z,1,050fa83120601a3546e27969e92d5169479a8192
+drevops/behat-steps,197,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-03-19T21:43:56Z,1,dd29e57eb29b8b6f61e54e83476ad0c701d53ef7
+drevops/behat-steps,195,closed,True,renovate/palantirnet-drupal-rector-0.x,,2024-03-05T20:10:34Z,1,ddccf65b56236bac8a7598d5da446a659b73a616
+drevops/behat-steps,194,closed,True,renovate/drevops-ci-runner-24.x,,2024-03-04T04:13:54Z,1,45707aa360d3d473e43174d9cfd428e54ae30705
+drevops/behat-steps,193,closed,True,renovate/uselagoon-php-8.1-fpm-24.x,,2024-02-28T03:26:25Z,1,967701a55299bfe7da2c68828bbc16d084c91886
+drevops/behat-steps,192,closed,True,renovate/uselagoon-php-8.1-cli-drupal-24.x,,2024-02-28T03:26:21Z,1,ddee172c3106a95ef14d878bc5b5f55b9d70e9bb
+drevops/behat-steps,191,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-02-28T02:09:07Z,1,1e0c1fe79be1c8de2f95fb4d7b5ae33a8a24b270
+drevops/behat-steps,190,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-02-28T02:09:04Z,1,3013165ef668e4182233914a1425a5a6e4b8a164
+drevops/behat-steps,189,closed,False,feature/test-fail-keyboard,,2024-02-26T02:58:41Z,1,c695c2a32d1bb102c1104395d8e01d439e1795d4
+drevops/behat-steps,188,closed,False,renovate/selenium-standalone-chrome-122.x,,2024-02-24T18:44:26Z,1,f5cef6e8e40ebf0b0f608aa89496a892957eb9fe
+drevops/behat-steps,187,closed,True,feature/update-mink-selenium-1-7,,2024-02-21T09:06:13Z,2,c3878754cc66ae5b5bb4b692b448a8310afc4a1b;2b7025721c844fb091da6a672e787654c0f560cd
+drevops/behat-steps,186,closed,False,renovate/selenium-standalone-chrome-121.x,,2024-02-20T04:10:37Z,1,6a6d40645b8974e15416ef1bb8658a6718f7a03e
+drevops/behat-steps,185,closed,True,renovate/drevops-docker-wait-for-dependencies-24.x,,2024-02-16T01:23:42Z,1,30e05f5330a32d72f701b7ef46e364edc81681b4
+drevops/behat-steps,184,closed,False,renovate/phpunit-phpunit-11.x,,2024-02-02T10:27:45Z,1,b4c7eb203e26e118320653fdd8048f09390ee8d9
+drevops/behat-steps,183,closed,True,renovate/release-drafter-release-drafter-6.x,,2024-02-02T06:22:06Z,1,3d94acaa6527c2726dda6f4b4b5c1d2662599702
+drevops/behat-steps,182,closed,True,renovate/seleniarm-standalone-chromium-121.x,,2024-01-29T11:34:35Z,1,3874fbe3987c9d640e82352cf24e9fc99655a7ff
+drevops/behat-steps,181,closed,True,renovate/drevops-ci-runner-24.x,,2024-01-26T04:16:00Z,1,fa5e1dcf3980d368a35efeee1ac56d0ed9622c4f
+drevops/behat-steps,180,closed,True,feature/inconsistent-given-no-managed-files,,2024-01-25T10:02:30Z,2,80be59b1d30627dd021484cff47824c0ea034377;4c5b8730dc0710547d048ce9578605cfe680d896
+drevops/behat-steps,179,closed,True,feature/re-structure-repo-scaffold-0-12-0,,2024-01-25T09:10:03Z,2,8cd25c2a2877c29d9051457b5fc40f9330f4fb0d;68aedac744822cf6448637652ef2dfedc48ffd1c
+drevops/behat-steps,178,closed,True,renovate/uselagoon-php-8.1-fpm-24.x,,2024-01-25T07:03:01Z,1,09cfbea04f9cd6bcbd0871ccdf6ae355d80aa80a
+drevops/behat-steps,177,closed,True,renovate/uselagoon-php-8.1-cli-drupal-24.x,,2024-01-25T07:02:56Z,1,87f5cf10a2042a2fa028f64b4d1a3f6e096cf22f
+drevops/behat-steps,176,closed,True,renovate/uselagoon-nginx-drupal-24.x,,2024-01-25T04:21:05Z,1,50041a8bfdd64866b2c81e0a16ffee1dea61e2dc
+drevops/behat-steps,175,closed,True,renovate/uselagoon-mariadb-drupal-24.x,,2024-01-25T04:21:00Z,1,4726d2372727eef606c901a79b8811d46e7073e6
+drevops/behat-steps,173,closed,True,renovate/toshimaru-auto-author-assign-2.x,,2024-01-18T00:21:32Z,1,9d762a14226a840c18bb26a9bd9a801a74d1ef43
+drevops/behat-steps,172,closed,True,feature/add-negative-assert-taxonomy-trait,,2024-01-17T09:46:16Z,1,8ec004ec1f4f7939cd764e6a036e5190b76d2a17
+drevops/behat-steps,171,closed,True,renovate/palantirnet-drupal-rector-0.x,,2024-01-11T22:36:41Z,1,1ce797ee76df1ec861853e35063c7afb258a0b4e
+drevops/behat-steps,170,closed,True,renovate/drevops-ci-runner-23.x,,2024-01-02T14:13:31Z,1,5394898cdeb1062b12246392edb4dc93b0a333f9

@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+ralph-wren/okx-trading,8,closed,True,bugfix,,2025-07-30T06:35:08Z,2,9a4637db971776ad2056a5b67426cb865665a85c;7001d70fc8119e85cb2d917345388cb4da7444ee

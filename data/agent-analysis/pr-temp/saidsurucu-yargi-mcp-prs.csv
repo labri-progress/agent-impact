@@ -1,0 +1,6 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+saidsurucu/yargi-mcp,8,closed,False,main,,2025-06-19T10:36:35Z,3,8833ce487859c112aad87c4c542b7e2403615e0c;01301e5aac9c58afa0b20cd2cd7f8c90dfba5629;378f70cf0e3b27767d3d23d104c986ce303dbee0
+saidsurucu/yargi-mcp,7,open,False,add-mseep-badge,,2025-06-17T05:05:24Z,1,d1f9835893b28314fa0e2d3d9d321b7daf5228c9
+saidsurucu/yargi-mcp,4,closed,True,kik,,2025-05-27T19:42:23Z,1,180c29e82e068364d969c0594155198a96d8c5bc
+saidsurucu/yargi-mcp,3,closed,True,kik,,2025-05-27T19:16:32Z,1,957df46b7d0d82922d491678827e0f6f55a53d81
+saidsurucu/yargi-mcp,1,closed,True,install.bat,,2025-05-23T12:44:19Z,2,e6cb281a2f7bcf9a5ddb41445aa32aa6db4425f0;bdb49f64da0f7c1e271a5a8796400774b65be2b2

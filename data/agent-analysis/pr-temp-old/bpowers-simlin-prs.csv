@@ -1,0 +1,11 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+bpowers/simlin,100,open,False,dependabot/npm_and_yarn/estree-util-value-to-estree-3.3.3,dependencies;javascript,2025-04-08T01:45:29Z,1,5cf748b87cc02f946ff536f4e059182b44b91112
+bpowers/simlin,99,open,False,dependabot/npm_and_yarn/image-size-1.2.1,dependencies;javascript,2025-04-02T15:08:47Z,1,742d565d06ec77ed3fc2bc8509f5b0cfa8962efe
+bpowers/simlin,98,open,False,dependabot/npm_and_yarn/prismjs-1.30.0,dependencies;javascript,2025-03-10T22:23:51Z,1,17de623592558589b113137b2d6793bb0dc6607a
+bpowers/simlin,97,open,False,dependabot/npm_and_yarn/undici-6.21.1,dependencies;javascript,2025-01-21T22:35:52Z,1,64e8340e1182d2209ea2232c29f4994ee2261595
+bpowers/simlin,96,open,False,dependabot/npm_and_yarn/katex-0.16.21,dependencies;javascript,2025-01-17T21:26:29Z,1,2725288777e6428e409f2f2d75a5f82996359ad9
+bpowers/simlin,95,closed,False,dependabot/npm_and_yarn/nanoid-3.3.8,dependencies;javascript,2024-12-15T07:43:00Z,1,be8db4129c67d03ebb979512265279f875acee21
+bpowers/simlin,94,closed,False,dependabot/cargo/hashbrown-0.15.2,dependencies;rust,2024-12-04T18:32:18Z,1,0ca116d0afb2fd81684cdb2cef3e7e4bd0ae6121
+bpowers/simlin,93,closed,False,dependabot/npm_and_yarn/firebase-10.9.0,dependencies;javascript,2024-11-18T23:42:17Z,1,d2ea1988349b7b1fa1d9de5d2ffb6b2411463a4f
+bpowers/simlin,92,closed,False,dependabot/npm_and_yarn/cross-spawn-6.0.6,dependencies;javascript,2024-11-18T22:48:09Z,1,efe4ddc568098ceadf0455e549a2007e7952921b
+bpowers/simlin,89,closed,True,main,,2024-05-29T16:57:05Z,2,c0745e0056839a2a1399a31fb306927349483f8f;ab9ae6acd28684de90352e1361a895d48ae752ba

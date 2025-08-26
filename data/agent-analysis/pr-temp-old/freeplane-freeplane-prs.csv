@@ -1,0 +1,17 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+freeplane/freeplane,2591,open,False,scriptcpdev,,2025-07-20T12:21:13Z,2,6d4832b91bf191d92613edeb281deba923ddf50a;25eae3e4a25e4fc51a12a226d9c2943ec502fc65
+freeplane/freeplane,2583,closed,True,patch-2,,2025-07-15T19:12:54Z,1,ae678e980af7c560d1ac746a1ee4fa820a8bd3bd
+freeplane/freeplane,2582,closed,True,patch-1,,2025-07-15T18:58:20Z,1,f6ade7341671c1de72b5e25f3df836357028a140
+freeplane/freeplane,2561,closed,True,1.12.x---msword-xslt---add-attributes-and-icon-name,,2025-07-05T16:43:58Z,1,e26fa84d841af645009364f7946e03d354e47ff9
+freeplane/freeplane,2540,closed,False,codex/run-gradle-build-without-gradlew,codex,2025-06-24T15:21:38Z,1,6431b72acd25451033f2b18ad989b8e2f9ee101b
+freeplane/freeplane,2537,closed,True,codex/translate-missing-entries-to-german,codex,2025-06-23T20:04:08Z,2,54ea10687e9f371d32742c82b0675ab33bc5caec;2d39c23785095a5de0064fbcd61306d159dbe417
+freeplane/freeplane,2507,closed,True,javadoc_config,,2025-06-14T11:02:22Z,3,f06e3b6024c8c4786204d8f5c857b2a63ad2658e;05f3f6ed2b3d6a7129d101517b4d6ff9026fca71;4836cb903ab88eddb22c6254c81a37dcb2e11f40
+freeplane/freeplane,2453,closed,True,1.12.x,,2025-05-13T19:26:31Z,1,973c49b7a73622e434bb86c8caea15383201b58a
+freeplane/freeplane,2333,closed,True,fix-bash-portability-2330,,2025-03-09T11:55:53Z,1,776e594513e89dbad6eee591d3add58698a7120f
+freeplane/freeplane,2077,closed,True,1.12.x,,2024-10-16T09:44:29Z,1,52abdde145c8bac75c5a07dcb4253cff0cb8aba8
+freeplane/freeplane,2012,closed,True,cij21,,2024-09-01T11:09:28Z,2,330cd3a3d4e58ba2201fcc008243ec6f216ca904;b3a6c2838951f05fe16aab91eeba094ea514e9f1
+freeplane/freeplane,1741,closed,True,patch-1,,2024-03-16T16:45:31Z,1,c53818e1893141657942c90f776bf38688943616
+freeplane/freeplane,1737,closed,True,1.11.x,,2024-03-13T14:20:22Z,1,c6b5a401befb8f29eabf368896a237c32b40543e
+freeplane/freeplane,1691,closed,False,allowes_user_country,,2024-02-13T18:38:01Z,2,ad13c2b46018dbedc86ee41735b669ad74831539;0c44bb5b7f6db05fc90a80fd89b5048baf7cb986
+freeplane/freeplane,1671,closed,True,1.11.x,,2024-01-31T20:31:03Z,1,73a6b9b708da47b9b0b633cac42320a54fb935a4
+freeplane/freeplane,1635,closed,True,euu2021-patch-2,,2024-01-12T17:45:59Z,1,a7494e71056cc450ed34c90b96a43c7fa13a1509

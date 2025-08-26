@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+overtrue/pivot,7,closed,True,dependabot/npm_and_yarn/eslint/plugin-kit-0.3.4,dependencies;javascript,2025-07-29T09:15:07Z,1,84165aaf981860647ae211b17626b20264a81959
+overtrue/pivot,6,closed,True,dependabot/npm_and_yarn/eslint/plugin-kit-0.3.3,dependencies;javascript,2025-07-18T23:31:29Z,1,7d6614f0fd4046df57209a2210de3174f42db18b
+overtrue/pivot,5,open,False,dependabot/npm_and_yarn/brace-expansion-1.1.12,dependencies;javascript,2025-06-19T14:28:26Z,1,19d65c21ce4ad76336c1ee2167e66667b4c34ab9
+overtrue/pivot,4,closed,True,feature/header-border,,2025-05-30T02:41:30Z,1,84ca20423d23487fa755ca591eafcddb693a6596
+overtrue/pivot,3,closed,True,feat/shadcn,,2025-05-29T07:47:24Z,12,d28e26dd8666056192e00d860261802de17cd676;9c66d4e6bd7238b4b5f422fecd2a8398f7b057d8;ae4b1c2b50473cf6ac3097af5267d8359d5ce77e;88b2fffe788322afbc2edf590b8956e3791a95c2;af447b04196aeecc53d112b0d71ebe3456ed766d;50b2aa1511ea0ccb765257038fae61f028f558fc;5b43d3dc1563a67feb5e7ba9987c483cb59b2424;9e608c0cb41bac7fcd0b47a67146760a1c061c9b;4e4acb174e854284567d5a069115a2ed8780fdb4;0e03b8cd8705dc23dcaec0bf45b4b293f8a54924;2c13e760f9b3104d6fd15b1d43365f3dd2556c1b;a9793c79f75cf31cbf22c90184abb6db1713f8ab
+overtrue/pivot,2,closed,True,dependabot/npm_and_yarn/multi-3d76b5e2dc,dependencies;javascript,2025-05-07T15:24:13Z,1,8498b7385c7e4c8eaa74ff370080bcbf71e9d9d4
+overtrue/pivot,1,closed,True,dependabot/npm_and_yarn/vite-6.3.4,dependencies;javascript,2025-04-30T18:02:12Z,1,f1f9ed60848eb2066bd63fe48ee52801f6c75b94

@@ -1,0 +1,14 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+itracksy/itracksy,13,closed,True,fix-build-github-action,,2024-12-20T06:40:10Z,2,d90ff4c27bf3529e50a51eecb1460f7a522ef716;a34bea4dbbb927cd470a2b8b35e076eb4cb55b39
+itracksy/itracksy,12,open,False,dependabot/npm_and_yarn/react-i18next-15.2.0,dependencies,2024-12-16T00:54:58Z,1,ba52a01702a3284a9cda2a3a5a249b22a4742d4a
+itracksy/itracksy,11,open,False,dependabot/npm_and_yarn/vite-6.0.3,dependencies,2024-12-16T00:54:50Z,1,5a9539e94da31a7697971f8c23ecf54f7a0dc8ba
+itracksy/itracksy,10,open,False,dependabot/npm_and_yarn/radix-ui/react-tooltip-1.1.5,dependencies,2024-12-16T00:54:37Z,1,58141cee67851b0e87d367d9af7aa9821ed25f21
+itracksy/itracksy,9,open,False,dependabot/npm_and_yarn/electron-store-10.0.0,dependencies,2024-12-16T00:54:20Z,1,731d89ba0f07078629483979885fbb3f2d0a2738
+itracksy/itracksy,8,open,False,dependabot/npm_and_yarn/radix-ui/react-separator-1.1.1,dependencies,2024-12-16T00:54:06Z,1,c6cc4e4a7580a792dd7ce468864b961a4d0a804a
+itracksy/itracksy,7,closed,True,dependabot/npm_and_yarn/tailwindcss-3.4.16,dependencies,2024-12-10T06:52:13Z,1,f1f0eb9374a6dc534d45955189747950d1351a62
+itracksy/itracksy,6,closed,True,dependabot/npm_and_yarn/electron-forge/cli-7.6.0,dependencies,2024-12-10T06:51:52Z,1,026739c655700cf0aadfec20f0dfcf7ebf7359c8
+itracksy/itracksy,5,closed,True,dependabot/npm_and_yarn/testing-library/react-16.1.0,dependencies,2024-12-10T06:44:00Z,1,af83f9e6ef8f67e4073154ec7ca556218c0f70dc
+itracksy/itracksy,4,closed,True,dependabot/npm_and_yarn/storybook/test-8.4.7,dependencies,2024-12-10T06:43:50Z,1,a9d06bec320b9fc2fe0bb758b23bb2717aff2ff0
+itracksy/itracksy,3,closed,True,dependabot/npm_and_yarn/electron-store-10.0.0,dependencies,2024-12-10T06:43:39Z,1,02e78d72fa62dc8559db71af1ed044e0c72c5749
+itracksy/itracksy,2,closed,True,dependabot/npm_and_yarn/electron-forge/plugin-vite-7.6.0,dependencies,2024-12-10T06:43:30Z,1,ff8f018f8789a72e50702381beac1be9ba7035c1
+itracksy/itracksy,1,closed,True,dependabot/npm_and_yarn/storybook/addon-links-8.4.7,dependencies,2024-12-10T06:43:17Z,1,e2a160526b7986d341400532d1617903f6372f6e

@@ -1,0 +1,79 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+pragmaticivan/nestjs-otel,557,open,False,dependabot/npm_and_yarn/multi-98d7aa9915,dependencies;javascript,2025-08-02T13:46:43Z,1,57cc5d0c7ec56cacba84e75ccdcc94c1ee6fe20c
+pragmaticivan/nestjs-otel,556,open,False,dependabot/npm_and_yarn/form-data-4.0.4,dependencies;javascript,2025-08-02T13:46:34Z,1,5cd482af80d1210b753569a9acfdeda28d509e0a
+pragmaticivan/nestjs-otel,555,open,False,dependabot-npm_and_yarn-main-other-dependencies-55efe8b375,dependencies;javascript,2025-08-01T02:29:40Z,1,8a8859b2145ddac5a17b01f2c3fd7a84a8a68088
+pragmaticivan/nestjs-otel,554,closed,True,dependabot-npm_and_yarn-main-otel-dependencies-f027694960,dependencies;javascript,2025-08-01T02:27:03Z,1,97e8a0e495644b58559a8c27f12769f6ba4951e2
+pragmaticivan/nestjs-otel,552,open,False,release-please--branches--main--components--nestjs-otel,autorelease: pending,2025-07-16T01:49:43Z,1,5ca42909f6e04c016a62bfdb1b616f54bdd335ae
+pragmaticivan/nestjs-otel,551,closed,True,add-copilot-instructions,,2025-07-15T23:46:05Z,2,815951531bc3eb8144f204ebf76aa6541b1d2f80;b16d7b83da1d872c171a681587a6866b25e6e72e
+pragmaticivan/nestjs-otel,550,closed,True,revert-548-dependabot-npm_and_yarn-main-other-dependencies-f9d8e93891,,2025-07-13T18:22:43Z,1,53170a1700c41689f0bd97f9a24a2e7a9c58c0cc
+pragmaticivan/nestjs-otel,549,closed,True,dependabot-npm_and_yarn-main-otel-dependencies-53bd06f8ea,dependencies;javascript,2025-07-01T05:28:25Z,1,f3f7f1456de65554e31febf211b4d4bbbe61b1e6
+pragmaticivan/nestjs-otel,548,closed,True,dependabot-npm_and_yarn-main-other-dependencies-f9d8e93891,dependencies;javascript,2025-07-01T05:18:09Z,1,1842a9bfff76f464ba4b506a435c53cdab064999
+pragmaticivan/nestjs-otel,547,closed,True,dependabot/npm_and_yarn/multi-654cded3ce,dependencies;javascript,2025-06-25T13:05:27Z,1,7c64d63daea7e78a6bbf6c346a5f68bb516e3005
+pragmaticivan/nestjs-otel,546,closed,True,feat/gauge-metric,,2025-06-16T20:35:42Z,1,a1aced4d6096e5881b0eec5108dad3605690118e
+pragmaticivan/nestjs-otel,545,closed,True,dependabot-npm_and_yarn-main-other-dependencies-6c5ddbeb48,dependencies;javascript,2025-06-01T02:38:14Z,1,f07278c3f591f56174d9f624959f2c0a805ad27e
+pragmaticivan/nestjs-otel,544,closed,True,dependabot-npm_and_yarn-main-otel-dependencies-4db02bde8a,dependencies;javascript,2025-06-01T02:37:58Z,1,bf333f4044288901260b445e652865d065d33734
+pragmaticivan/nestjs-otel,542,closed,True,fix/preserve-names-of-counted-things,,2025-05-15T07:03:21Z,2,9164a8799b0d023e5bc7e4022c750a6c88157fdd;b44fa37fe8a30bbebbc443699cec5b7717dae259
+pragmaticivan/nestjs-otel,541,closed,True,only-supported-latest,,2025-05-15T00:16:48Z,2,5eaa0426a9b348ba0cc631e0cc3c6d1024c89739;69e072dbe2ba8dbf724ea35c5201fcf480e990fd
+pragmaticivan/nestjs-otel,540,closed,True,release-please--branches--main--components--nestjs-otel,autorelease: tagged,2025-05-14T21:49:34Z,1,fb0a8dc5542d9595c69f9fa160b2ae6c5864bf92
+pragmaticivan/nestjs-otel,539,closed,True,feat/span-decorator-capture-function-params,,2025-05-14T06:19:02Z,1,57f105dba039982057f17129f7847f4f337482cf
+pragmaticivan/nestjs-otel,538,closed,True,fix/keep-decorated-method-name-and-param-decorators,,2025-05-14T05:24:07Z,1,84de475e8ac41a61684c31b35d61889fb6206fbe
+pragmaticivan/nestjs-otel,537,closed,True,feat/span-decorator-overloads,,2025-05-13T16:19:15Z,3,7cb53d774de31cd01868d26482c606ef37c947dc;b73a213b75d6d293dc2c3aeac1b1a8a813dfa4a0;7be77c9dce5125a04487cf3d2119987c1b1c47ba
+pragmaticivan/nestjs-otel,535,closed,True,dependabot-npm_and_yarn-main-other-dependencies-bee2743de7,dependencies;javascript,2025-05-01T02:03:12Z,1,7b4a7ff8a43dbc495265c424f9bfeb78aa991eb0
+pragmaticivan/nestjs-otel,534,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-69663458d8,dependencies;javascript,2025-05-01T02:02:56Z,1,34bcdb1b123f898358b7899e25209a8ef137b633
+pragmaticivan/nestjs-otel,533,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-0ae8245cdc,dependencies;javascript,2025-05-01T02:02:31Z,1,5a9cd10bb81dc583a2274ca381382a2cde2af58f
+pragmaticivan/nestjs-otel,531,closed,True,dependabot-npm_and_yarn-main-other-dependencies-4fd12e6a5d,dependencies;javascript,2025-04-01T02:51:04Z,1,a7dec39b0f72f5b98c71a50766eb1703c1ea4811
+pragmaticivan/nestjs-otel,530,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-69663458d8,dependencies;javascript,2025-04-01T02:50:25Z,1,342b38aa1b4522ab2b4f3cf24fd34c78c339339a
+pragmaticivan/nestjs-otel,528,closed,True,remove-discord-link,,2025-03-02T17:55:09Z,1,6abead5e3d6517c4d70033ae1467898185de0a12
+pragmaticivan/nestjs-otel,527,closed,True,release-please--branches--main--components--nestjs-otel,autorelease: tagged,2025-03-02T17:52:12Z,1,3154092611e4954884534cef67f781d6af76dbd9
+pragmaticivan/nestjs-otel,526,closed,True,support-v10-and-v11-nest,,2025-03-02T17:43:16Z,2,f22d1e5b03271c8f5d34831054eb1a6bdcd93682;741549d873b29a75304d544a654c6cfa790bb6e1
+pragmaticivan/nestjs-otel,524,closed,False,dependabot-npm_and_yarn-main-other-dependencies-04960b22b9,dependencies;javascript,2025-02-01T02:32:09Z,1,6683295ac7b71350387d46fa86bd8901ea06ca8c
+pragmaticivan/nestjs-otel,523,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-c64018d6ec,dependencies;javascript,2025-02-01T02:31:59Z,1,39af9d96ecc2ee2a6e8f4baeb5f85493a4d2f69c
+pragmaticivan/nestjs-otel,522,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-6c01e2c969,dependencies;javascript,2025-02-01T02:31:42Z,1,fb6ddb5d942bf3efc8e723f7276182dc83bc963a
+pragmaticivan/nestjs-otel,520,closed,False,dependabot-npm_and_yarn-main-other-dependencies-e0d734492f,dependencies;javascript,2025-01-17T16:54:43Z,1,96aa554504398615453a4807027e0a55bf8aa58f
+pragmaticivan/nestjs-otel,519,closed,True,release-please--branches--main--components--nestjs-otel,autorelease: tagged,2025-01-17T16:53:56Z,1,2a702c4a0e8e75313cf631d279bda7a692255895
+pragmaticivan/nestjs-otel,518,closed,True,patch-1,,2025-01-17T15:55:20Z,1,229ca4fd9ebf2af897588ac48c5cb4f569e85455
+pragmaticivan/nestjs-otel,516,closed,False,dependabot-npm_and_yarn-main-other-dependencies-5809a9c6d7,dependencies;javascript,2025-01-01T02:32:58Z,1,0447c65e2ab3ac80887c4993d0c6d5bb8ed981aa
+pragmaticivan/nestjs-otel,515,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-19438f4c65,dependencies;javascript,2025-01-01T02:32:28Z,1,cb274decef7d34cbd6b982df6f5636d8aaf71d9b
+pragmaticivan/nestjs-otel,514,closed,False,dependabot-npm_and_yarn-main-other-dependencies-2f43242de4,dependencies;javascript,2024-12-01T02:05:31Z,1,8c94b5788e57fd69036e94b654671a46075920c1
+pragmaticivan/nestjs-otel,513,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-1607c1d534,dependencies;javascript,2024-12-01T02:04:53Z,1,27aee23a2a1b530350f90ecea273436b5e32557c
+pragmaticivan/nestjs-otel,511,closed,True,dependabot/github_actions/actions-1beb55a929,dependencies;github_actions,2024-11-17T14:32:23Z,1,f5692503f6e34d33e67a8f20091072cd3b78d2fd
+pragmaticivan/nestjs-otel,510,closed,False,dependabot-npm_and_yarn-main-other-dependencies-98a76f8499,dependencies,2024-11-16T19:57:15Z,1,a4e0a412e86212846b95d26190e870513d45f835
+pragmaticivan/nestjs-otel,509,closed,True,update-all-packages,,2024-11-16T19:52:02Z,1,f6659f317e264c9b6cb61f90c74e8c56345cdda1
+pragmaticivan/nestjs-otel,508,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-873febf06d,dependencies,2024-11-16T19:46:51Z,1,c2d0939b35585115e0b7c00f0874641aad50f444
+pragmaticivan/nestjs-otel,507,closed,True,patch-1,,2024-11-15T23:38:32Z,1,b76c5b5cb7f263e2391f442ad9b8185a279082c8
+pragmaticivan/nestjs-otel,506,closed,False,dependabot-npm_and_yarn-main-other-dependencies-a5c79b268a,dependencies,2024-11-01T02:16:09Z,1,040ea9c7bd553134775e11f3bfda949271a71718
+pragmaticivan/nestjs-otel,505,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-cc4936d20e,dependencies,2024-11-01T02:16:03Z,1,dabc7648de514229a5f769e4cad3907c7c0fdad6
+pragmaticivan/nestjs-otel,504,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-d8d4d3ad9f,dependencies,2024-11-01T02:15:57Z,1,663314357dbdca1e539ccde11b5e2e87748d6e32
+pragmaticivan/nestjs-otel,501,closed,False,dependabot-npm_and_yarn-main-other-dependencies-d765ae46b1,dependencies,2024-10-01T02:16:05Z,1,4d364f75112f312d6779136deb82ada6c15726b9
+pragmaticivan/nestjs-otel,500,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-25c323b83c,dependencies,2024-10-01T02:15:55Z,1,848a196d37fb5323373035b8cfd802d9e0b42846
+pragmaticivan/nestjs-otel,499,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-5389cbb728,dependencies,2024-09-22T18:22:53Z,1,8fbb8590e80eb71589d6af41bb48d6370ca32f00
+pragmaticivan/nestjs-otel,497,closed,True,dependabot-npm_and_yarn-main-other-dependencies-dbf3a3ca49,dependencies,2024-09-01T02:59:40Z,1,094adfd3ed26419ebf3af2a97523b0f9d47db72f
+pragmaticivan/nestjs-otel,496,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-f0534e16cc,dependencies,2024-09-01T02:59:18Z,1,f19030911a6ec4caade974b9c6da92803ea0130b
+pragmaticivan/nestjs-otel,495,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-ca47a9ae62,dependencies,2024-09-01T02:59:16Z,1,aa14f4522d5859dfd7b3f4237a1d215398358fab
+pragmaticivan/nestjs-otel,493,closed,False,dependabot-npm_and_yarn-main-other-dependencies-68acce9d94,dependencies,2024-08-01T02:28:18Z,1,5a45ddea36f8392311806d30a97cd461def2bf33
+pragmaticivan/nestjs-otel,492,closed,False,feat/add-dynamic-labels,,2024-07-31T18:13:26Z,3,79d068621f645a6b6417b50868b3c6f36157b9c7;512c00c8d699521d2159909ea355bf9d11f2be40;6721677fd6743bc94fce02302d018a98a8bf81fa
+pragmaticivan/nestjs-otel,489,closed,True,patch-1,,2024-07-08T07:55:04Z,1,962214b4b745f466968bc71362e9694f34436e1f
+pragmaticivan/nestjs-otel,488,closed,False,dependabot-npm_and_yarn-main-other-dependencies-fd26d96113,dependencies,2024-07-01T02:54:21Z,1,21f1cdc4e83e77e30679c19d3ae2acf98d66f6c6
+pragmaticivan/nestjs-otel,487,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-8989c9ec01,dependencies,2024-07-01T02:53:45Z,1,7ae758fb164ab7534178320e4d43b067eaa35010
+pragmaticivan/nestjs-otel,486,closed,True,dependabot-npm_and_yarn-main-other-dependencies-f9aeb9f0b0,dependencies,2024-06-01T02:26:27Z,1,76be1fbd7f2d9d5537b6bba98a7d44de32e356dd
+pragmaticivan/nestjs-otel,485,closed,True,release-v6.1.1,autorelease: tagged,2024-05-26T13:56:56Z,1,c66c39e3fcb9af2f14d4d0440fc446c0a06c5204
+pragmaticivan/nestjs-otel,484,closed,True,fix/metric-annotation-wrongly-typed,,2024-05-20T22:22:13Z,4,3ba9fe91f5615e95fe32b517c99ebaa865348461;b8dbf8dc0673325b45bb9a2dbc1bf46b16150124;17d348d530f1803500771dfd0b6f1f87f0001c76;157e19f4cac271d6624b8de261426ec347bd36a6
+pragmaticivan/nestjs-otel,483,closed,True,release-v6.1.0,autorelease: tagged,2024-05-09T01:04:33Z,1,cf978833fce0e430948d023ead54bb1e86f51356
+pragmaticivan/nestjs-otel,482,closed,True,release-v6.0.0,autorelease: tagged,2024-05-08T03:20:23Z,1,81287860fcaf5fdb34d9b78c6c5d232e20e43aaf
+pragmaticivan/nestjs-otel,481,closed,True,major-release,,2024-05-08T03:17:12Z,1,fc9aacb39a8f3340ec4b4a22ad6c5eb61c9dc71e
+pragmaticivan/nestjs-otel,480,closed,True,replace-MetricAttributes,,2024-05-08T02:37:03Z,1,c3e2409da0a770e2a69936d958a4336dfe7f4146
+pragmaticivan/nestjs-otel,479,closed,True,update-packages,,2024-05-08T01:20:09Z,5,aaa0e1811d22186efa79a80455b1a3c0ed1b1411;7c293f0cb02d05c09e971e0e9b5d5c5bd8c24ba3;36844861939eb0e866e5bd2a6b210a6580f47f21;23a13ae14899ec615e38babbb2a1dfa3823997ce;b39aee50a3f2f493b573cce552f9d25f11a431f0
+pragmaticivan/nestjs-otel,478,closed,False,dependabot-npm_and_yarn-main-other-dependencies-93737bad84,dependencies,2024-05-07T23:27:15Z,1,a08fbc5b7ebabc02e8282e70ccbd06c8a9ec4e96
+pragmaticivan/nestjs-otel,477,closed,False,dependabot-npm_and_yarn-main-other-dependencies-d091f7c272,dependencies,2024-05-01T02:06:44Z,1,a89799d2e35b9461b0763abebb5f41ddf9e99b1a
+pragmaticivan/nestjs-otel,476,closed,True,dependabot-npm_and_yarn-main-otel-dependencies-2a5ff58406,dependencies,2024-05-01T02:04:10Z,1,c3d4f465995b1077e1e868e10f56143c93dbb9fe
+pragmaticivan/nestjs-otel,473,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-5f8482dbb3,dependencies,2024-04-01T02:36:47Z,1,cb16d9756009e09cbb240080db116e9ee0960ff1
+pragmaticivan/nestjs-otel,472,closed,True,feat/prefixes,,2024-03-25T00:29:52Z,1,7b6928ab7ff4146fdb95a928b5babcb1d0490de8
+pragmaticivan/nestjs-otel,469,closed,True,dependabot/npm_and_yarn/babel/traverse-7.24.0,dependencies,2024-03-07T03:43:46Z,1,a9a7ecfcf69084620b1840969f94d9c4d5caa0bc
+pragmaticivan/nestjs-otel,468,closed,True,dependabot-npm_and_yarn-main-nestjs-dependencies-ede44fed0d,dependencies,2024-03-07T03:13:53Z,1,dbe85600a9ea1104c75e81b211d134eca7deab53
+pragmaticivan/nestjs-otel,467,closed,True,dependabot-npm_and_yarn-main-otel-dependencies-5f1c3e134e,dependencies,2024-03-07T03:13:37Z,1,7077226c8cb2a4f527ffc337d2b83919078e1091
+pragmaticivan/nestjs-otel,466,closed,False,release-v5.1.6,autorelease: pending,2024-02-24T03:10:56Z,1,e6e7878cfefd03c821543e03711a5ad88ec68d9c
+pragmaticivan/nestjs-otel,465,closed,True,fix/span-type,,2024-02-23T01:36:05Z,1,75dbf0ece685f5b9d466769368985618828a40a5
+pragmaticivan/nestjs-otel,463,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-92391f67d3,dependencies,2024-02-01T02:44:48Z,1,e2b2985f828b88a80317be33ab08d9cb3d9ffe6d
+pragmaticivan/nestjs-otel,462,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-a719330184,dependencies,2024-02-01T02:44:32Z,1,337d2480155335b3f77390f9ca379ae5d4746fa6
+pragmaticivan/nestjs-otel,461,closed,False,dependabot-npm_and_yarn-main-otel-dependencies-e1cc35f87b,dependencies,2024-01-01T02:15:39Z,1,a483970325440748e8e74ae8788085f7617d497c
+pragmaticivan/nestjs-otel,460,closed,False,dependabot-npm_and_yarn-main-nestjs-dependencies-52d1bb2e49,dependencies,2024-01-01T02:15:29Z,1,0fca14cdd042331c96be68040ae196dd256cbfd5

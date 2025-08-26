@@ -1,0 +1,5 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+yinzhenyu-su/api-typing,8,closed,True,copilot/fix-7d2c5520-ea59-4b9d-92b0-a138119718f7,released,2025-07-29T10:01:18Z,3,b3b378b3e44b36b0f3ac438e1662908838d23354;8638a3a002b72e8c1321840899b6ed8afdd5c78a;264e7dec1317e91fbe7533dcbd217ba7a45e657b
+yinzhenyu-su/api-typing,7,closed,True,copilot/fix-b3773a81-67ab-4743-acb2-c0f049d1d29b,released,2025-07-29T02:14:36Z,4,2f6145c62dc1129ca21c7e360fc64da9e8429cbd;4476cf2f269eb653f226c3b24452f4ed967b14f0;1f503a23f6501a16e5105a8c0fb94f10de9b5e5b;ac9a702b8eef1396710fe4008ee7053315bf443c
+yinzhenyu-su/api-typing,6,closed,True,dependabot/npm_and_yarn/axios-1.11.0,released;dependencies;javascript,2025-07-24T02:45:48Z,1,912e02dd9645fa3b2ce734ac51e976425cc49345
+yinzhenyu-su/api-typing,5,closed,False,dependabot/npm_and_yarn/vitest-2.1.9,dependencies;javascript,2025-03-07T06:24:45Z,1,dfe6e304606fe367a75d38cbfb0e1a660f5cfde6

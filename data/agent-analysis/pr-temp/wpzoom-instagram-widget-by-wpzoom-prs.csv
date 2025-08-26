@@ -1,0 +1,15 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+wpzoom/instagram-widget-by-wpzoom,66,open,False,dependabot/npm_and_yarn/form-data-4.0.4,dependencies;javascript,2025-07-21T22:53:45Z,1,9cc07d880b93e62435d9adc061903a3e6d833e31
+wpzoom/instagram-widget-by-wpzoom,65,open,False,dependabot/npm_and_yarn/multi-96c788614a,dependencies;javascript,2025-07-17T21:19:37Z,1,17465b024b380758cf4ecaf704add75f88d20813
+wpzoom/instagram-widget-by-wpzoom,64,open,False,dependabot/npm_and_yarn/multi-8190e48445,dependencies;javascript,2025-07-09T19:18:23Z,1,96fa7eea1eb2f235447ef6045a9795791c14c3e3
+wpzoom/instagram-widget-by-wpzoom,63,open,False,dependabot/npm_and_yarn/multi-4a96d5966f,dependencies;javascript,2025-07-09T19:18:11Z,1,f54e059753c14a79df5653a02ac639262d91b308
+wpzoom/instagram-widget-by-wpzoom,62,open,False,dependabot/npm_and_yarn/axios-1.10.0,dependencies;javascript,2025-07-09T19:17:16Z,1,56bf9e29c4c4182a9e69bf3d8f090b718470a276
+wpzoom/instagram-widget-by-wpzoom,61,open,False,dependabot/npm_and_yarn/http-proxy-middleware-2.0.9,dependencies;javascript,2025-07-09T19:17:15Z,1,0a13f0a10a6e927e189bf4468ad44c60a05f9adf
+wpzoom/instagram-widget-by-wpzoom,60,closed,False,dependabot/npm_and_yarn/multi-ca7c294cf8,dependencies;javascript,2025-07-09T19:17:06Z,1,3b072d8184e4b1438d63a56b229052590bfe2a5e
+wpzoom/instagram-widget-by-wpzoom,59,closed,True,dependabot/npm_and_yarn/express-4.21.0,dependencies,2024-09-21T14:59:39Z,1,479b07105c57a5458665757ca43c228f125e6e0a
+wpzoom/instagram-widget-by-wpzoom,58,closed,True,dependabot/npm_and_yarn/webpack-5.94.0,dependencies,2024-08-31T07:13:47Z,1,323250d23cb1634230b4e9a7e5c97f933074d6cb
+wpzoom/instagram-widget-by-wpzoom,57,closed,True,dependabot/npm_and_yarn/multi-a189209486,dependencies,2024-08-07T20:32:01Z,1,888406f3c44988dd89b1203c3498c55a808a7c6e
+wpzoom/instagram-widget-by-wpzoom,56,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.6,dependencies,2024-08-07T20:31:18Z,1,4d84394f76fb812bf222db0b0817695853952680
+wpzoom/instagram-widget-by-wpzoom,55,closed,False,dependabot/npm_and_yarn/webpack-dev-middleware-5.3.4,dependencies,2024-08-07T20:31:13Z,1,735d4f1000acec2304b126cbae3d51dd6279dc44
+wpzoom/instagram-widget-by-wpzoom,54,closed,False,dependabot/npm_and_yarn/express-4.19.2,dependencies,2024-08-07T20:31:09Z,1,7f503620f928fdc9e13dc38782ea476fb6b3606c
+wpzoom/instagram-widget-by-wpzoom,53,closed,True,dependabot/npm_and_yarn/multi-093535a131,dependencies,2024-08-07T20:31:06Z,1,b180431c45d836fe3f2b5e08e97cdadcb5e74443

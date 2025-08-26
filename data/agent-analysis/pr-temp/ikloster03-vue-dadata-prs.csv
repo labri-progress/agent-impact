@@ -1,0 +1,11 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+ikloster03/vue-dadata,167,open,False,dependabot/npm_and_yarn/axios-1.11.0,dependencies;javascript,2025-07-23T16:53:01Z,1,8b0c5c0ebe135b16238cd5fe0ff5fee12f70dc53
+ikloster03/vue-dadata,166,closed,True,im/add-tests,,2025-07-16T21:21:37Z,10,c8f5d10b60ec854b21534385ebb16f6164bbb1c7;836f6838f480f36dfd61100bf3a65109bcc16e5b;38923915d6b8085b38a0ad81fd7b84b09e682c00;7dd2c281cd2e89910866860ded173ee882fa7d9b;1fff7555a09434cc169e982b51b5db287375d3cf;0a679bae33dc6b2125077cca6c3130f2bf4fd4c9;33d69e917c485a4f09b5d01617d4195c791dde7c;4b4de95510afbb223b9b82c618777fae0afbb687;f36cc021c3fe9a09910178569e7d96dc3707b369;2dea6a214edfc5c66b3fc5b23aa750df22537366
+ikloster03/vue-dadata,165,closed,True,im/add-restrict-value,feature,2025-07-11T23:08:06Z,1,4eedd6360ac9c458522223d8942254841e8af89b
+ikloster03/vue-dadata,164,closed,True,im/update-deps,documentation;dependencies,2025-07-11T22:41:41Z,7,187914832756bfd30ec68ba3cb15cfc9de0a4f6b;e5b4b3ff8b60a07b349f6d2b549d8341d4b524c7;f8306a778968e9b5e0ab2048ba6befb071026f47;eba564ca10b1668bd85896bd5902b66b3628f11d;9c27b2d5643d730aff4a9c48e5bd3876072dea38;570923926630e326f6a2377e340a34623d7f48be;3f71b03b1f91879edc928ccec5cd0f99875ee745
+ikloster03/vue-dadata,163,closed,False,snyk-fix-51c328b816fab5b4416dbf31482ca633,,2025-03-24T04:36:57Z,1,aefb4067eb9010835367e7bb72494b98a9b6152d
+ikloster03/vue-dadata,162,closed,False,snyk-fix-22c1bc99823fcec1d473de0efd39514f,,2025-03-10T04:02:15Z,1,5a0c5a0d43d4cd015f6b72558f0b8a73802199ef
+ikloster03/vue-dadata,160,closed,False,snyk-fix-6cd0e39f68dbf57b498f35721242f2c4,,2024-12-03T06:53:08Z,1,96847b13ca496e512f7adb73886f3a29f118c0d0
+ikloster03/vue-dadata,158,closed,False,snyk-fix-5dc2ef1a6df79c9b9a5fce0dde96383f,,2024-09-06T10:04:46Z,1,1ab14b37d1fa161ab9776370178320e96ba3001b
+ikloster03/vue-dadata,157,closed,False,snyk-fix-bd5a3c4d14040cdb00f560eb2e748cd2,,2024-08-15T01:01:59Z,1,4b1a9adf1bb2b77d0ed55f52d389949f0cff6392
+ikloster03/vue-dadata,155,closed,False,snyk-fix-82b59b2f75e5b2e7bf76469f4d9eae2b,,2024-01-05T17:32:11Z,1,cdcfd2124e0f87f1cb44dc5cb291847ed51579d1

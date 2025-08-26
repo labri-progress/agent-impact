@@ -1,0 +1,10 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+evmts/agent,12,open,False,dependabot/github_actions/DeterminateSystems/magic-nix-cache-action-13,dependencies;github_actions,2025-07-15T05:55:20Z,1,97627709cda632e2672b548b8fe683bbd2e00f4d
+evmts/agent,11,open,False,dependabot/github_actions/DeterminateSystems/nix-installer-action-19,dependencies;github_actions,2025-07-15T05:55:15Z,1,545a6002791972a607ec01aa83745e51bed1b4c4
+evmts/agent,10,closed,False,dependabot/github_actions/DeterminateSystems/magic-nix-cache-action-12,dependencies;github_actions,2025-07-04T03:08:33Z,1,9f14f716e4850747ab315711fa2441cb7f2b7474
+evmts/agent,9,closed,False,dependabot/github_actions/DeterminateSystems/nix-installer-action-18,dependencies;github_actions,2025-07-04T03:08:27Z,1,8644a9f45758c3ade7b97551e61432d837fae38b
+evmts/agent,7,closed,False,dependabot/github_actions/DeterminateSystems/magic-nix-cache-action-11,dependencies;github_actions,2025-06-17T03:18:05Z,1,60fe15f838233387d61e3fa3da535cdbb4530cb8
+evmts/agent,5,open,False,dependabot/github_actions/softprops/action-gh-release-2,dependencies;github_actions,2025-06-16T02:31:35Z,1,1bc79bf0d5d05bf0bc896506e99e5009582408a9
+evmts/agent,4,open,False,dependabot/github_actions/codecov/codecov-action-5,dependencies;github_actions,2025-06-16T02:31:33Z,1,8d0c033d7aca6c92f082d7521d3e072ea2b89b47
+evmts/agent,2,closed,False,dependabot/github_actions/DeterminateSystems/magic-nix-cache-action-10,dependencies;github_actions,2025-06-14T02:43:30Z,1,6571ab6362da8be4a41eb9cae87f254816965e83
+evmts/agent,1,closed,False,dependabot/github_actions/DeterminateSystems/nix-installer-action-17,dependencies;github_actions,2025-06-14T02:43:28Z,1,aa6eea63de6e12a69e3fbdd2728abdba555c4e8c

@@ -1,0 +1,5 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+iwoplaza/wayfare,4,closed,True,fix/updated-koota-traits,,2025-07-25T19:43:43Z,2,d6201179215f43d6dc030489523483a4316d99f7;64a7b3bdb1cb24dd42dbe4375925db89938f7801
+iwoplaza/wayfare,3,open,False,feat/gizmos,,2025-07-22T07:36:27Z,2,2c46200ec7cf2b4339ac96c92921fee495dc11bf;e74136585e63eae951700871306ae68f5314a7db
+iwoplaza/wayfare,2,closed,True,chore/tsdown,,2025-07-21T10:35:37Z,4,e16e71c08b1a6780e8788a448131a6f80133bebb;09825b61702f42188c0dac055d0afd6f9561ca70;ec564ccdd821c1e03e053fe24e4e5076ebb4f77a;f6033a8f6a8657003d22f6ce89fed0d963b50e43
+iwoplaza/wayfare,1,closed,True,feat/crossplatform-input,,2025-06-29T10:37:14Z,1,64efd034754c5ed530c21d9f0006d26fab9e7bb1

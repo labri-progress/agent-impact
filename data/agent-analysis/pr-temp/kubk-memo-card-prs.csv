@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+kubk/memo-card,40,closed,True,delete-card,,2024-01-11T06:56:00Z,1,8ba027e46037329dfadef750bed5269c29067ff3
+kubk/memo-card,39,closed,True,share-folder,,2024-01-10T11:20:37Z,2,fed588b2eed35ee63888911e9c903e421117ae9d;71ce4f23a63140685780a5bf4a77fdbba6a82bfc
+kubk/memo-card,38,closed,True,folder-preview-cards-count,,2024-01-10T03:11:24Z,1,a18780d63838c7a4e69e09a2b4f20db60a94b334
+kubk/memo-card,37,closed,True,card-preview,,2024-01-09T14:23:21Z,1,fa3749800fb30c02a42f664f8a80095af81b8a57
+kubk/memo-card,36,closed,True,allow-to-add-html-tags-to-cards,,2024-01-09T11:49:51Z,1,af7af580f83becae2cdfc81c9d9292ef39c76f5e
+kubk/memo-card,35,closed,True,add-deck-from-folder,,2024-01-08T07:35:25Z,5,7040b6884895db0afa4c4578b3bf709d8d70d8b5;09d52813883ef7c07aae7d9856ab1300d184168f;d56838fbe59dfdbe3529cb91f12921da7397ea9c;9c159d0ac0862ef5010542739828e364d12626c1;0a7e1e9958e49efeb121b87580534950227521b8
+kubk/memo-card,34,closed,True,deck-one-time-access,,2024-01-04T05:52:41Z,10,f2eca25b041afae9fd944b611bb8f0c23f1b4bf2;69b375d2f375975c473157051193446ab866c113;89d8e32397830d67ed56fcfe86a08a98f9e630c7;40b3e18aa0d34c2515685aa72d02fc648ab2f684;3b120e8ddabfd52ae3e98cf62c70935f61c26899;342fd3a4aaa71b66a5d989ad38db6e1ad8141764;d2bed4c98f8ed54bf409169fe1b788373622d2e5;a7bf2cb1ead6eb0397ad8f96c4d254b5a107c00e;0381ef3f95a6c73a435a7a13967a6418cd008e22;3aa349f0df3ff56d1917680e234194bb228eb379

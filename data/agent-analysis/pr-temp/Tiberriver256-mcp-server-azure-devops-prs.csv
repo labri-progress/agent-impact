@@ -1,0 +1,129 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+Tiberriver256/mcp-server-azure-devops,249,open,False,feature/get-work-item-comments,,2025-07-28T05:50:53Z,3,ba8614e22782edd0d8a5c9c1b272ba12f0325eac;b3e4697ec28bf3ceedcc81e3bbf29ad0fcccbcb7;ff804515603c6b0468594027d647b70eb38d4340
+Tiberriver256/mcp-server-azure-devops,248,open,False,dependabot/npm_and_yarn/npm_and_yarn-e04d5d616f,dependencies;javascript,2025-07-22T12:54:19Z,1,a94654e5991de761de9cfd0396194c913bc1e27f
+Tiberriver256/mcp-server-azure-devops,247,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-07-15T02:57:22Z,1,4ee7e0a969c69b87dd4c913ea72833a7d96bdee5
+Tiberriver256/mcp-server-azure-devops,246,closed,True,feature/enum-string-mapping,,2025-07-15T00:26:10Z,1,198b3f43b91579837ec9995d1af2504904d8b79d
+Tiberriver256/mcp-server-azure-devops,245,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-07-14T03:34:38Z,1,f340e5bb37fef0f224ba3b5e8a52b69a7b52d9e5
+Tiberriver256/mcp-server-azure-devops,240,closed,True,fix/get-work-item-expand-bug,,2025-06-27T20:32:10Z,2,da2886c8ce5f4089c1abf4902f66f03532936d5f;585985f86e664d13254553173a4914787e228f5a
+Tiberriver256/mcp-server-azure-devops,239,open,False,feat/improved-tcp-server-docs,,2025-06-23T14:47:07Z,2,65ea44a537d551cf1a8ec0152ab2b35f880dac74;8af22895e0560bac97687c453377c35ffde33dfd
+Tiberriver256/mcp-server-azure-devops,238,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-06-20T00:18:20Z,1,bd35a2544ad51174aef449f98b48263163dc24ea
+Tiberriver256/mcp-server-azure-devops,236,closed,True,main,,2025-06-18T07:12:11Z,1,f7980c0e8999d9477169ca3f315f89455c4abf20
+Tiberriver256/mcp-server-azure-devops,235,closed,True,dependabot/npm_and_yarn/npm_and_yarn-6ea9762674,dependencies;javascript,2025-06-12T13:13:51Z,1,4947328160f014f766d33f2a069de5eadd7de975
+Tiberriver256/mcp-server-azure-devops,233,open,False,dockerfile,,2025-06-05T18:59:06Z,3,7cbc5c4f35f06e7788b0a4987134599f44d9ccf2;b8b9d03659d3baa437ebbb2cd1dda362d7216d30;637d4b856350aa53b6b8326845ddb5835d644eae
+Tiberriver256/mcp-server-azure-devops,232,open,False,main,,2025-06-05T17:58:44Z,2,7cbc5c4f35f06e7788b0a4987134599f44d9ccf2;b8b9d03659d3baa437ebbb2cd1dda362d7216d30
+Tiberriver256/mcp-server-azure-devops,229,closed,True,bugfix/enhance-get_pull_request_comments,,2025-06-04T08:09:37Z,2,36bcbb0115ea979657d5c561c5db5011fb87d802;8462dc29f34b47f783d10b50253c8aa91ec21a1c
+Tiberriver256/mcp-server-azure-devops,227,closed,True,feature/implement-get-pull-request-comments,,2025-06-02T23:53:51Z,1,3c8b359c83220caa6566479271c7bb4ed339e28a
+Tiberriver256/mcp-server-azure-devops,225,closed,True,feature/implement-create-wiki-page,,2025-06-01T01:26:45Z,3,e4b782310f6af8d8be0cfb5406a86d8639a4a787;9c21767b952833463cac3aab2fa5d1ab19ba268b;dafea1d97eb2111b0d1362bac7787da960a318d2
+Tiberriver256/mcp-server-azure-devops,224,closed,True,fix-uuid-format-error,,2025-05-31T22:42:54Z,1,5b98705be1236e5132a2ae04e8ed9e018b3fcc03
+Tiberriver256/mcp-server-azure-devops,221,open,False,patch-1,,2025-05-27T20:42:54Z,3,8be3697d1e90ddc756b526f2a2aa480d68883a5b;c223c500b6e9d69decfce4c767fe46f80a87d973;7ae023ef13cb0b5284827a1646ec6cc3f89e2069
+Tiberriver256/mcp-server-azure-devops,220,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-05-27T00:55:39Z,1,4f2c31ced78c1896be1b37f15da5c3ae6a3cb0b1
+Tiberriver256/mcp-server-azure-devops,219,closed,True,feature/184,,2025-05-27T00:34:07Z,2,cad8eba42f50d5e16ff9ad892b5320191e421aa8;03c0b6e1f4760702885c6bc6a906b5e5b5108287
+Tiberriver256/mcp-server-azure-devops,217,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-05-25T00:45:01Z,1,ccd8abd770f2d9ec82e5676cd9cddf84fa9f9879
+Tiberriver256/mcp-server-azure-devops,216,closed,False,feature/create-wiki-page,,2025-05-24T13:18:28Z,1,6bc2af5aae55b794167bb7f54f8f47744a6202de
+Tiberriver256/mcp-server-azure-devops,214,closed,True,new-branch,,2025-05-20T10:59:22Z,3,a15d5f3454c338e9154e52b5d3fba143013c7516;0db06c48dfe889ffb6fb8a5d936e0a299bef83ac;e6061986038d471b0bb55321dde5871b73eb3315
+Tiberriver256/mcp-server-azure-devops,212,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-05-14T11:51:33Z,1,02813037b8f587053db61d0c16eac1ba367fd015
+Tiberriver256/mcp-server-azure-devops,211,closed,True,users/Treit/LegacyUrl,,2025-05-13T22:53:31Z,1,71302a0fccc96d033fda36fbb72e00d98467c0c3
+Tiberriver256/mcp-server-azure-devops,207,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-05-07T22:59:22Z,1,cfb3c6cbd79a64fa6c50982b7f26fe89c1155ef1
+Tiberriver256/mcp-server-azure-devops,206,closed,True,bugfix/196,,2025-05-07T22:51:48Z,1,e430827d80fb6b3816267f9cba84f5256cc7be39
+Tiberriver256/mcp-server-azure-devops,205,closed,True,bugfix/201,,2025-05-07T00:03:20Z,1,3b563b3030222524a748b7509cf7c2c9c749f138
+Tiberriver256/mcp-server-azure-devops,204,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-05-06T23:54:13Z,1,22cb4aa3a0f870d1dee463c4b83ae74aded129a8
+Tiberriver256/mcp-server-azure-devops,203,closed,True,bugfix/202,,2025-05-06T23:17:45Z,2,e86914628c1d4b6298a19543bf112405d4c52287;1f3f36a201d2311a59e7199e31a6b569f2c16721
+Tiberriver256/mcp-server-azure-devops,200,open,False,add-mseep-badge,,2025-05-05T04:35:14Z,1,e1cb40fce1911a61f79cdfb405baf00411d136c4
+Tiberriver256/mcp-server-azure-devops,199,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-05-02T04:05:28Z,1,b9ffc2f583f28a24804c37b99620efab4a10b38a
+Tiberriver256/mcp-server-azure-devops,198,open,False,feat/dynamic-tool-discovery,,2025-05-01T02:19:46Z,2,3deb6491d84c6e2a5c052af8771eb0c59d04086b;d627a083c3b8234a61815df86fbb9aec2c7b6dca
+Tiberriver256/mcp-server-azure-devops,193,closed,True,feat/edit-pull-request,,2025-04-29T12:28:21Z,3,192ef7103e298226f8077c7b1a400ebe19175c0d;4788e3a323cb4044cb22753f37e2ab8cd6e0301d;bdf551f3a978c245257ff5415e80fcf136ee2d07
+Tiberriver256/mcp-server-azure-devops,192,closed,False,feat/edit-pull-request,,2025-04-29T12:17:33Z,0,
+Tiberriver256/mcp-server-azure-devops,191,closed,True,refactor/feature-handlers,,2025-04-29T10:45:24Z,1,1735e1ae588b96c3823ddd7a62c42dcf93475e31
+Tiberriver256/mcp-server-azure-devops,189,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-28T12:50:44Z,1,681287af0c22df220257e43f3c3c6f740c34f5cf
+Tiberriver256/mcp-server-azure-devops,188,closed,True,bugfixes/179-ado-comment-formatting,,2025-04-27T04:32:06Z,3,ee5fad7c46f13391bab3f0b04aa229f8d3485399;b50a1a7d26834476acd1de3e20c7b931c1e6d995;24720591da5267bfa6ff83e66fa771c4996537b4
+Tiberriver256/mcp-server-azure-devops,187,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-26T16:51:49Z,1,b0b45f2598cd7c37eb905718c6c4867e1985606d
+Tiberriver256/mcp-server-azure-devops,186,closed,True,feat/pull-request-comments,,2025-04-25T16:53:45Z,3,b9e719acbe65e3c92fde9b149b69132113df080d;3d39c33f2409337ed7604c42294408da4e60fef5;65fdec896ca7b8f32a40d941f7cb27e906ecd01f
+Tiberriver256/mcp-server-azure-devops,182,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-23T12:22:24Z,1,008b7d7ac14207af4f7758d841ba3dfd2ef1006d
+Tiberriver256/mcp-server-azure-devops,181,closed,True,feature/get-pullrequests,,2025-04-23T07:56:17Z,2,4a9af76d55cce290c5f2c352f7249e1584ae69a9;98077fbc1b14362fed48539cdf86b651674bca6d
+Tiberriver256/mcp-server-azure-devops,180,closed,True,create_update_wiki_page,,2025-04-23T00:47:42Z,2,d58bbb790ad9020b5fd46a8616aff55d2b919257;5e66644b1a01921c24c775da138fdec4c2aefbaf
+Tiberriver256/mcp-server-azure-devops,177,closed,True,implement-get-wiki-page-tool,,2025-04-20T00:50:40Z,1,4a93167cd4de2af661697f6b81d6996ac37b4875
+Tiberriver256/mcp-server-azure-devops,176,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-19T23:39:01Z,1,73ba65527591214e36099e157b2e4eba3c46df4b
+Tiberriver256/mcp-server-azure-devops,175,closed,True,implement-get-wikis-tool,,2025-04-19T23:35:53Z,1,ef7954e6ac2afa4b15bac69ff261b3ae45e93d6a
+Tiberriver256/mcp-server-azure-devops,169,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-19T00:04:09Z,1,a38e3b1328c41bfa5af1adb78ef07528a4ae00dc
+Tiberriver256/mcp-server-azure-devops,168,closed,True,pr/trigger-pipeline-feature,,2025-04-18T02:44:12Z,1,3e861a2e82152d80e8eb434cd9da237d8091d304
+Tiberriver256/mcp-server-azure-devops,167,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-17T12:28:08Z,1,33a6ebd1f83159d429f31680dfa711bb8601ee3f
+Tiberriver256/mcp-server-azure-devops,166,closed,True,reimport-get-pipeline,,2025-04-16T03:24:41Z,4,4235c1b09ed89f261c455cf85a1b3ab5b3e81ce3;6c23d2a426f445bf53efaf68df0bcdff730932b2;37d3745eaecd21a84d4794592a558d9de8a6dbf2;6281f11d76e28963c8e7139ae9e8bc7afeacdb3f
+Tiberriver256/mcp-server-azure-devops,165,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-16T00:23:22Z,1,964984ce5d893b7cccb59fc165ca37244734a335
+Tiberriver256/mcp-server-azure-devops,164,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-15T23:26:56Z,1,293b228623161e2a70d43f8a211f77d2be4bf55a
+Tiberriver256/mcp-server-azure-devops,163,closed,True,fix/workitem-empty-fields-160,,2025-04-15T23:12:54Z,5,8b4b31a85f6cec02c525d0c66d2746b67fd4df54;1dc6a3f5c1b3ef9177be2d1da6217172ad662dcb;b78be404c69e8e8ed4e63d8faedc2271d9e7a814;43aa6046d543e7d76b4568568db4715bcec43b3b;3372c7afd6c8c001d781074fb3f10ae4c07593d5
+Tiberriver256/mcp-server-azure-devops,161,closed,True,feature/list-pipelines,,2025-04-11T12:38:06Z,5,aa81b0f1cbac0df4df9d2c9d4adf9c56a6ceb079;8620c988e88891f1bdb6d4be0ca1897a2815e0ac;80766137e43daa7b128b70127eefd7bcc3bb7a4f;38a706bdedee73ccf55fef48e2f301a26cc6d3e6;ef577be345446207b319ed2a4972bb1623c6ecfd
+Tiberriver256/mcp-server-azure-devops,159,closed,False,users/xionliang/add-new-function,,2025-04-11T03:58:00Z,4,031c8f9717a57a06e8733724191006aaa42dcfa6;76ae270749d5f3617711cbfb73c91492df6e9057;d29eb51361dfeb003581758e1c8326b53a1910ba;d15794a5cf302ec0f8947d54221ba404880fbe7b
+Tiberriver256/mcp-server-azure-devops,158,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-11T03:16:39Z,1,e2c7cc3964e0bb94f9f059fddc4f75dba6baab2c
+Tiberriver256/mcp-server-azure-devops,157,closed,True,feature/create-pull-request,,2025-04-10T13:38:27Z,1,68f69bff8b890cd3761e82c1b6626ed775c4709a
+Tiberriver256/mcp-server-azure-devops,156,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-10T03:25:12Z,1,a70d11fc3565c5e3ea937332c46e271d88cf96b6
+Tiberriver256/mcp-server-azure-devops,155,closed,True,fix/missing-mini-match,,2025-04-10T03:23:10Z,1,d6f5d3fc465a7f185c08d8ec222bd0cc886a25c8
+Tiberriver256/mcp-server-azure-devops,154,closed,True,chore/make-project-id-and-organization-id-optional,,2025-04-10T01:36:06Z,1,880953fde5a61474e243f0e474ac81498e722448
+Tiberriver256/mcp-server-azure-devops,152,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-10T00:55:12Z,1,dfe96b1a4ba871079633df643408da415c9f260c
+Tiberriver256/mcp-server-azure-devops,151,closed,True,feature/150-get-all-repositories-tree,,2025-04-09T00:53:52Z,1,03f4dcb281fc37b5fec3b4e736a05119ede84f74
+Tiberriver256/mcp-server-azure-devops,148,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-08T13:45:32Z,1,b38d2cbba8c3225a234b1c6a0fb5d5e5e479911d
+Tiberriver256/mcp-server-azure-devops,147,closed,True,fix-parameterless-tools,,2025-04-08T12:52:42Z,1,85b3b154b622ddb72760834c7a21709401aba698
+Tiberriver256/mcp-server-azure-devops,144,closed,True,feature/84--add-tool,,2025-04-08T00:57:17Z,2,3745f9a26f9246d9b8e4e6309bed1278799d3be7;77eb2708fd071af44bfbbe61be455709ae107dea
+Tiberriver256/mcp-server-azure-devops,143,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-08T00:38:09Z,1,fda191ecaa73e1e06829a70f3d679aa314206246
+Tiberriver256/mcp-server-azure-devops,142,closed,True,feature/84--implement-repository-and-file-resources,,2025-04-08T00:25:18Z,1,8dcc0ec515955aa9df95bee583e016e30b6ff36b
+Tiberriver256/mcp-server-azure-devops,140,closed,True,fix-workflow-permissions,,2025-04-06T15:05:52Z,2,483c4bca94ce1d6f49227d0bff5539f8352c43eb;51085329e50c07506c8e2fb25bd707493550cf78
+Tiberriver256/mcp-server-azure-devops,138,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-06T14:59:15Z,1,bd050e941ec6c618cd9312d3a55e548913001f0d
+Tiberriver256/mcp-server-azure-devops,137,closed,True,bugfix/get_me_parameter_validation,,2025-04-06T14:55:09Z,3,f73811a7ce33cb8be0dee82d8afd6aa17c3fe7b1;4a1924fb8d31d5ea8add2e7f16a3348e03a32a9a;66a55fb25312d249a418c424489d17efc7fb74c0
+Tiberriver256/mcp-server-azure-devops,136,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-05T20:23:28Z,1,ad4fc3b678bb83f31c0a8bf03044da92db793f71
+Tiberriver256/mcp-server-azure-devops,135,closed,True,snyk-fix-80197850c6c3500e7994c5b3f7d0304a,,2025-04-05T20:16:19Z,1,e812ed73b0b944ef93c609a4994ce451a4bb586f
+Tiberriver256/mcp-server-azure-devops,134,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-05T18:22:03Z,1,b0038a1fdcc452d4bc2e81f5d44b0b1a1b7fc2ee
+Tiberriver256/mcp-server-azure-devops,133,closed,True,fix-getme-profile-bug,,2025-04-05T18:19:40Z,1,b8aec8a78db3c9b972692ce2f1a122278b2c6e30
+Tiberriver256/mcp-server-azure-devops,132,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-05T17:41:00Z,1,d8557fff1d4a8b825547a4ea683b0030c0d46a70
+Tiberriver256/mcp-server-azure-devops,131,closed,True,feature/implement-get-me-tool,,2025-04-05T05:11:50Z,2,e276951056b388f963db510f008c2e334886c3e5;e1d892d7a45643e61a532a167bf00231bcc16a13
+Tiberriver256/mcp-server-azure-devops,130,closed,True,fix-search-code-content-display,,2025-04-05T03:46:23Z,4,c3efb10f9496d57c9020157a979abbb115e43aec;27c77e30f59e7828646860add5311cb664597772;2896dd55ff96f42ecd5090b25004469951923e63;fa87f5afcf3a3862f7e38326373dee03fb09d091
+Tiberriver256/mcp-server-azure-devops,129,closed,True,optimize-git-hooks,,2025-04-05T03:32:11Z,1,31f9039268b8bcd580d43c645c4b48dc1932c028
+Tiberriver256/mcp-server-azure-devops,128,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-05T03:22:35Z,1,1349be5ce396765e6ff73a8f234d6c9bf67bef33
+Tiberriver256/mcp-server-azure-devops,127,closed,True,optional-project-id-in-search,,2025-04-05T03:20:44Z,1,364d0a51d51e4ea9f3aedf4cc5a00a83823591e4
+Tiberriver256/mcp-server-azure-devops,122,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-02T04:51:38Z,1,d1a0878a036b55099ded728eb62d07a798400a76
+Tiberriver256/mcp-server-azure-devops,121,closed,True,fix-search-api-auth-issue,,2025-04-02T04:08:14Z,1,899270246f5515991483b7179017b87c6a5a38f5
+Tiberriver256/mcp-server-azure-devops,119,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-02T03:44:59Z,1,337ba356902ced415b3252dd8ea1cec4d462e4b4
+Tiberriver256/mcp-server-azure-devops,118,closed,True,fix/add-missing-module,,2025-04-02T03:43:21Z,1,15d3d4948e3e2ce159fb546ddd89d632b27e840a
+Tiberriver256/mcp-server-azure-devops,117,closed,True,fix-release-please,,2025-04-02T03:20:20Z,1,bcfc9b5b414e0f397943b6a461b5a95d664521b5
+Tiberriver256/mcp-server-azure-devops,116,closed,True,release-please--branches--main--components--mcp-server-azure-devops,autorelease: tagged,2025-04-02T03:13:49Z,1,66ca3fee9e0d533182b6bff6e8ba56c1c9c01fd3
+Tiberriver256/mcp-server-azure-devops,115,closed,True,release-please--branches--main--components--mcp-server-azure-devops,,2025-04-02T03:08:46Z,1,5b61c7306421ec1b8eb3be16d8129d53f88e6515
+Tiberriver256/mcp-server-azure-devops,114,closed,True,release-please-migration,,2025-04-02T03:01:39Z,1,82e328ecbf2d2f1ef8db4ea418fc33df9671e213
+Tiberriver256/mcp-server-azure-devops,112,closed,True,implement-search-work-items-new,,2025-04-02T01:32:58Z,1,85b9597e8e9c0897f9a9df01725df53487e1e012
+Tiberriver256/mcp-server-azure-devops,111,closed,True,implement-get-project-details,,2025-04-02T01:09:42Z,1,0c9e9fbc802029baa28a1e7f3a7c1e0c94e974cf
+Tiberriver256/mcp-server-azure-devops,110,closed,True,implement-search-wiki,,2025-04-02T01:09:25Z,2,3ff719102583f1cbb8a298f1626881ea3c5b581a;b1bd18047243e5314a0aa0997eeb5384ecab7938
+Tiberriver256/mcp-server-azure-devops,109,closed,True,implement-get-repository-details,,2025-04-02T00:49:34Z,2,4a7a26688c2062c0563dc78918f1f85223ffc3ee;52f7b3d3b99e1af7453caf1d2d1f631b94d6088a
+Tiberriver256/mcp-server-azure-devops,107,closed,False,bugfix/95--length-issue,,2025-04-01T11:23:29Z,1,73576164be414d3b102697db9ebf946097922f88
+Tiberriver256/mcp-server-azure-devops,106,closed,True,implement-search-code-handler,,2025-04-01T03:05:13Z,1,f43d78b59dea46ccf614e8d3d5b16651a52052f3
+Tiberriver256/mcp-server-azure-devops,37,closed,True,task-2.8-expand-work-item-fields,,2025-03-31T17:03:01Z,2,5cb27d631208e68fe9a366b54cce3db615db130b;eecb75d296b0e22028db9ba586f6c951c2ff4154
+Tiberriver256/mcp-server-azure-devops,36,closed,True,task-1.0-manage-work-item-link,,2025-03-31T00:27:56Z,1,39e504f117675d271d6e0cc94e2c027280d421f0
+Tiberriver256/mcp-server-azure-devops,35,closed,True,bugfix/34--add-parent-id-to-create-work-item-feature,,2025-03-30T23:58:46Z,2,a354d2f68f08eeeee52ff37dcb8e946155cff619;80908cfc150c385d1921411ea1bee27db91f0904
+Tiberriver256/mcp-server-azure-devops,32,closed,True,update-npx-usage-docs,,2025-03-26T22:50:20Z,2,3af06b584eb3a81b48ce1cc0c28836d5e66836cf;cdcfde4c9ab3a1fde8718ee80a0713fbab442fa6
+Tiberriver256/mcp-server-azure-devops,31,closed,True,fix-auth-method-case-sensitivity,,2025-03-26T21:03:59Z,4,b68fafcc4cad7a12a6a167ae9b4eb89e2501fa0b;3fa1c826e66eed16b1ff244a9d9d82d24e6a1dac;b9e16bf6c630571c5c6ec871d33700f783c54ff8;994f6bb8afa2751557934c46981e938acdde1c63
+Tiberriver256/mcp-server-azure-devops,30,closed,True,fix-mcp-server-not-doing-anything,,2025-03-26T18:26:56Z,1,24515e217b6ce6a22c2c2780cedf6be1d396ea8a
+Tiberriver256/mcp-server-azure-devops,29,closed,True,fix-dist-folder-missing-from-pack,,2025-03-26T18:20:13Z,1,4e9a0530651bb10814469d5e8400f9f0ca235c1f
+Tiberriver256/mcp-server-azure-devops,28,closed,True,fix-could-not-determine-executable-error,,2025-03-26T18:05:51Z,1,e55e23a9583104432458f8c73a23068b39fbd635
+Tiberriver256/mcp-server-azure-devops,27,closed,True,fix-could-not-determine-executable-error,,2025-03-26T17:57:20Z,1,7b016b874105c7c25cf2029f5b7d091ed3b2ed9a
+Tiberriver256/mcp-server-azure-devops,26,closed,True,fix-npm-publish,,2025-03-26T17:49:55Z,1,bb6e7006ddc09feaa0de92d3856e9bc56c654e02
+Tiberriver256/mcp-server-azure-devops,25,closed,True,Tiberriver256-patch-1,,2025-03-26T17:14:46Z,1,90cba2bf5cdd7bd949266324330e3c4f35a1fe18
+Tiberriver256/mcp-server-azure-devops,24,closed,True,fix-tagging-in-release,,2025-03-26T11:00:44Z,1,18a489dc9c505b0ccc59d7b4ff85c138c7c09c0d
+Tiberriver256/mcp-server-azure-devops,23,closed,True,release-token-for-tagging,,2025-03-26T10:25:14Z,3,fd59728253ddba6c4acd0e89bd2a5bf9d9efc88e;481d32768d539dfa0426b553587ef6c5a0767de9;c9b5b4303198b90ef9396038c05b4d51c239c80f
+Tiberriver256/mcp-server-azure-devops,22,closed,True,release-process,,2025-03-26T09:57:35Z,6,3dbd79a02a4ee94bfb0e3e2eece786cb881edeb2;6fbf41e5a52c4db054355d4aced33744f6b1a6eb;dcaf5542fc08cbb9bd665623d305ae7879758f4e;ea19c2fe0023c422679b0169f5508f3dc191dcf6;99cf9b4e171194120e8384dee271e3de295fe91e;b900f2e195a5a57418786309fa44a85d765e4083
+Tiberriver256/mcp-server-azure-devops,21,closed,True,testing-trophy-migration,,2025-03-22T22:06:41Z,16,e6c67e21bc46a1e64be7663cf1ed1a360c6926be;6a9a7ff03182a0c5edf553b52ea564d2b2266236;e5bbef5ca4117aa64816e1edac90dada70e883c3;0822bb0264a59d16bb1a5acdb52117ccc3ca34e6;ec33367ca91871589f283a54fb45560a461302f1;2552951157537d0ad1ced32cfb0d47630c05c0a7;09b209ea3cd3ed3d2f5033618f45e8f6bd9e347e;83b04b66bab2dc162f409154900096bf0648c1b5;62e5d08a46e3e8e12b5f2973a4ceae628a84ec6d;565a22e9d75b12af7b2d03d056eef5718eb7eeca;ec334d42e11470764ff3b1a01ed09dca2dcb5df1;4af6b59c846fbcab9add7b438d26320f41b6ab63;3ce207dafc1d41753074404279cadd16d1c4905a;617029a20c35ea12d5520039a9946874cceee918;f948c64d33bea7aed711c16e82db4ed7804c6106;f3ffa990becd0a6dcf301b48de3e491986b47b9b
+Tiberriver256/mcp-server-azure-devops,20,closed,True,task-1.0-screaming-architecture,,2025-03-19T06:07:44Z,7,90f18d3343d192f594619d9731bf58eca2973937;8856c792285c260753c70c41846a2b05912ef780;9b8a9859c96e410d567c4d787b693c898f05b16b;06acb4e5ae67903c71675d0e1d2e2d22712209ea;6326a8c38b5265f5e2d3f32f35d00f4f678fbd39;b754a02a3a0076fe406a358a2d93afb3d76f23d0;ae5b796e6edb36e30d5466fcc1c70f7aaa92795a
+Tiberriver256/mcp-server-azure-devops,19,closed,True,list-work-items,,2025-03-19T02:19:44Z,1,54dfae0666ea10054c1e823e67bfe783ee0210cb
+Tiberriver256/mcp-server-azure-devops,18,closed,True,implement-update-work-item,,2025-03-15T22:40:35Z,1,1ccfa1cad84f7397bf6b72712e41a9cb01033af0
+Tiberriver256/mcp-server-azure-devops,17,closed,True,implement-create-work-item,,2025-03-15T22:24:42Z,1,3ceb0165f908894b5529c0a491a05cb7e35e4b57
+Tiberriver256/mcp-server-azure-devops,16,closed,True,document-core-navigation-tools,,2025-03-15T21:32:38Z,1,2a4f97add377bf7e084d8cbc9fbf65d1913dca24
+Tiberriver256/mcp-server-azure-devops,15,closed,True,auth-documentation,,2025-03-15T20:53:53Z,3,4746194e5e47c4b89f3b283158ecedbe654ac4bc;7f7cb36a93b5b7a2e9baaec565ae1c3be2145194;390de223515984f428339f258a18e62280c311cb
+Tiberriver256/mcp-server-azure-devops,14,closed,True,fix-list-organizations,,2025-03-15T19:48:49Z,3,31c5b01944075f2758ad0426679198cb81ea57c8;8ae9353759a53cfeeb02b4a94f30c1a55da0cbeb;825a12e94695da3e22957d5200969d96fe5bec43
+Tiberriver256/mcp-server-azure-devops,13,closed,True,auth-abstraction-layer,,2025-03-15T18:11:44Z,4,e3482f655a50c52260b6fb6f0ed7b6833bab4426;59d2a3504716f7e1ee1ddb8001ae59518f967970;89e16ddac7866de82209b82402148898cc92598e;94699d64af9a78d9af5eb3a3ca672d1fac091323
+Tiberriver256/mcp-server-azure-devops,12,closed,True,task-a1-azure-identity-research,,2025-03-15T17:32:18Z,1,70e4f0d4b2e33d703e90fcde6ff952189e86586f
+Tiberriver256/mcp-server-azure-devops,11,closed,True,task/list-organizations,,2025-03-15T17:09:05Z,2,308f96946212cd115f16592d124906d1f0b25c20;4501f9f498f0207a2c96842eb5b0269a3283a918
+Tiberriver256/mcp-server-azure-devops,10,closed,True,document-project-setup-and-auth,,2025-03-15T16:49:07Z,3,3b80137e4c488762e6f3ac190c251cd4c3ea0e47;3dbcdc409c66390bf120cea0a63a32604c5dbf00;234713085f1d49a7f17dec800771b12386a0c16f
+Tiberriver256/mcp-server-azure-devops,9,closed,True,fix-integration-tests-ci,,2025-03-15T04:40:55Z,2,6541d021c58b0d0881536b626b6d28c4673067f6;0ac4d482536d15c06b988303b659a36483a8108b
+Tiberriver256/mcp-server-azure-devops,8,closed,True,bugfix/mcp-server-not-used-correctly,,2025-03-15T02:38:47Z,5,11aad64922d220657a914b88844c42b2dd59265f;4f15121fb257e3ef36b8382a7e76ff4e5c5e0dc6;8a6596608555403c729b659981809dcb2a8d0b34;c6e4ac624914e5af6d9035d8856c39e839b8c42c;a0b381d273f93c97df13f2a1415c5524f7f90b19
+Tiberriver256/mcp-server-azure-devops,7,closed,True,task-0.9-pat-auth,,2025-02-28T22:48:35Z,3,0c39c27ec3ffe72bae62e22c1616f60aece9af3b;ba52e951d9dd1183d1cc4d326dc7a1643140cc76;1cf7f779d7a2e74a99f740a80bd9af416719a46d
+Tiberriver256/mcp-server-azure-devops,6,closed,True,implement-basic-server-structure,,2025-02-28T06:56:07Z,3,8833fd9a66a4810a8a518930197eaa663a9eea20;774cf9f9253d0c814ef32336e1d5baf2828a5a71;33b38841b50b0e87edb4080a36c68e356a4f4683
+Tiberriver256/mcp-server-azure-devops,5,closed,True,task-0.6-startup-tests,,2025-02-28T05:23:11Z,2,977e90d17ec1c23f4ae1ad781cc6c4f6e95a0a42;044314487a6a8e9a93f5739dc65d6f4151a51384
+Tiberriver256/mcp-server-azure-devops,4,closed,True,task-0.5-install-dependencies,,2025-02-28T04:52:45Z,3,2e770b062ef51a884f58249da5cacf7d46f80921;f39033ec67ce6cbd02b0d67dc25613f30b26723b;1f51b5e322f859ca054892faaf2a0ad77d863000
+Tiberriver256/mcp-server-azure-devops,3,closed,True,task-0.4-dev-environment-setup,,2025-02-28T04:44:29Z,1,1b2fd41ee12c7f958f41a252f57d555f944cbda9
+Tiberriver256/mcp-server-azure-devops,2,closed,True,configure-github-actions,,2025-02-28T03:56:36Z,9,2b12c599015b71fbb020d3a6e409dd5ba8942f90;f5dd8e82fdbf60b79c09401b657c3fc4e995ea13;b3ce95c968bd08cf5fdb8d0349d220de9d609df9;d07902cd5e79f08b48b39934b9d331bb3b935561;5f10cf8489ac473c006ed137da9cee27306f5dc9;cc885fe82078fc6d9ca236d5d0d5999f1708da79;d94f4aa8897f18b75d7a9c51bfc932318858e018;e0bdd36db12fbfbe4eab6b398a7f55203b571ad9;877fd0ca9c3c9c2268c2b929c06b1d0f400a91ce
+Tiberriver256/mcp-server-azure-devops,1,closed,True,task/initial-setup,,2025-02-28T01:19:11Z,1,6b5fe14e3217525646a2249748916b0ce65b4d6e

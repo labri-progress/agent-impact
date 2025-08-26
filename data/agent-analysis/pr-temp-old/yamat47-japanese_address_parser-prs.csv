@@ -1,0 +1,8 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+yamat47/japanese_address_parser,112,closed,True,add-devcontainer-env,,2025-06-18T12:01:14Z,2,d34fe4be53c13c84425c15b700b860ecfd519c59;6d94ab3ff4fedc75c74651d5753af4b97ef82dc6
+yamat47/japanese_address_parser,111,closed,True,add-claude-md,,2025-06-18T11:09:08Z,1,6481242baa4f8da89b9e8b7f909df8304c1422de
+yamat47/japanese_address_parser,110,closed,True,update-devenv,,2025-02-08T13:49:01Z,3,8c99d0686e0db57018f99b200809e4e820a123f9;9605c4ef7f7c1bd23e03edea6be49c4e57a1f671;b2ddedb6ff402bf97144935b90c7963a26cbb5ac
+yamat47/japanese_address_parser,109,closed,True,fix-readme,,2025-02-04T13:07:19Z,2,8b796ff8835910c323d2bdb97b69da6b1f171b8c;8e456ab81d67e165b959e75cddb62315800627f9
+yamat47/japanese_address_parser,108,closed,True,main,,2025-02-03T04:07:56Z,4,ded47335b5b28d421b68e75ddf26b0b277dff45d;c86a600c22f87ab398ecf2153d58d326ef726acf;e73d931a0cd31bc83aa0daa01c748685cbeba102;5f4774c076fcb42575e690208472eaa3beeb5263
+yamat47/japanese_address_parser,107,open,False,dependabot/npm_and_yarn/js/geolonia/normalize-japanese-addresses-2.10.1,dependencies;javascript,2024-02-21T07:51:58Z,1,4cdc27382060bd4f861e1cf191990c1aff622df4
+yamat47/japanese_address_parser,106,open,False,dependabot/submodules/geolonia-japanese-addresses-c3999f7,dependencies;submodules,2024-01-15T08:00:13Z,1,7cc170b864a45a227b92c6dd9fdea7181a4567e6

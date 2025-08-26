@@ -1,0 +1,6 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+acornprover/acorn,5,closed,True,master,,2025-07-28T18:01:06Z,4,80a1dc9fb8674545f8fa82d5fac8a678abedd857;b92d636069635730599cd2af8e0ed79978b3d17d;878a73751a6ecc94d91d3b957cd331bd70a23790;5971c0235ab9f79d891bf18fee5964649d4bed9e
+acornprover/acorn,4,closed,True,githublink,,2025-07-09T18:06:29Z,1,4b7700b3a320682b0f3def53871b195f436ce9c4
+acornprover/acorn,3,closed,True,master,,2025-06-26T18:00:58Z,1,6048ce52084436bc3776218765c119294e9fc716
+acornprover/acorn,2,closed,False,patch-1,,2025-06-24T22:44:32Z,2,078c87e04f5170ebb42aca744b8b9db4a746bba3;575855e6f011c8a151faa8489c66aeb3dde8b248
+acornprover/acorn,1,closed,True,master,,2024-10-04T22:40:39Z,7,18a019c4f9b5f49103e319571948eb508214bbb5;045feb051c53bb644f0fa39af0e08177b6671c16;7ebefb7a8ffdde1317b8b8b3754c6291c46bbd26;2d7535e5e57e607bc15ecaf3c4d1b0e17586ed47;8cd06ca557f464c14e4aad08342e49682574a4a3;cff88656ccc11bc0b43f8e2b506eca70c3b5c40c;27bfeaad90b11d7fb7e871cb3060e09bd346f566

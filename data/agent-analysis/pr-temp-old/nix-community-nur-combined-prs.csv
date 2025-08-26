@@ -1,0 +1,15 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+nix-community/nur-combined,35,open,False,renovate/cachix-install-nix-action-digest,,2025-05-27T14:00:50Z,1,59a7e8a05801e4ab51474860ed1ced3bf0fbb759
+nix-community/nur-combined,34,closed,True,renovate/cachix-install-nix-action-digest,,2025-04-30T17:36:36Z,1,39d6562bb989bf89bb008d5fe7ce2b8db28059f6
+nix-community/nur-combined,33,closed,True,renovate/cachix-install-nix-action-digest,,2025-04-18T21:53:01Z,1,1bf3183dc7c991ce09f3cf5788ed4fd227a41b54
+nix-community/nur-combined,32,closed,True,renovate/pin-dependencies,,2025-04-09T18:41:15Z,1,6635bc82ab2643dd77cfeb0321e0d41cc5964658
+nix-community/nur-combined,31,closed,False,renovate/major-dotnet-monorepo,,2025-04-09T18:28:28Z,1,f1845c1cc97c018a7e74316cb025f534fe0d137b
+nix-community/nur-combined,30,closed,True,renovate/cachix-install-nix-action-31.x,,2025-03-10T16:08:01Z,1,91405bf27eb23c54374a8cc0bfc5fdc4a85d4460
+nix-community/nur-combined,29,closed,False,renovate/major-dotnet-monorepo,,2025-03-02T02:24:36Z,1,a3017a2e9fffb128e8d904eec4986d27e9fea9d4
+nix-community/nur-combined,28,closed,False,renovate/zlib.net-mutliplatform-1.x,,2025-03-02T02:24:31Z,1,71b92fc7feed9b9787e2b0e4ce5a70ae0f5ca505
+nix-community/nur-combined,27,closed,False,renovate/utf.unknown-2.x,,2025-03-02T00:18:35Z,1,819d1d5502a634ed0e12e164876476d2233465ac
+nix-community/nur-combined,26,closed,False,renovate/dotnet-monorepo,,2025-03-02T00:18:30Z,1,2ec7bfbb7dd3663eb0162fd5670e005070502b83
+nix-community/nur-combined,25,closed,False,renovate/configure,,2025-03-02T00:09:17Z,1,64a296523102ca4d751414d4e6c9eff341e473c5
+nix-community/nur-combined,21,closed,False,patch-1,,2024-12-06T19:56:40Z,1,abeae82d0f49a981569dcd2441a11bfb4eb48e14
+nix-community/nur-combined,20,closed,False,update-xontrib-zoxide,,2024-10-28T17:02:02Z,1,295a8b3dbc48ab79aef85a5df95772eff4d632e2
+nix-community/nur-combined,17,closed,False,patch-1,,2024-06-20T13:27:33Z,1,13a14fd586fdc14a667262297fd485ba40c98a28

@@ -1,0 +1,2 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+pyhub-kr/django-pyhub-rag,1,closed,True,pyhub.parser,,2025-03-14T16:03:25Z,3,64462fda78786ebb92070ee8989e950c47cfafca;9de6e218e958ad56ef4da472e50fcad8416f7c6a;7f702ae1d7c1662817a57c37b73de7fbf985711c

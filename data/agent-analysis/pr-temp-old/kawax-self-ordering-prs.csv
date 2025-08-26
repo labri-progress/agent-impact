@@ -1,0 +1,4 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+kawax/self-ordering,23,closed,True,copilot/fix-22,,2025-07-16T23:56:09Z,7,7e37f01f0196215a5720bf2da46a39b21c261e40;2553e0967fb4c74faed31abc114523d333a30e6c;79dd17a2ec2461b9199055ac6552850106bcf437;d5d48a6587b42c9a45880784f853721b941b1328;3f279c4b7a5a4b3eed7b8325a75f4fbb1c60cff9;c498d2753e7e41b7dcc8b19a3ae275149a823646;32097b995a75867a683ae564075c9edaf81c7e8f
+kawax/self-ordering,21,closed,True,analysis-PeOpVW,,2025-07-16T21:51:02Z,1,96a80101397684d2b44e31fdcc62f21efd319a7c
+kawax/self-ordering,18,closed,True,analysis-g6kBR6,,2024-02-18T08:01:45Z,1,d2ffb913fc2415845dfa30150b7e67a92190fc6b

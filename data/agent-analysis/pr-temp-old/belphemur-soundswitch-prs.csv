@@ -1,0 +1,369 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+belphemur/soundswitch,1844,closed,True,dependabot/nuget/Sentry.Serilog-5.13.0,ship it!;dependencies,2025-07-29T00:39:48Z,1,fd923c3dfd693c1373a5c9e5d65088438c2e9f64
+belphemur/soundswitch,1842,closed,True,weblate-soundswitch-about,ship it!,2025-07-24T16:06:19Z,1,0382374abe2b30db6d4a87f40ff96a3b98ee348b
+belphemur/soundswitch,1841,closed,True,dependabot/nuget/JetBrains.Annotations-2025.2.0,ship it!;dependencies,2025-07-22T21:23:45Z,1,4d11528b94c455a16d58ef0357cb916b26347f3c
+belphemur/soundswitch,1839,closed,True,dependabot/nuget/multi-084d95a1af,ship it!;dependencies,2025-07-15T21:14:33Z,1,4b93801794d8ef08da8eb0ec99d8906ee528613f
+belphemur/soundswitch,1837,closed,True,dependabot/nuget/multi-24950bbe47,ship it!;dependencies,2025-07-11T21:27:33Z,1,992801d033b769a9eb413c90c164ecdf115f612c
+belphemur/soundswitch,1836,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.7,ship it!;dependencies,2025-07-11T21:07:04Z,1,0a4e0572ad94882b7002e1f145eb62fbeec76540
+belphemur/soundswitch,1835,closed,True,weblate-soundswitch-about,ship it!,2025-07-09T13:02:11Z,1,eb9d573aa0c5adb9f62948ed4e70fd897686d5bb
+belphemur/soundswitch,1834,closed,True,dependabot/nuget/multi-8fc9403b1c,ship it!;dependencies,2025-07-08T21:06:14Z,1,f5777c1e10e4e2070014345e6eb1eaff557bdce7
+belphemur/soundswitch,1832,closed,True,weblate-soundswitch-about,ship it!,2025-07-04T14:02:16Z,4,eede079f88bd8aeb99efeb40ab7db4ecadeeb2dc;46cbc624348faf48f94f3f25ef1355b71a1afdd4;d3fbfdb2e8cd3772496e9e763edaa1a2679d86a1;40b9c4de855f248f204e4f48e151317db6800b5a
+belphemur/soundswitch,1831,closed,True,weblate-soundswitch-about,ship it!,2025-07-01T18:02:23Z,1,2919196e33583353d046bc40975903edc659e334
+belphemur/soundswitch,1830,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.6,ship it!;dependencies,2025-07-01T00:46:24Z,1,718557003fc44ae8ed12c15ec5e79b443c032d90
+belphemur/soundswitch,1829,closed,True,weblate-soundswitch-about,ship it!,2025-06-29T18:06:09Z,4,ccc03aa31a9165c3d218e11af9f56c0fa9b4a3a5;45f2fd20e276782cb9c54433d095576026b24242;fc4d8278d8d2f2079295c7023b7e69ed942dbca7;2cfea16ac56f160ae8665aab41988929d833a2db
+belphemur/soundswitch,1828,closed,True,dependabot/nuget/multi-84003bb869,ship it!;dependencies,2025-06-25T22:00:12Z,1,44abdfb9ad3fa01a251f5cd3c88e53e28e5ec5f2
+belphemur/soundswitch,1826,closed,True,dependabot/nuget/Markdig-0.41.3,ship it!;dependencies,2025-06-24T21:37:28Z,1,4496c9c628fb8988a41ca48752aa2e875e51aff4
+belphemur/soundswitch,1824,closed,True,xangelmusic,released on @beta,2025-06-24T13:33:27Z,1,b50cf31d0d40b0b9d2ee881d2419e3afed71b58d
+belphemur/soundswitch,1823,closed,True,dependabot/nuget/Sentry.Serilog-5.11.1,ship it!;dependencies,2025-06-24T00:03:28Z,1,1c59627707b24aa32221c378c6dc7cc5dc24ddfb
+belphemur/soundswitch,1822,closed,True,dependabot/github_actions/getsentry/action-release-3.2.0,ship it!;dependencies,2025-06-23T23:20:49Z,1,18b78d3d0f712d146c9d3a247c81257737bb0ac0
+belphemur/soundswitch,1821,closed,True,dependabot/nuget/multi-343a415088,ship it!;dependencies,2025-06-19T21:53:13Z,1,91e3505a93dfa03a8f57b2c4dd9fc8ad96bfa100
+belphemur/soundswitch,1820,closed,True,dependabot/github_actions/getsentry/action-release-3.1.2,ship it!;dependencies,2025-06-18T21:49:13Z,1,eb5727be05903a52c52bb62ef4f967cb20ca2b75
+belphemur/soundswitch,1818,closed,True,dependabot/nuget/Polly.Core-8.6.1,ship it!;dependencies,2025-06-16T22:08:11Z,1,98a0af724ba89c988394f7f551c2be8660bce104
+belphemur/soundswitch,1815,closed,True,dependabot/nuget/MessagePack-3.1.4,ship it!;dependencies,2025-06-13T21:50:34Z,1,bd676b94b7e5a776553a49e50a707f725cb2037d
+belphemur/soundswitch,1814,closed,True,cleanup,released on @beta,2025-06-13T12:18:37Z,1,db715fc1a9dae5cf15f621cd38bb6170fb8eb46c
+belphemur/soundswitch,1813,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2025-06-11T12:52:56Z,2,58caf63d9054aa459fba9e627e7cd7e50ffaf8c4;f8ff6ba083f189f28144984a8f0003e9ffbbbecc
+belphemur/soundswitch,1812,closed,True,dependabot/nuget/multi-e1522aae44,ship it!;dependencies,2025-06-10T21:34:52Z,1,3a7a8d04ee8d01041446699a5ada506cd81f13c3
+belphemur/soundswitch,1811,closed,True,refactor,released on @beta,2025-06-10T12:06:24Z,9,27e640644953da92096e19bb1b0ad52ed438ae85;173504ba7bee8c219c2a12f046901af7be2ec6aa;5c00fa2959afd2bd997c56beda7f4624794d46ec;087a2bc9c1c9a68b77cb19634c50b1a6487dfd96;999ceb4b28bc5fe3303adeaa7dd64a0b7b85af9b;0d1d1b7517d08e468956aec9ce99345fd3b3bdf4;ad95e8e3da8c29b8d2523031d36d60701db4365b;b15ac8f5eb6bf9de808721d29f8b4329d532c347;cd543042bc1f211683f7f6e85674df82dbae2e7f
+belphemur/soundswitch,1810,closed,True,dependabot/npm_and_yarn/multi-b799678588,ship it!;dependencies,2025-06-09T21:13:08Z,1,8e5b8e72980cc4bf18f859cb86d3ad95247c5092
+belphemur/soundswitch,1809,closed,True,dependabot/npm_and_yarn/normalize-url-8.0.2,ship it!;dependencies,2025-06-09T21:09:31Z,1,db1594f6c58ff16c662b68d8eab54313ce358fd9
+belphemur/soundswitch,1808,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2025-06-09T13:02:38Z,1,12cd94ee2d2b0b265df77dbae80b54549f8f005b
+belphemur/soundswitch,1807,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2025-06-08T05:02:27Z,5,bfeda5db8ea3288cab956803fabd189e35517748;1712e655a3ef82aa2ebf251295a650d3f839e3fe;fa137614ebebcce46f51fef4ab8f929b6fe67287;2a589e1e17ce7efe835562cd9c291cd8c72167b4;4324bf6ffb498526b7d3ba91351d583ae9df5c1b
+belphemur/soundswitch,1806,closed,True,all-contributors/add-Scordo,ship it!,2025-06-07T01:51:56Z,2,15d3b46cd7f68e593aaf79792e2e74851c0b3931;34e83546dc7696cb25c4c0f56d5cc33215d9a52f
+belphemur/soundswitch,1805,closed,True,dependabot/nuget/Sentry.Serilog-5.10.0,ship it!;dependencies,2025-06-06T21:39:18Z,1,615f56a0d65bd989bb6a6997d48599d3d4f501d2
+belphemur/soundswitch,1804,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2025-06-06T12:02:00Z,2,cfa5014d9cc51f56598c52058afdc413a0742070;56f8417374174cec431666782614b6e5972b313b
+belphemur/soundswitch,1803,closed,True,dependabot/nuget/Markdig-0.41.2,ship it!;dependencies,2025-06-05T21:16:34Z,1,b8212f3da19f9be1ab255bc7f974d87695bde515
+belphemur/soundswitch,1802,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2025-06-05T07:01:53Z,2,ed920f604dbd993f8b420a298a6ded82844ec476;1e0cf10e28971235c1cb1873b6b7bb9ec5c8bae6
+belphemur/soundswitch,1801,closed,True,dependabot/nuget/multi-b3373857f8,ship it!;dependencies,2025-06-04T22:01:05Z,1,473ebd7a0b8c01f6740d1ac673f03c5e9b7ccc2b
+belphemur/soundswitch,1800,closed,True,tray-dblclick-profile-switch,released on @beta,2025-06-04T19:46:47Z,3,1c0e3ae2a6c4ac504403e4c319fcf2acc079f253;d4459e8620ae8a3ac4d8423ce244364d3f76c6db;e20b4a80160da54da974952a0f87e4dc7147cb7e
+belphemur/soundswitch,1798,closed,True,weblate-soundswitch-about,released;ship it!,2025-06-04T06:18:59Z,1,986a0bc3992e66d2665ef55b4cdb82cb26a3be74
+belphemur/soundswitch,1797,closed,True,weblate-soundswitch-about,released;ship it!,2025-06-04T06:15:21Z,2,5aaf243b4d0ec6c5d09158138cf6f4d07a3744e8;8a40dab606120fa0c34d8ef5063d30ed5a9151ca
+belphemur/soundswitch,1796,closed,True,weblate-soundswitch-about,released;ship it!,2025-05-28T08:03:15Z,4,3541994b9b8f59c83272e3da7983c3f7a1efd92a;ca5b2fefb88d7a4c1db149f7f0b4d8e10fd7ac8f;1286b92a9b970eecd6c87e4948235d044c9e4acc;1c2c6586aa4897ac7571210c83fddc31dc2af2da
+belphemur/soundswitch,1795,closed,True,weblate-soundswitch-about,released;ship it!,2025-05-27T07:09:55Z,1,39a2340cacb22bac9e6097faceaa9485a8ae2b7a
+belphemur/soundswitch,1794,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.5,ship it!;dependencies,2025-05-26T21:21:00Z,1,4012011f5ca206edae1ccf79ed391f8b5d2d3f2d
+belphemur/soundswitch,1793,closed,True,dependabot/npm_and_yarn/semantic-release/github-11.0.3,ship it!;dependencies,2025-05-26T21:19:59Z,1,8a7a5565dee2e8f4fccaaad01eb25edb7e3220bb
+belphemur/soundswitch,1791,closed,True,weblate-soundswitch-about,released;ship it!,2025-05-26T00:17:11Z,2,8b7b7381075ffca73003630712ec5eed3429bc2e;e11f18d5f183ffbd9d52214dc7791dd9f3524e4d
+belphemur/soundswitch,1788,closed,True,weblate-soundswitch-about,released;ship it!,2025-05-24T02:01:55Z,3,76a7a839aaf229f11a171ad4371622b500560e01;41e46ffcb807625d8e67a2e9aa021140699a3fb1;e4deb36b44cc7068f2f408016810c97707bdd281
+belphemur/soundswitch,1787,closed,True,Belphemur/issue1786,released,2025-05-23T13:14:34Z,9,b81371a504d3b02dc1e65729f067aab0659e18cf;f65b43838cd22ea5121284175e0d903210ca5bda;e184772b3a18051498639dd34058a3cdb2d6c32b;12324fef97167209f87faaa6a54fcbbaf4385fbb;4de3f3659574e0ad51ff05801bd5498dca06c214;97d717b793e6967ef018995a6bfe2d93b4959978;ebb663bd3b4ee3324d3a6c675ffd4e2253dc8b3d;beaeca3e890738ac0a60ea50ef6c213ee24e79eb;1e74c3c689976d692e6685b39c9adba3af2f7989
+belphemur/soundswitch,1784,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-05-19T01:02:37Z,2,18fb33b09c19f7729fc608ab09ff6732e98dc4a4;9917b1f35e398a75ed9769e862d05bc0c3f2b7b1
+belphemur/soundswitch,1783,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.4,ship it!;dependencies,2025-05-16T21:33:50Z,1,d61bb791dd4102741a38370b182c0e6088c86b2c
+belphemur/soundswitch,1782,closed,True,export_config,released;released on @beta,2025-05-12T19:40:59Z,4,eaf60abbc12e74b083d86556b2101a819f536eca;8f13c26e05027480d66e3a1787d2d134fbee00c2;88f2e1a485f327255c01cb16ca6dd9a88c29cfc6;8a82ad76207fe57bcde8f14fea7a5ac9d39f0c60
+belphemur/soundswitch,1781,closed,True,combobox_refactor,released;released on @beta,2025-05-10T20:09:50Z,1,98c852ea241f4a45270e51abd2b2ad7c0a0cdf88
+belphemur/soundswitch,1780,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-05-10T17:34:10Z,1,5a3fdfdd830cc05cc26cb67b2e418a98f8d50095
+belphemur/soundswitch,1779,closed,True,dependabot/npm_and_yarn/semantic-release/exec-7.1.0,ship it!;dependencies,2025-05-09T21:10:54Z,1,2a6fe2c1799894b15a87d848ba757abfdeaaac4d
+belphemur/soundswitch,1778,closed,True,banner_settings_fix,released;released on @beta,2025-05-09T12:06:29Z,2,f7b93058be785793e3499f3f02b00d69002ee296;f42c253a205754f3635007aaef8c3d47d72ae4fd
+belphemur/soundswitch,1777,closed,True,doubleclick_fix,released;released on @beta,2025-05-08T11:53:15Z,2,64711ef3ef4326aa154d8a8332d13349d7d352e8;ce47301e2a55aed44145750c508abfb959c82816
+belphemur/soundswitch,1774,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-05-04T09:09:35Z,1,12dbe7b891b481fcf35ec5e8011bdef264f9b84a
+belphemur/soundswitch,1773,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-05-01T22:01:50Z,1,263ff5385d8998fb9ea64f50e418058513fa9df9
+belphemur/soundswitch,1772,closed,True,dependabot/nuget/Markdig-0.41.1,ship it!;dependencies,2025-04-28T22:48:34Z,2,0e48186a3a8b08ba352492bc44afb00ab815af15;e690abe38253fe730be526a7a48f3297da657d3e
+belphemur/soundswitch,1771,closed,True,dependabot/nuget/multi-981e4dbd8b,ship it!;dependencies,2025-04-28T22:43:37Z,1,6246c40146c625150872b549632be4ee932a5eab
+belphemur/soundswitch,1767,closed,True,dependabot/npm_and_yarn/semantic-release/github-11.0.2,ship it!;dependencies,2025-04-25T21:58:11Z,1,06f8454cc53ab846274b1fb1b5533375cb32f1f6
+belphemur/soundswitch,1766,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-25T21:01:51Z,1,f087a200cc0a7852f251724cec503f92d24b79ce
+belphemur/soundswitch,1765,closed,True,languages-cleanup,released;released on @beta,2025-04-25T15:31:53Z,2,916e1f7d5a2a195288fc8ad03f728dbb074ceb05;1148074d8104d2dde687508813bb9164eef8ce35
+belphemur/soundswitch,1764,closed,True,dependabot/nuget/multi-4f31addfc1,ship it!;dependencies,2025-04-24T21:28:10Z,1,3a93895b108210e46f9bc05fdf5bc666c0b8c5a8
+belphemur/soundswitch,1763,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-24T06:03:07Z,2,b73e5b25ef0008bd96c6d056f0313fc1e26a6819;72763ea08cfb131bb82b6e79b50f23704a8f8ff9
+belphemur/soundswitch,1760,closed,True,XangelMusic-patch-1,released;released on @beta,2025-04-22T18:40:40Z,1,08405c8e700f265dc2a2b2d84d09544d43a14dd2
+belphemur/soundswitch,1759,closed,True,xangelmusic,released;released on @beta,2025-04-22T12:56:27Z,1,38b0a54120e80db176a3004a4afd47524cd08334
+belphemur/soundswitch,1757,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-22T12:04:06Z,2,ee81ba4af2e62462c926c00a36fdeea26e5d7e4a;9c4c254c259f0898fc65965dc872f8ceafb2cf02
+belphemur/soundswitch,1756,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-21T07:07:43Z,29,40deacd095e2fa2119f1877ec5c44ecc932b83a3;05065accd6daa02152e49e5577205896eea5c2e9;ae5e32c7243155681d41c754cb311c69539b401e;be6a36d485a825f30a8f858f9b0e47bb440361a0;9342c9d414a97613b0eb0ddad9f2698ac288e3aa;0aa6656cb5781127531ba5f4b97828b08ddc77e1;8d6f52b46c5ecf91e589b8a26b5d9b127a9e8eff;dc8aa59f7b4952d9e15ec03c7013ba16c7895f9b;99dcf0b010a2db111c9800eb3b5444eb3204a8db;87f494ae02432d39166ae02daede399d2b9916e7;607c843d4b11c22b1e1872ac1f410ddfb2c60244;2175efc3bb1fb7aa5bc19aeb488688692e22e2fe;1251740978fac4a6b6f1f49e430e3252696c066c;6a6ff2bb2f6818bfdbf348918782bcbca09afa2c;1ef991847100115f86aa7f967262ec62dd766c30;a8ca4d2378076c43a9cdad48537d288309c5a47f;dec3dc33eeecbd23aed80a0a25aa0db1a2394b13;f81ce81ad16d931e021a3b8a6ed16f08eddbd7da;19e940514d13dc7e85de839c722be93f509fe6f4;df461d699a4f8c26795cba6d0463309f442fcb2d;5f792a6fee79216bb875fd6425c780fb3155fa8d;30a274710627a1c6f2af4b76a07851b3ecb98306;2c29b85d911cd77947463993d4b4c01bbbf8f8fc;ee3a78c72387626fab1e13d220ead18fdd31b836;e6bb066b7ed1a9a9da34574ff866aafb38a280fe;8e60d3050aa9ad0567824ec6c8b858450271ecc5;3a4656cc5a913df71e3e945187adb30f382ec0e3;a0ec425959ada37f72dd8ac20bab86199f9c5f9e;66a6be001751e87bcdd4cd7cd2a0f588aed8ff1c
+belphemur/soundswitch,1754,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-21T03:51:30Z,2,676056910a8d8b6e58e8116104d99e19f923eab4;9d40f99690f92c85b5bb82781de642595a71bf0e
+belphemur/soundswitch,1752,closed,True,xangelmusic,released;released on @beta,2025-04-19T18:29:31Z,6,9fb0659ee65babbdd5101fbf73a6c59ee75f3f81;29563364b785d74f37091294ff6dcf4588447846;7cd7221e49a917cbe3330209e82533132299585e;f8663e2da0ac5465c0febef7549705af78c83e49;a78b33b5aba22e523262e0023bd3e64ef65f6edb;7a03b2cb9031ec29b9b5c83fafd206cc05134592
+belphemur/soundswitch,1751,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-18T17:02:08Z,4,99956a6023ab1ebad8b85c2ee44c01aeb6404eac;d9c1ffe3b867f7f5b4c8ccf058758640f7f0f2e3;720dde0a0a4ed2e7a31ad10eb1603818e542f096;b4a16470c4a278344aa412f0d2b407a49966df1f
+belphemur/soundswitch,1750,closed,True,dependabot/nuget/Markdig-0.41.0,ship it!;dependencies,2025-04-15T21:27:56Z,1,59d7ac54b02b63114d35b67fbd1bb5472bd85009
+belphemur/soundswitch,1748,closed,True,dependabot/github_actions/actions/setup-node-4.4.0,ship it!;dependencies,2025-04-14T22:08:33Z,1,bde3168a479fdf2c907aeb50547a45d9c0cc8259
+belphemur/soundswitch,1745,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-11T07:03:42Z,3,7befd0b6bf95f2569e35208f32a56e768fe5a3c9;08d15e3b58396616589910b6f11df24a5a09bcbd;f2d0c045a538906e32a82f9535cb9c95948808c4
+belphemur/soundswitch,1744,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-04-10T06:43:17Z,4,6b618be41be350eb1e73643cca8a7c8497cca00c;c18788f339c98cf15714c4c7f85fb8c4609a1ba1;6493bbbe21767d98c754f275b6b41aea079524de;933e9b92d3343a0feec42b1abbbef77a5699db23
+belphemur/soundswitch,1743,closed,True,dependabot/nuget/Microsoft.Extensions.Caching.Memory-9.0.4,ship it!;dependencies,2025-04-08T21:22:45Z,1,ecad05a0b2d96d162a600a83ff3c6ecc7450e9ef
+belphemur/soundswitch,1742,closed,True,dependabot/nuget/multi-b2d992e506,ship it!;dependencies,2025-04-08T21:21:47Z,2,8e59cf3cd81fea59b5d66eb68d598766a59d7e27;ba9e70bb3b9f6ced5f5f65439d1280e13f6ed32a
+belphemur/soundswitch,1741,closed,True,dependabot/nuget/multi-863687de74,ship it!;dependencies,2025-04-08T21:20:39Z,1,c4ae037acdbb131bbe4cc4981f731c93dcbb8a60
+belphemur/soundswitch,1740,closed,True,dependabot/nuget/System.Drawing.Common-9.0.4,ship it!;dependencies,2025-04-08T21:20:09Z,3,de0b20f1ea66ba84f0de83bf3b36269442767408;0597156932e21485c066ef89d979dc3f16241cae;fe8a4bb7a607b1874b28d6cf3acd8c11812eb675
+belphemur/soundswitch,1739,closed,True,dependabot/nuget/System.Resources.Extensions-9.0.4,ship it!;dependencies,2025-04-08T21:19:09Z,1,c1e8d6a9a1a830fa50a9001504c6991c433244e6
+belphemur/soundswitch,1737,closed,True,dependabot/nuget/multi-d64eb00f41,ship it!;dependencies,2025-04-02T21:56:38Z,1,1e9ce1662cd60c079eac9e819d3d5d455d01b55c
+belphemur/soundswitch,1735,closed,True,weblate-soundswitch-about,released;ship it!,2025-03-23T03:20:47Z,5,5f4c381d0ae16038003cb9464bc0aac293c5a69f;603199609113f88bf936db36e417ee04d0cffcec;4c1d3d2abc934ad64cc2bb008b8451aedc18a8f6;a031562a4580a265cd0a2af30e63fc99faf4bf65;917d1ae9ab0ae7bb5d749a6a228d0466acd0aeec
+belphemur/soundswitch,1734,closed,True,Belphemur/issue1731,released,2025-03-23T01:01:41Z,6,5d5803b84c0cfcd3f8d81199fc7b6c4e05b21c06;7ba0ba4cc49427b93556f188d19f3803c1fc6af4;d45954bdab266012bf05ec16979e97d6c49de96e;9ee4e5a086a34a19d916bcdb912588a76a929c8b;6ce8dc1b1f34411aac8a8169f4588f156213419a;5b52351e46bc006e1c5d8a23ae7f64a8de699e31
+belphemur/soundswitch,1733,closed,False,Belphemur/issue1731,,2025-03-22T17:27:20Z,3,6b83615a33f2c56afaf2286bb6ecdaf6dadd4047;0257a3097eb81d442a5ae7039e0672f98d6168fc;dfe1df222be2cee5c480ac8817ec36d4b695bc06
+belphemur/soundswitch,1732,closed,True,Belphemur/issue1730,released,2025-03-22T16:50:36Z,1,fb4324e8484d9b2c4eb90045e10eb6b07716acb3
+belphemur/soundswitch,1729,closed,True,dependabot/github_actions/getsentry/action-release-3.1.1,ship it!;dependencies,2025-03-21T21:04:24Z,1,e0742d3bc05ca32b4a21111b82df245d6ccec8d6
+belphemur/soundswitch,1727,closed,True,dependabot/nuget/multi-3a5cb3f874,ship it!;dependencies,2025-03-19T21:43:27Z,1,f30e482b229918821e7ab0c89907db43ac1bb961
+belphemur/soundswitch,1726,closed,True,feature/persistent-mute-setting,released;released on @beta,2025-03-18T17:00:09Z,4,a1e181f698ba56fc5679bede167f6a5a1a58371b;96eb04ba41aac1981a365029d2908c38e1ee4df3;3cecbf4af35f752be257582ef7d83caac1b2db4c;f48f8adbad9c9554b46a069d7347155eeb4b0e3c
+belphemur/soundswitch,1724,closed,True,dependabot/github_actions/actions/setup-node-4.3.0,ship it!;dependencies,2025-03-17T22:01:21Z,1,9b3fd78393e44c401d15825388214ba97e4567b4
+belphemur/soundswitch,1723,closed,True,dependabot/github_actions/actions/setup-dotnet-4.3.1,ship it!;dependencies,2025-03-17T21:57:53Z,1,559ab409e4cac7ed0f1507069879b7e1228aa1fd
+belphemur/soundswitch,1722,closed,True,dependabot/nuget/AuthenticodeExaminer-0.4.0,ship it!;dependencies,2025-03-14T21:10:51Z,2,55b415f3e458a13b73a74e0301491eded255b30e;bd12dcd3d47985cc41cc2a6d396721c5c64d2860
+belphemur/soundswitch,1721,closed,True,dependabot/nuget/FluentAssertions-8.2.0,ship it!;dependencies,2025-03-14T21:10:04Z,1,9ebfdc40bb3f19691773f03d42493bcbc258ffdf
+belphemur/soundswitch,1719,closed,True,compact-banner,released;released on @beta,2025-03-14T01:22:19Z,9,48f0aa40ea8859df7e6fc7fa5226701b9655b403;09eeffb32cab571c5fe4d7a72b399af474144ffd;b221ab3bada5c4703e91b815826e35897bfe0fe8;7439388e9d34c37e2248f9f87065c1b83d7821dd;67e2b3fe1630294de949520455d19656b2cd0d56;1e92094433a222b771024e1e2de229b160b2aa9d;a940a721fa05140f8612ca150957f79abcbc4dd3;7bf95a803841c9aae0c17d508d1a6551e2d41607;4b1f334ca3e10f48dedf2e75c297b89cd4bcb70a
+belphemur/soundswitch,1718,closed,True,dependabot/nuget/Microsoft.Extensions.Caching.Memory-9.0.3,ship it!;dependencies,2025-03-11T21:22:10Z,2,8591cfaeab43b1ddba1b20e5b6322bcdd776aa06;1500c38334c12ba41451440801656a02d051c70b
+belphemur/soundswitch,1717,closed,True,dependabot/nuget/System.Resources.Extensions-9.0.3,ship it!;dependencies,2025-03-11T21:21:21Z,2,0f44dfcae726ec1f80e49a3eab2fb46e16009a1a;bfc82e369fc513fce9dd80c6ae44c5fef4408fb4
+belphemur/soundswitch,1716,closed,True,dependabot/nuget/System.Drawing.Common-9.0.3,ship it!;dependencies,2025-03-11T21:20:14Z,1,6e1f057b99ef67ec3faed6177077f7e9b9f767db
+belphemur/soundswitch,1714,closed,True,dependabot/nuget/multi-1e05e41e65,ship it!;dependencies,2025-03-07T21:13:57Z,1,705dbc5ceb4cd138a3c40adabe94cfe7f7ceb2f3
+belphemur/soundswitch,1713,closed,True,dependabot/github_actions/getsentry/action-release-3.1.0,ship it!;dependencies,2025-03-06T21:17:55Z,1,531225503e6f306f99d5bf9cefbd5827b65ab768
+belphemur/soundswitch,1712,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-03-06T14:36:07Z,9,e5fa0d84645023da085b4bae0da7779aa9483891;2dd3920feb443274a9810050dc9edf5cc7d87e79;afc7c76ae423f9fdea73ad736a847ff7bd66b892;15ac998a35194f1686447c8177dc31bbed8d9e4f;36a72ff3e16215f3bb2ce3830c162c31eb0e415d;3154ff047fc65bf6a32e0e440c4d0de0aae629e1;ac76e313c09f290273ddc5b53f5ed84b47f555c4;365c3b8f7d1a700b459685c422dc40a55e07c0b1;74e03935dd30876b80b207d80043c2166da6b1c6
+belphemur/soundswitch,1711,closed,True,dependabot/nuget/Microsoft.Extensions.Caching.Memory-9.0.2,ship it!;dependencies,2025-03-05T21:23:38Z,2,08442f2a00ca22ba315b35dfc07d9812f32a8a66;b512c2ca08db71a4d6f36ac9386896a8b606ccd6
+belphemur/soundswitch,1710,closed,True,dependabot/nuget/FluentAssertions-8.1.1,ship it!;dependencies,2025-03-05T21:22:33Z,1,26c6d5ea0d657b2fcb709ee43ceaba099827ea96
+belphemur/soundswitch,1709,closed,True,dependabot/github_actions/actions/setup-dotnet-4.3.0,ship it!;dependencies,2025-03-05T21:03:26Z,1,cedf4e437486de2db29a4085e9a4545d56637d63
+belphemur/soundswitch,1708,closed,False,weblate-soundswitch-about,ship it!,2025-03-05T03:13:07Z,7,e5fa0d84645023da085b4bae0da7779aa9483891;2dd3920feb443274a9810050dc9edf5cc7d87e79;afc7c76ae423f9fdea73ad736a847ff7bd66b892;15ac998a35194f1686447c8177dc31bbed8d9e4f;36a72ff3e16215f3bb2ce3830c162c31eb0e415d;3154ff047fc65bf6a32e0e440c4d0de0aae629e1;ac76e313c09f290273ddc5b53f5ed84b47f555c4
+belphemur/soundswitch,1707,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-03-04T23:51:11Z,1,c8ee970be58c7caadc3a9956352e02cf6f14690e
+belphemur/soundswitch,1706,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-03-04T23:46:19Z,1,4b6b4dfc8b42e47f7c886f8066bac2fb27025e73
+belphemur/soundswitch,1705,closed,True,dependabot/nuget/multi-e8a3f6b9c4,ship it!;dependencies,2025-03-04T21:30:06Z,1,1f4c07774a2d5bb73b7781b8fb5737bd770073f2
+belphemur/soundswitch,1704,closed,True,dependabot/nuget/System.Resources.Extensions-9.0.2,ship it!;dependencies,2025-03-04T21:29:21Z,1,2f071c59659f865dad522c71d12fbe368f7dc5fe
+belphemur/soundswitch,1703,closed,True,dependabot/nuget/NUnit3TestAdapter-5.0.0,ship it!;dependencies,2025-03-04T21:28:31Z,1,85dd31b6925a457e9d19891f1b649f920b34b18e
+belphemur/soundswitch,1702,closed,True,dependabot/nuget/Microsoft.NET.Test.Sdk-17.13.0,ship it!;dependencies,2025-03-04T21:28:00Z,1,1e4b422706fb4c1582fc5918367dd6fda81eb014
+belphemur/soundswitch,1701,closed,True,dependabot/nuget/System.Drawing.Common-9.0.2,ship it!;dependencies,2025-03-04T21:27:26Z,1,c5f331d43bf98362cef0c2e1f97dcc66bd8c79b3
+belphemur/soundswitch,1700,closed,True,dependabot/nuget/NuGet.Versioning-6.13.2,ship it!;dependencies,2025-03-04T21:26:35Z,1,bde12c905337af6b6066ea748eb75aa1cbf87b12
+belphemur/soundswitch,1696,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-03-04T15:37:08Z,1,fc63fb5cff5145bd1be6066f9ff8ff3b88e23f7a
+belphemur/soundswitch,1695,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-03-04T03:33:02Z,1,7b1691803c1226a6354944a202500cb94b7930e2
+belphemur/soundswitch,1694,closed,True,dependabot/github_actions/getsentry/action-release-3.0.0,ship it!;dependencies,2025-03-03T21:27:34Z,1,b4aa5dbcea4f3bddfedfc49a56b4ee225e3deac5
+belphemur/soundswitch,1691,closed,True,all-contributors/add-GNUGradyn,ship it!,2025-02-28T14:25:36Z,2,78505fa5b5b61f968d6081263d1b91284381b995;b85598b963c7316cfd0a82dfca69bb28e16a3474
+belphemur/soundswitch,1690,closed,False,add-switch-default-audio-device-test,,2025-02-27T21:07:51Z,4,f69a90b61a8620c8a1fc91d8a3c1f7d772a935ee;bd6f085ba7e4ba12b51f75b343118f3993175c85;ce98f33a9691216c96c0de9e6ac33f59c05ab0d3;ff98c9ec960743e6519664bc0d8e865428ab3979
+belphemur/soundswitch,1688,closed,True,dev,released;released on @beta,2025-02-27T03:58:28Z,1,14cf2cb8e6ae4bdf5808e133f7b4e019564e7263
+belphemur/soundswitch,1686,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-02-24T07:00:35Z,3,05b085b35a6fc986c90ca14f9aaff1c07ebc117b;dbf13034418c9362a7b65f972ba37fab8dc181d7;986cfa808802d0d9ef29ddf615fe4c12534f4718
+belphemur/soundswitch,1684,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-02-22T04:03:04Z,1,948285741777e37f2c2b0a0a9fb746eb4a14e249
+belphemur/soundswitch,1681,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.3,ship it!;dependencies,2025-02-17T21:07:05Z,1,1a62ffe188b81f93659e983cb3ebab3fb0c2e62c
+belphemur/soundswitch,1678,closed,True,dependabot/github_actions/getsentry/action-release-2.0.0,ship it!;dependencies,2025-02-11T21:40:09Z,1,7bf0f43b68194f365c4556e4699f2717057a6218
+belphemur/soundswitch,1677,closed,True,dependabot/github_actions/getsentry/action-release-1.10.4,ship it!;dependencies,2025-02-10T21:50:15Z,1,f49ee45c1aced81eff9338edc1b6fc28cfa4d714
+belphemur/soundswitch,1676,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.2,ship it!;dependencies,2025-02-10T21:25:50Z,1,790ed22e6ea6921d6f94b199236e9e8581136343
+belphemur/soundswitch,1674,closed,True,weblate-soundswitch-about,released;ship it!;released on @beta,2025-02-10T06:03:08Z,1,75a58b3eccab2b533b278281c0f3b134a7e59831
+belphemur/soundswitch,1672,closed,True,dependabot/github_actions/getsentry/action-release-1.10.2,ship it!;dependencies,2025-02-07T21:30:50Z,1,f4a6fdaf1ccb9e9b1c04167515a264f75708c59e
+belphemur/soundswitch,1671,closed,True,dependabot/github_actions/getsentry/action-release-1.10.1,ship it!;dependencies,2025-02-06T21:51:12Z,1,a19170feb6e11901ddb62bd4600051c9f3e1b37d
+belphemur/soundswitch,1667,closed,True,dependabot/nuget/multi-77ff8b865f,ship it!;dependencies,2025-02-03T21:46:56Z,1,d382b8f305dd2119b1ff9dd2958437aace01ae8b
+belphemur/soundswitch,1666,closed,True,dependabot/npm_and_yarn/semantic-release/exec-7.0.3,ship it!;dependencies,2025-02-03T21:07:07Z,1,d6b8e767f780356024f0fd8aab6f53ef71842ef6
+belphemur/soundswitch,1665,closed,True,dependabot/npm_and_yarn/semantic-release/exec-7.0.0,ship it!;dependencies,2025-01-31T21:15:04Z,1,15790236a9d0cd8bed18325196ae5b46c336c20b
+belphemur/soundswitch,1663,closed,True,dependabot/github_actions/actions/setup-node-4.2.0,ship it!;dependencies,2025-01-27T21:04:38Z,1,491bf439f3ebe74839ce8709ff26fdb421a20525
+belphemur/soundswitch,1661,closed,False,dependabot/nuget/FluentAssertions-8.0.1,dependencies,2025-01-21T21:19:37Z,1,0a70b50d6fe5ec5ec8b31cc208e5be561535ecca
+belphemur/soundswitch,1660,closed,False,dependabot/nuget/coverlet.collector-6.0.4,dependencies,2025-01-20T21:15:22Z,1,a27fa8b8d1ffcda1f8fda0f98f4970bad08ee661
+belphemur/soundswitch,1659,closed,True,dependabot/github_actions/getsentry/action-release-1.9.0,ship it!;dependencies,2025-01-15T21:09:48Z,1,51d19bffe63fee26c8ac9342504bc51022d9d5aa
+belphemur/soundswitch,1658,closed,True,dependabot/nuget/FluentAssertions-8.0.0,ship it!;dependencies,2025-01-14T21:18:54Z,1,e368cc2c109413fe70b86becf93fb218a2855755
+belphemur/soundswitch,1657,closed,True,dependabot/nuget/System.Resources.Extensions-9.0.1,ship it!;dependencies,2025-01-14T21:18:26Z,1,24db5bed40370c4a50e2f741e8630c454f6840d9
+belphemur/soundswitch,1656,closed,False,dependabot/nuget/System.Drawing.Common-9.0.1,dependencies,2025-01-14T21:17:51Z,1,89e0c1bafd5ba528208f695e9b54273089e3b4cf
+belphemur/soundswitch,1655,closed,True,dependabot/nuget/Microsoft.Extensions.Caching.Memory-9.0.1,ship it!;dependencies,2025-01-14T21:17:03Z,1,6956d3d6f6399f8857c42ff0f46996996db41e7a
+belphemur/soundswitch,1654,closed,True,dependabot/nuget/Polly.Core-8.5.1,ship it!;dependencies,2025-01-13T21:19:59Z,1,072e4343e24dedd5abfc5de0ec464296a6fa4d39
+belphemur/soundswitch,1653,closed,True,weblate-soundswitch-about,released;ship it!,2025-01-12T21:00:39Z,1,8e1e1be32e6ef848de19069aad1f99e3f2e350e3
+belphemur/soundswitch,1652,closed,True,dependabot/nuget/Markdig-0.40.0,ship it!;dependencies,2025-01-10T21:42:31Z,1,c610a1d783608d69f89df9e58e4d8f711fe7b9c8
+belphemur/soundswitch,1651,closed,True,weblate-soundswitch-about,released;ship it!,2025-01-10T10:01:06Z,3,1595260a9a68c600468bdae60cda0a8375875337;5ac96547486b4cab15782f048be600560fc06220;29a4254e5813919182f0d495a409feeef1c0a307
+belphemur/soundswitch,1650,closed,True,dependabot/github_actions/getsentry/action-release-1.8.0,ship it!;dependencies,2025-01-09T21:47:10Z,1,5e5bec51996344fa3a8cef41c2dce395f1456701
+belphemur/soundswitch,1649,closed,True,weblate-soundswitch-about,released;ship it!,2025-01-09T09:17:29Z,4,101c56d9ac4a304ef8aec87835989a8869dce067;21515dbc932c124c100197f9e20841c8375d7ad3;bd3f44ea2f4ad3b94f493adc79006c71cfb79ed4;8caacbade53f3477126fc2d627fdfe484cab2cd8
+belphemur/soundswitch,1648,closed,True,dependabot/nuget/multi-eb3c7038ef,ship it!;dependencies,2025-01-08T21:40:36Z,1,fe69edb04d643d4bc89871963cf1dd64fceafffe
+belphemur/soundswitch,1647,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.1,ship it!;dependencies,2025-01-03T21:43:40Z,1,11b15bd13c47e308caf34e50208395e776c96ee3
+belphemur/soundswitch,1646,closed,True,dependabot/npm_and_yarn/semantic-release/release-notes-generator-14.0.3,ship it!;dependencies,2025-01-03T21:43:32Z,1,d7a2ba0b9e26a39021049381b9758ae54ed311cd
+belphemur/soundswitch,1645,closed,True,dependabot/npm_and_yarn/semantic-release/commit-analyzer-13.0.1,ship it!;dependencies,2025-01-03T21:43:27Z,1,b5fd86fd92bde37e245d9654fd27fd29f8d99702
+belphemur/soundswitch,1644,closed,True,dependabot/nuget/coverlet.collector-6.0.3,ship it!;dependencies,2024-12-31T21:16:14Z,1,aecae71820621546c4c0cd1e38aacb0ba27cb95c
+belphemur/soundswitch,1643,closed,True,dependabot/nuget/NUnit-4.3.2,ship it!;dependencies,2024-12-30T21:26:41Z,1,2c0894468585ae7a9a5b90b357ba13963d3b4993
+belphemur/soundswitch,1642,closed,False,dependabot/nuget/NUnit-4.3.1,ship it!;dependencies,2024-12-23T21:44:58Z,1,63f28c2f6234fd398044d53da9fddc104723e0b8
+belphemur/soundswitch,1641,closed,True,dependabot/nuget/Markdig-0.39.1,ship it!;dependencies,2024-12-19T21:42:32Z,1,8b5271e7afa6bc79204f0fc68d1a82eab6c3bab2
+belphemur/soundswitch,1640,closed,True,dependabot/nuget/multi-421dd4a0d1,ship it!;dependencies,2024-12-19T21:42:14Z,1,4f1aee1c52b6192f68084d3877ed8e3097cc177c
+belphemur/soundswitch,1638,closed,True,dependabot/nuget/Markdig-0.39.0,ship it!;dependencies,2024-12-17T21:33:44Z,1,7399d561bc847c76966132627840cec0cabdba84
+belphemur/soundswitch,1637,closed,True,dependabot/nuget/NUnit-4.3.0,ship it!;dependencies,2024-12-16T21:53:40Z,1,ac93b1a3c135774ea0c40f8b96ad8e8d7f227a54
+belphemur/soundswitch,1636,closed,True,dependabot/npm_and_yarn/semantic-release/release-notes-generator-14.0.2,ship it!;dependencies,2024-12-16T21:23:37Z,1,c58fd47b1a2f4f703fad4a00ea3a2a7b1eeeee45
+belphemur/soundswitch,1635,closed,True,dependabot/github_actions/JetBrains/qodana-action-2024.3,ship it!;dependencies,2024-12-11T21:07:55Z,1,4f80e7e017337ffdf20cb1adaaec56563edc98cf
+belphemur/soundswitch,1634,closed,True,dependabot/nuget/Serilog-4.2.0,ship it!;dependencies,2024-12-06T21:03:20Z,1,e04d54c45594fff3ea4b9c8de35e432f744a60ab
+belphemur/soundswitch,1632,closed,True,dependabot/nuget/FluentAssertions-7.0.0,ship it!;dependencies,2024-12-03T21:08:59Z,1,cd03a9d53c874a2f78570f67c0b41aec17202e27
+belphemur/soundswitch,1626,closed,True,dependabot/nuget/Microsoft.NET.Test.Sdk-17.12.0,ship it!;dependencies,2024-11-19T21:18:55Z,1,5955ac669270307ee60415380a857afaabde4e2f
+belphemur/soundswitch,1625,closed,True,dependabot/nuget/NuGet.Versioning-6.12.1,ship it!;dependencies,2024-11-13T21:23:15Z,1,a43fe288678989566cc303e49704d480626c68f0
+belphemur/soundswitch,1624,closed,True,dependabot/nuget/Microsoft.Windows.CsWinRT-2.2.0,ship it!;dependencies,2024-11-12T21:42:45Z,1,a7c3ddcd6f2c946c0662bc781e5160179ff1f580
+belphemur/soundswitch,1623,closed,False,dependabot/nuget/System.Drawing.Common-9.0.0,dependencies,2024-11-12T21:42:25Z,1,9da43cfe1196e11d93a810b202dce6cdfe6a19ab
+belphemur/soundswitch,1622,closed,True,dependabot/nuget/Microsoft.Extensions.Caching.Memory-9.0.0,ship it!;dependencies,2024-11-12T21:41:58Z,1,bd455d59a7d0ec355f45ce85d99720149120a11b
+belphemur/soundswitch,1621,closed,False,dependabot/nuget/System.Resources.Extensions-9.0.0,dependencies,2024-11-12T21:41:45Z,1,a36507fe1fb6d4aa326d5f24534d75d8a5b1fd18
+belphemur/soundswitch,1620,closed,True,dependabot/nuget/Polly.Core-8.5.0,ship it!;dependencies,2024-11-12T21:41:17Z,1,90fc7bc2e82c0ae6111afa8fe512397c71bd212a
+belphemur/soundswitch,1619,closed,True,weblate-soundswitch-about,released;ship it!,2024-11-11T13:00:26Z,1,c12486cec92d75e41d17f89e6c801a21329586d3
+belphemur/soundswitch,1618,closed,True,dependabot/nuget/FluentAssertions-6.12.2,ship it!;dependencies,2024-11-08T21:59:07Z,1,002a4560e8a075e0cc807ea293d501c4800363fd
+belphemur/soundswitch,1617,closed,True,dependabot/npm_and_yarn/semantic-release/github-11.0.1,ship it!;dependencies,2024-11-06T21:54:17Z,1,876f1da51ffd0d5cf2456681943ed311906d6767
+belphemur/soundswitch,1616,closed,True,dependabot/nuget/multi-9bb9ea288a,ship it!;dependencies,2024-11-06T21:24:15Z,1,406bb06d95af20915b1fbe4f32efe20720f98cef
+belphemur/soundswitch,1614,closed,True,dependabot/nuget/multi-e75e6a85c8,ship it!;dependencies,2024-11-04T21:19:42Z,1,c5d44a4f4a036f865545070a56bb7d78060998e1
+belphemur/soundswitch,1613,closed,True,weblate-soundswitch-about,released;ship it!,2024-11-03T16:01:02Z,2,f37ec3388491c5f9364d685b7a9948a8f59f79eb;f1953c42df2bc41b82f1ca176d032eafb1f8e6ba
+belphemur/soundswitch,1610,closed,True,dependabot/npm_and_yarn/semantic-release-24.2.0,ship it!;dependencies,2024-10-25T21:39:14Z,1,c80288b375cc43e19ab213ae33a1d63f8b5a5e38
+belphemur/soundswitch,1609,closed,True,dependabot/nuget/Markdig-0.38.0,ship it!;dependencies,2024-10-25T21:18:58Z,1,e1e51c8d72a287d45281b142e460bac2d53a72c4
+belphemur/soundswitch,1608,closed,True,dependabot/nuget/JetBrains.Annotations-2024.3.0,ship it!;dependencies,2024-10-24T21:45:23Z,1,c4f2d83fdb5f0f0bccd923c1be9abd5ba5c18017
+belphemur/soundswitch,1607,closed,True,dependabot/github_actions/actions/setup-node-4.1.0,ship it!;dependencies,2024-10-24T21:23:13Z,1,4dd4f973524e990626f4dc8bdadd9e501519c951
+belphemur/soundswitch,1606,closed,True,dependabot/nuget/Serilog-4.1.0,ship it!;dependencies,2024-10-22T21:28:53Z,1,05186d93691d58996e9eccae097e26dcdca22c07
+belphemur/soundswitch,1605,closed,True,dependabot/npm_and_yarn/semantic-release-24.1.3,ship it!;dependencies,2024-10-21T21:43:39Z,1,ac2d1ffd39b2c304440176b86f6cc3c5b33bd9e4
+belphemur/soundswitch,1602,closed,True,dependabot/nuget/Microsoft.Windows.CsWinRT-2.1.6,ship it!;dependencies,2024-10-15T21:29:46Z,1,b510e8812dbdb98a2889d379f5b1330fef9f8359
+belphemur/soundswitch,1601,closed,True,dependabot/nuget/Sentry.Serilog-4.12.1,ship it!;dependencies,2024-10-10T21:53:49Z,1,23e2b1658afdb75b4aea8f18b868a8f7764167ae
+belphemur/soundswitch,1600,closed,True,dependabot/nuget/System.Drawing.Common-8.0.10,dependencies,2024-10-08T21:31:25Z,1,39563adc89b90a9a192230f5f89f8e15aae7ee65
+belphemur/soundswitch,1599,closed,True,dependabot/nuget/Microsoft.Extensions.Caching.Memory-8.0.1,ship it!;dependencies,2024-10-08T21:31:02Z,1,b2582b62079ea88d771d3bc3355da1e112a5c39e
+belphemur/soundswitch,1597,closed,True,dependabot/nuget/Microsoft.Windows.CsWinRT-2.1.5,ship it!;dependencies,2024-10-04T21:50:09Z,1,6c779bbd5030241850178161f9bffc14e2b612e2
+belphemur/soundswitch,1596,closed,True,dependabot/nuget/Sentry.Serilog-4.12.0,ship it!;dependencies,2024-10-02T21:23:21Z,1,2c0dde5b73fa600ce7489f4c97202dbefd77ecf1
+belphemur/soundswitch,1595,closed,True,dependabot/nuget/NuGet.Versioning-6.11.1,ship it!;dependencies,2024-10-01T21:23:25Z,1,e5b26840efec3b05570c09402e9ecc850e7527a1
+belphemur/soundswitch,1594,closed,True,dependabot/nuget/Serilog-4.0.2,ship it!;dependencies,2024-09-30T21:34:30Z,1,3f01aff46156e1d4c6b83ece18c9c1a2f54eb7f3
+belphemur/soundswitch,1593,closed,True,weblate-soundswitch-about,released;ship it!,2024-09-29T14:55:36Z,1,dea1edbdb5c00f50ae3479321f3b56f28d2060d1
+belphemur/soundswitch,1592,closed,True,weblate-soundswitch-about,released;ship it!,2024-09-29T14:48:20Z,1,547b10f136ff05a37d4c5b02cf2fe7cee7bb2b51
+belphemur/soundswitch,1591,closed,True,weblate-soundswitch-about,released;ship it!,2024-09-29T14:16:12Z,1,409ecd5caafa72f2c09594e0b280544f04ce7b3b
+belphemur/soundswitch,1590,closed,True,dependabot/npm_and_yarn/semantic-release-24.1.2,ship it!;dependencies,2024-09-27T21:24:13Z,1,1e806d050dc28e44887d711e80bf013065cdcf25
+belphemur/soundswitch,1589,closed,True,dependabot/nuget/Polly.Core-8.4.2,ship it!;dependencies,2024-09-26T21:49:12Z,1,29457f94fcf8e4e7c636f041c818d1940631be01
+belphemur/soundswitch,1587,closed,True,dependabot/npm_and_yarn/semantic-release/github-11.0.0,ship it!;dependencies,2024-09-24T21:52:59Z,1,016eb81c88852ec262c3f7e78cf5ebd68a461e09
+belphemur/soundswitch,1586,closed,True,dependabot/nuget/Sentry.Serilog-4.11.0,ship it!;dependencies,2024-09-23T21:24:32Z,1,7625bff19ec5db7445720a7ed30e19ebd3fa1f3e
+belphemur/soundswitch,1585,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.3.5,ship it!;dependencies,2024-09-20T21:09:18Z,1,f9711647f670c128b2469594b89c3b0a68b08422
+belphemur/soundswitch,1584,closed,True,dependabot/github_actions/actions/setup-node-4.0.4,ship it!;dependencies,2024-09-19T21:43:33Z,1,af927af9673d3fbf14ea8afb5d1b74f6468f1821
+belphemur/soundswitch,1583,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.3.4,ship it!;dependencies,2024-09-17T21:48:18Z,1,c3fc95ae4dac866e10182159092f5ee4f59c4a17
+belphemur/soundswitch,1582,closed,True,dependabot/github_actions/JetBrains/qodana-action-2024.2,ship it!;dependencies,2024-09-17T21:34:50Z,1,1b899a03ee39b6b1e808802797e762439ce04fa2
+belphemur/soundswitch,1580,closed,True,dependabot/npm_and_yarn/semantic-release-24.1.1,ship it!;dependencies,2024-09-11T21:52:08Z,1,3d8ec218fa78154620875de8852cc65c4eaf16f6
+belphemur/soundswitch,1578,closed,True,dependabot/nuget/Microsoft.Windows.CsWinRT-2.1.3,ship it!;dependencies,2024-09-10T21:36:01Z,1,f13fd00d26b3e98afae7a6d6357b48ae447465ce
+belphemur/soundswitch,1577,closed,True,dependabot/nuget/FluentAssertions-6.12.1,ship it!;dependencies,2024-09-09T21:52:32Z,1,21281aa86045a604fbd6556b934e79cbb0ad2ff4
+belphemur/soundswitch,1576,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.3.3,ship it!;dependencies,2024-09-06T21:27:44Z,1,fc5513823acd8356be4fcc7f4a028dbc852ca8d0
+belphemur/soundswitch,1575,closed,True,dependabot/nuget/Microsoft.NET.Test.Sdk-17.11.1,ship it!;dependencies,2024-09-05T21:39:14Z,1,cf531f9248d5fef185d9523ba70d0b559fc2161f
+belphemur/soundswitch,1573,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.3.2,ship it!;dependencies,2024-09-04T21:38:04Z,1,663101a314a3083bf49eee2c977bae00eb4c06f6
+belphemur/soundswitch,1572,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.3.1,ship it!;dependencies,2024-09-03T21:32:56Z,1,dd191a590ac47c6fbd970f4f7e8a2297b9b94877
+belphemur/soundswitch,1571,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.3.0,ship it!;dependencies,2024-09-02T21:18:20Z,1,52fb44e8db9aa8dadd895c73e0fb06360fa29e70
+belphemur/soundswitch,1570,closed,True,dependabot/nuget/NUnit-4.2.2,ship it!;dependencies,2024-09-02T21:05:32Z,1,da6aa361515585a2806ed05ddd5cdd4575908512
+belphemur/soundswitch,1569,closed,True,weblate-soundswitch-about,released;ship it!,2024-09-02T11:09:42Z,1,bbf054b6f068b5ad557ef081f7987e5f4daef929
+belphemur/soundswitch,1567,closed,True,dependabot/nuget/NUnit-4.2.1,ship it!;dependencies,2024-08-23T21:51:46Z,1,1140bfc2b13fd8d1eabae285a30d822fd1d0e1c7
+belphemur/soundswitch,1566,closed,True,dependabot/nuget/NUnit-4.2.0,ship it!;dependencies,2024-08-22T21:05:29Z,1,b61ea995902d198ebd26270e2fc7d69d863858d5
+belphemur/soundswitch,1565,closed,True,dependabot/nuget/Sentry.Serilog-4.10.2,ship it!;dependencies,2024-08-21T21:09:41Z,1,de09a3d0cb2da876a048445feafcb26f2b72cb07
+belphemur/soundswitch,1564,closed,True,dependabot/nuget/Microsoft.NET.Test.Sdk-17.11.0,ship it!;dependencies,2024-08-20T21:48:49Z,1,cbb70169b0345971f2302ba5ef0103a3034dd608
+belphemur/soundswitch,1563,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.1.7,ship it!;dependencies,2024-08-20T21:42:24Z,1,c2ccceec3d931ce2352f035c0344f260ecb7d556
+belphemur/soundswitch,1562,closed,True,dependabot/npm_and_yarn/semantic-release-24.1.0,ship it!;dependencies,2024-08-19T21:53:37Z,1,9dafd053a5b49774dcb0754c85b8457191d521f1
+belphemur/soundswitch,1561,closed,True,dependabot/nuget/Sentry.Serilog-4.10.1,ship it!;dependencies,2024-08-16T21:36:50Z,1,f175a8f9b622a84db1e34f489d9b97ad70894f3f
+belphemur/soundswitch,1560,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.1.6,ship it!;dependencies,2024-08-15T21:57:25Z,1,195a65a13922982455e6873bd36367333130c0e5
+belphemur/soundswitch,1559,closed,True,dependabot/nuget/Sentry.Serilog-4.10.0,ship it!;dependencies,2024-08-14T21:43:04Z,1,821579ebc625723f76f535e81ec6d2e4e365eb76
+belphemur/soundswitch,1558,closed,True,dependabot/nuget/NuGet.Versioning-6.11.0,ship it!;dependencies,2024-08-13T21:23:34Z,1,7a594b1804abc504c2acf828a5f4eeab97f0a00b
+belphemur/soundswitch,1557,closed,True,dependabot/nuget/System.Drawing.Common-8.0.8,ship it!;dependencies,2024-08-13T21:23:21Z,1,b8de0af150255ae0e2b47c63651c7cb6e3006ef1
+belphemur/soundswitch,1556,closed,True,dependabot/nuget/NuGet.Versioning-6.10.2,ship it!;dependencies,2024-08-12T21:10:17Z,1,46a14c077b359bda1c7b46d63fa6c2ac63f18278
+belphemur/soundswitch,1555,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.1.4,ship it!;dependencies,2024-08-09T21:18:13Z,1,a77dd4aa040cc83b8073f41150c03608331847e7
+belphemur/soundswitch,1554,closed,True,dependabot/nuget/Microsoft.Windows.CsWinRT-2.1.1,ship it!;dependencies,2024-08-08T21:04:47Z,1,939a19d1ff7deddd4ff811287b093820001d564f
+belphemur/soundswitch,1551,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.1.3,ship it!;dependencies,2024-07-26T21:05:39Z,1,029ebd020d1d2a158b2c00551c1fba2f8d805df2
+belphemur/soundswitch,1550,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.1.2,ship it!;dependencies,2024-07-25T21:51:32Z,1,3e9caab646699e616d389cf07cd981ea0cfcfc88
+belphemur/soundswitch,1549,closed,True,dependabot/nuget/Serilog-4.0.1,ship it!;dependencies,2024-07-25T21:31:59Z,1,01dfd1a1e499bebaccf0b6486f01ce65c12ca684
+belphemur/soundswitch,1548,closed,True,dependabot/nuget/NUnit3TestAdapter-4.6.0,ship it!;dependencies,2024-07-25T21:31:00Z,1,0c365b2085f66c8269f15b661f7dab5f6c9bb648
+belphemur/soundswitch,1546,closed,True,weblate-soundswitch-about,released;ship it!,2024-07-21T09:10:00Z,1,f1fc3ff797feff2a005966e621614e8a2f056b83
+belphemur/soundswitch,1545,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.1.1,ship it!;dependencies,2024-07-19T21:40:11Z,1,0b98064e89755c71f97e737c1211a93c160d04bd
+belphemur/soundswitch,1543,closed,True,dependabot/nuget/Microsoft.Windows.CsWinRT-2.0.8,ship it!;dependencies,2024-07-11T21:50:01Z,1,c5e9e2a460f35da577035d48e05a86e4951fd869
+belphemur/soundswitch,1542,closed,True,dependabot/nuget/Sentry.Serilog-4.9.0,ship it!;dependencies,2024-07-11T21:49:40Z,1,e387d33bad035c16ac8c824599447f265cecf30d
+belphemur/soundswitch,1541,closed,True,dependabot/github_actions/actions/setup-node-4.0.3,ship it!;dependencies,2024-07-09T21:55:07Z,1,5126f69a6f94ed71845c72ccd0de0548e95aa5e0
+belphemur/soundswitch,1540,closed,True,dependabot/nuget/System.Drawing.Common-8.0.7,ship it!;dependencies,2024-07-09T21:05:15Z,1,70c2da4a3d3ef0c8f66aa4d27b313ecd9d85feee
+belphemur/soundswitch,1538,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.1.0,ship it!;dependencies,2024-07-08T21:48:17Z,1,d443599c49f07d7c0c267ab834f6346bb0221f79
+belphemur/soundswitch,1537,closed,True,dependabot/nuget/JetBrains.Annotations-2024.2.0,ship it!;dependencies,2024-07-08T21:27:47Z,1,ee5a5780e7d4c8fa2998bf817366f121ce4d6c15
+belphemur/soundswitch,1535,closed,True,dependabot/nuget/Sentry.Serilog-4.8.1,ship it!;dependencies,2024-07-02T21:56:23Z,1,e6e19d223bcebdb79f325b313c6d12381e12e044
+belphemur/soundswitch,1534,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.0.7,ship it!;dependencies,2024-07-02T21:10:06Z,1,e919103715b9eba7eebd0bf84c0c81d02066da45
+belphemur/soundswitch,1533,closed,True,dependabot/nuget/Polly.Core-8.4.1,dependencies,2024-06-28T21:55:47Z,1,e57a740b5f904e0400c4b499ff9f8295687cfc3d
+belphemur/soundswitch,1532,closed,True,dependabot/nuget/NuGet.Versioning-6.10.1,ship it!;dependencies,2024-06-28T21:55:06Z,1,6350c901c9039a638f2207f2bbda0e7fab490edf
+belphemur/soundswitch,1531,closed,True,dependabot/nuget/Sentry.Serilog-4.8.0,ship it!;dependencies,2024-06-26T21:13:40Z,1,9930e058c6d3ef9af26ed3bbc639b70d3a9a4238
+belphemur/soundswitch,1530,closed,True,dependabot/nuget/Serilog.Sinks.File-6.0.0,ship it!;dependencies,2024-06-24T21:15:25Z,1,91d4e4294c37b6b47e275b234a5cdb56f0ef22d9
+belphemur/soundswitch,1529,closed,True,dependabot/npm_and_yarn/semantic-release/release-notes-generator-14.0.1,ship it!;dependencies,2024-06-24T21:04:07Z,1,f479bc025fd36217daad5c422a12a3be55e7374d
+belphemur/soundswitch,1528,closed,True,dependabot/nuget/Serilog.Enrichers.Environment-3.0.1,ship it!;dependencies,2024-06-20T21:07:15Z,1,0d956ec7628894b9a6b5c60e7230218f4fd9869b
+belphemur/soundswitch,1526,closed,True,weblate-soundswitch-about,released;ship it!,2024-06-19T15:34:22Z,1,89ef3284fd69f1c535654a18986a220dddc8e629
+belphemur/soundswitch,1525,closed,True,weblate-soundswitch-about,released;ship it!,2024-06-19T10:10:12Z,1,006d8ec6406888dffd41275e82c1067a5a4ffa81
+belphemur/soundswitch,1523,closed,True,dependabot/nuget/Serilog.Enrichers.Thread-4.0.0,ship it!;dependencies,2024-06-14T21:48:18Z,1,679eaef8afa97a4cdc0b6f81b7f2d86db9ca87c8
+belphemur/soundswitch,1522,closed,True,weblate-soundswitch-about,released;ship it!,2024-06-12T10:48:25Z,1,29b1c3f314d353a82269970fe8744da2a78ccf3e
+belphemur/soundswitch,1521,closed,True,dependabot/nuget/Serilog.Sinks.Console-6.0.0,dependencies,2024-06-10T22:02:25Z,1,11c2aff6d17bb4057c72aad546bb9b6353a2a859
+belphemur/soundswitch,1520,closed,True,dependabot/nuget/Serilog.Enrichers.Environment-3.0.0,dependencies,2024-06-10T22:01:20Z,1,42e1542d70ff64d0f0fc8b85449413ea1cf998c2
+belphemur/soundswitch,1519,closed,True,dependabot/nuget/Serilog.Formatting.Compact-3.0.0,ship it!;dependencies,2024-06-10T22:00:34Z,1,422366f0fbbf9ed3b52eac2b10abb386a12bc778
+belphemur/soundswitch,1517,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.0.6,ship it!;dependencies,2024-06-05T21:46:37Z,1,d32e87dbb4fd2098e53f8f865c333cf97d8330e6
+belphemur/soundswitch,1516,closed,True,weblate-soundswitch-about,released;ship it!,2024-06-05T12:56:37Z,5,8e79d8af036d5ea822bfb313f3a2f0dae33cad8a;f9de1ab58680b299644b0befe570449b8f2e2121;e86d491500f5fdb8f776212fc479c2b29b16b920;fa179c9a473432f7d12c61ba77943dceef2e7139;97b7cbd841a12c9d565b6e7f2b8ca59c3e9fb4c6
+belphemur/soundswitch,1514,closed,True,weblate-soundswitch-about,released;ship it!,2024-06-04T13:32:49Z,2,9ba7cfb63b3079ab55583e95b0c49791437df223;15b0003e11f5b20cfcafed12f2068845a87e85b9
+belphemur/soundswitch,1512,closed,True,dependabot/npm_and_yarn/semantic-release/release-notes-generator-14.0.0,ship it!;dependencies,2024-06-03T21:51:50Z,1,7193dc3c947a5c8baa0595486c321c76297bffc6
+belphemur/soundswitch,1511,closed,True,dependabot/npm_and_yarn/semantic-release/commit-analyzer-13.0.0,ship it!;dependencies,2024-06-03T21:51:41Z,1,af36777ea467ab867f9680ea14b3fb006ee3d3f9
+belphemur/soundswitch,1510,closed,True,dependabot/nuget/Serilog-4.0.0,ship it!;dependencies,2024-06-03T21:12:40Z,1,431091bddef537c23c2c1d51005e0df2db4fc529
+belphemur/soundswitch,1509,closed,True,weblate-soundswitch-about,ship it!,2024-06-02T06:09:54Z,1,33dbc502ad3ed5b3bd55acfa2f9f807cc5402566
+belphemur/soundswitch,1508,closed,True,weblate-soundswitch-about,ship it!,2024-05-29T00:09:38Z,1,4ed10a0bf7d75582433b0360d9a7e100e3b94c78
+belphemur/soundswitch,1507,closed,True,dependabot/nuget/Sentry.Serilog-4.7.0,ship it!;dependencies,2024-05-28T21:17:29Z,1,3c799377310830daf356f0ca24da7e53b8e4c110
+belphemur/soundswitch,1506,closed,True,dependabot/nuget/System.Drawing.Common-8.0.6,ship it!;dependencies,2024-05-28T21:16:20Z,1,4974845aa4291866f27450b8f61e31fb42e3f040
+belphemur/soundswitch,1505,closed,True,dependabot/nuget/Sentry.Serilog-4.7.0,ship it!;dependencies,2024-05-27T21:51:23Z,1,7c380b48daf149d7345340438576cada6e581ecf
+belphemur/soundswitch,1504,closed,True,dependabot/npm_and_yarn/conventional-changelog-conventionalcommits-8.0.0,ship it!;dependencies,2024-05-27T21:41:06Z,1,47a39cc3eef9133a021e8cd5bb424d3434f665a4
+belphemur/soundswitch,1503,closed,True,dependabot/npm_and_yarn/conventional-changelog-conventionalcommits-8.0.0,ship it!;dependencies,2024-05-24T21:59:53Z,1,9f399a472f6a5cabcbfccc0920f66e1fe71442f3
+belphemur/soundswitch,1502,closed,True,dependabot/github_actions/actions/setup-python-5,ship it!;dependencies,2024-05-23T21:55:32Z,1,cc26d7d7c4683c39dd9ee6affae3cf0d6a1cab11
+belphemur/soundswitch,1501,closed,True,dependabot/npm_and_yarn/conventional-changelog-conventionalcommits-8.0.0,ship it!;dependencies,2024-05-23T21:44:40Z,1,e97f132071e7428d1f05f099ef075ff8d398ed01
+belphemur/soundswitch,1500,closed,True,weblate-soundswitch-about,ship it!,2024-05-23T01:46:58Z,3,c08e4499a498c8cd31a79fd232c1168f7b5d1d55;b6a02c4b824dac5e29648d0fe39e768df8d23d7c;41ca71c875a5d053d41179f8745338cdfab94c79
+belphemur/soundswitch,1498,closed,True,localization-checker,ship it!,2024-05-23T01:02:07Z,8,5f3acaff61c826b8ed6a01326566a31f8ec2fefd;92237a3d1cca299034535238f7930f915a299641;6fc2b46ba7bf0f55dc2b987b89bb114653cbcf42;c4ab35e51d19b30b71bc72fdb24b69b0758be99b;d760bdd69bdfe87d595b91508c64c2b15b652522;3c4b086d4a2e9364851df757bf065ff9db9828d8;db0bd186434def54072b3bcfb2c2f8cd5048f8e1;5bb17ebd0486c6899b20a93dd1357f0db92db971
+belphemur/soundswitch,1497,closed,True,dependabot/npm_and_yarn/conventional-changelog-conventionalcommits-8.0.0,ship it!;dependencies,2024-05-22T21:58:26Z,1,4af43d729d7af39674720f4fd2c9c896902473f3
+belphemur/soundswitch,1496,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.0.5,ship it!;dependencies,2024-05-22T21:58:18Z,1,9a57316f7c3e4406698bc165ebe593cfd342a8bd
+belphemur/soundswitch,1495,closed,True,dependabot/nuget/Microsoft.NET.Test.Sdk-17.10.0,ship it!;dependencies,2024-05-22T21:31:09Z,1,9486aba3a3e4c9a9b29fc5a8211a25e0ee88e6d8
+belphemur/soundswitch,1494,closed,True,dependabot/nuget/System.Reactive.Linq-6.0.1,ship it!;dependencies,2024-05-22T21:29:57Z,1,e6cfccd1bce9a262df6cae45b72f49cc544f513f
+belphemur/soundswitch,1492,closed,True,dependabot/nuget/NuGet.Versioning-6.10.0,ship it!;dependencies,2024-05-21T21:53:38Z,1,20ebab1d56854d67e2c2d115973cf299b9036ae7
+belphemur/soundswitch,1491,closed,True,Belphemur-patch-1,ship it!,2024-05-21T18:47:14Z,2,8fecb98aca7ba7a62bad9cbad138cc4c5f295949;e22f6bccbe6902a13e8f1067e1bc1f55dded88be
+belphemur/soundswitch,1490,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.0.4,ship it!;dependencies,2024-05-16T21:30:50Z,1,d71a24e7df4ad198f32f19d77ba378ac66ea26ec
+belphemur/soundswitch,1489,closed,True,dependabot/nuget/System.Drawing.Common-8.0.5,ship it!;dependencies,2024-05-14T22:03:54Z,1,7bd80db1d6a9eeba4199875d4e793612e5588883
+belphemur/soundswitch,1488,closed,True,dependabot/nuget/Sentry.Serilog-4.6.2,ship it!;dependencies,2024-05-14T22:02:21Z,1,83e6dc5a439b0dafaf394d289bf10cebf450421a
+belphemur/soundswitch,1487,closed,True,weblate-soundswitch-about,ship it!,2024-05-12T04:01:56Z,1,2b89880ea87a7696b2fd26c5fb1ef9267afae73f
+belphemur/soundswitch,1486,closed,True,dependabot/npm_and_yarn/semantic-release-23.1.1,ship it!;dependencies,2024-05-10T21:42:46Z,1,9a572eeddb39c30c569287941a65826de76066a3
+belphemur/soundswitch,1485,closed,True,dependabot/nuget/Polly.Core-8.4.0,ship it!;dependencies,2024-05-10T21:41:02Z,1,70cdcad2ab6c62f366b3dbeb32b4e6fff9b331bc
+belphemur/soundswitch,1484,closed,True,weblate-soundswitch-about,ship it!,2024-05-10T19:24:37Z,1,6d5d619e44af73bf63d8859524e279d4e1651be5
+belphemur/soundswitch,1483,closed,True,dependabot/nuget/Sentry.Serilog-4.6.0,ship it!;dependencies,2024-05-09T21:04:44Z,1,308915f4a20026c1dd68c756f9fcbd083dabbe14
+belphemur/soundswitch,1482,closed,True,weblate-soundswitch-about,ship it!,2024-05-09T11:19:29Z,2,dd9086585df1a89233adc0f58de5eb4f3fbbfc4a;b794a2271ce07eb1866937d32dd5b10d232bf9ac
+belphemur/soundswitch,1480,closed,True,dependabot/npm_and_yarn/conventional-changelog-conventionalcommits-8.0.0,ship it!;dependencies,2024-05-08T21:16:55Z,1,e9f3a19620a409c5c95b4e1148145c33b58f847e
+belphemur/soundswitch,1479,closed,True,dependabot/npm_and_yarn/conventional-changelog-conventionalcommits-8.0.0,ship it!;dependencies,2024-05-07T21:36:22Z,1,72a1b9ecc1085c61730da81845c4a631258cd80e
+belphemur/soundswitch,1477,closed,True,dependabot/npm_and_yarn/conventional-changelog-conventionalcommits-8.0.0,ship it!;dependencies;released on @beta,2024-05-06T21:48:17Z,1,05d89f492ba646df9d810dc285a3261266e49ed1
+belphemur/soundswitch,1473,closed,True,dependabot/nuget/Sentry.Serilog-4.5.0,ship it!;dependencies;released on @beta,2024-05-01T21:24:02Z,1,eae11941c7f094c06e11a68496f45307082f9c52
+belphemur/soundswitch,1472,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-29T15:09:12Z,2,dc8fe472ac9dce2ab3f574419e67d8f50cd71a59;94629ceb1334521dd7873c6e2e31c789b33ef7aa
+belphemur/soundswitch,1471,closed,True,banner-center,released on @beta,2024-04-28T12:20:50Z,2,60e59543244e3ae0021358270ec70322273c7f28;dc30bb1459cd4fcc29974f3571fddbef1885fd43
+belphemur/soundswitch,1470,closed,False,banner-center,,2024-04-28T11:01:39Z,2,c643ce87ea4e25eb4261bdd52b4ec7bea0300adf;f11d3949316d204c2b7d18c24a7ddd530af0c5c3
+belphemur/soundswitch,1469,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-28T03:25:07Z,1,765c837d84b6309530f6541984480b8f9e26f0ae
+belphemur/soundswitch,1468,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-27T20:07:45Z,1,5d306f2711ce667322de2571fa8a7a7f52db9108
+belphemur/soundswitch,1463,closed,True,dependabot/github_actions/JetBrains/qodana-action-2024.1,ship it!;dependencies;released on @beta,2024-04-24T21:40:45Z,1,77891b125f124c8b90409d851004ee43a41b0970
+belphemur/soundswitch,1460,closed,True,dev,released on @beta,2024-04-21T13:04:34Z,5,f132a894483f06056cfdf85690aabfdc597b2ca3;6eaafad7337e1ff2eb703ea11918745f4c101c17;145f98d4542f0ebaaa285b153cc507d7fb61859c;5425b06a1e0be4532c1bcd50f56d7f20d8bff236;091c0ecbaeaf546f48b887ac1b04a4e5adee2dc5
+belphemur/soundswitch,1459,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-19T00:07:05Z,1,1c343e65f2257f701208e32f26ea8400111afb8e
+belphemur/soundswitch,1458,closed,True,dependabot/nuget/Sentry.Serilog-4.4.0,ship it!;dependencies;released on @beta,2024-04-15T21:23:40Z,1,23ec104b3fedb76a4555ccd1810d33918fb5cba9
+belphemur/soundswitch,1457,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-15T05:02:18Z,7,5cedb13c687a976c676efb6f565d66fe7e1737a3;27e14d90a74da9403668d82da9c6ee631aaba9f7;8c97167020d4cd698ef15d7af555a0632c8945d0;872a51f290faa7d3b847dfcb83b40315f1e70a4c;b16e510afd7003698505ced4c7b30e5a0229fa83;4384e8cbe03bac434bfcd5b97e78c19d08100b50;8ada5b1f6bf62bd43eac9fb1a20cee805f313d93
+belphemur/soundswitch,1453,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-12T11:02:56Z,1,d82cb2be155735f8d5a0244b0feb9372bd3cb606
+belphemur/soundswitch,1452,closed,True,switch-qodana-to-native,released on @beta,2024-04-12T09:19:21Z,1,d07707e3c59cf3293efd067236384c785c7f689e
+belphemur/soundswitch,1451,closed,True,xangelmusic,released on @beta,2024-04-11T15:54:11Z,1,75c4ea092a074e15238eed23a82be53bae4664cd
+belphemur/soundswitch,1450,closed,True,1441-notification-banner-config,released on @beta,2024-04-11T00:47:17Z,3,cc15647b42f39265edc0f6186b0bb64ee93578d6;936d12969917c1ba63ced5e33027a7ccf5e49153;fde6ed8722b0b5c91d25eb57d40ea6ecf4d86182
+belphemur/soundswitch,1449,closed,True,dependabot/nuget/Sentry.Serilog-4.3.0,ship it!;dependencies;released on @beta,2024-04-10T22:03:58Z,1,0acb196527a61426321ea8459c5e81ff6d2d7d97
+belphemur/soundswitch,1447,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-10T05:02:12Z,3,57ff02bac55fc7238d7c2fd5786cc191b1c3b1d3;8aa4f82d41ae62f673099b99557cf410aeb7bc29;36ba8bc02c7318f62fddffaa1ee098a0bc96fffe
+belphemur/soundswitch,1446,closed,True,dependabot/nuget/Markdig-0.37.0,ship it!;dependencies;released on @beta,2024-04-09T21:38:27Z,1,f1cd00235c781e68e130f8308d30143940bb3f20
+belphemur/soundswitch,1445,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.8,ship it!;dependencies;released on @beta,2024-04-09T21:37:01Z,1,7e333ddb1fa3c3aeb95df9a113b5f9646de44e61
+belphemur/soundswitch,1444,closed,True,dependabot/nuget/System.Drawing.Common-8.0.4,ship it!;dependencies;released on @beta,2024-04-09T21:36:43Z,1,9069fe12555c55b4c562cc67bbb85a56d6d34930
+belphemur/soundswitch,1437,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-09T04:53:25Z,1,8e2ad75251600e9f4b5adb83d15ee70fabefa421
+belphemur/soundswitch,1436,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-09T00:38:04Z,4,c66160145d273125c96b1cb0424198bdbe7a8315;681c5083e763a0f09555c4b5daf72a21b086f91a;7c48d01e0e15d9a4d9b345be304bb797231b8524;544383e66dcc9c2cc5eb8731a344f64b66fb6f21
+belphemur/soundswitch,1435,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.0.3,ship it!;dependencies;released on @beta,2024-04-08T21:58:44Z,1,3d02772b75ff0b4a321cfb2094a700c507ad2d88
+belphemur/soundswitch,1434,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-08T20:49:24Z,2,f30acf6a133ff674149a0991e0fc7d8607e830f8;31033283a4b13a630f2c5311945b40937ccb22f3
+belphemur/soundswitch,1432,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-08T13:14:35Z,2,00ed06c169c796a2b3eb2c63ede84fc7d347c85a;c2aef0ce78d09dbabbc7b24825e1077aff079317
+belphemur/soundswitch,1430,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-08T08:45:19Z,1,6e9d2b5fdc9421ba0483fbc8a296853fbb7280b8
+belphemur/soundswitch,1429,closed,True,patch-1,released on @beta,2024-04-08T08:44:49Z,2,f71668c865177267b086144c45abe8e2cedfc0c0;d64f32295c7aa133054bf40070dd7d96911c169b
+belphemur/soundswitch,1428,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-08T01:01:52Z,4,8abbb54ff10dbb069feee9dd79930b775c7e81e2;fde374e2c689a5c9e3ec83dac8fa7d710f3ca945;5f0de1bc1a06d5ee41ae348cf88a6b80eb992853;525ae92dfb2d8d996346ab5e56de115090604006
+belphemur/soundswitch,1425,closed,True,weblate-soundswitch-about,released;ship it!,2024-04-07T00:37:21Z,2,3bd9ef2ee179d6f84d367050508b711eb43001e9;3e5e9366922feefbc9e52cb57d1bd4f9d755947e
+belphemur/soundswitch,1424,closed,True,dev,released,2024-04-05T16:33:33Z,1,c775eb5d7205401d9980dc21118ee0f6991409fa
+belphemur/soundswitch,1419,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-05T02:06:20Z,1,54aeeacda18db243e98b7a60f5d72d23a783f835
+belphemur/soundswitch,1417,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-04-04T04:02:17Z,1,b8e50fb679054336eee55548835c438f15ded5c1
+belphemur/soundswitch,1416,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.7,ship it!;dependencies;released on @beta,2024-04-03T22:00:20Z,1,74efbcc2b86677aa5120b8a5306ac5fb24b0beb6
+belphemur/soundswitch,1414,closed,True,refactor-cached-devices,released on @beta,2024-04-03T00:20:05Z,10,b3c62aebae64949b2543e83a6a80c00f5b391f94;0d319688cbf27dbd0af4c1266503c16855ecc451;d695d2d38acb86f626db78afce19a0be869f6834;79d3133d42c75b927b4f5a4336b3c06d52077cf8;68a50f376998c4d982425036b046317306f78df8;4851b438c0da0aa9c0ac34ceae1ac803ad5ed4bd;144cff17da2773e2ec7e99ece2c9faed38bd298a;a647935acfac1eb92fa856633abfc3d67f4882ab;dd39379f83180c711d0229cb7ff790372104af1c;513f795ab7f0d49223348ee8526f21ba8bf49899
+belphemur/soundswitch,1413,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.6,dependencies;released on @beta,2024-03-25T21:08:18Z,1,3305e6b400b40b78565f912bfba8049305c62725
+belphemur/soundswitch,1412,closed,True,dependabot/npm_and_yarn/semantic-release/release-notes-generator-13.0.0,ship it!;dependencies;released on @beta,2024-03-25T21:08:02Z,1,6007aaa47b85342377a06dc8188f034adefc081f
+belphemur/soundswitch,1411,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-03-24T14:28:35Z,1,cccdf7178c3e21effeee59260fceefee43b2ebf5
+belphemur/soundswitch,1410,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-03-19T18:02:32Z,1,2503908844547eec4cd160e63abf5df48d9272c9
+belphemur/soundswitch,1409,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.5,dependencies;released on @beta,2024-03-18T21:19:49Z,1,7e3c944efa08ac43eb77c85a1bac23faba289e29
+belphemur/soundswitch,1408,closed,True,dependabot/npm_and_yarn/semantic-release/commit-analyzer-12.0.0,ship it!;dependencies;released on @beta,2024-03-18T21:18:39Z,1,0873f622b5a3e2363132919307f9323df23973c6
+belphemur/soundswitch,1407,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.3,dependencies;released on @beta,2024-03-15T21:32:36Z,1,d3394211fb808a55e4c90eb5a683afbe2a3491aa
+belphemur/soundswitch,1406,closed,True,dependabot/npm_and_yarn/semantic-release/github-10.0.2,ship it!;dependencies;released on @beta,2024-03-15T21:32:26Z,1,ccb6f5c5ff4d02785e46fa879de43924ba963d99
+belphemur/soundswitch,1405,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.6,ship it!;dependencies;released on @beta,2024-03-14T21:31:22Z,1,80b5a6bcf47e29c39ce788e3d3722c67bc3b8ffd
+belphemur/soundswitch,1404,closed,True,dependabot/nuget/Markdig-0.36.2,ship it!;dependencies;released on @beta,2024-03-14T21:28:30Z,1,2be88012f3474f0b4eb4e98b94e09fb4a07e9bf7
+belphemur/soundswitch,1402,closed,True,dependabot/nuget/coverlet.collector-6.0.2,ship it!;dependencies;released on @beta,2024-03-13T21:38:50Z,1,3403012f67437428d614a252e583a438bfce9875
+belphemur/soundswitch,1401,closed,True,dependabot/nuget/System.Drawing.Common-8.0.3,ship it!;dependencies;released on @beta,2024-03-12T21:04:15Z,1,c76b11e8ab9db22932ee3be25302c2968fb6dbf5
+belphemur/soundswitch,1400,closed,False,dependabot/nuget/Sentry.Serilog-4.2.1,ship it!;dependencies,2024-03-12T21:03:26Z,1,a2f2f4a762429768edefec9e34431f9e92ab46d0
+belphemur/soundswitch,1399,closed,True,dependabot/npm_and_yarn/normalize-url-8.0.1,ship it!;dependencies;released on @beta,2024-03-11T21:10:45Z,1,606ae6f28667fa5c77e3b16f5bc2a35b4d6d837d
+belphemur/soundswitch,1398,closed,False,dependabot/nuget/Sentry.Serilog-4.2.0,ship it!;dependencies,2024-03-11T21:07:14Z,1,67afe615a69c4cde5b6f5951341e0adeb76246f9
+belphemur/soundswitch,1396,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-03-09T15:03:42Z,1,b16f033e1f8330c38d78e3b3a5bd12c2530b8e91
+belphemur/soundswitch,1395,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-03-07T12:02:03Z,1,1c93c71586eff07f11916f3740d555c7d8b277dc
+belphemur/soundswitch,1393,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-03-06T07:02:22Z,2,1bb6efb270cffbc5c5f54fc21cf5383ebeb3c411;00a65a52177c33790ef9197784a02d78efc97c89
+belphemur/soundswitch,1389,closed,True,dev,released on @beta,2024-03-01T23:23:10Z,1,03d1aa8a1d90ae300eb482aa3e2d824ef9d4c429
+belphemur/soundswitch,1388,closed,True,dependabot/nuget/NUnit-4.1.0,ship it!;dependencies;released on @beta,2024-02-26T21:33:20Z,2,c89d885502bba5835f4590f22d00cd7ba2016844;529e36afad62e78414e8a66dc039e496349b4546
+belphemur/soundswitch,1387,closed,True,dependabot/nuget/System.Drawing.Common-8.0.2,ship it!;dependencies;released on @beta,2024-02-23T21:20:19Z,1,eb8cef784aed3ea8524b4b7d8cb8ccd7757985a8
+belphemur/soundswitch,1386,closed,True,dependabot/nuget/Microsoft.Windows.CsWinRT-2.0.7,ship it!;dependencies;released on @beta,2024-02-23T21:19:37Z,1,2d3bc2e24f47d623c79b0d2f1abcca094fac9ae8
+belphemur/soundswitch,1385,closed,True,dependabot/nuget/coverlet.collector-6.0.1,ship it!;dependencies;released on @beta,2024-02-21T21:03:05Z,1,42b3722d17fe4c7881394fe50d5c4286a9540b8b
+belphemur/soundswitch,1384,closed,False,dependabot/nuget/Sentry.Serilog-4.1.2,ship it!;dependencies,2024-02-20T21:30:40Z,1,842f9a68b5740a7aa05e326a01b893ed6c07e81b
+belphemur/soundswitch,1383,closed,True,dependabot/nuget/Markdig-0.35.0,ship it!;dependencies;released on @beta,2024-02-19T21:56:36Z,1,0983dd626c3a14a77fce4a33846ea98a6fe071cd
+belphemur/soundswitch,1382,closed,False,dependabot/nuget/Sentry.Serilog-4.1.1,ship it!;dependencies,2024-02-14T22:00:08Z,1,cf9e345aa5781ebc04077b90a6d74775020a6ef5
+belphemur/soundswitch,1381,closed,True,dependabot/nuget/System.Drawing.Common-8.0.2,ship it!;dependencies;released on @beta,2024-02-13T21:39:03Z,1,bda5f8158552d7a8fb097bb617a3c93ea0c74ea3
+belphemur/soundswitch,1380,closed,True,dev,released on @beta,2024-02-11T08:00:56Z,1,4fa9774cbf77affa0f59d2af40ea08e04f762e74
+belphemur/soundswitch,1379,closed,False,dependabot/nuget/Sentry.Serilog-4.1.0,ship it!;dependencies,2024-02-09T21:44:01Z,1,01215734e98adaaaebe25044e07536227c942398
+belphemur/soundswitch,1378,closed,False,dependabot/nuget/Sentry.Serilog-4.0.3,ship it!;dependencies,2024-02-07T22:00:21Z,1,0e4c4b62dec70f8fecf869146f8b40cdc27caca4
+belphemur/soundswitch,1377,closed,True,dependabot/github_actions/actions/setup-node-4.0.2,ship it!;dependencies;released on @beta,2024-02-07T21:45:07Z,1,4b9b637a125af1ddacb06e144db13f69382734cd
+belphemur/soundswitch,1376,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.2,ship it!;dependencies;released on @beta,2024-02-07T21:26:33Z,1,f2cc8adf5edcec1301caf25293d97dff3d04f70f
+belphemur/soundswitch,1375,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.1,ship it!;dependencies;released on @beta,2024-02-06T21:47:16Z,1,60d367b9dd12bc491476a10c32407307ab702b52
+belphemur/soundswitch,1374,closed,True,dependabot/nuget/Microsoft.NET.Test.Sdk-17.9.0,ship it!;dependencies;released on @beta,2024-02-06T21:23:50Z,1,0c461f598866064414ea0d812e179331eaff22e7
+belphemur/soundswitch,1373,closed,False,dependabot/nuget/Sentry.Serilog-4.0.1,ship it!;dependencies,2024-02-06T21:22:21Z,1,0a7b9678906f73decd67c33769300abf7a25abfa
+belphemur/soundswitch,1372,closed,False,dependabot/nuget/Sentry.Serilog-4.0.0,ship it!;dependencies,2024-02-01T21:23:34Z,1,051f444855846a4cb4ba9d5a7f35604616da0d93
+belphemur/soundswitch,1371,closed,True,dev,released on @beta,2024-01-31T14:57:56Z,1,b59486f9e6eaca3a2d387610142961cc9048f9e9
+belphemur/soundswitch,1370,closed,True,dependabot/github_actions/styfle/cancel-workflow-action-0.12.1,ship it!;dependencies;released on @beta,2024-01-25T21:45:44Z,1,a9c2f7ea1974289101f5c5ff944a73a7303055fb
+belphemur/soundswitch,1369,closed,True,dependabot/github_actions/dorny/paths-filter-3,ship it!;dependencies;released on @beta,2024-01-25T21:45:41Z,1,1a657d956ccffc9fe2199ec3a056acdb31fea0f1
+belphemur/soundswitch,1368,closed,True,dependabot/nuget/Sentry.Serilog-3.41.4,ship it!;dependencies;released on @beta,2024-01-23T21:06:32Z,1,3476f73693d01aa5b0a2eb9564d57a575049a2dc
+belphemur/soundswitch,1367,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-01-21T16:02:00Z,3,9dcc946fcab5d09ed7a312e562ff0a05e3d8875b;c3ed595c12ae0cfaacb1eda43efea5cf9a7d9131;48b11b746c0fb16f77689499befba4cac052c67a
+belphemur/soundswitch,1365,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-01-18T07:40:26Z,2,9dc33bb3d0b6def3588641add836fc805e393d78;6b3a6e7f19892cd917e34edcc33fb793a6f374f5
+belphemur/soundswitch,1364,closed,True,dependabot/github_actions/actions/cache-4,ship it!;dependencies;released on @beta,2024-01-17T21:11:51Z,1,5db68656f98845a87eb6b065e95e48717c38e0bc
+belphemur/soundswitch,1363,closed,True,dependabot/npm_and_yarn/semantic-release-23.0.0,ship it!;dependencies;released on @beta,2024-01-15T21:32:30Z,1,4344341a810bf764b55f48d243633969f2695551
+belphemur/soundswitch,1361,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-01-14T12:40:29Z,1,9d414d2ae2ed0b6dfd2244827563886330f5517d
+belphemur/soundswitch,1360,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-01-12T19:06:53Z,1,3ed552140044c3c5be2d6e7f0f45fc9ebfe69077
+belphemur/soundswitch,1356,closed,True,dependabot/npm_and_yarn/follow-redirects-1.15.4,ship it!;dependencies;released on @beta,2024-01-09T21:20:35Z,1,985997310607926104f8fb7fd3e2e60eb715e7d5
+belphemur/soundswitch,1355,closed,True,dependabot/nuget/System.Drawing.Common-8.0.1,ship it!;dependencies;released on @beta,2024-01-09T21:17:54Z,1,8370199ce5b8bb4471ffa92999e4b5e6df222264
+belphemur/soundswitch,1354,closed,True,dependabot/github_actions/getsentry/action-release-1.7.0,ship it!;dependencies;released on @beta,2024-01-08T21:58:46Z,1,ca271b06fd9c4410e27df7bbd33d2d40b6c30232
+belphemur/soundswitch,1353,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-01-08T21:06:26Z,4,e85e9882b2bb5cd1ea665410250222697c38627f;97faf7906b19eec249cc7e739bc0bf820eb3f5f3;a191a49654cda649c9bcdacca0678d15bb400622;b53b37bebc00f3018e628915c4d719fb1c64ed0c
+belphemur/soundswitch,1352,closed,True,mergeSound,released on @beta,2024-01-08T20:10:14Z,8,3f3b752fb4308db7772abd228f297d34d2ae14c4;4c501126d8434eade3d510a7506b7e386a9c8337;305e1e030ae2b0b10dd950860d12e6e4f15ab46e;066cd74f3dd7f03d4d65af029221432c606f087b;7dfaff69e8f5f251e8ab5b02041766ae3b038a23;32d446fbd3bc31167e7fc1761ab500cca61d7f22;172de07d43ade51f900e66ec67f5da40d9e55a85;1d31e743c51398829627389db34f9e818dacfc97
+belphemur/soundswitch,1351,closed,True,dev,released on @beta,2024-01-08T16:58:33Z,8,b3e85be4cce6616c06f968b0e71cb14db1d9111f;cfd05204bfd096ced4e4055822ac605414f04029;6341f0436adedfa56d105ece3c25ba4c0a02ec76;4a5935ac66a08d021e75bb25bb17dd2b8453ff46;07c7b72485ce650decbf3f64f63eeeae850aa1d3;3467ad076dcfa15fafd35c3acd82c7dfa22442ed;3361ae69bf8f8171ae3fa4853a3bddd2361b6a13;241ae3580e0499e7896e13e2c8e780f9559d2151
+belphemur/soundswitch,1349,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-01-03T18:56:13Z,1,3d48b72fd06a7b3983f30ccbce8d9490dd5b1e7c
+belphemur/soundswitch,1348,closed,True,weblate-soundswitch-about,ship it!;released on @beta,2024-01-01T13:09:12Z,2,75692705dccb7e4d5a96d4b2c04e6336cfa006ee;a65951a231b536cc923fd7a7cbce879548295769

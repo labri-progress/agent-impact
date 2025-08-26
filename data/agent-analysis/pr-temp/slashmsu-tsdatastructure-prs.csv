@@ -1,0 +1,16 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+slashmsu/tsdatastructure,34,closed,True,codex/review-and-continue-development-plan,codex,2025-06-06T06:59:25Z,2,dd32e35d1a5904787d4333a2fb7d45cb4ff8ce19;09c93a78e6f450e283a1ecd64ce6062b19caadb0
+slashmsu/tsdatastructure,33,closed,True,codex/work-on-tasks-from-development_plan.md,codex,2025-06-04T08:24:33Z,3,ff040e0cd86ec43f0d17f0a08546ed17b150d312;2bf78cab5982877706fe211dd113cbb28e1e6eda;6a5eaad0d2f41b349b4a15c9b746c42fb811240f
+slashmsu/tsdatastructure,32,closed,True,codex/fix-deprecated-package-warnings,codex,2025-06-04T08:14:29Z,1,39c392254b94e0612d0e94a8015c31c50e7f23b6
+slashmsu/tsdatastructure,31,closed,True,codex/fix-tslint-command-issue,codex,2025-06-04T08:06:37Z,1,b315f72f7c7f7ba785ef9a82706444262ba23821
+slashmsu/tsdatastructure,30,closed,True,x34wd0-codex/continue-development-based-on-plan,codex,2025-06-04T07:21:50Z,2,326e97323272e8aa9483c025b6e1d3fc942cb7fd;fec3780496dcf1d8ab9a0a8bd3810151bcf4470c
+slashmsu/tsdatastructure,29,closed,True,codex/continue-implementation-of-development-plan,codex,2025-06-04T05:36:55Z,1,afb21fc7a30c44f4b12c793e17ad1f67a96717a3
+slashmsu/tsdatastructure,28,closed,True,codex/continue-development-based-on-plan,codex,2025-06-03T23:52:07Z,1,96d6accae605be6510225dadf6f5cdb22e0c011b
+slashmsu/tsdatastructure,27,closed,True,codex/remove-agent.md-and-create-improvement-plan,codex,2025-06-03T23:41:17Z,1,f5657fb5129f3caaa3a46cd9cf755fab9cdd1e1d
+slashmsu/tsdatastructure,26,closed,True,codex/update-dependencies-and-run-tests,codex,2025-06-03T23:32:01Z,2,a955ae8db446eb621d37b2308136cd59838a10c2;b751fe2a605a6f5df32e3b5c1bc2270c68b8d4a8
+slashmsu/tsdatastructure,25,closed,True,codex/fix-peek-implementation-and-tests,codex,2025-06-03T23:28:10Z,1,744a8608a476c1993397826b4fd17db9d1ca76fc
+slashmsu/tsdatastructure,24,closed,True,codex/update-isleaf-comment-in-treenode.ts,codex,2025-06-03T23:17:37Z,2,383ac65765b2d86ac25e67daffef0977104589fc;c4f7cf7bbb0eef84ace9494b4fa241645259eefe
+slashmsu/tsdatastructure,23,closed,True,codex/add-test-for-peek-on-empty-stack,codex,2025-06-03T23:13:01Z,1,632e70ed711f4b8455d67200f3ef4dec0d48ab64
+slashmsu/tsdatastructure,22,closed,True,codex/create-agent.md-with-project-specific-instructions,codex,2025-06-03T23:05:57Z,1,1769a0247212fa98aa08ea2bd4df9922c3a4988f
+slashmsu/tsdatastructure,21,closed,True,codex/add-github-action-for-build-test,codex,2025-06-03T22:39:25Z,5,3670574d31587f7b16b93ae7b7b0881ba4845ad7;4eae395314077e5455ee0edbc517f6b8c96b922d;861d0cf9252a36a415437f894f74949bbc30e90c;8f7ede77943664aea450a60e3e558eaf028124bf;47b46e04f8e3b698238a9156cee12983c0d9d703
+slashmsu/tsdatastructure,20,closed,True,codex/find-and-fix-a-bug-in-codebase,codex,2025-06-03T22:33:03Z,1,cac43d89671bc3e2cc08500255baaffd1b09c128

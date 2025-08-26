@@ -1,0 +1,5 @@
+owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
+un/potential,6,closed,False,dependabot/npm_and_yarn/next-15.3.1,dependencies;javascript,2025-04-26T00:22:24Z,1,75fc8d0909b8581672abfe51f6e64f18d8c5f8ae
+un/potential,5,closed,False,dependabot/npm_and_yarn/next-15.2.3,dependencies;javascript,2025-03-21T17:48:56Z,1,08a7e5172bdc96281452a619a088354f8168a825
+un/potential,4,open,False,dependabot/npm_and_yarn/babel/runtime-7.26.10,dependencies;javascript,2025-03-11T22:32:08Z,1,b877397e08860d531533e09b9883cc84a350fc72
+un/potential,2,closed,False,dependabot/npm_and_yarn/better-auth-1.1.16,dependencies,2025-02-05T21:55:27Z,1,67b100682959d6d1f5fcbda9c13824bff5fff778
