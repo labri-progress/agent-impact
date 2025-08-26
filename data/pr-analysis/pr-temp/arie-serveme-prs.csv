@@ -1,5 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-arie/serveme,75,closed,True,swagger,,2025-06-25T09:22:06Z,2,254a0caacac64c9a91d55f8cf8ef40059bb1dd07;20cc1b1d1aa480b27f7605584a77388bd1762758
-arie/serveme,72,closed,True,patch-exec,,2025-03-28T07:37:46Z,3,50e186adc84347a49ee3563178008ce02dcc79d0;10532bd4bb92501195a756bd9825a219405683a3;84f6c1a776e2a8e0df190d6806196a37aea39fd2
-arie/serveme,71,closed,True,fix-special-autocomplete,,2025-03-15T20:58:14Z,1,ee7a2d42950b6b514a86d28d4a7ba44604e9f0ee
-arie/serveme,69,closed,True,master,,2024-07-11T09:47:06Z,1,cbf3d1a7710f73651a19833c65e048d6144b8dfb

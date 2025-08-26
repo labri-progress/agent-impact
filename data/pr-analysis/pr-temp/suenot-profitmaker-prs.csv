@@ -1,9 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-suenot/profitmaker,31,closed,True,feature/ccxt-server-widget-integration,,2025-07-16T13:34:20Z,1,99b7ea010b597cdaf9757a27e452fef800df1545
-suenot/profitmaker,30,closed,True,feature/ccxt-server-widget-integration,,2025-07-16T11:56:46Z,1,633f841890b41a7f8eda4b96f22805fd1eb9490b
-suenot/profitmaker,29,closed,True,docs/translate-to-english,,2025-07-12T19:51:30Z,2,e8e987fea35d4f87a4d7cccc7a454fecca39354f;3a5d860c38ecec06a051b61827825dbe2688d8c8
-suenot/profitmaker,28,closed,True,docs/translate-to-english,,2025-07-12T08:50:33Z,1,a3273ec27f5125d3f12875b0b42b656878585fc6
-suenot/profitmaker,27,closed,True,feature/ccxt-websocket-unified-utils,,2025-07-12T08:21:23Z,1,aeb618d06c49e0b01962934022287f538ac59bba
-suenot/profitmaker,26,closed,True,feature/ccxt-express-provider,,2025-07-11T11:00:17Z,1,2fa37563d96b6b66f478e0650435e294a0f5fa60
-suenot/profitmaker,23,open,False,dependabot/npm_and_yarn/packages/react-client/react-dev-utils-11.0.4,dependencies,2024-04-22T21:12:27Z,1,67021b554b1f0f215fc5f8222f56f30b70b0c72b
-suenot/profitmaker,22,open,False,dependabot/npm_and_yarn/packages/react-client/moment-2.29.4,dependencies,2024-04-22T21:12:03Z,1,59db0c693d5a30b4f7654d1f27121fc78fb178d2

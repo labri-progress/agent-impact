@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-plebbit/plebbit-js,59,closed,True,master,,2025-07-09T15:27:05Z,2,9b53f8f02d9f51bd5f630a8d14245faf0233727f;24fda1e5d6e8f36934f09ae17fcd8c67748b8a64
-plebbit/plebbit-js,35,closed,False,patch-1,,2024-01-13T23:20:24Z,1,728f87afc8a2b035f53768a6046cd8c85eb3ea36

@@ -1,9 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Cahmoraes/clean-arch-solid-ddd,8,closed,True,codex/refatorar-estrutura-interna-para-monolito-modular,codex,2025-06-15T12:47:25Z,10,3d7966f753adf1e2b0c9810b3707d5395f99b897;0f97884d84af75379525adc4578a322f50ecc76c;6cbe3ba79cc6a905ed7049044247793b3f8f26cb;91107d6d6021458f0507946a97c9c532a9a3bee3;5d4927b105ec923158a978cd31056501626f6300;16433643097258dd5fdcc0d335651abd453cee94;703c028f2d80f013161f7c255a8e119bf2e0a37e;d04c16e73c88218acf24cc20fd6cce76dcba9ce6;f887061fab3c5939b4edfd5d65e1b128fdace897;5ed59819615961212bee4216db1051d02307dd96
-Cahmoraes/clean-arch-solid-ddd,7,open,False,codex/refatorar-console.log-para-módulo-logger,codex,2025-06-07T21:41:40Z,1,4bab6da819dd4609bf9ccee3df013c2f7ae2b37c
-Cahmoraes/clean-arch-solid-ddd,6,closed,True,codex/analisar-e-atualizar-dependências-do-package.json,codex,2025-06-05T23:08:46Z,1,5b7222a9ef8d408100184715614332d2309e5757
-Cahmoraes/clean-arch-solid-ddd,5,open,False,testing-ci,,2024-11-15T12:21:08Z,1,b3004ca60d88943bd02a8e8d1b05647d4c3ad795
-Cahmoraes/clean-arch-solid-ddd,4,closed,True,test-ci-2,,2024-11-15T12:19:15Z,1,dda7810a0bef2960508280e314bfa2c8d586f062
-Cahmoraes/clean-arch-solid-ddd,3,closed,True,test-ci,,2024-11-15T12:14:48Z,1,62450924af64dabe6968a66c56dfd8ca77842ed9
-Cahmoraes/clean-arch-solid-ddd,2,closed,True,update-env,,2024-11-15T12:06:49Z,2,3d5c1872d6e0dcd6d1b7c42495754e6e8231efbd;e002ffb5df5fe8adb625d904fd2efcd25fe7514f
-Cahmoraes/clean-arch-solid-ddd,1,closed,True,ci-workflow,,2024-11-15T11:53:56Z,4,47a9ef0fe0fb2e1c4339bc18e2504b6b07af7377;4a52f9a21a53df6e524440d6f3e992ee4ee67023;c4fba9d6a0166b3279cfc326b4accda05986d302;d92e74ff219496c6b2193d143e5e1d8ae7806192

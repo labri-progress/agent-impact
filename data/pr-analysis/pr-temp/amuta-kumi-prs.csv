@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-amuta/kumi,1,closed,True,codex/fix-rubocop-issues,codex,2025-07-17T01:36:00Z,1,e582a9bf7bd6e51013203bd3d0e852e2c3c4c9e2

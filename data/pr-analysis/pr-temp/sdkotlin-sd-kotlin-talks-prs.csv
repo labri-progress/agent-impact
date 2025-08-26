@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-sdkotlin/sd-kotlin-talks,1,open,False,junie-init,,2025-06-04T04:35:18Z,2,3e5c9a5045da1e02545f776acfc155097ba1b46d;44c7bc43956de7087e6d0fd354f8c95679f8ba39

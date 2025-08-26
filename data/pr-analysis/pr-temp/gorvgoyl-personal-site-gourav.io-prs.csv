@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-gorvgoyl/personal-site-gourav.io,45,closed,True,main,,2024-09-12T12:09:37Z,1,22503a257f04c931f9b64c98306fbb7ba57ffdb6
-gorvgoyl/personal-site-gourav.io,44,closed,True,feat/throw-err-on-external-img,,2024-08-05T13:18:41Z,3,09c8907907a42fc30a93999e9599dd828bbbc9c9;8d1f57ba48167896cde12f7350f2d1fa235d6856;5076af5a600998c038fb025cacb52279375b6729

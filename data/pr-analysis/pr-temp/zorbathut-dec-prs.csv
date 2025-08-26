@@ -1,8 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-zorbathut/dec,11,closed,True,pr/remove_redundant_using,,2024-11-04T16:02:06Z,1,4f307e2f21f658b04039ebad098c5ccb4657948f
-zorbathut/dec,10,closed,True,pr/move_namespaces_outside,,2024-11-04T15:51:10Z,1,834b338d8741223846010c05719131713902d4e6
-zorbathut/dec,9,closed,False,dependabot/github_actions/dot-github/workflows/actions/download-artifact-4.1.7,dependencies,2024-09-03T22:28:26Z,1,d529860a78b42de24be76bbe39ee2853972a8c9e
-zorbathut/dec,8,closed,True,pr_genericclosure,,2024-05-30T18:45:44Z,2,3783c1b9727773737008ee26da61ac60bfeb9fd2;09441ebfd2557799491b99650fc7ca41db6fe47a
-zorbathut/dec,7,closed,True,pr_declasstag,,2024-05-30T18:20:48Z,3,d62eb778031a78fa3a9275132f6fce3d3ff48a4d;bcdda7e751113c1ad58a952e858004bcf14a5c4f;5de904af68cd0c54971923a634f2bd60fc6ee4e8
-zorbathut/dec,6,closed,True,pr_testinvatt,,2024-05-30T18:20:02Z,2,b0d154b6397d9a0128d3631b010e0427c02b4b37;bbf11da10ff0346a665e53789dece3b91b6290ce
-zorbathut/dec,5,closed,True,pr_curly,,2024-05-30T18:19:18Z,1,b0d154b6397d9a0128d3631b010e0427c02b4b37

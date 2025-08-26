@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-aaronsb/obsidian-mcp-plugin,8,closed,True,feat/advanced-file-operations,,2025-07-11T04:02:44Z,1,f19ec31d9d3e636b9d57b0a0f5daf8e97a96e351
-aaronsb/obsidian-mcp-plugin,7,closed,True,feat/file-management-operations,,2025-07-11T03:47:52Z,3,70cc9f914e2147ea24731230e405cb6e92f8e917;6b06fbad4452b5f6b004bbbe1f437e0e6fb4e9d1;0228fc56e653bf0f3343d1fe3d7fc70a3d714c05
-aaronsb/obsidian-mcp-plugin,1,closed,True,release/v0.5.3,,2025-07-04T21:28:21Z,3,ea82e855c84f68a96a3977af5d1b7ccdb065b768;4caa45526c1da695ff60001c1d7d7c46c737a72d;73a2ddc318f9acf8511949cf40516e6b36a9fd6b

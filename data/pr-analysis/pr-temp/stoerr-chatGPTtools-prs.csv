@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-stoerr/chatGPTtools,7,closed,True,feature/bookmarklet-screenshot,,2024-09-01T10:51:57Z,3,41b4a04b2563a8710088e186a7205a625aa96b90;5c1cf03ad7b5a603427586e8c350d3bf3d1af407;70a23273b9adf73bb6a618748da80466f1a0383b

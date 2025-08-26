@@ -1,6 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-dev-family/admiral,125,closed,True,menu-footer-width-bug,,2025-01-25T14:48:49Z,2,95f930a21cee53779b2074162208e30bf5ae0ad6;bab2444ce5a38195bb45039287e11933d66f666d
-dev-family/admiral,124,closed,True,localization,,2025-01-21T03:04:04Z,2,2084baef7f0198217a6e7311789ea18a73076496;662c59e7310f867e5464d70335fb2af79f4f1d43
-dev-family/admiral,122,closed,True,ADM-209,,2024-08-30T16:54:37Z,1,2515c7f82f975222644eb508d3ff5f9313c5d7bf
-dev-family/admiral,115,closed,True,ADM-188,,2024-03-25T06:37:43Z,1,aa1497d5444ff14f0ac95dbb13565895d81f9b92
-dev-family/admiral,113,closed,True,ADM-187,,2024-03-19T06:21:40Z,3,a9a193aa82ccdf937a41c9cb90e91b066d69ab35;2acf6aefb7aa7b877b9499b5f25b6c7228645780;c3b9833f091f17b0233055b256afdc50081c166c

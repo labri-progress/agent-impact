@@ -1,7 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-davland7/rplayer,38,closed,False,dependabot/npm_and_yarn/vite-6.3.4,dependencies;javascript,2025-04-30T19:18:10Z,1,1dc437c3194ac0bc3e43d665f55167d388b96d6b
-davland7/rplayer,37,closed,False,dependabot/npm_and_yarn/vite-6.2.6,dependencies;javascript,2025-04-11T15:47:11Z,1,4250fc8a5cfbd7a57b346e1654e1c0c9c6dde75e
-davland7/rplayer,36,closed,False,dependabot/npm_and_yarn/vite-5.4.6,dependencies,2024-09-18T00:18:49Z,1,07e5270a2dc7bd3c0116e59d71156589e4400ee0
-davland7/rplayer,35,closed,False,dependabot/npm_and_yarn/braces-3.0.3,dependencies,2024-06-20T01:48:43Z,1,f04a328862d4acb5ddf8eff55acf3fca4b876d52
-davland7/rplayer,34,closed,True,dependabot/npm_and_yarn/vite-5.0.13,dependencies,2024-04-03T18:16:53Z,1,c5a5453018df84974dd33c5eb46f7ce3eba8feed
-davland7/rplayer,33,closed,False,dependabot/npm_and_yarn/follow-redirects-1.15.4,dependencies,2024-01-10T18:44:37Z,1,54b00aacd7fa6bbe7fd1011200a6b4e0fe74a16f

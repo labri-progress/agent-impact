@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-zainfathoni/zainf,5,open,False,feature/reveal-js,,2025-07-31T12:27:26Z,3,6736f130ce41daf7ff8b5854b47a9bb2d096020c;d9be37eff277894d51875e63420c638224c385ea;2682fea14893e02909005d19dc017b9b5eb53c90
-zainfathoni/zainf,4,open,False,feature/slides,,2025-07-27T08:17:34Z,2,6736f130ce41daf7ff8b5854b47a9bb2d096020c;be78b7f601101ac041c522a11f5e43bf2758f1dc

@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-specfy/stack-analyser,93,closed,True,main,,2025-01-27T11:01:42Z,2,23c034b6c3483c3ec90fb3a513d7d2ad3f629b6e;0dac9f928a8a78ad530cc5e224b91b15cba00f50
-specfy/stack-analyser,89,closed,False,main,,2024-10-06T15:20:38Z,1,933a92782a3057fc2f44823e46419a07557b4141

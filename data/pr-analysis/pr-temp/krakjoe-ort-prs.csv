@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-krakjoe/ort,3,open,False,macos,,2025-07-28T08:56:19Z,1,cba988dada099b604e0905258409686f43fed1b7
-krakjoe/ort,2,closed,True,develop,,2025-07-28T08:07:11Z,1,3c92477be478440547a4b9cd562460d1ab51b325
-krakjoe/ort,1,closed,True,dead-code,,2025-07-21T16:38:15Z,1,088e7e8479b546534f6a718b61674ecc5860f68b

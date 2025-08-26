@@ -1,8 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Heunsig/beanheads-vue,7,closed,True,core,,2024-12-04T13:57:21Z,1,028e4c381da9c48fcc0f7afe723fecbd48b821ad
-Heunsig/beanheads-vue,6,closed,True,core,,2024-12-04T13:48:44Z,4,0b55090d20eca5145ff048bb823dbc405f0305da;0b865a39ee2e95add79da58a86952c026066eed6;683f1787be68a3154e969879b1879f5dc3c0861a;ea455dad07be2e7d26eb97a1cc35aa852f012426
-Heunsig/beanheads-vue,5,closed,True,core,,2024-12-03T14:45:24Z,1,d2f6ef4e04f050d6aeb7901a00e7825a46545919
-Heunsig/beanheads-vue,4,closed,True,core,,2024-12-03T14:20:13Z,1,b41c08791f3b468009e4481e90997a283d1a7b93
-Heunsig/beanheads-vue,3,closed,True,core,,2024-12-03T13:58:22Z,1,35f262af65c6a4b7581e31cb8062c942a8a1cfcb
-Heunsig/beanheads-vue,2,closed,True,core,,2024-12-03T13:55:33Z,1,133aa6a39a67335b96335b7d33bc886ff4a1e6ca
-Heunsig/beanheads-vue,1,closed,True,core,,2024-12-03T13:44:59Z,6,30183260792a0e40e3d712a0338558c483863aa7;b76acbe78354e9add17988fc7dac1cce8cf1fed0;afb1341872c6dc0ec9e540a5239c8afcfbfc25f4;baf9619ba72e51424bdef5a84851cc685a0ae0fc;699b05af563fe1173e145386b25ef201360e0f37;daf18b555cb03b57616c41272efe26de6fcb3ae7

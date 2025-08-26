@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Jannchie/codetime-web-v3,18,closed,True,patch-1,,2025-01-14T09:08:06Z,1,59678edc7d8bbb0a55d64e5e566c561499ae4c7c
-Jannchie/codetime-web-v3,14,closed,True,feat/new-ui,,2024-10-20T06:49:03Z,6,afeadf97b209a381a6a57c42c95b6ad74b8a479b;809188c8e6e52f92d824190ad3a7ec4a0772f169;ef0519466dcbf130cd4248f55ec848790d313a53;cd58e8107928df64ad758e76927dcd9bd2b762de;a5af15dc2336381c7e29b3e7521047aba494696b;56192122797c6727170d2a19e4b868188ef80393
-Jannchie/codetime-web-v3,5,closed,True,main,,2024-04-06T08:40:08Z,3,e7aac9d86d53c302f9e01e76bbd9f3680bd025fa;6948e0726086c7cd0c0b3d009107435f1897b89b;433c42997fe8d51f1573ef229e44f810fb5c8b62

@@ -1,7 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Alpa8820/adk-ts,6,closed,True,pair-feature,,2025-07-22T02:19:04Z,1,2e5420b68fdb79eea84cd2b5dde181e2738f9730
-Alpa8820/adk-ts,5,closed,True,feature/content-form1,,2025-07-21T12:13:34Z,1,0322b26a4c15ec01c60083830839bf6f70740364
-Alpa8820/adk-ts,4,closed,False,pair-feature,,2025-07-21T12:06:17Z,1,2e5420b68fdb79eea84cd2b5dde181e2738f9730
-Alpa8820/adk-ts,3,closed,True,pair-feature,,2025-07-21T10:25:37Z,1,ec0ab29994359b4cfa6a3588505027d2b02b7009
-Alpa8820/adk-ts,2,closed,True,feature/content-form1,,2025-07-21T09:08:46Z,1,8f6803364200a0aa054b7e5f25d499645e557242
-Alpa8820/adk-ts,1,closed,True,feature/contact-form,,2025-07-21T08:54:22Z,1,5a2bff6bab69065b7fff7bd5145fc3a7493f5b12

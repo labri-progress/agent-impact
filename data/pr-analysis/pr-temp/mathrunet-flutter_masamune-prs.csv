@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-mathrunet/flutter_masamune,13,closed,True,feature/update_firebase_packages,,2024-09-22T03:07:05Z,2,99f0eb6cb7b60929b2d3d3d5c97b8d4a87fb69eb;778be9c34cd68da5a36b4171487799365d0da222
-mathrunet/flutter_masamune,12,closed,True,fix/router-import-index,,2024-06-05T05:11:19Z,4,b3a63f35b97c9f973f5fa5eac551ac63fc280493;6aa8938d60a48743a670cfd95763131638314ece;ea559233593d7053effcfc4c86ceb94fcc8634b2;92bc3160ff61d73219af370cc76e188fcc44421e

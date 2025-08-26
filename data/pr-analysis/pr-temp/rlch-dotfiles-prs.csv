@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-rlch/dotfiles,6,closed,True,laptop,,2025-02-13T03:03:41Z,6,22ba6884f713cffe4d5ed5c6243896eb8a8c1672;075cf7474b369279cc5330efdca3702601f31525;1c6eb2edd5bc318b4145d79760281b2f1467608e;33c3aec52d3c532772c317830242b52f660c6a06;54687a2bb3e06c78e2bf74846e713b033d39a353;5fa7d422e68a350addefc693c6784c5f2d7c6203

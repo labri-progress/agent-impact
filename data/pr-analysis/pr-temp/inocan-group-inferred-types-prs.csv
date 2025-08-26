@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-inocan-group/inferred-types,3,closed,True,feature/type-perf-testing,,2024-01-18T17:00:03Z,2,41d46e07409ad6ba534179c6a609fba4d878ca0e;19a231cd92efeec71a6937215a129b40455d7f09
-inocan-group/inferred-types,2,closed,True,feature/cjs-export,,2024-01-17T22:47:55Z,1,ef7132c86335d9733b7c37f405c3b4d6334a99f0

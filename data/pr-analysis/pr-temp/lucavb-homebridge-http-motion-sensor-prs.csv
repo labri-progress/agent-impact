@@ -1,5 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-lucavb/homebridge-http-motion-sensor,26,open,False,renovate/typescript-5.x,dependencies;security-update;automerge:minor,2025-08-02T18:50:09Z,1,e9bb6d869ce3e507b166930f410f6742ebd0258b
-lucavb/homebridge-http-motion-sensor,25,open,False,renovate/zod-4.x,dependencies;manual-review:major;security-update,2025-07-11T21:41:53Z,1,6551c15ede576863dd126d2bf0211d6a2c4c1a52
-lucavb/homebridge-http-motion-sensor,24,closed,True,renovate/conventional-changelog-conventionalcommits-9.x,dependencies;manual-review:major;security-update,2025-06-12T08:15:09Z,1,c94eff3a2abd35a906d9c830838e5aaa47ee0953
-lucavb/homebridge-http-motion-sensor,22,closed,False,renovate/configure,,2025-06-11T15:02:29Z,1,db138d104ec99eebd8f75fe3cfcfe5feb4eaa849
