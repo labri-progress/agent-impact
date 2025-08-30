@@ -1,0 +1,9 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+jemris/jemris,main,"mavel101, <marten.veldmann@hhu.de>","mavel101, <marten.veldmann@hhu.de>",,c99dc3a8ea20f9ba9116162503089ceb2422ac15,https://github.com/jemris/jemris/commit/c99dc3a8ea20f9ba9116162503089ceb2422ac15,2024-11-27,1,14,7,7
+jemris/jemris,main,"WSH, <>","WSH, <>",,b99894b272a6e212069254c6169e9980904c92b4,https://github.com/jemris/jemris/commit/b99894b272a6e212069254c6169e9980904c92b4,2024-12-06,2,50,44,6
+jemris/jemris,main,"WSH, <>","WSH, <>",,a955c08d12e6380d9172cf56a0da4c500eb830f0,https://github.com/jemris/jemris/commit/a955c08d12e6380d9172cf56a0da4c500eb830f0,2024-12-06,3,44,29,15
+jemris/jemris,main,"stoeckert, <tony.stoecker@dzne.de>","stoeckert, <tony.stoecker@dzne.de>",,63af7fef898d15d55fb502047ce67eac2c11eb9b,https://github.com/jemris/jemris/commit/63af7fef898d15d55fb502047ce67eac2c11eb9b,2025-01-02,1,2,1,1
+jemris/jemris,main,"stoeckert, <tony.stoecker@dzne.de>","stoeckert, <tony.stoecker@dzne.de>",,3a4eeae9323020ca52efecde4fc25082b98f48ce,https://github.com/jemris/jemris/commit/3a4eeae9323020ca52efecde4fc25082b98f48ce,2025-01-03,176,382,194,188
+jemris/jemris,main,"Marten Veldmann, <marten.veldmann@dzne.de>","Marten Veldmann, <marten.veldmann@dzne.de>",,b61371dd897c94ce94e6d015f8cfb40dfb07bfb7,https://github.com/jemris/jemris/commit/b61371dd897c94ce94e6d015f8cfb40dfb07bfb7,2025-06-23,2,4,2,2
+jemris/jemris,main,"Marten Veldmann, <marten.veldmann@dzne.de>","Marten Veldmann, <marten.veldmann@dzne.de>",,1388478090a02e11b6824c04075f9754e96b9ccf,https://github.com/jemris/jemris/commit/1388478090a02e11b6824c04075f9754e96b9ccf,2025-06-23,1,6,3,3
+jemris/jemris,main,"Marten Veldmann, <marten.veldmann@dzne.de>","Marten Veldmann, <marten.veldmann@dzne.de>",,b0b3084267c41df80e4799beb7378060a0b8f60d,https://github.com/jemris/jemris/commit/b0b3084267c41df80e4799beb7378060a0b8f60d,2025-06-23,7,1362,685,677

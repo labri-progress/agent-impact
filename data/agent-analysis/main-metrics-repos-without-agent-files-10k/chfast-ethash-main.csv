@@ -1,0 +1,6 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+chfast/ethash,main,"Paweł Bylica, <pawel@ethereum.org>","GitHub, <noreply@github.com>",,efa8229838a4fceba10fdac071ea969e2fd99198,https://github.com/chfast/ethash/commit/efa8229838a4fceba10fdac071ea969e2fd99198,2025-02-13,1,21,12,9
+chfast/ethash,main,"Paweł Bylica, <pawel@ethereum.org>","GitHub, <noreply@github.com>","Sam Wilson, <sam@binarycake.ca>",cdb3c726caf63bedacb48773db500d36a9048531,https://github.com/chfast/ethash/commit/cdb3c726caf63bedacb48773db500d36a9048531,2025-02-13,5,64,26,38
+chfast/ethash,main,"Paweł Bylica, <pawel@ethereum.org>","Paweł Bylica, <pawel@ethereum.org>",,83bd5ad51acf7d7fdba215347cc805d51a194d2b,https://github.com/chfast/ethash/commit/83bd5ad51acf7d7fdba215347cc805d51a194d2b,2025-02-13,5,15,11,4
+chfast/ethash,main,"Paweł Bylica, <pawel@ethereum.org>","Paweł Bylica, <pawel@ethereum.org>",,7cac30383ca0439ba0cd19d91b1b05241eac610b,https://github.com/chfast/ethash/commit/7cac30383ca0439ba0cd19d91b1b05241eac610b,2025-02-14,1,1,1,0
+chfast/ethash,main,"Benjamin Loison, <12752145+Benjamin-Loison@users.noreply.github.com>","GitHub, <noreply@github.com>",,17e80309ceb592b9b5175b831549a1cc160d1a08,https://github.com/chfast/ethash/commit/17e80309ceb592b9b5175b831549a1cc160d1a08,2025-06-08,1,3,1,2

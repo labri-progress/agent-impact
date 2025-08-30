@@ -1,0 +1,3 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+lu-cs-sde/metadl,main,"Alexandru Dura, <alexandru.dura@cs.lth.se>","Alexandru Dura, <alexandru.dura@cs.lth.se>",,35dba494b681d246447835e8b5ff0f123a2377c7,https://github.com/lu-cs-sde/metadl/commit/35dba494b681d246447835e8b5ff0f123a2377c7,2025-01-14,1,2,1,1
+lu-cs-sde/metadl,main,"Alexandru Dura, <alexandru.dura@cs.lth.se>","Alexandru Dura, <alexandru.dura@cs.lth.se>",,aa7f4c5ebc7943a9d44f2abd9a966b90e897382b,https://github.com/lu-cs-sde/metadl/commit/aa7f4c5ebc7943a9d44f2abd9a966b90e897382b,2025-06-27,1,9,3,6

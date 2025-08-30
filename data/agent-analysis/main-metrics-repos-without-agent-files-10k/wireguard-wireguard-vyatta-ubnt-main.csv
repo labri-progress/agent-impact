@@ -1,0 +1,4 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+wireguard/wireguard-vyatta-ubnt,main,"Pascal Vorwerk, <info@fossores.de>","Pascal Vorwerk, <info@fossores.de>",,cd14e9926784b481841b885c3d6a5eb8328f5e0b,https://github.com/wireguard/wireguard-vyatta-ubnt/commit/cd14e9926784b481841b885c3d6a5eb8328f5e0b,2025-07-08,1,2,1,1
+wireguard/wireguard-vyatta-ubnt,main,"Pascal Vorwerk, <info@fossores.de>","Pascal Vorwerk, <info@fossores.de>",,5257af86fc18b1ee5c78d366e2136cb442508357,https://github.com/wireguard/wireguard-vyatta-ubnt/commit/5257af86fc18b1ee5c78d366e2136cb442508357,2025-07-08,2,22,11,11
+wireguard/wireguard-vyatta-ubnt,main,"Pascal Vorwerk, <info@fossores.de>","Pascal Vorwerk, <info@fossores.de>",,9c04fa37fc190a77f70f64b49970d8d0f23a2523,https://github.com/wireguard/wireguard-vyatta-ubnt/commit/9c04fa37fc190a77f70f64b49970d8d0f23a2523,2025-07-08,1,34,17,17

@@ -1,0 +1,6 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+openwrt/uhttpd,main,"Jo-Philipp Wich, <jo@mein.io>","Jo-Philipp Wich, <jo@mein.io>",,b3e3c05d6781caa5db54fc9913772ddc1af2e045,https://github.com/openwrt/uhttpd/commit/b3e3c05d6781caa5db54fc9913772ddc1af2e045,2024-01-23,2,8,3,5
+openwrt/uhttpd,main,"Jo-Philipp Wich, <jo@mein.io>","Jo-Philipp Wich, <jo@mein.io>",,fad0d05da757dcd73abc2beb02ce4e4edf83ac3d,https://github.com/openwrt/uhttpd/commit/fad0d05da757dcd73abc2beb02ce4e4edf83ac3d,2025-04-05,1,4,4,0
+openwrt/uhttpd,main,"Jo-Philipp Wich, <jo@mein.io>","Jo-Philipp Wich, <jo@mein.io>",,3d6f01b9d01a6ffa9e73705112cd51bfd98ec2fc,https://github.com/openwrt/uhttpd/commit/3d6f01b9d01a6ffa9e73705112cd51bfd98ec2fc,2025-04-05,1,16,10,6
+openwrt/uhttpd,main,"Jo-Philipp Wich, <jo@mein.io>","Jo-Philipp Wich, <jo@mein.io>",,c7294e7037a9e6f8fb4b9084d31cb8e98bd7b5f9,https://github.com/openwrt/uhttpd/commit/c7294e7037a9e6f8fb4b9084d31cb8e98bd7b5f9,2025-04-06,1,36,36,0
+openwrt/uhttpd,main,"Hauke Mehrtens, <hauke@hauke-m.de>","Hauke Mehrtens, <hauke@hauke-m.de>",,7e64e8bad2415cec0a6d9770ec379db54273c7a7,https://github.com/openwrt/uhttpd/commit/7e64e8bad2415cec0a6d9770ec379db54273c7a7,2025-07-06,1,6,4,2

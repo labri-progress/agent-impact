@@ -1,0 +1,5 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+vitaldb/examples,main,"VitalDB, <lucid80@gmail.com>","VitalDB, <lucid80@gmail.com>",,745b669c1dae09e4e3ba4615e6bc212f8c5cc23f,https://github.com/vitaldb/examples/commit/745b669c1dae09e4e3ba4615e6bc212f8c5cc23f,2024-01-03,1,1457,1290,167
+vitaldb/examples,main,"VitalDB, <lucid80@gmail.com>","VitalDB, <lucid80@gmail.com>",,c614fc8421f2d7d1bb420e039d4c806e95ee6273,https://github.com/vitaldb/examples/commit/c614fc8421f2d7d1bb420e039d4c806e95ee6273,2024-12-31,1,2593,1797,796
+vitaldb/examples,main,"VitalDB, <lucid80@gmail.com>","VitalDB, <lucid80@gmail.com>",,3a95761921b62225609aeb3d14140b1db3252136,https://github.com/vitaldb/examples/commit/3a95761921b62225609aeb3d14140b1db3252136,2025-02-21,1,898,898,0
+vitaldb/examples,main,"ellieshin12, <ellieshin1212@gmail.com>","GitHub, <noreply@github.com>",,c3de657f26a78febf8b7127a3c12ded71ba3894e,https://github.com/vitaldb/examples/commit/c3de657f26a78febf8b7127a3c12ded71ba3894e,2025-07-03,29,26428,26428,0

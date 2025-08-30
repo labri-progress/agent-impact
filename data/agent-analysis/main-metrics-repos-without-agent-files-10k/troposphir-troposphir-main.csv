@@ -1,0 +1,4 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+troposphir/troposphir,main,"Leonardo Giovanni Scur, <me@kroltan.com>","GitHub, <noreply@github.com>",,9eb23f4367a37266e27b6cc9367a9c6985318605,https://github.com/troposphir/troposphir/commit/9eb23f4367a37266e27b6cc9367a9c6985318605,2024-10-14,1,56,28,28
+troposphir/troposphir,main,"Leonardo Giovanni Scur, <me@kroltan.com>","GitHub, <noreply@github.com>",,6f02059c16b44abfe15cf87f1a08cdf0b4138371,https://github.com/troposphir/troposphir/commit/6f02059c16b44abfe15cf87f1a08cdf0b4138371,2024-10-14,1,36,18,18
+troposphir/troposphir,main,"Leonardo Giovanni Scur, <me@kroltan.com>","Leonardo Giovanni Scur, <me@kroltan.com>",,5c58fa08b708b384d4b97a9396a3a0dad1dbab33,https://github.com/troposphir/troposphir/commit/5c58fa08b708b384d4b97a9396a3a0dad1dbab33,2025-06-28,3,49,23,26

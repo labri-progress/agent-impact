@@ -1,0 +1,2 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+mozilla/deepspeech,main,"lissyx, <1645737+lissyx@users.noreply.github.com>","GitHub, <noreply@github.com>",,6913ae817bc09159c64def7f130708682c197ba3,https://github.com/mozilla/deepspeech/commit/6913ae817bc09159c64def7f130708682c197ba3,2025-06-19,1,6,5,1

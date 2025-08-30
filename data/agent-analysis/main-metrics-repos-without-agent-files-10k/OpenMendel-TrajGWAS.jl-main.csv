@@ -1,0 +1,4 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+OpenMendel/TrajGWAS.jl,main,"Seyoon Ko, <kos@ucla.edu>","GitHub, <noreply@github.com>",,44d88d51d0081e07331bd3c998ec122428ff0bb1,https://github.com/OpenMendel/TrajGWAS.jl/commit/44d88d51d0081e07331bd3c998ec122428ff0bb1,2024-03-27,1,2,0,2
+OpenMendel/TrajGWAS.jl,main,"Seyoon Ko, <y3kkoseyoon@gmail.com>","Seyoon Ko, <y3kkoseyoon@gmail.com>",,e6c7ab4b76033e56bfb4ba394cd32d6771030aee,https://github.com/OpenMendel/TrajGWAS.jl/commit/e6c7ab4b76033e56bfb4ba394cd32d6771030aee,2025-06-05,1,6,3,3
+OpenMendel/TrajGWAS.jl,main,"Seyoon Ko, <kos@ucla.edu>","GitHub, <noreply@github.com>",,3e18e44c6c866f1e48143500d8060918895fe707,https://github.com/OpenMendel/TrajGWAS.jl/commit/3e18e44c6c866f1e48143500d8060918895fe707,2025-06-05,1,2,1,1

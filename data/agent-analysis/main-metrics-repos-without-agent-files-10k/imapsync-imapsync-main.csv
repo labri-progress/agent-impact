@@ -1,0 +1,4 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+imapsync/imapsync,main,"Martin Mlynář, <nexus@smoula.net>","GitHub, <noreply@github.com>",,9fc8afcae5ab693b88b0931d07a1db9678bf09f8,https://github.com/imapsync/imapsync/commit/9fc8afcae5ab693b88b0931d07a1db9678bf09f8,2024-03-16,1,1,1,0
+imapsync/imapsync,main,"myvesta, <38690722+myvesta@users.noreply.github.com>","GitHub, <noreply@github.com>",,5b92e1d908aade1e165ffc23ea652f0deddad9e3,https://github.com/imapsync/imapsync/commit/5b92e1d908aade1e165ffc23ea652f0deddad9e3,2025-01-20,1,8,7,1
+imapsync/imapsync,main,"Pradeep Katiyar, <161019131+pradeepkatiyar007@users.noreply.github.com>","GitHub, <noreply@github.com>",,0da5cfa4fb80b6b9dd17013823009d7c41341914,https://github.com/imapsync/imapsync/commit/0da5cfa4fb80b6b9dd17013823009d7c41341914,2025-07-17,1,1,1,0

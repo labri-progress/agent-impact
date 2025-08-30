@@ -1,0 +1,4 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+all4gis/qgisfmv,main,"FranRaga, <Francisco.Raga.Lopez@ext.esa.int>","FranRaga, <Francisco.Raga.Lopez@ext.esa.int>",,5048fb450bd7805d21b687ace4396490cc81b4bd,https://github.com/all4gis/qgisfmv/commit/5048fb450bd7805d21b687ace4396490cc81b4bd,2024-03-26,1,124,62,62
+all4gis/qgisfmv,main,"FranRaga, <Francisco.Raga.Lopez@ext.esa.int>","FranRaga, <Francisco.Raga.Lopez@ext.esa.int>",,48799868e59fe689fdd043ee78ad1bf2c0525bc8,https://github.com/all4gis/qgisfmv/commit/48799868e59fe689fdd043ee78ad1bf2c0525bc8,2024-03-26,1,4,2,2
+all4gis/qgisfmv,main,"Andrea Giudiceandrea, <andreaerdna@libero.it>","GitHub, <noreply@github.com>",,245866c276778d99a967d72d4e1eb4568a8918db,https://github.com/all4gis/qgisfmv/commit/245866c276778d99a967d72d4e1eb4568a8918db,2025-06-30,1,2,1,1

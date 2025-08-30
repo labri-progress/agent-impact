@@ -1,0 +1,5 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+haskell-opengl/GLUT,main,"Andreas Abel, <andreas.abel@ifi.lmu.de>","Andreas Abel, <andreas.abel@ifi.lmu.de>",,7a75a8095c3d7e3bd8532b57cf036784a2053dbe,https://github.com/haskell-opengl/GLUT/commit/7a75a8095c3d7e3bd8532b57cf036784a2053dbe,2024-01-08,1,8,4,4
+haskell-opengl/GLUT,main,"Andreas Abel, <andreas.abel@ifi.lmu.de>","Andreas Abel, <andreas.abel@ifi.lmu.de>",,f48aada1bb6e7828e256c41bcc154a11fef03757,https://github.com/haskell-opengl/GLUT/commit/f48aada1bb6e7828e256c41bcc154a11fef03757,2024-01-08,3,271,259,12
+haskell-opengl/GLUT,main,"Andreas Abel, <andreas.abel@ifi.lmu.de>","Andreas Abel, <andreas.abel@ifi.lmu.de>",,d2abf1965734a6e68b599a47ec5fd80b4e1c0387,https://github.com/haskell-opengl/GLUT/commit/d2abf1965734a6e68b599a47ec5fd80b4e1c0387,2024-07-06,2,39,22,17
+haskell-opengl/GLUT,main,"Andreas Abel, <andreas.abel@ifi.lmu.de>","Andreas Abel, <andreas.abel@ifi.lmu.de>",,cfedd90ca160713dce7580f52ff5bf29548dbfb5,https://github.com/haskell-opengl/GLUT/commit/cfedd90ca160713dce7580f52ff5bf29548dbfb5,2025-07-24,2,72,42,30
