@@ -1,0 +1,3 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+trustedsec/SysmonCommunityGuide,main,"ilan-kogan, <ilankog@gmail.com>","GitHub, <noreply@github.com>",,8e102ebad02fa6ac0817e20ee22120447fbfb1d9,https://github.com/trustedsec/SysmonCommunityGuide/commit/8e102ebad02fa6ac0817e20ee22120447fbfb1d9,2024-05-21,1,2,1,1
+trustedsec/SysmonCommunityGuide,main,"Carlos Perez, <carlos_perez@darkoperator.com>","Carlos Perez, <carlos_perez@darkoperator.com>",,3ec3fbead06525e404be031500c0d1e98f0bc29b,https://github.com/trustedsec/SysmonCommunityGuide/commit/3ec3fbead06525e404be031500c0d1e98f0bc29b,2025-07-01,11,1792,1781,11

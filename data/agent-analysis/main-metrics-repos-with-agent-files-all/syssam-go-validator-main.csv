@@ -1,0 +1,5 @@
+owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
+syssam/go-validator,main,"s.y.s, <s.y.s.sam.sys@gmail.com>","s.y.s, <s.y.s.sam.sys@gmail.com>",,2aa94271b52a034dd1e4d8e74d5dfb8428427900,https://github.com/syssam/go-validator/commit/2aa94271b52a034dd1e4d8e74d5dfb8428427900,2025-06-29,19,2709,2267,442
+syssam/go-validator,main,"s.y.s, <s.y.s.sam.sys@gmail.com>","s.y.s, <s.y.s.sam.sys@gmail.com>",,1c6c084804eb4858e322c0f177dadad66ac3fb18,https://github.com/syssam/go-validator/commit/1c6c084804eb4858e322c0f177dadad66ac3fb18,2025-06-30,24,4008,3543,465
+syssam/go-validator,main,"s.y.s, <s.y.s.sam.sys@gmail.com>","s.y.s, <s.y.s.sam.sys@gmail.com>",,903c672ea2db05ba97804d9d54387283e0c57265,https://github.com/syssam/go-validator/commit/903c672ea2db05ba97804d9d54387283e0c57265,2025-06-30,6,33,18,15
+syssam/go-validator,main,"s.y.s, <s.y.s.sam.sys@gmail.com>","s.y.s, <s.y.s.sam.sys@gmail.com>",,d1957f3e786002b57af64a52a23db806cfaf3247,https://github.com/syssam/go-validator/commit/d1957f3e786002b57af64a52a23db806cfaf3247,2025-06-30,3,20,11,9
