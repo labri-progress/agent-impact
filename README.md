@@ -15,7 +15,7 @@ Empirical study on the adoption and usage of software engineering agents in Gith
 python run.py ../data/claude-test.csv ../data/claude-test.csv git-test
 ```
 - the first argument is the list of projects to analyze; the second is the list of projects to sample; the third is the name of the directory in ../temp
-- to run on all the data, run (overnight, maybe start early :-) ):
+- to run on all the data, run (overnight, maybe start early, and you'll need ~300 GBs :-) ):
 ```
 python run.py ../data/projects-29-08.csv ../data/non_adopters_10k <dir_name>
 ```
