@@ -10,12 +10,12 @@ Empirical study on the adoption and usage of software engineering agents in Gith
 ## How to run the data gathering
 
 - add one or more github tokens in config/tokens.ini, following config/tokens.ini.template
-- in the code directory, run the following for a small test (20 projects)
+- in the code directory, run the following for a small test (20 projects, a couple of minutes)
 ```
 python run.py ../data/claude-test.csv ../data/claude-test.csv git-test
 ```
 - the first argument is the list of projects to analyze; the second is the list of projects to sample; the third is the name of the directory in ../temp
-- to run on all the data, run:
+- to run on all the data, run (overnight, maybe start early :-) ):
 ```
 python run.py ../data/projects-29-08.csv ../data/non_adopters_10k <dir_name>
 ```
