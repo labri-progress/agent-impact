@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""
+1. Generates file lists for GitHub repositories from a CSV file.
+
+This script uses an "API-first, clone-as-fallback" strategy:
+    1. It first attempts to get the file list using the GitHub API, which is very fast.
+    2. If the API fails because the repository is too large, it automatically
+   falls back to performing a temporary shallow clone to generate the file list.
+
+2. This script analyzes repository file lists to detect which development tools
+are used, based on configuration files.
+
+3. Extracts file-level adoption metadata from partial Git clones.
+
+This script processes a directory of repositories cloned with --no-checkout.
+For each repository, it identifies files matching given regex patterns and
+extracts metadata for each file, such as its creation date and number of
+modifications.
+"""
+from pathlib import Path
+import re
+from datetime import datetime, timezone
+from dataclasses import dataclass
+
+
+from utils import logging
+from heuristics import path_matches
+from utils.repository import GitRepository
+from utils.github import GITHUB_API, RepositoryTooLargeError, parse_github_url
+from utils import cloning
+
+
+def write_file_list(output_path: Path, file_list: list[str]) -> None:
+    """Writes the list of files to a text file."""
+    try:
+        with open(output_path, 'w', encoding='utf-8') as f:
+            _ = f.write('\n'.join(file_list))
+    except IOError as e:
+        logging.error(f"Error writing file list for {output_path}: {e}")
+        raise RuntimeError("error writing file list")
+
+def get_file_list(repo_url: str) -> list[str]:
+    """
+    Worker function to get a file list for a single repository.
+    Implements the API-first, clone-as-fallback strategy.
+    """
+
+    owner, repo = parse_github_url(repo_url)
+    logging.info("querying API for file list")
+
+    if not owner or not repo:
+        raise RuntimeError(f"Invalid GitHub URL: {repo_url}")
+
+    try:
+        # 1. Attempt to get file list via API
+        file_list = GITHUB_API.get_file_list_by_api(owner, repo)
+        logging.info(f"✅ Successfully retrieved file list for {owner}/{repo} via API.")
+
+    except RepositoryTooLargeError as e:
+        # 2. If repo is too large, fall back to shallow clone
+        logging.info(f"⚠️  {e}. Falling back to shallow clone...")
+        file_list = cloning.get_file_list_by_clone(repo_url)
+
+        if not file_list:
+            logging.error("shallow clone also failed")
+            raise RuntimeError("shallow clone failed")
+
+    except TimeoutError:
+        logging.error(f"❌ Timeout processing {owner}/{repo}")
+        raise RuntimeError("Timeout processing file list")
+
+    except Exception as e:
+        logging.error(f"❌ Failed to get file list for {owner}/{repo}: {e}")
+        raise RuntimeError("failed to get file list")
+
+    return file_list
+
+
+
+@dataclass
+class ToolResult:
+    tool: str
+    file_path: str
+
+
+def find_repo_tools(file_list: list[str]) -> list[ToolResult]:
+    logging.info("starting tool search")
+    matched_files: list[ToolResult] = []
+
+    for file_path in file_list:
+        file_path = file_path.strip()
+        if not file_path:
+            continue
+        toolname = path_matches(file_path)
+        if toolname:
+            matched_files.append(ToolResult(toolname,file_path))
+
+    tools: set[str] = set()
+    for tr in matched_files:
+        tools.add(tr.tool)
+    logging.info(f"found {len(matched_files)} matches for {len(tools)} tools")
+    return matched_files
+
+def encode_path(path: str) -> str:
+    """
+    Make a file-system-safe encoding of a relative path.
+    Example: "src/foo/bar.txt" -> "src_foo_bar.txt"
+    """
+    return re.sub(r'[^A-Za-z0-9._-]', '_', path)
+
+@dataclass
+class ToolMetrics:
+    tool: str
+    file_path: str
+    added_timestamp: datetime
+    lines: int
+    modifications: int
+
+def tool_file_stats(repo: GitRepository, matches: list[ToolResult], tool_output_dir: Path) -> list[ToolMetrics]:
+    """
+    Worker function to process a single repository and return its metadata.
+    """
+
+    logging.info("getting file stats")
+    try:
+        repo.populate_index()
+
+        matched_files = [m.file_path for m in matches]
+        all_file_history_metrics: dict[str, dict[str, int]] = repo.get_file_history_metrics(file_paths=matched_files)
+
+        file_metrics: list[ToolMetrics] = []
+
+        for m in matches:
+            file_content = repo.get_file_content_from_blob(m.file_path)
+            file_history = all_file_history_metrics.get(m.file_path)
+            n_lines = len(file_content.splitlines())
+            added_ts = file_history.get('added_timestamp', 0)
+            n_mods = file_history.get('modifications', 0)
+
+            dest_file = tool_output_dir / f"{m.tool}_{encode_path(m.file_path)}"
+            with open(dest_file, 'w', encoding='utf-8') as f_out:
+                _ = f_out.write(file_content)
+
+            metrics = ToolMetrics(m.tool,str(dest_file), datetime.fromtimestamp(added_ts, tz=timezone.utc), n_lines, n_mods )
+            file_metrics.append(metrics)
+
+        return file_metrics
+
+    except Exception as e:
+        logging.error(f"getting file stats failed: {e}")
+        raise e

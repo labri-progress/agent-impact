@@ -1,9 +1,0 @@
-pandas
-numpy
-GitPython
-requests
-tqdm
-pytz
-scipy
-statsmodels
-PyYAML

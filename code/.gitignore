@@ -1,9 +1,0 @@
-# Ignore the local tokens configuration file
-config/tokens.ini
-
-# Pycache files
-# Ignore Python bytecode
-__pycache__/
-*.py[cod]
-# Cached build files
-*.egg-info/

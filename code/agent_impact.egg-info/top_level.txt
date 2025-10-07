@@ -1,5 +1,0 @@
-adoption
-aie
-productivity
-quality
-tests

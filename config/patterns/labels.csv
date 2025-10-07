@@ -1,0 +1,4 @@
+pattern,type,subtype
+ai-generated,AI-PR,generic
+codex,AI-PR,Codex
+open-swe,AI-PR,langchain open swe

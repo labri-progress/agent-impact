@@ -1,0 +1,20 @@
+pattern,type,subtype
+codex/,AI-PR,Codex
+copilot/,AI-PR,Copilot
+jetbrains_junie,AI-PR,Junie
+cursor/,AI-PR,Cursor
+openhands/,AI-PR,OpenHands
+devin/,AI-PR,Devin
+gru/,AI-PR,Gru
+claudecode/,AI-PR,Claude Code
+claudecode/,AI-PR,Claude Code
+claude/,AI-PR,Claude Code
+opencode/,AI-PR,opencode
+jules/,AI-PR,Jules
+sweep/,AI-PR,sweep
+coderabbit/,AI-PR,coderabbit
+sourcery-ai/,AI-PR,sourcery
+windsurf-bot/,AI-PR,windsurf
+ccdx/,AI-PR,Codex
+open-swe/,AI-PR,Langchain open swe
+codegen-bot/,AI-PR,codegen
