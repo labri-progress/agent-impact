@@ -45,7 +45,7 @@ def _prepare_and_filter_data(
     columns_to_process = metrics + ([target] if target else [])
     for col in columns_to_process:
         if df[col].dtype == 'bool' or col == target:
-             df[col] = df[col].astype(bool)
+            df[col] = df[col].astype(bool)
         else:
             df[col] = pd.to_numeric(df[col], errors='coerce')
 
@@ -196,7 +196,7 @@ def plot_adoption_heatmap(pivot_adoption, pivot_count, x_range_labels, y_range_l
     Creates a clean heatmap of tool adoption rate from pre-computed data.
     """
     fig, ax = plt.subplots(figsize=figsize)
-    sns.heatmap(pivot_adoption, annot=pivot_count, fmt='d', cmap=cmap, cbar_kws={'label': 'Tool Adoption Rate', 'shrink': 0.8}, square=True, ax=ax, annot_kws={"size": 9, "color": "white", "fontweight": "bold"})
+    sns.heatmap(pivot_adoption, annot=pivot_count, fmt='f', cmap=cmap, cbar_kws={'label': 'Tool Adoption Rate', 'shrink': 0.8}, square=True, ax=ax, annot_kws={"size": 9, "color": "white", "fontweight": "bold"})
     ax.set_xticks(np.arange(len(x_range_labels)) + 0.5)
     ax.set_yticks(np.arange(len(y_range_labels)) + 0.5)
     ax.set_xticklabels(x_range_labels, rotation=45, ha='right', fontsize=9)
