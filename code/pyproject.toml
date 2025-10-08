@@ -8,5 +8,6 @@ dependencies = [
     "seaborn>=0.13.2",
     "requests",
     "pyyaml",
-    "tqdm"
+    "tqdm",
+    "upsetplot"
 ]
