@@ -62,3 +62,15 @@ python reports/viz_ratio.py ../temp/<dir_name>/analyzis_report_<N>.csv
 python reports/timeline.py ../temp/<dir_name>
 ```
 - this shows how to get data from all the project subdirectories in a single dataframe for analysis
+
+- for the velocity report:
+
+```
+python reports/velocity.py ../temp/<dir_name>
+```
+
+- for the sankey/adoption evolution report:
+
+```
+python reports/sankey.py ../temp/<dir_name>
+```
