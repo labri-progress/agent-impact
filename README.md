@@ -7,6 +7,16 @@ Empirical study on the adoption and usage of software engineering agents in Gith
 - legacy contains old visualization scripts, possibly some things to reuse
 - a temp directory is generated with all the data generated
 
+## Dependencies
+
+(PyPI / pip package names)
+
+- pandas
+- pyyaml
+- requests
+- seaborn
+- tqdm
+
 ## How to run the data gathering
 
 - add one or more github tokens in config/tokens.ini, following config/tokens.ini.template
@@ -17,7 +27,7 @@ python run.py ../data/claude-test.csv ../data/claude-test.csv git-test
 - the first argument is the list of projects to analyze; the second is the list of projects to sample; the third is the name of the directory in ../temp
 - to run on all the data, run (overnight, maybe start early, and you'll need ~300 GBs :-) ):
 ```
-python run.py ../data/projects-29-08.csv ../data/non_adopters_10k <dir_name>
+python run.py ../data/projects-29-08.csv ../data/non_adopters_10k.csv <dir_name>
 ```
 - this generates a lot of data:
 	- an overall analysis report with the main petrics
