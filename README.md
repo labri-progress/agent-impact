@@ -16,6 +16,7 @@ Empirical study on the adoption and usage of software engineering agents in Gith
 - requests
 - seaborn
 - tqdm
+- upsetplot
 
 ## How to run the data gathering
 
