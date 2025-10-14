@@ -23,10 +23,14 @@ def find_adoption_files(directory: Path) -> list[Path]:
 def load_adoption_data(files: list[Path]) -> pd.DataFrame:
     """Loads and combines adoption data from multiple CSV files."""
     all_dfs = []
+    top_orgs = load_top_organizations()
     for file in files:
         try:
             df = pd.read_csv(file)
             df['project_id'] = file.parent.name
+            df['org'] = file.parent.name.split('-')[0]
+            is_top_org = any(file.parent.name.startswith(f'{top_org}-') for top_org in top_orgs)
+            df['top_org'] = is_top_org
             all_dfs.append(df)
         except pd.errors.EmptyDataError:
             print(f"Warning: Skipping empty file {file}")
@@ -38,6 +42,19 @@ def load_adoption_data(files: list[Path]) -> pd.DataFrame:
     combined_df = pd.concat(all_dfs, ignore_index=True)
     combined_df['adoption'] = pd.to_datetime(combined_df['adoption'], utc=True)
     return combined_df
+
+def load_top_organizations() -> set:
+    """Loads the top organizations from 'config/patterns/top-orgs.csv'."""
+
+    top_orgs_path = 'config/patterns/top-orgs.csv'
+    file_path = Path(top_orgs_path).resolve()
+
+    try:
+        with open(file_path, 'r') as f:
+            return set(line.strip() for line in f if line.strip())
+    except FileNotFoundError:
+        print(f"Warning: Top organizations file '{file_path}' not found. Proceeding without it.")
+        return set()
 
 def plot_overall_adoption(df: pd.DataFrame, min_date: pd.Timestamp) -> Figure:
     """Plots the cumulative adoption of any tool across all projects."""
@@ -93,6 +110,73 @@ def plot_stacked_adoption_by_tool(df: pd.DataFrame, min_date: pd.Timestamp, top_
     ax.set_xlabel('Date', fontsize=12)
     ax.set_ylabel('Cumulative Adoptions', fontsize=12)
     ax.legend(title='Tool')
+    if not df.empty:
+        ax.set_xlim(min_date, df['adoption'].max())
+    plt.tight_layout()
+    return fig
+
+def plot_stacked_adoption_by_organization(df: pd.DataFrame, min_date: pd.Timestamp, top_n: int = 10) -> Figure:
+    """Plots a stacked area chart of adoption for the top N organizations."""
+    org_counts = df['org'].value_counts()
+    top_orgs = org_counts.nlargest(top_n).index
+    df_filtered = df[df['org'].isin(top_orgs)].copy()
+
+    df_sorted = df_filtered.sort_values('adoption')
+    pivot_df = df_sorted.pivot_table(index='adoption', columns='org', values='project_id', aggfunc='count', fill_value=0)
+    cumulative_df = pivot_df.cumsum()
+
+    if not cumulative_df.empty:
+        last_date = df['adoption'].max()
+        zero_row = pd.DataFrame(0, index=[min_date], columns=cumulative_df.columns)
+        cumulative_df = pd.concat([zero_row, cumulative_df])
+        all_dates = cumulative_df.index.union([last_date])
+        cumulative_df = cumulative_df.reindex(all_dates).ffill()
+    else:
+        cumulative_df = pd.DataFrame(index=[min_date, df['adoption'].max() if not df.empty else min_date])
+
+    if not cumulative_df.empty and not cumulative_df.iloc[-1].empty:
+        final_counts = cumulative_df.iloc[-1].sort_values(ascending=False)
+        cumulative_df = cumulative_df[final_counts.index]
+
+    fig, ax = plt.subplots(figsize=(14, 8))
+    cumulative_df.plot.area(stacked=True, ax=ax, linewidth=0)
+    ax.set_title(f'Stacked Adoption Curve for Top {top_n} Organizations', fontsize=16, fontweight='bold')
+    ax.set_xlabel('Date', fontsize=12)
+    ax.set_ylabel('Cumulative Adoptions', fontsize=12)
+    ax.legend(title='Organization')
+    if not df.empty:
+        ax.set_xlim(min_date, df['adoption'].max())
+    plt.tight_layout()
+    return fig
+
+def plot_stacked_adoption_by_most_starred_organization(df: pd.DataFrame, min_date: pd.Timestamp) -> Figure:
+    """Plots a stacked area chart of adoption for the top 100 starred organizations."""
+    # See https://gitstar-ranking.com/organizations
+    df['top_org_category'] = df['top_org'].apply(lambda x: 'Top 100 Starred' if x else 'Others')
+
+    df_sorted = df.sort_values('adoption')
+    pivot_df = df_sorted.pivot_table(index='adoption', columns='top_org_category', values='project_id', aggfunc='count', fill_value=0)
+    cumulative_df = pivot_df.cumsum()
+
+    if not cumulative_df.empty:
+        last_date = df['adoption'].max()
+        zero_row = pd.DataFrame(0, index=[min_date], columns=cumulative_df.columns)
+        cumulative_df = pd.concat([zero_row, cumulative_df])
+        all_dates = cumulative_df.index.union([last_date])
+        cumulative_df = cumulative_df.reindex(all_dates).ffill()
+    else:
+        cumulative_df = pd.DataFrame(index=[min_date, df['adoption'].max() if not df.empty else min_date])
+
+    if not cumulative_df.empty and not cumulative_df.iloc[-1].empty:
+        final_counts = cumulative_df.iloc[-1].sort_values(ascending=False)
+        cumulative_df = cumulative_df[final_counts.index]
+
+    fig, ax = plt.subplots(figsize=(14, 8))
+    cumulative_df.plot.area(stacked=True, ax=ax, linewidth=0)
+    ax.set_title(f'Stacked Adoption Curve for Top 100 Starred Organizations', fontsize=16, fontweight='bold')
+    ax.set_xlabel('Date', fontsize=12)
+    ax.set_ylabel('Cumulative Adoptions', fontsize=12)
+    ax.legend(title='Organization')
     if not df.empty:
         ax.set_xlim(min_date, df['adoption'].max())
     plt.tight_layout()
@@ -352,6 +436,8 @@ def main():
     figures = [
         plot_overall_adoption(df, min_date),
         plot_stacked_adoption_by_tool(df, min_date),
+        plot_stacked_adoption_by_organization(df, min_date),
+        plot_stacked_adoption_by_most_starred_organization(df, min_date),
         plot_individual_tool_adoption(df, min_date),
         plot_individual_tool_adoption_log(df, min_date),
         plot_ridgeline_adoption(df, min_date),
