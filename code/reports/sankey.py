@@ -7,6 +7,9 @@ import numpy as np
 # Optional: pip install plotly if needed
 import plotly.graph_objects as go
 
+
+MIN_COMMITS_PER_MONTH = 5
+
 # List to collect all dataframes
 def load_data(folder: str) -> pd.DataFrame:
     df_list = []
@@ -242,6 +245,20 @@ def make_commit_ratio_sankey(
     return fig
 
 
+def filter_at_least(df: pd.DataFrame) -> pd.DataFrame:
+    min_monthly_counts = (
+        df.groupby(["project"]).min()
+    )
+
+    # Projects whose minimum monthly count is >= 5
+    eligible_projects = (
+        min_monthly_counts["commits"]
+        .pipe(lambda s: s[s >= MIN_COMMITS_PER_MONTH])
+        .index
+    )
+    # Keep only those projects (either project-month table or original rows)
+    return df[df["project"].isin(eligible_projects)]
+
 # -----------------------
 # Example usage:
 # -----------------------
@@ -267,6 +284,7 @@ if __name__ == "__main__":
         print("No data, creating from scratch!")
         df = load_data(root_folder)
         df.to_csv(csv_dst, index=False)
+    df = filter_at_least(df)
     make_commit_ratio_sankey(
         df,
         bins=[0, 0.00001, 0.1, 0.4, 1.0],

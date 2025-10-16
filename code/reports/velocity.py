@@ -5,6 +5,8 @@ import pltpublish as pub
 import sys
 import os
 
+MIN_COMMITS_PER_MONTH = 5
+
 
 # List to collect all dataframes
 def load_data(folder: str) -> pd.DataFrame:
@@ -147,6 +149,18 @@ def plot_commit_ratio(df: pd.DataFrame):
     plt.tight_layout()
     plt.show()
 
+def filter_at_least(df: pd.DataFrame) -> pd.DataFrame:
+    min_monthly_counts = df.groupby(["project"]).min()
+
+    # Projects whose minimum monthly count is >= 5
+    eligible_projects = (
+        min_monthly_counts["commits"]
+        .pipe(lambda s: s[s >= MIN_COMMITS_PER_MONTH])
+        .index
+    )
+    # Keep only those projects (either project-month table or original rows)
+    return df[df["project"].isin(eligible_projects)]
+
 if __name__ == "__main__":
     pub.setup()
     # Path to your main folder
@@ -161,5 +175,6 @@ if __name__ == "__main__":
         print("No data, creating from scratch!")
         df = load_data(root_folder)
         df.to_csv(csv_dst, index=False)
+    df = filter_at_least(df)
     plot_velocity(df)
     plot_commit_ratio(df)
