@@ -13,7 +13,7 @@ from utils import cloning
 from utils.github import get_repo_name_from_url
 from utils.import_export import read_dataclasses_from_csv, write_dataclasses_to_csv
 
-from find_tools import get_file_list, write_file_list, find_repo_tools, ToolResult, tool_file_stats, ToolMetrics
+from find_tools import get_file_list, write_file_list, find_repo_tools, ToolResult, tool_file_stats, ToolMetrics, get_gitignore_file_tools
 from get_pull_requests import get_pull_requests
 from compute_metrics import classify_commits_classified_prs, compute_all_ratios, RatioMetrics, empty_ratio_metrics
 
@@ -92,6 +92,7 @@ class AnalysisResult:
     log_path: str
     tool_use: bool
     commit_use: bool
+    ignored_tools: bool
     adoption_date: datetime|None
     ratio: float|None
     adoption_ratio:float|None
@@ -160,6 +161,8 @@ class RepoAnalyzer:
 
         return []
 
+
+
     def _read_tool_metrics(self) -> list[ToolMetrics]:
         tool_path = self.tool_dir()
         tool_file = tool_path / "tool_metrics.csv"
@@ -174,6 +177,28 @@ class RepoAnalyzer:
     def analyze_repo_for_files(self) -> list[ToolMetrics]:
         if self.resume: return self._read_tool_metrics()
         return self._analyze_repo_for_files()
+
+    def _read_gitignore_matches(self) -> list[ToolMetrics]:
+        tool_path = self.tool_dir()
+        tool_file = tool_path / "gitignore_tool_matches.csv"
+        logging.info(f"reading file: {tool_file}")
+        if os.path.exists(tool_file):
+            logging.info("file found")
+            tool_stats: list[ToolMetrics] = read_dataclasses_from_csv(tool_file, ToolMetrics)
+            logging.info(f"found {len(tool_stats)} tool stats")
+            return tool_stats
+        return []
+
+    def _analyze_repo_gitignore(self) -> list[ToolMetrics]:
+        tool_path = self.tool_dir()
+        ignore_matches = get_gitignore_file_tools(self.github_url, tool_path)
+        if ignore_matches:
+            write_dataclasses_to_csv(tool_path / "tool_ignored_files.csv",ignore_matches, ToolMetrics)
+        return ignore_matches
+
+    def analyze_repo_gitignore(self) -> list[ToolMetrics]:
+        if self.resume: return self._read_gitignore_matches()
+        return self._analyze_repo_gitignore()
 
     def _analyze_repo_for_commits(self) -> tuple[list[PullRequest], list[LogCommit]]:
 
@@ -333,6 +358,7 @@ class RepoAnalyzer:
         start = datetime.now()
         commit_use = False
         tool_use = False
+        ignored_tools = False
         adoption_date = None
         ratio = None
         adoption_ratio = None
@@ -385,6 +411,10 @@ class RepoAnalyzer:
                 tool_results = self.analyze_repo_for_files()
                 logging.info("tool analysis finished")
 
+                ignored_matches = self.analyze_repo_gitignore()
+                if ignored_matches:
+                   ignored_tools = True
+
                 if tool_results:
                     logging.info("repository is a tool adopter, selected for further analysis")
                     tool_use = True
@@ -392,6 +422,12 @@ class RepoAnalyzer:
 
                     if sampled:
                         logging.info("project is no longer a non-adopter, but we don't repeat the analysis")
+
+                elif ignored_matches:
+                    logging.info("repository has tool matches in gitignore, selected for further analysis")
+                    # TODO: check if we want an empty list here
+                    # probably, yes, since this is used for timestamps ...
+                    run_commit_analysis_internal([])
 
                 elif sampled:
                     logging.info("repository selected for further analysis based on sampling")
@@ -413,6 +449,7 @@ class RepoAnalyzer:
                     path=str(self.output_dir),
                     log_path=str(self.log_file()),
                     tool_use=tool_use,
+                    ignored_tools=ignored_tools,
                     adoption_date = adoption_date,
                     ratio = ratio,
                     adoption_ratio = adoption_ratio,

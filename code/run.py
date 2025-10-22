@@ -288,8 +288,12 @@ def get_classification_dir(result: AnalysisResult) -> str:
         return "tool_commit_adopters"
     elif result.tool_use:
         return "tool_only_adopters"
+    elif result.ignored_tools and result.commit_use:
+        return "ignored_tools_commit_adopters"
     elif result.commit_use:
         return "commit_only_adopters"
+    elif result.ignored_tools:
+        return "ignored_tools_only_adopters"
     else:
         return "non_adopters"
 

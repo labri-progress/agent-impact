@@ -5,7 +5,8 @@ import requests
 import time
 import threading
 from collections import deque
-from typing import List, Dict, Optional
+from typing import List, Dict, Optional, Union
+import base64
 from datetime import datetime
 from urllib.parse import urlparse
 
@@ -358,6 +359,53 @@ class GitHubAPI:
         url = f"{self.base_url}/search/issues"
         params = {'q': f'type:pr {query}', 'per_page': 100}
         return self._paginated_get(url, params, max_results)
+
+    def get_file_content(
+        self,
+        owner: str,
+        repo: str,
+        path: str,
+        ref: Optional[str] = None,
+        decode: bool = True
+    ) -> Union[str, bytes, Dict]:
+        """
+        Fetches the contents of a single file from a GitHub repository.
+
+        Args:
+            owner: Repository owner (e.g., 'openai')
+            repo: Repository name (e.g., 'openai-cookbook')
+            path: File path within the repo (e.g., 'README.md')
+            ref: Optional branch, tag, or commit SHA (default: default branch)
+            decode: If True, Base64-decode the file content.
+
+        Returns:
+            If decode=True → str (decoded text)
+            If decode=False → dict (raw GitHub API response)
+        """
+        api_url = f"{self.base_url}/repos/{owner}/{repo}/contents/{path}"
+        params = {'ref': ref} if ref else {}
+
+        response = self._make_request('get', api_url, params=params)
+        data = response.json()
+
+        if isinstance(data, list):
+            # Directory listing instead of a file
+            raise ValueError(f"The path '{path}' appears to be a directory, not a file.")
+
+        if 'content' not in data:
+            raise ValueError(f"No content field found for {owner}/{repo}/{path}")
+
+        if decode and data.get('encoding') == 'base64':
+            try:
+                decoded_bytes = base64.b64decode(data['content'])
+                # Try to decode to UTF-8 text; if fails, return bytes
+                return decoded_bytes.decode('utf-8', errors='replace')
+            except Exception as e:
+                print(f"⚠️ Failed to decode file {path}: {e}")
+                return decoded_bytes  # raw bytes
+
+        return data
+
 
     def run_graphQL_query(self, query, variables):
         """GraphQL query with proper rate limit handling."""

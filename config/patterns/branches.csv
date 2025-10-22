@@ -9,12 +9,11 @@ gru/,AI-PR,Gru
 claudecode/,AI-PR,Claude Code
 claudecode/,AI-PR,Claude Code
 claude/,AI-PR,Claude Code
-opencode/,AI-PR,opencode
+opencode/,AI-PR,Opencode
 jules/,AI-PR,Jules
-sweep/,AI-PR,sweep
-coderabbit/,AI-PR,coderabbit
-sourcery-ai/,AI-PR,sourcery
-windsurf-bot/,AI-PR,windsurf
-ccdx/,AI-PR,Codex
-open-swe/,AI-PR,Langchain open swe
-codegen-bot/,AI-PR,codegen
+sweep/,AI-PR,Sweep
+coderabbit/,AI-PR,Coderabbit
+sourcery-ai/,AI-PR,Sourcery
+windsurf-bot/,AI-PR,Windsurf
+open-swe/,AI-PR,Langchain Open SWE
+codegen-bot/,AI-PR,Codegen

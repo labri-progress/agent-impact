@@ -19,7 +19,7 @@ modifications.
 """
 from pathlib import Path
 import re
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone, timedelta
 from dataclasses import dataclass
 
 
@@ -77,6 +77,8 @@ def get_file_list(repo_url: str) -> list[str]:
 
 
 
+
+
 @dataclass
 class ToolResult:
     tool: str
@@ -116,6 +118,62 @@ class ToolMetrics:
     lines: int
     modifications: int
 
+# use this to get the gitignore
+# def get_file_content(
+#    self,
+#    owner: str,
+#    repo: str,
+#    path: str,
+#    ref: Optional[str] = None,
+#    decode: bool = True
+#) -> Union[str, bytes, Dict]:
+#
+def get_gitignore_file_tools(repo_url: str, tool_output_dir: Path) -> list[ToolMetrics]:
+    """
+    gets the gitignore file by API, if present, and check for tool declarations there
+    """
+
+    owner, repo = parse_github_url(repo_url)
+    logging.info("querying API for main gitignore file")
+    try:
+        gitignore: str = GITHUB_API.get_file_content(owner, repo, '.gitignore')
+        ignore_file = tool_output_dir / f"_gitignore"
+        with open(ignore_file, 'w', encoding='utf-8') as f_out:
+            _ = f_out.write(gitignore)
+
+        ignore_lines = gitignore.splitlines()
+        ignored_tools = find_repo_tools(ignore_lines)
+        dest_file = tool_output_dir / f"_gitignore_tool_matches_{len(ignored_tools)}"
+        file_content: str = "\n".join([t.file_path for t in ignored_tools])
+        with open(dest_file, 'w', encoding='utf-8') as f_out:
+            _ = f_out.write(file_content)
+        future_date = datetime.now(timezone.utc) + timedelta(days=36500)
+        tool_metrics = [ToolMetrics(tr.tool, tr.file_path, future_date, -1, -1) for tr in ignored_tools]
+        return tool_metrics
+    except Exception as e:
+        logging.error(f"❌ Failed to get gitignore for {owner}/{repo}: {e}")
+        return []
+
+
+
+def check_gitignore(repo: GitRepository, tool_output_dir: Path) -> list[ToolResult]:
+    logging.info("checking content of gitignore")
+    try:
+        ignore_lines = repo.get_file_content_from_blob('.gitignore').splitlines()
+        ignored_tools = find_repo_tools(ignore_lines)
+        dest_file = tool_output_dir / f"_gitignore_tool_matches_{len(ignored_tools)}"
+        file_content: str = "\n".join([t.file_path for t in ignored_tools])
+        print("found a gitignore that matches")
+        for m in ignored_tools:
+            print(f"          {m.file_path}")
+        with open(dest_file, 'w', encoding='utf-8') as f_out:
+            _ = f_out.write(file_content)
+        return ignored_tools
+    except Exception as e:
+        logging.error(f"No .gitignore here: {e}")
+        return []
+
+
 def tool_file_stats(repo: GitRepository, matches: list[ToolResult], tool_output_dir: Path) -> list[ToolMetrics]:
     """
     Worker function to process a single repository and return its metadata.
@@ -125,6 +183,7 @@ def tool_file_stats(repo: GitRepository, matches: list[ToolResult], tool_output_
     try:
         repo.populate_index()
 
+        #check_gitignore(repo, tool_output_dir)
         matched_files = [m.file_path for m in matches]
         all_file_history_metrics: dict[str, dict[str, int]] = repo.get_file_history_metrics(file_paths=matched_files)
 

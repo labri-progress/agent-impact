@@ -1,36 +1,38 @@
 pattern,type,subtype
 aider,AI,Aider
+aider@aider.chat,AI,Aider
+Claude <noreply@anthropic.com>,AI,Claude Code
 Claude,AI,Claude Code
 noreply@anthropic.com,AI,Claude Code
 claude@anthropic.com,AI,Claude Code
 assistant@anthropic.com,AI,Claude Code
 noreply@anthropic.com,AI,Claude Code
 Copilot,AI,Copilot
-openhands,AI,Openhands
-openhands-agent,AI,Openhands
+openhands@all-hands.dev,AI,OpenHands
+openhands-agent,AI,OpenHands
 devin-ai-integration,AI,Devin
 google-labs-jules,AI,Jules
 jules@users.noreply.github.com,AI,Jules
-copilot-swe-agent,AI,Copilot-swe
+copilot-swe-agent,AI,Copilot
 cline,AI,Cline
 Cline Evaluation,AI,Cline
-cline@example.com, AI, Cline
+cline@example.com, AI,Cline
 junie,AI,Junie
 jetbrains-junie,AI,Junie
 gru-agent,AI,Gru
 cursor,AI,Cursor
-cursoragent@cursor.com,AI,Cursor agent
+cursoragent@cursor.com,AI,Cursor
 gemini-code-assist,AI,Gemini
 gemini-cli,AI,Gemini
-sweep-ai,AI,sweep
-coderabbit,AI,coderabbit
-sourcery-ai,AI,sourcery
-deepsource,AI,deepsource
-gpt-engineer,AI,gpt-engineer
-codegen-sh,AI,codegen
-hello@sketch.dev,AI,sketch
+sweep-ai,AI,Sweep
+coderabbit,AI,Coderabbit
+sourcery-ai,AI,Sourcery
+deepsource-autofix,AI,Deepsource
+gpt-engineer,AI,GPT-Engineer
+codegen-sh,AI,Codegen
+hello@sketch.dev,AI,Sketch
 windsurf-bot,AI,Windsurf
-dev@fly.io,AI,fly
+dev@fly.io,AI,Fly
 ChatGPT,AI,ChatGPT
 chatgpt@chatgpt.com,AI,ChatGPT
 chatgpt@openai.com,AI,ChatGPT
@@ -49,5 +51,5 @@ Gemini 2.5 Pro,AI,Gemini
 Gemini 2.5 Flash,AI,Gemini
 Qwen-Coder,AI,Qwen Coder
 qwen-coder@alibabacloud.com,AI,Qwen Coder
-open-swe,AI,Langchain open swe
+open-swe,AI,Langchain Open SWE
 noreply@warp.dev,AI,Warp

@@ -6,22 +6,20 @@ copilot-instructions/,AI_FILE,Copilot
 .copilot-*.md,AI_FILE,Copilot
 .copilotignore,AI_FILE,Copilot
 .copilot/,AI_FILE,Copilot
+.github/workflows/copilot/,AI_FILE,Copilot
 .cursor/,AI_FILE,Cursor
 .cursorrules,AI_FILE,Cursor
 CURSOR.md,AI_FILE,Cursor
-AGENTS.md,AI_FILE,Codex
-AGENTS.MD,AI_FILE,Codex
+AGENTS.md,AI_FILE,Generic
 .codex/,AI_FILE,Codex
 CLAUDE.md,AI_FILE,Claude Code
-CLAUDE.MD,AI_FILE,Claude Code
-Claude.md,AI_FILE,Claude Code
-claude.md,AI_FILE,Claude Code
 .claude/,AI_FILE,Claude Code
 .anthropic/,AI_FILE,Claude Code
 .claudeignore,AI_FILE,Claude Code
+.github/workflows/claude,AI_FILE,Claude Code
 .devin/,AI_FILE,Devin
 .augment/,AI_FILE,Augment Code
-.augmentignore/,AI_FILE,Augment Code
+.augmentignore,AI_FILE,Augment Code
 .augment-guidelines,AI_FILE,Augment Code
 .windsurf/,AI_FILE,Windsurf
 .windsurfrules,AI_FILE,Windsurf
@@ -30,10 +28,13 @@ claude.md,AI_FILE,Claude Code
 .cline/,AI_FILE,Cline
 README-task-master.md,AI_FILE,Taskmaster
 taskmaster.md,AI_FILE,Taskmaster
+.taskmaster/,AI_FILE,Taskmaster
 memory-bank/,AI_FILE,Cline
 memory_bank/,AI_FILE,Cline
+.specify/memory/constitution.md,AI_FILE,SpecKit
+.specify,AI_FILE,SpecKit
 AGENT.md,AI_FILE,Amp
-.sourcegraph/,AI_FILE,Cody or Amp
+.sourcegraph/,AI_FILE,Amp
 aider.conf.yaml,AI_FILE,Aider
 aider.conf.yml,AI_FILE,Aider
 .aider.conf.yaml,AI_FILE,Aider
@@ -62,11 +63,12 @@ GEMINI.md,AI_FILE,Gemini
 .brokk/,AI_FILE,Brokk
 .kilocode/,AI_FILE,Kilo Code
 .kilocodeignore,AI_FILE,Kilo Code
-.opencode/,AI_FILE,opencode
-.opencode.json,AI_FILE,opencode
+.opencode/,AI_FILE,Opencode
+.opencode.json,AI_FILE,Opencode
 WARP.md,AI_FILE,Warp
 CRUSH.md,AI_FILE,Crush
-QWEN.md,AI_FILE,Qwen Code
+QWEN.md,AI_FILE,Qwen Coder
 CODEBUDDY.md,AI_FILE,Codebuddy
 .comate/,AI_FILE,Baidu Comate
 .lingma/,AI_FILE,Alibaba Lingma
+.tessl/,AI_FILE,Tessl

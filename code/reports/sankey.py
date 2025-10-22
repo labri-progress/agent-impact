@@ -287,6 +287,6 @@ if __name__ == "__main__":
     df = filter_at_least(df)
     make_commit_ratio_sankey(
         df,
-        bins=[0, 0.00001, 0.1, 0.4, 1.0],
+        bins=[0, 0.00001, 0.03, 0.2, 1.0],
         labels=["Non-Adopter", "Experimental", "User", "Vibe-Coder"],
     ).show()
