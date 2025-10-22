@@ -25,6 +25,7 @@ import sys
 import re
 from pathlib import Path
 from collections import defaultdict
+import argparse
 
 def build_file_url(pattern: str) -> str:
     """Build a GitHub search URL for a file/directory path pattern (readable, not percent-encoded)."""
@@ -88,6 +89,15 @@ def sanitize_filename(name: str) -> str:
     return sanitized.lower()
 
 
+def format_count(count: int) -> str:
+    """Format a large number into a human-readable string (e.g., 12345 -> 12.3K)."""
+    if count >= 1_000_000:
+        return f"{count / 1_000_000:.1f}M"
+    elif count >= 1_000:
+        return f"{count / 1_000:.1f}K"
+    return str(count)
+
+
 def read_patterns(csv_path: Path) -> list[dict]:
     """Read patterns from a CSV file."""
     patterns = []
@@ -107,7 +117,6 @@ def read_tool_urls(csv_path: Path) -> dict:
     tool_urls = {}
     if not csv_path.exists():
         return tool_urls
-
     with open(csv_path, newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         for row in reader:
@@ -118,17 +127,40 @@ def read_tool_urls(csv_path: Path) -> dict:
     return tool_urls
 
 
-def group_by_tool(input_dir: Path) -> dict:
+def read_counts(csv_path: Path) -> dict[tuple[str, str, str], int]:
+    """Read heuristic counts from counts.csv."""
+    counts = {}
+    if not csv_path.exists():
+        print(f"Warning: {csv_path} not found. Using default count of 0 for all heuristics.")
+        return counts
+
+    with open(csv_path, newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            try:
+                tool = row['tool'].strip()
+                heuristic_type = row['heuristic_type'].strip()
+                pattern = row['pattern'].strip()
+                count = int(row['count'])
+                counts[(tool, heuristic_type, pattern)] = count
+            except (KeyError, ValueError) as e:
+                print(f"Skipping row in {csv_path} due to error: {e} in row {row}")
+                continue
+
+    return counts
+
+
+def group_by_tool(input_dir: Path, counts: dict[tuple[str, str, str], int]) -> dict:
     """
-    Read all CSV files and group patterns by tool (subtype).
+    Read all CSV files and group patterns by tool (subtype), including counts.
 
     Returns:
         dict mapping tool_name -> {
-            'files': [(pattern, url), ...],
-            'authors': [(pattern, url), ...],
-            'coauthors': [(pattern, url), ...],
-            'branches': [(pattern, url), ...],
-            'labels': [(pattern, url), ...]
+            'files': [(pattern, url, count), ...],
+            'authors': [(pattern, url, count), ...],
+            'coauthors': [(pattern, url, count), ...],
+            'branches': [(pattern, url, count), ...],
+            'labels': [(pattern, url, count), ...]
         }
     """
     tools = defaultdict(lambda: {
@@ -139,48 +171,69 @@ def group_by_tool(input_dir: Path) -> dict:
         'labels': []
     })
 
+    # Helper to get count
+    def get_count(tool_name, heuristic_type, pattern):
+        return counts.get((tool_name, heuristic_type, pattern), 0)
+
     # Process files
     files_path = input_dir / "files.csv"
     if files_path.exists():
         for row in read_patterns(files_path):
-            url = build_file_url(row['pattern'])
-            tools[row['subtype']]['files'].append((row['pattern'], url))
+            tool_name = row['subtype']
+            pattern = row['pattern']
+            url = build_file_url(pattern)
+            count = get_count(tool_name, 'file', pattern)
+            tools[tool_name]['files'].append((pattern, url, count))
 
     # Process authors (both author and coauthor)
     authors_path = input_dir / "authors.csv"
     if authors_path.exists():
         for row in read_patterns(authors_path):
-            author_url = build_author_url(row['pattern'])
-            coauthor_url = build_coauthor_url(row['pattern'])
-            tools[row['subtype']]['authors'].append((row['pattern'], author_url))
-            tools[row['subtype']]['coauthors'].append((row['pattern'], coauthor_url))
+            tool_name = row['subtype']
+            pattern = row['pattern']
+            author_url = build_author_url(pattern)
+            coauthor_url = build_coauthor_url(pattern)
+
+            # Author
+            author_count = get_count(tool_name, 'author', pattern)
+            tools[tool_name]['authors'].append((pattern, author_url, author_count))
+
+            # Co-author
+            coauthor_count = get_count(tool_name, 'co_author', pattern)
+            tools[tool_name]['coauthors'].append((pattern, coauthor_url, coauthor_count))
 
     # Process branches
     branches_path = input_dir / "branches.csv"
     if branches_path.exists():
         for row in read_patterns(branches_path):
-            url = build_branch_url(row['pattern'])
-            tools[row['subtype']]['branches'].append((row['pattern'], url))
+            tool_name = row['subtype']
+            pattern = row['pattern']
+            url = build_branch_url(pattern)
+            count = get_count(tool_name, 'branch', pattern)
+            tools[tool_name]['branches'].append((pattern, url, count))
 
     # Process labels
     labels_path = input_dir / "labels.csv"
     if labels_path.exists():
         for row in read_patterns(labels_path):
-            url = build_label_url(row['pattern'])
-            tools[row['subtype']]['labels'].append((row['pattern'], url))
+            tool_name = row['subtype']
+            pattern = row['pattern']
+            url = build_label_url(pattern)
+            count = get_count(tool_name, 'label', pattern)
+            tools[tool_name]['labels'].append((pattern, url, count))
 
     return dict(tools)
 
 
 def generate_csv_table(tools: dict, tool_urls: dict, output_path: Path):
-    """Generate CSV table with double columns (pattern, URL)."""
+    """Generate CSV table with double columns (pattern, URL, Count)."""
     fieldnames = [
         'Tool', 'Tool_URL',
-        'File_Pattern', 'File_URL',
-        'Commit_CoAuth_Pattern', 'Commit_CoAuth_URL',
-        'Commit_Auth_Pattern', 'Commit_Auth_URL',
-        'Branch_Pattern', 'Branch_URL',
-        'Label_Pattern', 'Label_URL'
+        'File_Pattern', 'File_URL', 'File_Count',
+        'Commit_CoAuth_Pattern', 'Commit_CoAuth_URL', 'Commit_CoAuth_Count',
+        'Commit_Auth_Pattern', 'Commit_Auth_URL', 'Commit_Auth_Count',
+        'Branch_Pattern', 'Branch_URL', 'Branch_Count',
+        'Label_Pattern', 'Label_URL', 'Label_Count'
     ]
 
     with open(output_path, 'w', newline='', encoding='utf-8') as f:
@@ -190,42 +243,70 @@ def generate_csv_table(tools: dict, tool_urls: dict, output_path: Path):
         for tool in sorted(tools.keys()):
             data = tools[tool]
 
-            # Join multiple patterns/URLs with semicolon
-            file_patterns = '; '.join(p for p, _ in data['files'])
-            file_urls = '; '.join(u for _, u in data['files'])
+            # Join multiple patterns/URLs/Counts with semicolon
+            file_patterns = '; '.join(p for p, _, _ in data['files'])
+            file_urls = '; '.join(u for _, u, _ in data['files'])
+            file_counts = '; '.join(str(c) for _, _, c in data['files'])
 
-            coauth_patterns = '; '.join(p for p, _ in data['coauthors'])
-            coauth_urls = '; '.join(u for _, u in data['coauthors'])
+            coauth_patterns = '; '.join(p for p, _, _ in data['coauthors'])
+            coauth_urls = '; '.join(u for _, u, _ in data['coauthors'])
+            coauth_counts = '; '.join(str(c) for _, _, c in data['coauthors'])
 
-            auth_patterns = '; '.join('auth' for _ in data['authors'])
-            auth_urls = '; '.join(u for _, u in data['authors'])
+            auth_patterns = '; '.join(p for p, _, _ in data['authors'])
+            auth_urls = '; '.join(u for _, u, _ in data['authors'])
+            auth_counts = '; '.join(str(c) for _, _, c in data['authors'])
 
-            branch_patterns = '; '.join(p for p, _ in data['branches'])
-            branch_urls = '; '.join(u for _, u in data['branches'])
+            branch_patterns = '; '.join(p for p, _, _ in data['branches'])
+            branch_urls = '; '.join(u for _, u, _ in data['branches'])
+            branch_counts = '; '.join(str(c) for _, _, c in data['branches'])
 
-            label_patterns = '; '.join(p for p, _ in data['labels'])
-            label_urls = '; '.join(u for _, u in data['labels'])
+            label_patterns = '; '.join(p for p, _, _ in data['labels'])
+            label_urls = '; '.join(u for _, u, _ in data['labels'])
+            label_counts = '; '.join(str(c) for _, _, c in data['labels'])
 
             writer.writerow({
                 'Tool': tool,
                 'Tool_URL': tool_urls.get(tool, ''),
                 'File_Pattern': file_patterns,
                 'File_URL': file_urls,
+                'File_Count': file_counts,
                 'Commit_CoAuth_Pattern': coauth_patterns,
                 'Commit_CoAuth_URL': coauth_urls,
+                'Commit_CoAuth_Count': coauth_counts,
                 'Commit_Auth_Pattern': auth_patterns,
                 'Commit_Auth_URL': auth_urls,
+                'Commit_Auth_Count': auth_counts,
                 'Branch_Pattern': branch_patterns,
                 'Branch_URL': branch_urls,
+                'Branch_Count': branch_counts,
                 'Label_Pattern': label_patterns,
-                'Label_URL': label_urls
+                'Label_URL': label_urls,
+                'Label_Count': label_counts
             })
 
     print(f"✅ CSV table generated: {output_path}")
 
 
+def get_markdown_style(text: str, count: int) -> str:
+    """Apply Markdown styling based on count thresholds."""
+    if count < 20:
+        return '' # Filtered out
+    elif count < 5000:
+        # Normal text for counts < 5K (combining lightgray, gray, and black tiers)
+        return text
+    elif count < 25000:
+        # Italics
+        return f'*{text}*'
+    elif count < 100000:
+        # Bold
+        return f'**{text}**'
+    else: # count >= 100000 (combining bold orange and bold red tiers)
+        # Bold and Italics for maximum emphasis
+        return f'***{text}***'
+
+
 def generate_markdown_table(tools: dict, tool_urls: dict, output_path: Path):
-    """Generate Markdown table with clickable links."""
+    """Generate Markdown table with clickable links and count-based styling."""
     with open(output_path, 'w', encoding='utf-8') as f:
         # Header
         f.write("| Tool | File | Commit | Branches | Labels |\n")
@@ -241,35 +322,46 @@ def generate_markdown_table(tools: dict, tool_urls: dict, output_path: Path):
                 tool_cell = tool
 
             # File column
-            if data['files']:
-                file_links = ', '.join(f"[{p}]({u})" for p, u in data['files'])
-            else:
-                file_links = '-'
+            file_links = []
+            for p, u, c in data['files']:
+                styled_text = get_markdown_style(p, c)
+                if styled_text:
+                    file_links.append(f"[{styled_text}]({u})")
+            file_links_str = ', '.join(file_links) if file_links else '-'
 
             # Commit column - pair coauthor and author links
             commit_parts = []
-            for i in range(max(len(data['coauthors']), len(data['authors']))):
+            max_len = max(len(data['coauthors']), len(data['authors']))
+            for i in range(max_len):
                 if i < len(data['coauthors']):
-                    p, u = data['coauthors'][i]
-                    commit_parts.append(f"[{p}]({u})")
+                    p, u, c = data['coauthors'][i]
+                    styled_text = get_markdown_style(p, c)
+                    if styled_text:
+                        commit_parts.append(f"[{styled_text}]({u})")
                 if i < len(data['authors']):
-                    _, u = data['authors'][i]
-                    commit_parts.append(f"[auth]({u})")
-            commit_links = ', '.join(commit_parts) if commit_parts else '-'
+                    p, u, c = data['authors'][i]
+                    styled_text = get_markdown_style('auth', c)
+                    if styled_text:
+                        commit_parts.append(f"[{styled_text}]({u})")
+            commit_links_str = ', '.join(commit_parts) if commit_parts else '-'
 
             # Branches column
-            if data['branches']:
-                branch_links = ', '.join(f"[{p}]({u})" for p, u in data['branches'])
-            else:
-                branch_links = '-'
+            branch_links = []
+            for p, u, c in data['branches']:
+                styled_text = get_markdown_style(p, c)
+                if styled_text:
+                    branch_links.append(f"[{styled_text}]({u})")
+            branch_links_str = ', '.join(branch_links) if branch_links else '-'
 
             # Labels column
-            if data['labels']:
-                label_links = ', '.join(f"[{p}]({u})" for p, u in data['labels'])
-            else:
-                label_links = '-'
+            label_links = []
+            for p, u, c in data['labels']:
+                styled_text = get_markdown_style(p, c)
+                if styled_text:
+                    label_links.append(f"[{styled_text}]({u})")
+            label_links_str = ', '.join(label_links) if label_links else '-'
 
-            f.write(f"| {tool_cell} | {file_links} | {commit_links} | {branch_links} | {label_links} |\n")
+            f.write(f"| {tool_cell} | {file_links_str} | {commit_links_str} | {branch_links_str} | {label_links_str} |\n")
 
     print(f"✅ Markdown table generated: {output_path}")
 
@@ -278,43 +370,48 @@ def write_latex_command(f):
     f.write("% Styling command for heuristic links based on result count\n")
     f.write("% Usage: \\heuristiclink{text}{url}{count}\n")
     f.write("% Count thresholds:\n")
-    f.write("%   < 500: hidden (no output)\n")
-    f.write("%   500-1000: gray text\n")
-    f.write("%   1000-10000: black text (normal)\n")
-    f.write("%   10K-100K: bold black\n")
-    f.write("%   100K-1M: bold orange\n")
-    f.write("%   > 1M: bold red\n")
+    f.write("%   < 250: hidden (no output)\n")
+    f.write("%   250-1000: gray text\n")
+    f.write("%   1000-5000: black text (normal)\n")
+    f.write("%   5K-25K: italics\n")
+    f.write("%   25K-100K: bold black\n")
+    f.write("%   100K-500K: bold orange\n")
+    f.write("%   > 500K: bold red\n")
     f.write("% Automatically adds commas between links (but not after hidden or last link)\n")
     f.write("\\makeatletter\n")
     f.write("\\newcommand{\\heuristiclink}[3]{%\n")
-    f.write("  \\ifnum#3<500\n")
-    f.write("    % Hide links with < 500 results\n")
+    f.write("  \\ifnum#3<250\n")
+    f.write("    % Hide links with < 250 results\n")
     f.write("  \\else\\ifnum#3<1000\n")
-    f.write("    % 500-1000: gray\n")
+    f.write("    % 250-1000: gray\n")
     f.write("    {\\color{gray}\\href{#2}{#1}}%\n")
     f.write("    \\@ifnextchar\\heuristiclink{, }{}%\n")
-    f.write("  \\else\\ifnum#3<10000\n")
-    f.write("    % 1000-10000: normal black\n")
+    f.write("  \\else\\ifnum#3<5000\n")
+    f.write("    % 1000-5000: normal black\n")
     f.write("    \\href{#2}{#1}%\n")
     f.write("    \\@ifnextchar\\heuristiclink{, }{}%\n")
+    f.write("  \\else\\ifnum#3<25000\n")
+    f.write("    % 5K-25K: italics\n")
+    f.write("    \\textit{\\href{#2}{#1}}%\n")
+    f.write("    \\@ifnextchar\\heuristiclink{, }{}%\n")
     f.write("  \\else\\ifnum#3<100000\n")
-    f.write("    % 10K-100K: bold\n")
+    f.write("    % 25K-100K: bold\n")
     f.write("    \\textbf{\\href{#2}{#1}}%\n")
     f.write("    \\@ifnextchar\\heuristiclink{, }{}%\n")
-    f.write("  \\else\\ifnum#3<1000000\n")
-    f.write("    % 100K-1M: bold orange\n")
+    f.write("  \\else\\ifnum#3<500000\n")
+    f.write("    % 100K-500K: bold orange\n")
     f.write("    {\\color{orange}\\textbf{\\href{#2}{#1}}}%\n")
     f.write("    \\@ifnextchar\\heuristiclink{, }{}%\n")
     f.write("  \\else\n")
-    f.write("    % > 1M: bold red\n")
+    f.write("    % > 500K: bold red\n")
     f.write("    {\\color{red}\\textbf{\\href{#2}{#1}}}%\n")
     f.write("    \\@ifnextchar\\heuristiclink{, }{}%\n")
-    f.write("  \\fi\\fi\\fi\\fi\\fi\n")
+    f.write("  \\fi\\fi\\fi\\fi\\fi\\fi\n")
     f.write("}\n")
     f.write("\\makeatother\n\n")
 
-def generate_latex_table(tools: dict, tool_urls: dict, output_path: Path):
-    """Generate LaTeX table with clickable hyperlinks and count-based styling."""
+def generate_latex_table(tools: dict, tool_urls: dict, output_path: Path, min_tool_count: int):
+    """Generate LaTeX table with clickable hyperlinks and count-based styling, with filtering."""
     def escape_latex_text(text: str) -> str:
         """Escape special LaTeX characters in visible text (labels)."""
         replacements = {
@@ -346,7 +443,6 @@ def generate_latex_table(tools: dict, tool_urls: dict, output_path: Path):
         for old, new in replacements.items():
             url = url.replace(old, new)
         return url
-        # return url.replace('\\', r'\\').replace('%', r'\%').replace('#', r'\#').replace('~', r'\~{}').replace('&', r'\&').replace('_', r'\_')#.replace('$', r'\$')
 
     with open(output_path, 'w', encoding='utf-8') as f:
         # Write LaTeX command definition
@@ -355,14 +451,34 @@ def generate_latex_table(tools: dict, tool_urls: dict, output_path: Path):
         # Table preamble
         f.write("\\begin{table*}[htbp]\n")
         f.write("\\centering\n")
-        f.write("\\begin{tabular}{>{\\raggedright\\arraybackslash}p{2.5cm}>{\\raggedright\\arraybackslash}p{5cm}>{\\raggedright\\arraybackslash}p{4.5cm}>{\\raggedright\\arraybackslash}p{2cm}>{\\raggedright\\arraybackslash}p{2cm}}\n")
+        # Added a column for Total
+        f.write("\\begin{tabular}{>{\\raggedright\\arraybackslash}p{2.5cm}>{\\raggedright\\arraybackslash}p{4cm}>{\\raggedright\\arraybackslash}p{3.5cm}>{\\raggedright\\arraybackslash}p{1.5cm}>{\\raggedright\\arraybackslash}p{1.5cm}>{\\raggedright\\arraybackslash}p{1.5cm}}\n")
         f.write("\\hline\n")
-        f.write("\\textbf{Tool} & \\textbf{File} & \\textbf{Commit} & \\textbf{Branches} & \\textbf{Labels} \\\\\n")
+        f.write("\\textbf{Tool} & \\textbf{File} & \\textbf{Commit} & \\textbf{Branches} & \\textbf{Labels} & \\textbf{Total} \\\\\n")
         f.write("\\hline\n")
 
         for tool in sorted(tools.keys()):
             data = tools[tool]
             tool_escaped = escape_latex_text(tool)
+
+            # Filter heuristics (count >= 250) and calculate total count
+            filtered_files = [(p, u, c) for p, u, c in data['files'] if c >= 250]
+            filtered_coauthors = [(p, u, c) for p, u, c in data['coauthors'] if c >= 250]
+            filtered_authors = [(p, u, c) for p, u, c in data['authors'] if c >= 250]
+            filtered_branches = [(p, u, c) for p, u, c in data['branches'] if c >= 250]
+            filtered_labels = [(p, u, c) for p, u, c in data['labels'] if c >= 250]
+
+            total_count = (
+                sum(c for _, _, c in filtered_files) +
+                sum(c for _, _, c in filtered_coauthors) +
+                sum(c for _, _, c in filtered_authors) +
+                sum(c for _, _, c in filtered_branches) +
+                sum(c for _, _, c in filtered_labels)
+            )
+
+            # Tool filtering: skip if total count is less than min_tool_count
+            if total_count < min_tool_count:
+                continue
 
             # Tool column with optional hyperlink
             if tool in tool_urls:
@@ -371,49 +487,54 @@ def generate_latex_table(tools: dict, tool_urls: dict, output_path: Path):
                 tool_cell = tool_escaped
 
             # File column
-            if data['files']:
+            if filtered_files:
                 file_links = ' '.join(
-                    f"\\heuristiclink{{{escape_latex_text(p)}}}{{{escape_latex_url(u)}}}{{1000}}"
-                    for p, u in data['files']
+                    f"\\heuristiclink{{{escape_latex_text(p)} ({format_count(c)})}}{{{escape_latex_url(u)}}}{{{c}}}"
+                    for p, u, c in filtered_files
                 )
             else:
                 file_links = '-'
 
             # Commit column
             commit_parts = []
-            for i in range(max(len(data['coauthors']), len(data['authors']))):
-                if i < len(data['coauthors']):
-                    p, u = data['coauthors'][i]
+            max_len = max(len(filtered_coauthors), len(filtered_authors))
+            for i in range(max_len):
+                if i < len(filtered_coauthors):
+                    p, u, c = filtered_coauthors[i]
+                    # Co-author: pattern (count)
+                    formatted_text = f"{escape_latex_text(p)} ({format_count(c)})"
                     commit_parts.append(
-                        f"\\heuristiclink{{{escape_latex_text(p)}}}{{{escape_latex_url(u)}}}{{1000}}"
+                        f"\\heuristiclink{{{formatted_text}}}{{{escape_latex_url(u)}}}{{{c}}}"
                     )
-                if i < len(data['authors']):
-                    _, u = data['authors'][i]
+                if i < len(filtered_authors):
+                    p_auth, u, c = filtered_authors[i]
+                    # Author: pattern (auth, count)
+                    formatted_text = f"{escape_latex_text(p_auth)} (auth, {format_count(c)})"
                     commit_parts.append(
-                        f"\\heuristiclink{{auth}}{{{escape_latex_url(u)}}}{{1000}}"
+                        f"\\heuristiclink{{{formatted_text}}}{{{escape_latex_url(u)}}}{{{c}}}"
                     )
             commit_links = ' '.join(commit_parts) if commit_parts else '-'
 
             # Branches column
-            if data['branches']:
+            if filtered_branches:
                 branch_links = ' '.join(
-                    f"\\heuristiclink{{{escape_latex_text(p)}}}{{{escape_latex_url(u)}}}{{1000}}"
-                    for p, u in data['branches']
+                    f"\\heuristiclink{{{escape_latex_text(p)} ({format_count(c)})}}{{{escape_latex_url(u)}}}{{{c}}}"
+                    for p, u, c in filtered_branches
                 )
             else:
                 branch_links = '-'
 
             # Labels column
-            if data['labels']:
+            if filtered_labels:
                 label_links = ' '.join(
-                    f"\\heuristiclink{{{escape_latex_text(p)}}}{{{escape_latex_url(u)}}}{{1000}}"
-                    for p, u in data['labels']
+                    f"\\heuristiclink{{{escape_latex_text(p)} ({format_count(c)})}}{{{escape_latex_url(u)}}}{{{c}}}"
+                    for p, u, c in filtered_labels
                 )
             else:
                 label_links = '-'
 
             # Write table row
-            f.write(f"{tool_cell} & {file_links} & {commit_links} & {branch_links} & {label_links} \\\\\n")
+            f.write(f"{tool_cell} & {file_links} & {commit_links} & {branch_links} & {label_links} & {total_count:,} \\\\\n")
             f.write("\\hline\n")
 
         f.write("\\end{tabular}\n")
@@ -459,8 +580,8 @@ def generate_per_tool_markdown(tools: dict, tool_urls: dict, output_dir: Path):
             # Files section
             f.write("## Files\n\n")
             if data['files']:
-                for pattern, url in data['files']:
-                    f.write(f"- [{pattern}]({url})\n")
+                for pattern, url, count in data['files']:
+                    f.write(f"- [{pattern}]({url}) (Count: {count:,})\n")
             else:
                 f.write("No heuristic yet\n")
             f.write("\n")
@@ -471,11 +592,11 @@ def generate_per_tool_markdown(tools: dict, tool_urls: dict, output_dir: Path):
                 for i in range(max(len(data['coauthors']), len(data['authors']))):
                     parts = []
                     if i < len(data['coauthors']):
-                        p, u = data['coauthors'][i]
-                        parts.append(f"[{p}]({u})")
+                        p, u, c = data['coauthors'][i]
+                        parts.append(f"[{p}]({u}) (Count: {c:,})")
                     if i < len(data['authors']):
-                        _, u = data['authors'][i]
-                        parts.append(f"[auth]({u})")
+                        _, u, c = data['authors'][i]
+                        parts.append(f"[auth]({u}) (Count: {c:,})")
                     f.write(f"- {', '.join(parts)}\n")
             else:
                 f.write("No heuristic yet\n")
@@ -484,8 +605,8 @@ def generate_per_tool_markdown(tools: dict, tool_urls: dict, output_dir: Path):
             # Branches section
             f.write("## Branches\n\n")
             if data['branches']:
-                for pattern, url in data['branches']:
-                    f.write(f"- [{pattern}]({url})\n")
+                for pattern, url, count in data['branches']:
+                    f.write(f"- [{pattern}]({url}) (Count: {count:,})\n")
             else:
                 f.write("No heuristic yet\n")
             f.write("\n")
@@ -493,79 +614,39 @@ def generate_per_tool_markdown(tools: dict, tool_urls: dict, output_dir: Path):
             # Labels section
             f.write("## Labels\n\n")
             if data['labels']:
-                for pattern, url in data['labels']:
-                    f.write(f"- [{pattern}]({url})\n")
+                for pattern, url, count in data['labels']:
+                    f.write(f"- [{pattern}]({url}) (Count: {count:,})\n")
             else:
                 f.write("No heuristic yet\n")
             f.write("\n")
 
     print(f"✅ Per-tool markdown files generated in {output_dir}/ ({len(tools)} files)")
 
-def generate_counts_csv(tools: dict, output_path: Path):
-    """Generate a CSV file template for heuristic counts to be filled in later."""
-    fieldnames = ['tool', 'heuristic_type', 'pattern', 'count']
-
-    with open(output_path, 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-
-        for tool in sorted(tools.keys()):
-            data = tools[tool]
-
-            # File patterns
-            for pattern, _ in data['files']:
-                writer.writerow({
-                    'tool': tool,
-                    'heuristic_type': 'file',
-                    'pattern': pattern,
-                    'count': ''
-                })
-
-            # Co-author patterns
-            for pattern, _ in data['coauthors']:
-                writer.writerow({
-                    'tool': tool,
-                    'heuristic_type': 'co_author',
-                    'pattern': pattern,
-                    'count': ''
-                })
-
-            # Author patterns
-            for pattern, _ in data['authors']:
-                writer.writerow({
-                    'tool': tool,
-                    'heuristic_type': 'author',
-                    'pattern': pattern,
-                    'count': ''
-                })
-
-            # Branch patterns
-            for pattern, _ in data['branches']:
-                writer.writerow({
-                    'tool': tool,
-                    'heuristic_type': 'branch',
-                    'pattern': pattern,
-                    'count': ''
-                })
-
-            # Label patterns
-            for pattern, _ in data['labels']:
-                writer.writerow({
-                    'tool': tool,
-                    'heuristic_type': 'label',
-                    'pattern': pattern,
-                    'count': ''
-                })
-
-    print(f"✅ Counts template generated: {output_path}")
-
 def main():
-    if len(sys.argv) < 2:
-        print("Usage: python generate_heuristics_tables.py <input_directory> [--per-tool-md]")
-        sys.exit(1)
+    parser = argparse.ArgumentParser(
+        description="Generate GitHub search URL tables from heuristic pattern CSVs.",
+        formatter_class=argparse.RawTextHelpFormatter
+    )
+    parser.add_argument(
+        "input_directory",
+        type=Path,
+        help="The directory containing authors.csv, files.csv, branches.csv, labels.csv, and tools.csv (optional)."
+    )
+    parser.add_argument(
+        "--per-tool-md",
+        action="store_true",
+        help="Generate individual markdown files for each tool in a 'tools/' directory."
+    )
+    parser.add_argument(
+        "--min-tool-count",
+        type=int,
+        default=1000,
+        help="Minimum total heuristic count for a tool to be included in the LaTeX table (default: 1000)."
+    )
+    args = parser.parse_args()
 
-    input_dir = Path(sys.argv[1])
-    generate_per_tool = "--per-tool-md" in sys.argv
+    input_dir = args.input_directory
+    min_tool_count = args.min_tool_count
 
     if not input_dir.is_dir():
         print(f"Error: {input_dir} is not a directory")
@@ -582,21 +663,23 @@ def main():
     if tool_urls:
         print(f"Loaded URLs for {len(tool_urls)} tools")
 
+    # Read heuristic counts
+    counts = read_counts(input_dir / "counts.csv")
+    print(f"Loaded counts for {len(counts)} heuristics")
+
     # Read and group patterns by tool
     print(f"Reading patterns from {input_dir}...")
-    tools = group_by_tool(input_dir)
+    tools = group_by_tool(input_dir, counts)
     print(f"Found {len(tools)} tools")
 
     # Generate output files in current directory
     generate_csv_table(tools, tool_urls, Path("heuristics.csv"))
     generate_markdown_table(tools, tool_urls, Path("heuristics.md"))
-    generate_latex_table(tools, tool_urls, Path("heuristics.tex"))
+    generate_latex_table(tools, tool_urls, Path("heuristics.tex"), min_tool_count)
 
     # Generate per-tool markdown if requested
-    if generate_per_tool:
+    if args.per_tool_md:
         generate_per_tool_markdown(tools, tool_urls, Path("tools"))
-
-    generate_counts_csv(tools, Path("counts.csv"))
 
     print("\n✅ All tables generated successfully!")
 

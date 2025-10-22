@@ -1,12 +1,10 @@
 pattern,type,subtype
 aider,AI,Aider
 aider@aider.chat,AI,Aider
-Claude <noreply@anthropic.com>,AI,Claude Code
 Claude,AI,Claude Code
 noreply@anthropic.com,AI,Claude Code
 claude@anthropic.com,AI,Claude Code
 assistant@anthropic.com,AI,Claude Code
-noreply@anthropic.com,AI,Claude Code
 Copilot,AI,Copilot
 openhands@all-hands.dev,AI,OpenHands
 openhands-agent,AI,OpenHands
@@ -15,7 +13,6 @@ google-labs-jules,AI,Jules
 jules@users.noreply.github.com,AI,Jules
 copilot-swe-agent,AI,Copilot
 cline,AI,Cline
-Cline Evaluation,AI,Cline
 cline@example.com, AI,Cline
 junie,AI,Junie
 jetbrains-junie,AI,Junie
@@ -45,7 +42,6 @@ amp@ampcode.com,AI,Amp
 noreply@opencode.ai,AI,Opencode
 Kilo Code,AI,Kilo Code
 crush@charm.land,AI,Crush
-aider@aider.chat,AI,Aider
 codex@openai.com,AI,Codex
 Gemini 2.5 Pro,AI,Gemini
 Gemini 2.5 Flash,AI,Gemini
