@@ -89,9 +89,10 @@ def merge_dataframes_by_github_url(file1_path: Path, file2_path: Path, how: Merg
     return pd.merge(df1, df2, on='github_url', how=how, suffixes=suffixes)
 
 def print_basic_report(df):
-    bool_columns = ['tool_use', 'commit_use', 'sampled']
+    bool_columns = ['tool_use', 'commit_use', 'sampled', 'ignored_tools']
     for col in bool_columns:
-        df[col] = df[col].astype(bool)
+        if col in df.columns:
+            df[col] = df[col].astype(bool)
 
     total_projects = len(df)
     tool_use_true_count = df['tool_use'].sum()
@@ -128,6 +129,51 @@ def print_basic_report(df):
     print(f"   - Total non-tool users: {non_tool_users_total}")
     print(f"   - Extrapolated commit-only users from non-tool: {extrapolated_commit_users_non_tool:.2f}")
     print(f"   - Total users (tool + extrapolated commit): {total_users:.2f}")
+
+    if 'ignored_tools' in df.columns:
+        ignored_tools_count = df['ignored_tools'].sum()
+        percent_ignored_tools = (ignored_tools_count / total_projects) * 100
+        print(f"5. Percent of projects with ignored tools: {percent_ignored_tools:.2f}%")
+
+        hidden_users_count = df[(~df['tool_use']) & (df['ignored_tools'])].shape[0]
+        if total_projects > 0:
+            percent_hidden_users = (hidden_users_count / total_projects) * 100
+            print(f"6. Percent of projects with tool_use=False but ignored_tools=True (potential hidden users): {percent_hidden_users:.2f}%")
+
+        if tool_use_true_count > 0:
+            overlap_count = df[df['tool_use'] & df['ignored_tools']].shape[0]
+            percent_overlap = (overlap_count / tool_use_true_count) * 100
+            print(f"7. Percent of tool_use=True projects that also have ignored_tools=True: {percent_overlap:.2f}%")
+
+        # Refined user calculation: count tool_use or ignored_tools as known users,
+        # then extrapolate commit_use from the remainder.
+        known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
+
+        # Group for extrapolation: projects with no tool use and no ignored tools.
+        extrapolation_group_total = df[(~df['tool_use']) & (~df['ignored_tools'])].shape[0]
+        sampled_extrapolation_group = df[(df['sampled']) & (~df['tool_use']) & (~df['ignored_tools'])]
+
+        commit_use_rate_in_sample = 0.0
+        if not sampled_extrapolation_group.empty:
+            commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
+
+        extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
+
+        total_users_refined = known_users_count + extrapolated_commit_users
+        overall_user_percent_refined = (total_users_refined / total_projects) * 100 if total_projects > 0 else 0.0
+
+        print(f"8. Refined extrapolated overall % of users (using ignored_tools): {overall_user_percent_refined:.2f}%")
+        print(f"   - Known users (tool_use=True or ignored_tools=True): {known_users_count}")
+        print(f"   - Extrapolated commit-only users from remaining projects: {extrapolated_commit_users:.2f}")
+        print(f"   - Total refined users (known + extrapolated): {total_users_refined:.2f}")
+
+        # Calculate projects with ignored tools but no tool or commit use
+        no_tool_or_commit_use_with_ignored = df[
+            (df['ignored_tools']) & (~df['tool_use']) & (~df['commit_use'])
+        ].shape[0]
+        if total_projects > 0:
+            percent_no_tool_or_commit_use = (no_tool_or_commit_use_with_ignored / total_projects) * 100
+            print(f"9. Percent of projects with ignored_tools=True, tool_use=False, and commit_use=False: {percent_no_tool_or_commit_use:.2f}%")
 
 
 def compute_adoption_by_metric(df, metric):
@@ -259,6 +305,38 @@ def plot_metric_distribution(data, range_labels, decile_metric, value_metric, sh
     plt.tight_layout()
     return fig
 
+
+def plot_metric_chart(data, range_labels, decile_metric, value_metric):
+    """
+    Creates a stacked bar chart of metric distribution by deciles using custom bins.
+    """
+    sns.set_style("whitegrid")
+    fig, ax = plt.subplots(figsize=(16, 8))
+
+    # Define the custom bins and labels
+    bins = [-1, 1, 5, 20, 50, 101]
+    bin_labels = ['0-1%', '1-5%', '5-20%', '20-50%', '50-100%']
+    data['distribution_bin'] = pd.cut(data[value_metric], bins=bins, labels=bin_labels, right=True)
+
+    # Calculate the percentage of projects in each bin for each decile
+    chart_data = data.groupby(['range_label', 'distribution_bin'], observed=False).size().unstack(fill_value=0)
+    chart_data_percent = chart_data.apply(lambda x: 100 * x / x.sum() if x.sum() > 0 else x, axis=1)
+
+    # Plot the stacked bar chart
+    chart_data_percent.plot(kind='bar', stacked=True, ax=ax, colormap='viridis', width=0.8)
+
+    ax.set_title(f'{value_metric.replace("_", " ").title()} Distribution by {decile_metric.replace("_", " ").title()} Deciles', fontsize=18, fontweight='bold')
+    ax.set_xlabel(f'{decile_metric.replace("_", " ").title()} Range', fontsize=14)
+    ax.set_ylabel('Percentage of Projects (%)', fontsize=14)
+    ax.yaxis.set_major_formatter(PercentFormatter(xmax=100))
+    plt.xticks(rotation=45, ha='right', fontsize=11)
+    plt.yticks(fontsize=12)
+    ax.legend(title=f'{value_metric.replace("_", " ").title()} Bins', bbox_to_anchor=(1.02, 1), loc='upper left')
+
+    plt.tight_layout()
+    return fig
+
+
 def compute_comparison_distribution_data(df, decile_metric, value_metric1, value_metric2, filter_dict: dict | None = None):
     """
     Prepares 'melted' data for plotting a side-by-side comparison of two metric distributions.
@@ -293,6 +371,81 @@ def plot_comparison_distribution(data, range_labels, decile_metric, value_metric
     plt.tight_layout()
     return fig
 
+
+def plot_comparison_bar_chart(data, range_labels, decile_metric, value_metric1, value_metric2):
+    """
+    Creates a grouped, stacked bar chart to compare the distribution of two metrics side-by-side.
+    """
+    sns.set_style("whitegrid")
+    fig, ax = plt.subplots(figsize=(16, 8))
+
+    # Define the custom bins and labels for the distribution
+    bins = [-1, 1, 5, 20, 50, 101]
+    bin_labels = ['0-1%', '1-5%', '5-20%', '20-50%', '50-100%']
+    data['distribution_bin'] = pd.cut(data['Ratio Value'], bins=bins, labels=bin_labels, right=True)
+
+    # Calculate the percentage of projects in each bin for each group
+    counts = data.groupby(['range_label', 'Ratio Type', 'distribution_bin'], observed=False).size()
+    totals = data.groupby(['range_label', 'Ratio Type'], observed=False).size()
+    # Avoid division by zero if a group is empty
+    with np.errstate(divide='ignore', invalid='ignore'):
+        percentages = (100 * counts / totals)
+    percentages = percentages.unstack(level='distribution_bin', fill_value=0).fillna(0)
+    percentages = percentages.reindex(columns=bin_labels, fill_value=0)
+
+
+    # Prepare for plotting
+    ratio_counts = data.groupby('Ratio Type').size()
+    ratio_types = sorted(ratio_counts.index)
+    x = np.arange(len(range_labels))
+    n_groups = len(ratio_types)
+    total_width = 0.8
+    bar_width = total_width / n_groups
+    colors = plt.cm.viridis(np.linspace(0, 1, len(bin_labels)))
+
+    # Loop over each ratio type to create a group of bars
+    for i, ratio_type in enumerate(ratio_types):
+        x_pos = x - total_width/2 + i*bar_width + bar_width/2
+        
+        # Filter data for the current ratio type and ensure it's ordered correctly
+        subset = percentages.xs(ratio_type, level='Ratio Type').reindex(range_labels, fill_value=0)
+        
+        bottom = np.zeros(len(range_labels))
+        # Loop over each distribution bin to stack them
+        for j, bin_label in enumerate(bin_labels):
+            values = subset[bin_label].values
+            ax.bar(x_pos, values, width=bar_width, bottom=bottom, color=colors[j], label=bin_label if i == 0 else "")
+            bottom += values
+
+    # Set titles and labels
+    title1 = value_metric1.replace("_", " ").title()
+    title2 = value_metric2.replace("_", " ").title()
+    ax.set_title(f'Distribution of {title1} vs. {title2} by {decile_metric.replace("_", " ").title()} Deciles', fontsize=18, fontweight='bold')
+    ax.set_xlabel(f'{decile_metric.replace("_", " ").title()} Range', fontsize=14)
+    ax.set_ylabel('Percentage of Projects (%)', fontsize=14)
+    ax.yaxis.set_major_formatter(PercentFormatter(xmax=100))
+    ax.set_xticks(x)
+    ax.set_xticklabels(range_labels, rotation=45, ha='right', fontsize=11)
+    plt.yticks(fontsize=12)
+
+    # Create a custom legend for both ratio types and distribution bins
+    from matplotlib.patches import Patch
+    
+    # Legend for colors (distribution bins)
+    color_legend_handles = [Patch(facecolor=color, label=label) for color, label in zip(colors, bin_labels)]
+    legend1 = ax.legend(handles=color_legend_handles, title='Ratio Bins', bbox_to_anchor=(1.02, 1), loc='upper left')
+    ax.add_artist(legend1)
+
+    # Legend for bar groups (ratio types)
+    group_legend_labels = [f"{ratio_type} (n={ratio_counts[ratio_type]})" for ratio_type in ratio_types]
+    group_legend_handles = [Patch(facecolor='gray', label=label) for label in group_legend_labels]
+    ax.legend(handles=group_legend_handles, title='Ratio Type', bbox_to_anchor=(1.02, 0), loc='lower left')
+
+
+    plt.tight_layout(rect=[0, 0, 0.85, 1]) # Adjust layout to make space for legends
+    return fig
+
+
 def generate_visualization_report(figures: list[Figure], output_path: Path):
     """
     Generates a multi-page PDF report with one matplotlib Figure per page.
@@ -322,6 +475,29 @@ def generate_visualization_report(figures: list[Figure], output_path: Path):
     except Exception:
         print(f"📄 Could not open PDF automatically. You can open it at: {output_path}")
 
+def all_metric_report(df, path: Path, name: str):
+    metrics_to_plot = ['code_lines', 'age_years', 'contributors', 'commits', 'total_issues', 'total_pull_requests']
+    heatmap_pairs = [('code_lines', 'age_years'), ('total_pull_requests', 'contributors'), ('code_lines', 'commits'), ('code_lines', 'contributors'), ('age_years', 'commits'), ('age_years', 'total_pull_requests'), ('total_pull_requests', 'commits'), ('total_issues', 'total_pull_requests')]
+    ratio_metrics = ["adoption_ratio", "recent_ratio"]
+
+    figs_adoption = [plot_adoption_by_metric(compute_adoption_by_metric(df, m), m) for m in metrics_to_plot]
+
+    figs_heatmaps = [plot_adoption_heatmap(*compute_adoption_heatmap_data(df, m1, m2), metric_x=m1, metric_y=m2) for m1, m2 in heatmap_pairs]
+
+    figs_dist = [plot_metric_distribution(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio, show_outliers=True) for m in metrics_to_plot for ratio in ratio_metrics]
+
+    figs_dist_chart = [plot_metric_chart(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio) for m in metrics_to_plot for ratio in ratio_metrics]
+
+    filter_dicts = [{'commit_use': True, 'recent_ai_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
+
+    figs_comp = [plot_comparison_distribution(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
+
+    figs_comp_bar = [plot_comparison_bar_chart(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
+
+    all_figs = figs_adoption + figs_dist + figs_dist_chart + figs_heatmaps + figs_comp + figs_comp_bar
+    generate_visualization_report(all_figs, path / name)
+
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Run the data visualization report")
@@ -343,21 +519,8 @@ if __name__ == "__main__":
         report_path = dir_path / "metrics_report.csv"
         print(f"Loading metrics from {report_path}...")
         df = pd.read_csv(report_path)
-
-    metrics_to_plot = ['code_lines', 'age_years', 'contributors', 'commits', 'total_issues', 'total_pull_requests']
-    heatmap_pairs = [('code_lines', 'age_years'), ('total_pull_requests', 'contributors'), ('code_lines', 'commits'), ('code_lines', 'contributors'), ('age_years', 'commits'), ('age_years', 'total_pull_requests'), ('total_pull_requests', 'commits'), ('total_issues', 'total_pull_requests')]
-    ratio_metrics = ["adoption_ratio", "recent_ratio"]
-
-    figs_adoption = [plot_adoption_by_metric(compute_adoption_by_metric(df, m), m) for m in metrics_to_plot]
-
-    figs_heatmaps = [plot_adoption_heatmap(*compute_adoption_heatmap_data(df, m1, m2), metric_x=m1, metric_y=m2) for m1, m2 in heatmap_pairs]
-
-    figs_dist = [plot_metric_distribution(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio, show_outliers=True) for m in metrics_to_plot for ratio in ratio_metrics]
-
-    filter_dicts = [{'commit_use': True, 'recent_ai_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
-
-    figs_comp = [plot_comparison_distribution(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
-
-    all_figs = figs_adoption + figs_dist + figs_heatmaps + figs_comp
-    generate_visualization_report(all_figs, dir_path / 'reports/adoption_report.pdf')
+    all_metric_report(df, dir_path, 'reports/adoption_report.pdf')
+    df_copy = df.copy()
+    df_copy['tool_use'] = df_copy['tool_use'] | df_copy['ignored_tools']
+    all_metric_report(df_copy, dir_path, 'reports/adoption_report_ignored_tools.pdf')
     print_basic_report(df)
