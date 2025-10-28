@@ -1,6 +1,8 @@
 import pandas as pd
 import matplotlib.pyplot as plt
+import seaborn as sns
 import numpy as np
+import scipy.stats as stats
 import sys
 import os
 import argparse
@@ -42,7 +44,7 @@ def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
 
 
 def plot_histograms(df: pd.DataFrame) -> plt.Figure:
-    """Create histograms for total_files, total_lines, total_changes."""
+    """Create histograms with KDE for total_files, total_lines, total_changes."""
     fig, axes = plt.subplots(3, 1, figsize=(10, 12))
 
     metrics = ["total_files", "total_lines", "total_changes"]
@@ -52,15 +54,18 @@ def plot_histograms(df: pd.DataFrame) -> plt.Figure:
         ax = axes[i]
         data = df[metric].dropna()
         if not data.empty:
-            # Use log scale for lines and changes if skewed
-            if metric in ["total_lines", "total_changes"]:
-                ax.hist(data, bins=50, alpha=0.7, log=True)
-                ax.set_yscale("log")
-            else:
-                ax.hist(data, bins=50, alpha=0.7)
-        ax.set_title(title, fontsize=14, weight="bold")
+            # Use log scale for all skewed metrics
+            log_scale = True
+            sns.histplot(data, bins=50, kde=True, ax=ax, log_scale=log_scale, alpha=0.7)
+            # Add median and mean lines
+            median_val = data.median()
+            mean_val = data.mean()
+            ax.axvline(median_val, color='red', linestyle='--', label=f'Median: {median_val:.0f}')
+            ax.axvline(mean_val, color='blue', linestyle='--', label=f'Mean: {mean_val:.0f}')
+            ax.legend()
+        ax.set_title(f"{title} (Skew: {stats.skew(data):.2f})", fontsize=14, weight="bold")
         ax.set_xlabel(metric.replace("_", " ").title())
-        ax.set_ylabel("Frequency")
+        ax.set_ylabel("Density")
         ax.grid(axis="y", linestyle="--", alpha=0.4)
 
     plt.tight_layout()
@@ -68,38 +73,67 @@ def plot_histograms(df: pd.DataFrame) -> plt.Figure:
 
 
 def plot_scatter(df: pd.DataFrame) -> plt.Figure:
-    """Scatter plot of total_lines vs total_changes."""
+    """Scatter plot of total_lines vs total_changes with log scales."""
     fig, ax = plt.subplots(figsize=(10, 8))
 
     x = df["total_lines"]
     y = df["total_changes"]
 
-    # Use hexbin for large datasets to show density
-    hb = ax.hexbin(x, y, gridsize=50, cmap="Blues", mincnt=1)
-    ax.set_xlabel("Total Lines")
-    ax.set_ylabel("Total Changes")
-    ax.set_title("Total Lines vs Total Changes per Project", fontsize=14, weight="bold")
-    plt.colorbar(hb, ax=ax, label="Count")
+    # Use regplot on log-transformed data, filtering both
+    valid = (x > 0) & (y > 0)
+    x_log = np.log10(x[valid])
+    y_log = np.log10(y[valid])
+    sns.regplot(x=x_log, y=y_log, ax=ax, scatter_kws={'alpha':0.5}, line_kws={'color':'red'})
+    ax.set_xlabel("Total Lines (log)")
+    ax.set_ylabel("Total Changes (log)")
+    ax.set_title("Total Lines vs Total Changes per Project (Log-Log)", fontsize=14, weight="bold")
     ax.grid(linestyle="--", alpha=0.4)
 
     plt.tight_layout()
     return fig
 
 
-def plot_boxplot(df: pd.DataFrame) -> plt.Figure:
-    """Box plot comparing distributions of the three metrics."""
+def plot_violin(df: pd.DataFrame) -> plt.Figure:
+    """Violin plot comparing distributions of the three metrics."""
     fig, ax = plt.subplots(figsize=(10, 6))
 
-    data = [df["total_files"].dropna(), df["total_lines"].dropna(), df["total_changes"].dropna()]
-    labels = ["Total Files", "Total Lines", "Total Changes"]
-
-    ax.boxplot(data, labels=labels)
+    # Melt for seaborn
+    melted = df[['total_files', 'total_lines', 'total_changes']].melt(var_name='Metric', value_name='Value')
+    sns.violinplot(data=melted, x='Metric', y='Value', ax=ax, inner='quartile')
     ax.set_title("Comparison of Metric Distributions", fontsize=14, weight="bold")
-    ax.set_ylabel("Values")
+    ax.set_ylabel("Values (log for Lines/Changes)")
     ax.grid(axis="y", linestyle="--", alpha=0.4)
 
     plt.tight_layout()
     return fig
+
+
+def plot_cdf(df: pd.DataFrame) -> plt.Figure:
+    """Cumulative distribution function for the three metrics."""
+    fig, ax = plt.subplots(figsize=(10, 6))
+
+    for col in ['total_files', 'total_lines', 'total_changes']:
+        data = df[col].dropna()
+        if not data.empty:
+            sns.ecdfplot(data=data, ax=ax, label=col.replace('_', ' ').title())
+
+    ax.set_title("Cumulative Distribution of Metrics", fontsize=14, weight="bold")
+    ax.set_xlabel("Value")
+    ax.set_ylabel("Cumulative Probability")
+    ax.legend()
+    ax.grid(linestyle="--", alpha=0.4)
+
+    plt.tight_layout()
+    return fig
+
+
+def plot_pairplot(df: pd.DataFrame) -> plt.Figure:
+    """Pairwise scatter plots with KDE diagonals."""
+    # Select relevant columns
+    pair_df = df[['total_files', 'total_lines', 'total_changes']].dropna()
+    g = sns.pairplot(pair_df, diag_kind='kde', plot_kws={'alpha':0.5})
+    g.fig.suptitle("Pairwise Relationships Between Metrics", y=1.02, fontsize=14, weight="bold")
+    return g.fig
 
 
 def plot_top_n(df: pd.DataFrame, n: int = 20) -> plt.Figure:
@@ -136,7 +170,7 @@ def generate_report(base_dir: str, output_pdf: str, output_csv: str):
     figures = []
     figures.append(plot_histograms(df))
     figures.append(plot_scatter(df))
-    figures.append(plot_boxplot(df))
+    figures.append(plot_pairplot(df))
     figures.append(plot_top_n(df))
 
     # Generate PDF
