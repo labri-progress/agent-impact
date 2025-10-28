@@ -226,6 +226,87 @@ def calculate_metrics_for_group(df: pd.DataFrame, group_name: str) -> Dict:
 
     Returns a dictionary with all metric values.
     """
+    def percent_df(dataframe, bool_metric, name):
+        if not dataframe.empty():
+            n_matching = df[bool_metric].sum()
+            metrics[f"{name}_count"] = n_matching
+            metrics[f"{name}_percent"] = (n_matching / len(dataframe)) * 100
+        else:
+            metrics[f"{name}_count"] = 0
+            metrics[f"{name}_percent"] = 0
+
+
+    # Ensure boolean columns
+    bool_columns = ['tool_use', 'commit_use', 'sampled', 'ignored_tools']
+    for col in bool_columns:
+        if col in df.columns:
+            df[col] = df[col].astype(bool)
+
+    metrics = {'group': group_name}
+
+    total_projects = len(df)
+    metrics['total_projects'] = total_projects
+
+    if total_projects == 0:
+        # Return zeros for empty groups
+        return {**metrics, **{f'metric_{i}': 0.0 for i in range(1, 10)}}
+
+
+    # Metric 1: Percent of projects where tool_use is True
+    percent_df(df, 'tool_use', 'tool_use')
+
+    # Metric 2: Percent of tool_use=True projects where commit_use is also True
+    tool_use_true_df = df[df['tool_use']]
+    percent_df(tool_use_true_df, 'commit_use', 'commit_use_in_tool')
+
+    # Metric 3: Percent of sampled=True and tool_use=False projects where commit_use is True
+    sampled_and_not_tool_use = df[(df['sampled']) & (~df['tool_use'])]
+    percent_df(sampled_and_not_tool_use, 'commit_use', 'sampled_commit_use')
+
+    # Metrics 5-9: ignored_tools related
+    if 'ignored_tools' in df.columns:
+        percent_df(df, 'ignored_tools', 'ignored_tools')
+
+        # Metric 6: Percent of projects with tool_use=False but ignored_tools=True
+        hidden_users_count = df[(~df['tool_use']) & (df['ignored_tools'])].shape[0]
+        percent_df(hidden_users_count, 'ignored_tools', 'ignored_only')
+
+        # Metric 8: Refined extrapolated overall % of users
+        known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
+        extrapolation_group_total = df[(~df['tool_use']) & (~df['ignored_tools'])].shape[0]
+        sampled_extrapolation_group = df[(df['sampled']) & (~df['tool_use']) & (~df['ignored_tools'])]
+
+        commit_use_rate_in_sample = 0.0
+        if not sampled_extrapolation_group.empty:
+            commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
+
+
+        extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
+        metrics['extrapolated_commit_users'] = extrapolated_commit_users
+
+        total_users_refined = known_users_count + extrapolated_commit_users
+        metrics['known_users_count'] = known_users_count
+        metrics['total_users_refined'] = total_users_refined
+        metrics['overall_adoption_rate'] = (total_users_refined / total_projects) * 100
+
+    return metrics
+
+def calculate_metrics_for_group_old(df: pd.DataFrame, group_name: str) -> Dict:
+    """
+    Calculate all metrics from print_basic_report for a given group.
+
+    Returns a dictionary with all metric values.
+    """
+    def percent_df(dataframe, bool_metric, name):
+        if not dataframe.empty():
+            n_matching = df[bool_metric].sum()
+            metrics[f"{name}_count"] = n_matching
+            metrics[f"{name}_percent"] = (n_matching / len(dataframe)) * 100
+        else:
+            metrics[f"{name}_count"] = 0
+            metrics[f"{name}_percent"] = 0
+
+
     # Ensure boolean columns
     bool_columns = ['tool_use', 'commit_use', 'sampled', 'ignored_tools']
     for col in bool_columns:
@@ -243,60 +324,39 @@ def calculate_metrics_for_group(df: pd.DataFrame, group_name: str) -> Dict:
 
     # Metric 1: Percent of projects where tool_use is True
     tool_use_true_count = df['tool_use'].sum()
-    metrics['metric_1_pct_tool_use'] = (tool_use_true_count / total_projects) * 100
+    metrics['tool_use_percent'] = (tool_use_true_count / total_projects) * 100
     metrics['tool_use_count'] = tool_use_true_count
 
     # Metric 2: Percent of tool_use=True projects where commit_use is also True
     tool_use_true_df = df[df['tool_use']]
     if not tool_use_true_df.empty:
         commit_use_and_tool_use_true = tool_use_true_df['commit_use'].sum()
-        metrics['metric_2_pct_commit_given_tool'] = (commit_use_and_tool_use_true / len(tool_use_true_df)) * 100
+        metrics['commit_use_in_tool_percent'] = (commit_use_and_tool_use_true / len(tool_use_true_df)) * 100
+        metrics['commit_use_in_tool_count'] = commit_use_and_tool_use_true
     else:
-        metrics['metric_2_pct_commit_given_tool'] = 0.0
+        metrics['commit_use_in_tool_percent'] = 0.0
+        metrics['commit_use_in_tool_count'] = 0
 
     # Metric 3: Percent of sampled=True and tool_use=False projects where commit_use is True
     sampled_and_not_tool_use = df[(df['sampled']) & (~df['tool_use'])]
     if not sampled_and_not_tool_use.empty:
         commit_use_in_this_group = sampled_and_not_tool_use['commit_use'].sum()
-        metrics['metric_3_pct_commit_given_sampled_not_tool'] = (commit_use_in_this_group / len(sampled_and_not_tool_use)) * 100
-        metrics['sampled_non_tool_count'] = len(sampled_and_not_tool_use)
+        metrics['sampled_commit_use_percent'] = (commit_use_in_this_group / len(sampled_and_not_tool_use)) * 100
+        metrics['sampled_commit_use_percent'] = len(sampled_and_not_tool_use)
     else:
-        metrics['metric_3_pct_commit_given_sampled_not_tool'] = 0.0
-        metrics['sampled_non_tool_count'] = 0
-
-    # Metric 4: Extrapolated overall % of users
-    non_tool_users_total = (~df['tool_use']).sum()
-    sampled_non_tool = df[(df['sampled']) & (~df['tool_use'])]
-    commit_use_rate_in_sample = 0.0
-    if not sampled_non_tool.empty:
-        commit_use_rate_in_sample = sampled_non_tool['commit_use'].sum() / len(sampled_non_tool)
-
-    extrapolated_commit_users_non_tool = non_tool_users_total * commit_use_rate_in_sample
-    total_users = tool_use_true_count + extrapolated_commit_users_non_tool
-    metrics['metric_4_pct_extrapolated_overall_users'] = (total_users / total_projects) * 100
-    metrics['non_tool_users_count'] = non_tool_users_total
-    metrics['extrapolated_commit_only'] = extrapolated_commit_users_non_tool
-    metrics['total_users_extrapolated'] = total_users
+        metrics['sampled_commit_use_percent'] = 0.0
+        metrics['sampled_commit_use_percent'] = 0
 
     # Metrics 5-9: ignored_tools related
     if 'ignored_tools' in df.columns:
         ignored_tools_count = df['ignored_tools'].sum()
-        metrics['metric_5_pct_ignored_tools'] = (ignored_tools_count / total_projects) * 100
+        metrics['ignored_tools_percent'] = (ignored_tools_count / total_projects) * 100
         metrics['ignored_tools_count'] = ignored_tools_count
 
         # Metric 6: Percent of projects with tool_use=False but ignored_tools=True
         hidden_users_count = df[(~df['tool_use']) & (df['ignored_tools'])].shape[0]
-        metrics['metric_6_pct_hidden_users'] = (hidden_users_count / total_projects) * 100
-        metrics['hidden_users_count'] = hidden_users_count
-
-        # Metric 7: Percent of tool_use=True projects that also have ignored_tools=True
-        if tool_use_true_count > 0:
-            overlap_count = df[df['tool_use'] & df['ignored_tools']].shape[0]
-            metrics['metric_7_pct_overlap'] = (overlap_count / tool_use_true_count) * 100
-            metrics['overlap_count'] = overlap_count
-        else:
-            metrics['metric_7_pct_overlap'] = 0.0
-            metrics['overlap_count'] = 0
+        metrics['ignored_only_percent'] = (hidden_users_count / total_projects) * 100
+        metrics['ignored_only_count'] = hidden_users_count
 
         # Metric 8: Refined extrapolated overall % of users
         known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
@@ -306,6 +366,7 @@ def calculate_metrics_for_group(df: pd.DataFrame, group_name: str) -> Dict:
         commit_use_rate_in_sample = 0.0
         if not sampled_extrapolation_group.empty:
             commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
+
 
         extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
         total_users_refined = known_users_count + extrapolated_commit_users
