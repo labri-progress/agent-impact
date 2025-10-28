@@ -217,6 +217,14 @@ def generate_report(base_dir: str, output_pdf: str, output_csv: str):
 
     print(f"Aggregated data for {len(df)} projects.")
     print(df.head())
+    print("\nSummary Statistics:")
+    print(df[['total_files', 'total_lines', 'total_changes']].describe())
+    print("\nSkewness:")
+    for col in ['total_files', 'total_lines', 'total_changes']:
+        print(f"{col}: {stats.skew(df[col].dropna()):.2f}")
+    print("\nKurtosis:")
+    for col in ['total_files', 'total_lines', 'total_changes']:
+        print(f"{col}: {stats.kurtosis(df[col].dropna()):.2f}")
 
     # Save CSV
     df.to_csv(output_csv, index=False)
