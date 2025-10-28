@@ -71,6 +71,7 @@ def process_subdirectory(task: dict) -> list:
     subdirectory = task['subdirectory']
     filename = task['filename']
     exclude_dirs = task.get('exclude_dirs', [])
+    in_subfolder = task.get('in_subfolder', False)
     df_list = []
 
     for dirpath, dirnames, filenames in os.walk(subdirectory):
@@ -91,8 +92,13 @@ def process_subdirectory(task: dict) -> list:
                 df = df[df["name"] == "monthly"].copy()
                 df.drop(columns=["name", "type", "period_end"], inplace=True, errors='ignore')
 
-            df["project"] = subfolder_name
-            df["class"] = parent_folder_name
+            if in_subfolder:
+                # Shift: project = parent, class = grandparent
+                df["project"] = parent_folder_name
+                df["class"] = os.path.basename(os.path.dirname(os.path.dirname(dirpath)))
+            else:
+                df["project"] = subfolder_name
+                df["class"] = parent_folder_name
             df_list.append(df)
 
     return df_list
@@ -102,7 +108,8 @@ def load_data(
     folder: str,
     filename: str = "ratios.csv",
     max_workers: int = 8,
-    exclude_dirs: list = None
+    exclude_dirs: list = None,
+    in_subfolder: bool = False
 ) -> pd.DataFrame:
     """
     Loads and merges data from CSV files in a directory structure using parallel I/O.
@@ -113,6 +120,7 @@ def load_data(
         filename: Target CSV filename to look for
         max_workers: Number of parallel workers for directory processing
         exclude_dirs: List of directory names to skip (default: ["non_adopters", "analysis_error"])
+        in_subfolder: If True, set project to the parent folder of the file's directory
 
     Returns:
         Merged and processed DataFrame with all data
@@ -138,7 +146,8 @@ def load_data(
         {
             'subdirectory': subdir,
             'filename': filename,
-            'exclude_dirs': exclude_dirs
+            'exclude_dirs': exclude_dirs,
+            'in_subfolder': in_subfolder
         }
         for subdir in subdirectories
     ]

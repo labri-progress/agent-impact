@@ -315,11 +315,10 @@ def generate_markdown_table(tools: dict, tool_urls: dict, output_path: Path):
         for tool in sorted(tools.keys()):
             data = tools[tool]
 
-            # Tool column with optional link
-            if tool in tool_urls:
-                tool_cell = f"[{tool}]({tool_urls[tool]})"
-            else:
-                tool_cell = tool
+            # Tool column with link to the per-tool markdown file
+            sanitized_name = sanitize_filename(tool)
+            tool_link = f"tools/{sanitized_name}.md"
+            tool_cell = f"[{tool}]({tool_link})"
 
             # File column
             file_links = []

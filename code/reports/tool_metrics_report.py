@@ -20,7 +20,7 @@ def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
         DataFrame with columns: project, total_files, total_lines, total_changes
     """
     # Load data using common.load_data, but override filename
-    df = load_data(base_dir, filename="tool_metrics.csv")
+    df = load_data(base_dir, filename="tool_metrics.csv", in_subfolder=True)
 
     if df.empty:
         print("No tool_metrics.csv files found.")
@@ -32,7 +32,7 @@ def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
         return pd.DataFrame()
 
     # Group by project and compute metrics
-    aggregated = df.groupby("class").agg(
+    aggregated = df.groupby("project").agg(
         total_files=("file_path", "count"),  # Count of rows (files)
         total_lines=("lines", "sum"),
         total_changes=("modifications", "sum")
