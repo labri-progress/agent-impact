@@ -3,7 +3,9 @@ import pltpublish as pub
 import sys
 import os
 import numpy as np
+import argparse
 from reports.common import load_data
+from reports.spiky import detect_spiky_activity
 
 # Optional: pip install plotly if needed
 import plotly.graph_objects as go
@@ -232,8 +234,12 @@ def filter_at_least(df: pd.DataFrame) -> pd.DataFrame:
 
 if __name__ == "__main__":
     pub.setup()
-    # Path to your main folder
-    root_folder = sys.argv[1]
+    parser = argparse.ArgumentParser(description="Generate Sankey diagram for commit ratios.")
+    parser.add_argument('root_folder', help='Path to the main folder containing data')
+    parser.add_argument('--no-spiky', action='store_true', help='Exclude spiky projects from analysis')
+    args = parser.parse_args()
+
+    root_folder = args.root_folder
     csv_dst = os.path.join(root_folder, "merged_ratio.csv")
     if os.path.exists(csv_dst):
         print("Existing data, loading from there!")
@@ -244,6 +250,18 @@ if __name__ == "__main__":
         print("No data, creating from scratch!")
         df = load_data(root_folder)
         df.to_csv(csv_dst, index=False)
+
+    if args.no_spiky:
+        # Detect and exclude spiky projects
+        grouped = df.groupby(['project', 'class'])
+        spiky_projects = []
+        for (project, class_name), group_df in grouped:
+            result = detect_spiky_activity(group_df)
+            if result['is_spiky']:
+                spiky_projects.append(project)
+        df = df[~df['project'].isin(spiky_projects)]
+        print(f"Excluded {len(spiky_projects)} spiky projects: {spiky_projects}")
+
     df = filter_at_least(df)
     make_commit_ratio_sankey(
         df,

@@ -53,7 +53,7 @@ def main():
     results = []
     for (project, class_name), group_df in grouped:
         # Detect spikiness
-        result = detect_spiky_activity(group_df)
+        result = detect_spiky_activity(group_df, threshold=0.5)
 
         # Create a standardized result dict
         full_result = {
@@ -64,7 +64,7 @@ def main():
             'dominant_month_start': result.get('dominant_month_start'),
             'dominant_month_end': result.get('dominant_month_end'),
             'reason': result.get('spiky_metrics'),
-            'threshold': result.get('threshold', 0.7),
+            'threshold': result.get('threshold', 0.5),
             'num_spiky_metrics': len(result.get('spiky_metrics', {}))
         }
         results.append(full_result)

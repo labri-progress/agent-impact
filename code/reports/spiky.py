@@ -3,7 +3,7 @@ import numpy as np
 from typing import Dict, List, Optional
 
 def detect_spiky_activity(df: pd.DataFrame,
-                          threshold: float = 0.7,
+                          threshold: float = 0.5,
                           min_active_months: int = 2,
                           metrics: Optional[List[str]] = None) -> Dict:
     """
@@ -14,7 +14,7 @@ def detect_spiky_activity(df: pd.DataFrame,
     df : pd.DataFrame
         DataFrame with activity data
     threshold : float
-        Minimum ratio for a month to be considered dominant (default: 0.7 = 70%)
+        Minimum ratio for a month to be considered dominant (default: 0.5 = 50%)
     min_active_months : int
         Minimum number of months with activity to consider (default: 2)
     metrics : List[str], optional
@@ -75,7 +75,7 @@ def detect_spiky_activity(df: pd.DataFrame,
         'is_spiky': is_spiky,
         'active_months': len(active_df),
         'dominant_month_start': dominant_month['period_start'],
-        'dominant_month_end': dominant_month['period_end'],
+        'dominant_month_end': dominant_month.get('period_end'),
         'metrics': metric_ratios,
         'spiky_metrics': spiky_metrics,
         'threshold': threshold,
@@ -86,7 +86,7 @@ def detect_spiky_activity(df: pd.DataFrame,
 
 
 def analyze_spikiness(df: pd.DataFrame,
-                      threshold: float = 0.7,
+                      threshold: float = 0.5,
                       metrics: Optional[List[str]] = None) -> None:
     """
     Analyze and print spikiness results for a dataframe.
@@ -148,9 +148,9 @@ if __name__ == "__main__":
 
     df = pd.DataFrame(data)
 
-    # Analyze with default threshold (70%)
+    # Analyze with default threshold (50%)
     analyze_spikiness(df)
 
     # Or just get the result dictionary
-    result = detect_spiky_activity(df, threshold=0.7)
+    result = detect_spiky_activity(df, threshold=0.5)
     print(f"\nIs spiky? {result['is_spiky']}")
