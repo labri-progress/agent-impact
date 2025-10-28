@@ -45,7 +45,8 @@ def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
 
 def plot_histograms(df: pd.DataFrame) -> plt.Figure:
     """Create histograms with KDE for total_files, total_lines, total_changes."""
-    fig, axes = plt.subplots(3, 1, figsize=(10, 12))
+    sns.set_style("whitegrid")
+    fig, axes = plt.subplots(3, 1, figsize=(14, 12))
 
     metrics = ["total_files", "total_lines", "total_changes"]
     titles = ["Distribution of Total Files per Project", "Distribution of Total Lines per Project", "Distribution of Total Changes per Project"]
@@ -63,10 +64,11 @@ def plot_histograms(df: pd.DataFrame) -> plt.Figure:
             ax.axvline(median_val, color='red', linestyle='--', label=f'Median: {median_val:.0f}')
             ax.axvline(mean_val, color='blue', linestyle='--', label=f'Mean: {mean_val:.0f}')
             ax.legend()
-        ax.set_title(f"{title} (Skew: {stats.skew(data):.2f})", fontsize=14, weight="bold")
-        ax.set_xlabel(metric.replace("_", " ").title())
-        ax.set_ylabel("Density")
-        ax.grid(axis="y", linestyle="--", alpha=0.4)
+        ax.set_title(f"{title} (Skew: {stats.skew(data):.2f})", fontsize=16, fontweight='bold')
+        ax.set_xlabel(metric.replace("_", " ").title(), fontsize=14)
+        ax.set_ylabel("Density", fontsize=14)
+        plt.xticks(fontsize=12)
+        plt.yticks(fontsize=12)
 
     plt.tight_layout()
     return fig
@@ -74,7 +76,8 @@ def plot_histograms(df: pd.DataFrame) -> plt.Figure:
 
 def plot_scatter(df: pd.DataFrame) -> plt.Figure:
     """Scatter plot of total_lines vs total_changes with log scales."""
-    fig, ax = plt.subplots(figsize=(10, 8))
+    sns.set_style("whitegrid")
+    fig, ax = plt.subplots(figsize=(14, 8))
 
     x = df["total_lines"]
     y = df["total_changes"]
@@ -84,10 +87,11 @@ def plot_scatter(df: pd.DataFrame) -> plt.Figure:
     x_log = np.log10(x[valid])
     y_log = np.log10(y[valid])
     sns.regplot(x=x_log, y=y_log, ax=ax, scatter_kws={'alpha':0.5}, line_kws={'color':'red'})
-    ax.set_xlabel("Total Lines (log)")
-    ax.set_ylabel("Total Changes (log)")
-    ax.set_title("Total Lines vs Total Changes per Project (Log-Log)", fontsize=14, weight="bold")
-    ax.grid(linestyle="--", alpha=0.4)
+    ax.set_xlabel("Total Lines (log)", fontsize=14)
+    ax.set_ylabel("Total Changes (log)", fontsize=14)
+    ax.set_title("Total Lines vs Total Changes per Project (Log-Log)", fontsize=16, fontweight='bold')
+    plt.xticks(fontsize=12)
+    plt.yticks(fontsize=12)
 
     plt.tight_layout()
     return fig
@@ -129,22 +133,74 @@ def plot_cdf(df: pd.DataFrame) -> plt.Figure:
 
 def plot_pairplot(df: pd.DataFrame) -> plt.Figure:
     """Pairwise scatter plots with KDE diagonals."""
-    # Select relevant columns
+    sns.set_style("whitegrid")
+    # Select relevant columns and filter for positive values
     pair_df = df[['total_files', 'total_lines', 'total_changes']].dropna()
-    g = sns.pairplot(pair_df, diag_kind='kde', plot_kws={'alpha':0.5})
-    g.fig.suptitle("Pairwise Relationships Between Metrics", y=1.02, fontsize=14, weight="bold")
+    pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Ensure all values > 0 for log
+    # Log transform
+    pair_df_log = pair_df.apply(np.log10)
+    g = sns.pairplot(pair_df_log, diag_kind='kde', plot_kws={'alpha':0.5})
+    g.fig.suptitle("Pairwise Relationships Between Metrics (Log Scales)", y=1.02, fontsize=16, fontweight='bold')
+    # Set axis labels to indicate log
+    for ax in g.axes.flat:
+        if ax:
+            ax.set_xlabel(ax.get_xlabel() + " (log)")
+            ax.set_ylabel(ax.get_ylabel() + " (log)")
     return g.fig
+
+
+def plot_binned_histograms(df: pd.DataFrame) -> plt.Figure:
+    """Binned histograms for total_files, total_lines, total_changes."""
+    sns.set_style("whitegrid")
+    fig, axes = plt.subplots(3, 1, figsize=(14, 12))
+
+    # Define bins
+    bins_files = [1, 2, 3, 4, 5, 10, 20, float('inf')]
+    labels_files = ['1', '2', '3', '4', '5-9', '10-20', '20+']
+
+    bins_lines = [0, 10, 20, 50, 100, 500, 1000, 10000, float('inf')]
+    labels_lines = ['0-10', '11-20', '21-50', '51-100', '101-500', '501-1000', '1001-10000', '10000+']
+
+    bins_changes = [1, 2, 3, 4, 5, 10, 20, float('inf')]
+    labels_changes = ['1', '2', '3', '4', '5-9', '10-20', '20+']
+
+    metrics = ["total_files", "total_lines", "total_changes"]
+    bins_list = [bins_files, bins_lines, bins_changes]
+    labels_list = [labels_files, labels_lines, labels_changes]
+    titles = ["Binned Distribution of Total Files per Project", "Binned Distribution of Total Lines per Project", "Binned Distribution of Total Changes per Project"]
+
+    for i, (metric, bins, labels, title) in enumerate(zip(metrics, bins_list, labels_list, titles)):
+        ax = axes[i]
+        data = df[metric].dropna()
+        binned = pd.cut(data, bins=bins, labels=labels, right=False)
+        counts = binned.value_counts().reindex(labels, fill_value=0)
+        sns.barplot(x=counts.index, y=counts.values, ax=ax, palette="viridis")
+        ax.set_title(title, fontsize=16, fontweight='bold')
+        ax.set_xlabel(metric.replace("_", " ").title(), fontsize=14)
+        ax.set_ylabel("Frequency", fontsize=14)
+        plt.xticks(rotation=45, fontsize=12)
+        plt.yticks(fontsize=12)
+
+    plt.tight_layout()
+    return fig
 
 
 def plot_top_n(df: pd.DataFrame, n: int = 20) -> plt.Figure:
     """Bar chart of top-N projects by total_files."""
-    fig, ax = plt.subplots(figsize=(12, 8))
+    sns.set_style("whitegrid")
+    fig, ax = plt.subplots(figsize=(14, 8))
 
     top_df = df.nlargest(n, "total_files")
-    ax.barh(top_df["project"], top_df["total_files"])
-    ax.set_xlabel("Total Files")
-    ax.set_title(f"Top {n} Projects by Total Files", fontsize=14, weight="bold")
-    ax.grid(axis="x", linestyle="--", alpha=0.4)
+    sns.barplot(data=top_df, y="project", x="total_files", palette="viridis", ax=ax)
+    ax.set_xlabel("Total Files", fontsize=14)
+    ax.set_ylabel("Project", fontsize=14)
+    ax.set_title(f"Top {n} Projects by Total Files", fontsize=16, fontweight='bold')
+    plt.xticks(fontsize=12)
+    plt.yticks(fontsize=10)
+
+    # Add text annotations
+    for i, v in enumerate(top_df["total_files"]):
+        ax.text(v + 0.5, i, f"{v:.0f}", ha='left', va='center', fontsize=12, fontweight='bold')
 
     plt.tight_layout()
     return fig
@@ -169,6 +225,7 @@ def generate_report(base_dir: str, output_pdf: str, output_csv: str):
     # Create figures
     figures = []
     figures.append(plot_histograms(df))
+    figures.append(plot_binned_histograms(df))
     figures.append(plot_scatter(df))
     figures.append(plot_pairplot(df))
     figures.append(plot_top_n(df))
