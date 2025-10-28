@@ -5,12 +5,10 @@ import matplotlib.pyplot as plt
 from matplotlib.pyplot import Figure
 from matplotlib.ticker import PercentFormatter
 import numpy as np
-from matplotlib.backends.backend_pdf import PdfPages
-import os
-import platform
 import argparse
 from pathlib import Path
 from typing import List, Optional, Tuple
+from reports.common import generate_visualization_report, calculate_metrics_for_group
 
 
 def _prepare_and_filter_data(
@@ -87,93 +85,6 @@ def merge_dataframes_by_github_url(file1_path: Path, file2_path: Path, how: Merg
         raise ValueError(f"'github_url' column not found in {file2_path}")
 
     return pd.merge(df1, df2, on='github_url', how=how, suffixes=suffixes)
-
-def print_basic_report(df):
-    bool_columns = ['tool_use', 'commit_use', 'sampled', 'ignored_tools']
-    for col in bool_columns:
-        if col in df.columns:
-            df[col] = df[col].astype(bool)
-
-    total_projects = len(df)
-    tool_use_true_count = df['tool_use'].sum()
-    percent_tool_use = (tool_use_true_count / total_projects) * 100
-    print(f"1. Percent of projects where tool_use is True: {percent_tool_use:.2f}%")
-
-    tool_use_true_df = df[df['tool_use']]
-    if not tool_use_true_df.empty:
-        commit_use_and_tool_use_true = tool_use_true_df['commit_use'].sum()
-        percent_commit_given_tool_use = (commit_use_and_tool_use_true / len(tool_use_true_df)) * 100
-    else:
-        percent_commit_given_tool_use = 0.0
-    print(f"2. Percent of tool_use=True projects where commit_use is also True: {percent_commit_given_tool_use:.2f}%")
-
-    sampled_and_not_tool_use = df[(df['sampled']) & (~df['tool_use'])]
-    if not sampled_and_not_tool_use.empty:
-        commit_use_in_this_group = sampled_and_not_tool_use['commit_use'].sum()
-        percent_commit_given_sampled_not_tool = (commit_use_in_this_group / len(sampled_and_not_tool_use)) * 100
-    else:
-        percent_commit_given_sampled_not_tool = 0.0
-    print(f"3. Percent of sampled=True and tool_use=False projects where commit_use is True: {percent_commit_given_sampled_not_tool:.2f}%")
-
-    non_tool_users_total = (~df['tool_use']).sum()
-    sampled_non_tool = df[(df['sampled']) & (~df['tool_use'])]
-    commit_use_rate_in_sample = 0.0
-    if not sampled_non_tool.empty:
-        commit_use_rate_in_sample = sampled_non_tool['commit_use'].sum() / len(sampled_non_tool)
-
-    extrapolated_commit_users_non_tool = non_tool_users_total * commit_use_rate_in_sample
-    total_users = tool_use_true_count + extrapolated_commit_users_non_tool
-    overall_user_percent = (total_users / total_projects) * 100
-    print(f"4. Extrapolated overall % of users (tool_users + extrapolated commit-only from non-tool): {overall_user_percent:.2f}%")
-    print(f"   - Total tool users: {tool_use_true_count}")
-    print(f"   - Total non-tool users: {non_tool_users_total}")
-    print(f"   - Extrapolated commit-only users from non-tool: {extrapolated_commit_users_non_tool:.2f}")
-    print(f"   - Total users (tool + extrapolated commit): {total_users:.2f}")
-
-    if 'ignored_tools' in df.columns:
-        ignored_tools_count = df['ignored_tools'].sum()
-        percent_ignored_tools = (ignored_tools_count / total_projects) * 100
-        print(f"5. Percent of projects with ignored tools: {percent_ignored_tools:.2f}%")
-
-        hidden_users_count = df[(~df['tool_use']) & (df['ignored_tools'])].shape[0]
-        if total_projects > 0:
-            percent_hidden_users = (hidden_users_count / total_projects) * 100
-            print(f"6. Percent of projects with tool_use=False but ignored_tools=True (potential hidden users): {percent_hidden_users:.2f}%")
-
-        if tool_use_true_count > 0:
-            overlap_count = df[df['tool_use'] & df['ignored_tools']].shape[0]
-            percent_overlap = (overlap_count / tool_use_true_count) * 100
-            print(f"7. Percent of tool_use=True projects that also have ignored_tools=True: {percent_overlap:.2f}%")
-
-        # Refined user calculation: count tool_use or ignored_tools as known users,
-        # then extrapolate commit_use from the remainder.
-        known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
-
-        # Group for extrapolation: projects with no tool use and no ignored tools.
-        extrapolation_group_total = df[(~df['tool_use']) & (~df['ignored_tools'])].shape[0]
-        sampled_extrapolation_group = df[(df['sampled']) & (~df['tool_use']) & (~df['ignored_tools'])]
-
-        commit_use_rate_in_sample = 0.0
-        if not sampled_extrapolation_group.empty:
-            commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
-
-        extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
-
-        total_users_refined = known_users_count + extrapolated_commit_users
-        overall_user_percent_refined = (total_users_refined / total_projects) * 100 if total_projects > 0 else 0.0
-
-        print(f"8. Refined extrapolated overall % of users (using ignored_tools): {overall_user_percent_refined:.2f}%")
-        print(f"   - Known users (tool_use=True or ignored_tools=True): {known_users_count}")
-        print(f"   - Extrapolated commit-only users from remaining projects: {extrapolated_commit_users:.2f}")
-        print(f"   - Total refined users (known + extrapolated): {total_users_refined:.2f}")
-
-        # Calculate projects with ignored tools but no tool or commit use
-        no_tool_or_commit_use_with_ignored = df[
-            (df['ignored_tools']) & (~df['tool_use']) & (~df['commit_use'])
-        ].shape[0]
-        if total_projects > 0:
-            percent_no_tool_or_commit_use = (no_tool_or_commit_use_with_ignored / total_projects) * 100
-            print(f"9. Percent of projects with ignored_tools=True, tool_use=False, and commit_use=False: {percent_no_tool_or_commit_use:.2f}%")
 
 
 def compute_adoption_by_metric(df, metric):
@@ -446,35 +357,6 @@ def plot_comparison_bar_chart(data, range_labels, decile_metric, value_metric1, 
     return fig
 
 
-def generate_visualization_report(figures: list[Figure], output_path: Path):
-    """
-    Generates a multi-page PDF report with one matplotlib Figure per page.
-    """
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    if not isinstance(figures, list) or not all(isinstance(fig, plt.Figure) for fig in figures):
-        raise TypeError("figures must be a list of matplotlib Figure objects.")
-    if not figures:
-        raise ValueError("No figures provided. Cannot generate empty report.")
-
-    print(f"📊 Generating PDF report with {len(figures)} visualizations...")
-    with PdfPages(output_path) as pdf:
-        for i, fig in enumerate(figures):
-            print(f"🖼️  Adding page {i+1}...")
-            pdf.savefig(fig, bbox_inches='tight', dpi=300)
-            plt.close(fig)
-    print(f"✅ Multi-page report saved as: {output_path}")
-
-    try:
-        if platform.system() == "Darwin":
-            os.system(f"open '{output_path}'")
-        elif platform.system() == "Windows":
-            os.startfile(output_path)
-        elif platform.system() == "Linux":
-            os.system(f"xdg-open '{output_path}'")
-        print("🔓 PDF opened automatically.")
-    except Exception:
-        print(f"📄 Could not open PDF automatically. You can open it at: {output_path}")
-
 def all_metric_report(df, path: Path, name: str):
     metrics_to_plot = ['code_lines', 'age_years', 'contributors', 'commits', 'total_issues', 'total_pull_requests']
     heatmap_pairs = [('code_lines', 'age_years'), ('total_pull_requests', 'contributors'), ('code_lines', 'commits'), ('code_lines', 'contributors'), ('age_years', 'commits'), ('age_years', 'total_pull_requests'), ('total_pull_requests', 'commits'), ('total_issues', 'total_pull_requests')]
@@ -523,4 +405,13 @@ if __name__ == "__main__":
     df_copy = df.copy()
     df_copy['tool_use'] = df_copy['tool_use'] | df_copy['ignored_tools']
     all_metric_report(df_copy, dir_path, 'reports/adoption_report_ignored_tools.pdf')
-    print_basic_report(df)
+    
+    # Print basic report using the common function
+    metrics = calculate_metrics_for_group(df, 'Overall')
+    print("\n" + "="*80)
+    print("BASIC REPORT")
+    print("="*80)
+    for key, value in metrics.items():
+        if key != 'group':
+            print(f"{key.replace('_', ' ').title()}: {value:.2f}")
+    print("="*80)

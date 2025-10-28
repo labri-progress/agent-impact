@@ -8,6 +8,7 @@ import os
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.figure import Figure
+from utils.parallel import run_parallel
 
 
 def find_files(directory: Path, filename: str) -> list[Path]:
@@ -16,7 +17,7 @@ def find_files(directory: Path, filename: str) -> list[Path]:
     return [Path(p) for p in glob.glob(search_pattern, recursive=True)]
 
 
-def load_data(folder: str, filename: str = "ratios.csv") -> pd.DataFrame:
+def load_data_old(folder: str, filename: str = "ratios.csv") -> pd.DataFrame:
     """
     Loads and merges data from CSV files in a directory structure.
     """
@@ -57,6 +58,128 @@ def load_data(folder: str, filename: str = "ratios.csv") -> pd.DataFrame:
 
     return combined_df
 
+def process_subdirectory(task: dict) -> list:
+    """
+    Worker function to process all CSV files in a single subdirectory.
+
+    Args:
+        task: Dict with keys 'subdirectory', 'filename', 'exclude_dirs'
+
+    Returns:
+        List of processed DataFrames from this subdirectory
+    """
+    subdirectory = task['subdirectory']
+    filename = task['filename']
+    exclude_dirs = task.get('exclude_dirs', [])
+    df_list = []
+
+    for dirpath, dirnames, filenames in os.walk(subdirectory):
+        # Filter out excluded directories in-place to prevent walking into them
+        dirnames[:] = [d for d in dirnames if d not in exclude_dirs]
+
+        if filename in filenames:
+            file_path = os.path.join(dirpath, filename)
+            subfolder_name = os.path.basename(dirpath)
+            parent_folder_name = os.path.basename(os.path.dirname(dirpath))
+
+            if parent_folder_name == "working":
+                continue
+
+            df = pd.read_csv(file_path)
+
+            if "name" in df.columns and "monthly" in df["name"].values:
+                df = df[df["name"] == "monthly"].copy()
+                df.drop(columns=["name", "type", "period_end"], inplace=True, errors='ignore')
+
+            df["project"] = subfolder_name
+            df["class"] = parent_folder_name
+            df_list.append(df)
+
+    return df_list
+
+
+def load_data(
+    folder: str,
+    filename: str = "ratios.csv",
+    max_workers: int = 8,
+    exclude_dirs: list = None
+) -> pd.DataFrame:
+    """
+    Loads and merges data from CSV files in a directory structure using parallel I/O.
+    Parallelizes at the subdirectory level for faster task collection.
+
+    Args:
+        folder: Root directory to search
+        filename: Target CSV filename to look for
+        max_workers: Number of parallel workers for directory processing
+        exclude_dirs: List of directory names to skip (default: ["non_adopters", "analysis_error"])
+
+    Returns:
+        Merged and processed DataFrame with all data
+    """
+    if exclude_dirs is None:
+        exclude_dirs = ["non_adopters", "analysis_error"]
+
+    # Phase 1: Get top-level subdirectories (fast)
+    subdirectories = []
+    try:
+        for entry in os.scandir(folder):
+            if entry.is_dir() and entry.name not in exclude_dirs:
+                subdirectories.append(entry.path)
+    except PermissionError:
+        pass
+
+    if not subdirectories:
+        # Fallback: treat folder as single directory
+        subdirectories = [folder]
+
+    # Phase 2: Process each subdirectory in parallel
+    tasks = [
+        {
+            'subdirectory': subdir,
+            'filename': filename,
+            'exclude_dirs': exclude_dirs
+        }
+        for subdir in subdirectories
+    ]
+
+    results = run_parallel(
+        worker_func=process_subdirectory,
+        tasks=tasks,
+        max_workers=max_workers,
+        executor_type='thread',
+        description=f"Processing subdirectories for {filename}",
+        timeout=300  # 5 minutes per subdirectory
+    )
+
+    # Phase 3: Flatten results (each result is a list of DataFrames)
+    df_list = []
+    for result in results:
+        if result:  # result is a list of DataFrames
+            df_list.extend(result)
+
+    if not df_list:
+        return pd.DataFrame()
+
+    # Phase 4: Merge all DataFrames
+    combined_df = pd.concat(df_list, ignore_index=True)
+
+    # Phase 5: Post-processing
+    if "commit_ratio" in combined_df.columns:
+        combined_df["commit_ratio"].fillna(0, inplace=True)
+
+    if "period_start" in combined_df.columns:
+        combined_df["period_start"] = pd.to_datetime(combined_df["period_start"])
+
+    if "add_minus_del" in combined_df.columns:
+        combined_df["velocity"] = combined_df["add_minus_del"]
+        combined_df.drop(columns=["add_minus_del"], inplace=True)
+
+    if "add_minus_del_ratio" in combined_df.columns:
+        combined_df["velocity_ratio"] = combined_df["add_minus_del_ratio"]
+        combined_df.drop(columns=["add_minus_del_ratio"], inplace=True)
+
+    return combined_df
 
 def generate_visualization_report(figures: list[Figure], output_path: Path):
     """

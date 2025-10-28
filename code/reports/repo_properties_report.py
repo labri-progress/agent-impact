@@ -6,40 +6,8 @@ import seaborn as sns
 import argparse
 from pathlib import Path
 import json
-from matplotlib.backends.backend_pdf import PdfPages
-from matplotlib.figure import Figure
-import platform
-import os
 from typing import Optional, Set
-
-def generate_visualization_report(figures: list[Figure], output_path: Path):
-    """
-    Generates a multi-page PDF report with one matplotlib Figure per page.
-    """
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    if not isinstance(figures, list) or not all(isinstance(fig, plt.Figure) for fig in figures):
-        raise TypeError("figures must be a list of matplotlib Figure objects.")
-    if not figures:
-        raise ValueError("No figures provided. Cannot generate empty report.")
-
-    print(f"📊 Generating PDF report with {len(figures)} visualizations...")
-    with PdfPages(output_path) as pdf:
-        for i, fig in enumerate(figures):
-            print(f"🖼️  Adding page {i+1}...")
-            pdf.savefig(fig, bbox_inches='tight', dpi=300)
-            plt.close(fig)
-    print(f"✅ Multi-page report saved as: {output_path}")
-
-    try:
-        if platform.system() == "Darwin":
-            os.system(f"open '{output_path}'")
-        elif platform.system() == "Windows":
-            os.startfile(str(output_path))
-        elif platform.system() == "Linux":
-            os.system(f"xdg-open '{output_path}'")
-        print("🔓 PDF opened automatically.")
-    except Exception as e:
-        print(f"📄 Could not open PDF automatically. You can open it at: {e}")
+from reports.common import generate_visualization_report
 
 
 def load_and_merge_data(metrics_file: Path, repo_info_file: Path) -> pd.DataFrame:

@@ -3,53 +3,13 @@ import pltpublish as pub
 import sys
 import os
 import numpy as np
+from reports.common import load_data
 
 # Optional: pip install plotly if needed
 import plotly.graph_objects as go
 
 
 MIN_COMMITS_PER_MONTH = 5
-
-# List to collect all dataframes
-def load_data(folder: str) -> pd.DataFrame:
-    df_list = []
-
-
-    # Walk through all subfolders
-    for dirpath, dirnames, filenames in os.walk(folder):
-        for filename in filenames:
-            if filename == "ratios.csv":
-                file_path = os.path.join(dirpath, filename)
-
-                # Extract the name of the immediate subfolder (one level up)
-                subfolder_name = os.path.basename(dirpath)
-                parent_folder_name = os.path.basename(os.path.dirname(dirpath))
-                if parent_folder_name == "working":
-                    continue
-
-                # Read the CSV
-                df = pd.read_csv(file_path)
-                df = df[df["name"] == "monthly"].copy()
-                df.drop(columns=["name", "type", "period_end"], inplace=True)
-                df["project"] = subfolder_name
-                df["class"] = parent_folder_name
-                # Append to list
-                df_list.append(df)
-
-    df["commit_ratio"].fillna(0)
-    df = pd.concat(df_list, ignore_index=True)
-    df["period_start"] = pd.to_datetime(df["period_start"])
-    # df["period_end"] = pd.to_datetime(df["period_end"])
-    df["velocity"] = df["add_minus_del"]
-    df["velocity_ratio"] = df["add_minus_del_ratio"]
-    df.drop(
-        columns=["add_minus_del", "add_minus_del_ratio"], inplace=True
-    )
-
-    return df
-
-
-
 
 
 def make_commit_ratio_sankey(

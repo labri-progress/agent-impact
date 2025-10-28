@@ -2,23 +2,15 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 from matplotlib.figure import Figure
-import glob
-import os
-import platform
 import argparse
 from pathlib import Path
-from matplotlib.backends.backend_pdf import PdfPages
+from reports.common import find_files, generate_visualization_report
 try:
     import upsetplot
 except ImportError:
     print("Warning: 'upsetplot' library not found. To generate the co-adoption plot, please install it with 'pip install upsetplot'")
     upsetplot = None
 
-
-def find_adoption_files(directory: Path) -> list[Path]:
-    """Recursively finds all 'adoption_dates.csv' files in a directory."""
-    search_pattern = str(directory / "**" / "adoption_dates.csv")
-    return [Path(p) for p in glob.glob(search_pattern, recursive=True)]
 
 def load_adoption_data(files: list[Path]) -> pd.DataFrame:
     """Loads and combines adoption data from multiple CSV files."""
@@ -42,6 +34,7 @@ def load_adoption_data(files: list[Path]) -> pd.DataFrame:
     combined_df = pd.concat(all_dfs, ignore_index=True)
     combined_df['adoption'] = pd.to_datetime(combined_df['adoption'], utc=True)
     return combined_df
+
 
 def load_top_organizations() -> set:
     """Loads the top organizations from 'config/patterns/top-orgs.csv'."""
@@ -388,24 +381,6 @@ def plot_coadoption_upset(df: pd.DataFrame, min_subset_size: int = 10) -> Figure
     plt.suptitle(f'Tool Co-Adoption Matrix (min. {min_subset_size} projects)', fontsize=16)
     return fig
 
-def generate_visualization_report(figures: list[Figure], output_path: Path):
-    """Generates a multi-page PDF report."""
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    print(f"📊 Generating PDF report with {len(figures)} visualizations...")
-
-    with PdfPages(output_path) as pdf:
-        for i, fig in enumerate(figures):
-            pdf.savefig(fig, bbox_inches='tight')
-            plt.close(fig)
-
-    print(f"✅ Multi-page report saved as: {output_path}")
-    try:
-        if platform.system() == "Darwin": os.system(f"open '{output_path}'")
-        elif platform.system() == "Windows": os.startfile(str(output_path))
-        elif platform.system() == "Linux": os.system(f"xdg-open '{output_path}'")
-    except Exception as e:
-        print(f"Could not automatically open PDF. Error: {e}")
-
 def main():
     """Main function to find data, generate plots, and create a report."""
     parser = argparse.ArgumentParser(description="Generate a tool adoption report.")
@@ -420,7 +395,7 @@ def main():
     min_date = pd.to_datetime(args.min_date).tz_localize('UTC')
 
     print("Searching for adoption data files...")
-    files = find_adoption_files(input_path)
+    files = find_files(input_path, "adoption_dates.csv")
     if not files:
         print(f"Error: No 'adoption_dates.csv' files found in '{input_path}'.")
         return
