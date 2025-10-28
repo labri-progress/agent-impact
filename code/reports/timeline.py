@@ -39,7 +39,7 @@ def load_adoption_data(files: list[Path]) -> pd.DataFrame:
 def load_top_organizations() -> set:
     """Loads the top organizations from 'config/patterns/top-orgs.csv'."""
 
-    top_orgs_path = 'config/patterns/top-orgs.csv'
+    top_orgs_path = '../config/patterns/top-orgs.csv'
     file_path = Path(top_orgs_path).resolve()
 
     try:

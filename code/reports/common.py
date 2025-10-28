@@ -72,6 +72,7 @@ def process_subdirectory(task: dict) -> list:
     filename = task['filename']
     exclude_dirs = task.get('exclude_dirs', [])
     in_subfolder = task.get('in_subfolder', False)
+    keep_only_monthly = task.get('keep_only_monthly', False)
     df_list = []
 
     for dirpath, dirnames, filenames in os.walk(subdirectory):
@@ -88,7 +89,8 @@ def process_subdirectory(task: dict) -> list:
 
             df = pd.read_csv(file_path)
 
-            if "name" in df.columns and "monthly" in df["name"].values:
+            #if "name" in df.columns and "monthly" in df["name"].values:
+            if keep_only_monthly:
                 df = df[df["name"] == "monthly"].copy()
                 df.drop(columns=["name", "type", "period_end"], inplace=True, errors='ignore')
 
@@ -178,7 +180,7 @@ def load_data(
         combined_df["commit_ratio"].fillna(0, inplace=True)
 
     if "period_start" in combined_df.columns:
-        combined_df["period_start"] = pd.to_datetime(combined_df["period_start"])
+        combined_df["period_start"] = pd.to_datetime(combined_df["period_start"], format='mixed')
 
     if "add_minus_del" in combined_df.columns:
         combined_df["velocity"] = combined_df["add_minus_del"]

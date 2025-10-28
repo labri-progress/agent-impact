@@ -28,7 +28,7 @@ def detect_spiky_activity(df: pd.DataFrame,
 
     # Default metrics if none provided
     if metrics is None:
-        metrics = ['commits', 'added_lines', 'deleted_lines', 'files']
+        metrics = ['commits', 'commit_ratio'] #, 'added_lines', 'deleted_lines', 'files']
 
     # Validate that all metrics exist in the dataframe
     missing_metrics = [m for m in metrics if m not in df.columns]
@@ -65,7 +65,7 @@ def detect_spiky_activity(df: pd.DataFrame,
     spiky_metrics = {k: v for k, v in metric_ratios.items() if v >= threshold}
 
     # Consider it spiky if at least 2 metrics show dominance
-    is_spiky = len(spiky_metrics) >= 2
+    is_spiky = len(spiky_metrics) >= 1
 
     # Find the dominant month (the one with most of the first metric)
     dominant_idx = active_df[metrics[0]].idxmax()
