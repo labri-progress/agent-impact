@@ -3,23 +3,29 @@ import numpy as np
 from typing import Dict, List, Optional
 
 def detect_spiky_activity(df: pd.DataFrame,
-                          threshold: float = 0.5,
+                          threshold: float = 0.9,
                           min_active_months: int = 2,
+                          min_spiky_metrics: int = 1,
+                          min_months_threshold: int = 2,
                           metrics: Optional[List[str]] = None) -> Dict:
     """
-    Detect if activity is dominated by a single month (spiky pattern).
+    Detect if activity is dominated by the top months (spiky pattern).
 
     Parameters:
     -----------
     df : pd.DataFrame
         DataFrame with activity data
     threshold : float
-        Minimum ratio for a month to be considered dominant (default: 0.5 = 50%)
+        Minimum ratio for the top months to be considered dominant (default: 0.5 = 50%)
     min_active_months : int
         Minimum number of months with activity to consider (default: 2)
+    min_spiky_metrics : int
+        Minimum number of metrics that must exceed the threshold to consider spiky (default: 2)
+    min_months_threshold : int
+        Number of top months to consider for dominance (default: 2)
     metrics : List[str], optional
         List of column names to check for spikiness
-        (default: ['commits', 'added_lines', 'deleted_lines', 'files'])
+        (default: ['commits', 'commit_ratio'])
 
     Returns:
     --------
@@ -53,10 +59,12 @@ def detect_spiky_activity(df: pd.DataFrame,
     for metric in metrics:
         total = active_df[metric].sum()
         if total > 0:
-            max_value = active_df[metric].max()
-            ratio = max_value / total
+            # Sort by metric descending and sum top min_months_threshold months
+            sorted_values = active_df[metric].sort_values(ascending=False)
+            top_sum = sorted_values.head(min_months_threshold).sum()
+            ratio = top_sum / total
             metric_ratios[metric] = ratio
-            metric_details[metric] = f"{max_value}/{total} ({ratio:.1%})"
+            metric_details[metric] = f"{top_sum}/{total} ({ratio:.1%})"
         else:
             metric_ratios[metric] = 0
             metric_details[metric] = "0/0 (N/A)"
@@ -64,8 +72,8 @@ def detect_spiky_activity(df: pd.DataFrame,
     # Count how many metrics exceed the threshold
     spiky_metrics = {k: v for k, v in metric_ratios.items() if v >= threshold}
 
-    # Consider it spiky if at least 2 metrics show dominance
-    is_spiky = len(spiky_metrics) >= 1
+    # Consider it spiky if at least min_spiky_metrics show dominance
+    is_spiky = len(spiky_metrics) >= min_spiky_metrics
 
     # Find the dominant month (the one with most of the first metric)
     dominant_idx = active_df[metrics[0]].idxmax()
@@ -79,6 +87,8 @@ def detect_spiky_activity(df: pd.DataFrame,
         'metrics': metric_ratios,
         'spiky_metrics': spiky_metrics,
         'threshold': threshold,
+        'min_spiky_metrics': min_spiky_metrics,
+        'min_months_threshold': min_months_threshold,
         'details': metric_details
     }
 
@@ -87,6 +97,8 @@ def detect_spiky_activity(df: pd.DataFrame,
 
 def analyze_spikiness(df: pd.DataFrame,
                       threshold: float = 0.5,
+                      min_spiky_metrics: int = 2,
+                      min_months_threshold: int = 2,
                       metrics: Optional[List[str]] = None) -> None:
     """
     Analyze and print spikiness results for a dataframe.
@@ -96,11 +108,15 @@ def analyze_spikiness(df: pd.DataFrame,
     df : pd.DataFrame
         DataFrame to analyze
     threshold : float
-        Threshold for considering a month dominant (default: 0.7)
+        Threshold for considering the top months dominant (default: 0.5)
+    min_spiky_metrics : int
+        Minimum number of metrics that must exceed the threshold to consider spiky (default: 2)
+    min_months_threshold : int
+        Number of top months to consider for dominance (default: 2)
     metrics : List[str], optional
         List of column names to check for spikiness
     """
-    result = detect_spiky_activity(df, threshold=threshold, metrics=metrics)
+    result = detect_spiky_activity(df, threshold=threshold, min_spiky_metrics=min_spiky_metrics, min_months_threshold=min_months_threshold, metrics=metrics)
 
     print("=" * 60)
     print("SPIKY ACTIVITY DETECTION RESULTS")
@@ -110,7 +126,7 @@ def analyze_spikiness(df: pd.DataFrame,
         print(f"✓ SPIKY PATTERN DETECTED")
         print(f"\nActive months: {result['active_months']}")
         print(f"Dominant month: {result['dominant_month_start']} to {result['dominant_month_end']}")
-        print(f"\nMetrics exceeding {threshold:.0%} threshold:")
+        print(f"\nMetrics where top {min_months_threshold} months exceed {threshold:.0%} threshold ({min_spiky_metrics} required for spiky):")
         for metric, ratio in result['spiky_metrics'].items():
             print(f"  • {metric}: {ratio:.1%}")
         print(f"\nDetailed breakdown:")
@@ -152,5 +168,5 @@ if __name__ == "__main__":
     analyze_spikiness(df)
 
     # Or just get the result dictionary
-    result = detect_spiky_activity(df, threshold=0.5)
+    result = detect_spiky_activity(df, threshold=0.5, min_spiky_metrics=2, min_months_threshold=2)
     print(f"\nIs spiky? {result['is_spiky']}")

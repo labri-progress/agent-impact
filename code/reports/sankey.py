@@ -11,7 +11,7 @@ from reports.spiky import detect_spiky_activity
 import plotly.graph_objects as go
 
 
-MIN_COMMITS_PER_MONTH = 5
+MIN_COMMITS_PER_MONTH = 20
 
 
 def make_commit_ratio_sankey(
@@ -50,9 +50,19 @@ def make_commit_ratio_sankey(
     d = d.dropna(subset=[date_col, value_col]).copy()
 
     # snap each row to period "bucket" (e.g., month start)
-    d["period"] = d[date_col].dt.tz_convert(None).dt.to_period(freq).dt.start_time
+    if freq == "2M":
+        d["month"] = d[date_col].dt.month
+        d["year"] = d[date_col].dt.year
+        d["period_month"] = ((d["month"] - 1) // 2) * 2 + 1
+        d["period"] = pd.to_datetime(d["year"].astype(str) + '-' + d["period_month"].astype(str).str.zfill(2) + '-01')
+    else:
+        d["period"] = d[date_col].dt.tz_convert(None).dt.to_period(freq).dt.start_time
 
     # --- 2) make 4 categories ---
+    if freq == "2M":
+        # For 2-month periods, compute average commit_ratio per project per period
+        d = d.groupby(["project", "period"])[value_col].mean().reset_index()
+
     # ensure commit_ratio within [0,1]
     d[value_col] = d[value_col].clip(0, 100)
 
@@ -134,8 +144,18 @@ def make_commit_ratio_sankey(
     idx = 0
     for i, p in enumerate(periods):
         for lab in labels:
+            # Create period string
+            month_start = p.strftime('%b')
+            if freq == "M":
+                period_str = month_start
+            elif freq == "2M":
+                next_month = p + pd.offsets.MonthBegin(2)
+                month_end = (next_month - pd.offsets.Day(1)).strftime('%b')
+                period_str = f"{month_start}-{month_end}"
+            else:
+                period_str = month_start  # fallback
             node_id[(p, lab)] = idx
-            node_labels.append(f"{p:%b} • {lab}")
+            node_labels.append(f"{period_str} • {lab}")
             node_colors.append(cat_palette[lab])
             node_x.append(x_for_col(i))
             node_y.append(y_by_period_cat[(p, lab)])
@@ -237,6 +257,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Generate Sankey diagram for commit ratios.")
     parser.add_argument('root_folder', help='Path to the main folder containing data')
     parser.add_argument('--no-spiky', action='store_true', help='Exclude spiky projects from analysis')
+    parser.add_argument('--two-months', action='store_true', help='Use 2-month periods instead of monthly')
     args = parser.parse_args()
 
     root_folder = args.root_folder
@@ -263,8 +284,10 @@ if __name__ == "__main__":
         print(f"Excluded {len(spiky_projects)} spiky projects: {spiky_projects}")
 
     df = filter_at_least(df)
+    freq = "2M" if args.two_months else "M"
     make_commit_ratio_sankey(
         df,
-        bins=[0, 0.00001, 0.03, 0.2, 1.0],
+        freq=freq,
+        bins=[0, 0.00001, 0.05, 0.2, 1.0],
         labels=["Non-Adopter", "Experimental", "User", "Vibe-Coder"],
     ).show()

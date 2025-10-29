@@ -53,7 +53,7 @@ def main():
     results = []
     for (project, class_name), group_df in grouped:
         # Detect spikiness
-        result = detect_spiky_activity(group_df, threshold=0.5)
+        result = detect_spiky_activity(group_df, threshold=0.5, min_spiky_metrics=2, min_months_threshold=2)
 
         # Create a standardized result dict
         full_result = {
@@ -65,9 +65,17 @@ def main():
             'dominant_month_end': result.get('dominant_month_end'),
             'reason': result.get('spiky_metrics'),
             'threshold': result.get('threshold', 0.5),
+            'min_spiky_metrics': result.get('min_spiky_metrics', 2),
+            'min_months_threshold': result.get('min_months_threshold', 2),
             'num_spiky_metrics': len(result.get('spiky_metrics', {}))
         }
         results.append(full_result)
+
+    # Create output DataFrame
+    output_df = pd.DataFrame(results)
+
+    # Select relevant columns
+    columns = ['project', 'class', 'is_spiky', 'active_months', 'dominant_month_start', 'dominant_month_end', 'reason', 'threshold', 'min_spiky_metrics', 'min_months_threshold', 'num_spiky_metrics']
 
     if not results:
         print("No groups were analyzed. Check your data structure.")
