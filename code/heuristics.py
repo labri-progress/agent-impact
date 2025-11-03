@@ -68,6 +68,7 @@ FILES =  load_patterns("files", is_files=True)
 BOTS = load_patterns("bots")
 LABELS = load_patterns("labels")
 BRANCHES = load_patterns("branches")
+# MESSAGES = load_patterns("messages")
 
 CO_AUTH = re.compile(r'[Cc]o-[Aa]uthored-[Bb]y:\s*([^<]+)<([^>]+)>')
 
@@ -174,6 +175,10 @@ def human_authors(commit: Commit) -> list[Author]:
 def is_ai_pr_meta(pr: PullRequest) -> bool:
     return is_ai_pr_branch(pr) or is_ai_pr_label(pr)
 
+def is_ai_pr_body(pr: PullRequest) -> bool:
+    if not pr.bodyText: return False
+    return "https://chatgpt.com/codex/tasks" in pr.bodyText
+
 def is_ai_pr(pr: PullRequest) -> bool:
     return is_ai_pr_meta(pr) or any_ai_commits(pr.commits)
 
@@ -196,3 +201,7 @@ def is_commit_adopter(prs: list[PullRequest], commits: Sequence[Commit]) -> bool
         if any_ai_commits(pr.commits):
             return True
     return any_ai_commits(commits)
+
+#def filter_commit_message(message: str) -> bool:
+#    header = message.splitlines()[0]
+#    matches : tuple[str, str] = re.findall(MESSAGES, header)

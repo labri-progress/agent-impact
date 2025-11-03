@@ -1,7 +1,10 @@
 from dataclasses import dataclass
 from typing import Literal
+from .filters import FileFilter
 
 from .data import LogCommit
+
+thefilter = FileFilter()
 
 @dataclass
 class FileStats:
@@ -48,3 +51,7 @@ class CommitStats:
         if self.type == "AI-FOLLOWUP":
             self.type = "AI"
         return self
+
+    def filter_out(self) -> bool:
+        remaining = [file for file in self.file_stats if thefilter.should_include(file.path)]
+        return len(remaining) == 0

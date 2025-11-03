@@ -2,7 +2,7 @@ from utils import logging
 from match_authors import AuthorMatcher
 from utils.data import Author, Commit, PullRequest
 from utils.metrics import AuthorType, TypeTool
-from heuristics import commit_type, commit_type_tool, human_authors, is_ai_pr_meta, pr_type_tool
+from heuristics import commit_type, commit_type_tool, human_authors, is_ai_pr_meta, pr_type_tool, is_ai_pr_body
 
 class CommitTagger:
     def __init__(self,similarity_threshold: float = 0.8):
@@ -76,21 +76,25 @@ class CommitTagger:
                         human_developers.append(human)
 
             # Tag follow-up commits by these human developers
-            for commit in pr.commits:
-                if commit.sha not in tags:
-                    for human in human_authors(commit):
-                    # Check if commit author matches any human developer
-                        author_match = self.author_matcher.author_in_list(human, human_developers)
+            # or not, too noisy?
+            # or just the one of the same day?
+            # and write email tomorrow
+            if False:
+                for commit in pr.commits:
+                    if commit.sha not in tags:
+                        for human in human_authors(commit):
+                        # Check if commit author matches any human developer
+                            author_match = self.author_matcher.author_in_list(human, human_developers)
 
-                        if author_match:
-                            tags[commit.sha] = 'AI-FOLLOWUP', "followup"
+                            if author_match:
+                                tags[commit.sha] = 'AI-FOLLOWUP', "followup"
 
-                # tag commits by the PR author as well
-                if commit_pr_auth and commit_pr_auth[commit.sha]:
-                    tags[commit.sha] = 'AI-FOLLOWUP', "followup"
+                    # tag commits by the PR author as well
+                    if commit_pr_auth and commit_pr_auth[commit.sha]:
+                        tags[commit.sha] = 'AI-FOLLOWUP', "followup"
 
         # If no direct AI commits found, check PR metadata
-        elif secondpass and is_ai_pr_meta(pr):
+        elif secondpass and (is_ai_pr_meta(pr) or is_ai_pr_body(pr)):
             type, tool = pr_type_tool(pr)
             if pr.commits:
                 # Tag first commit as AI-authored

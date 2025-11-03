@@ -3,10 +3,10 @@ import numpy as np
 from typing import Dict, List, Optional
 
 def detect_spiky_activity(df: pd.DataFrame,
-                          threshold: float = 0.9,
+                          threshold: float = 0.8,
                           min_active_months: int = 2,
                           min_spiky_metrics: int = 1,
-                          min_months_threshold: int = 2,
+                          min_months_threshold: int = 1,
                           metrics: Optional[List[str]] = None) -> Dict:
     """
     Detect if activity is dominated by the top months (spiky pattern).

@@ -348,7 +348,7 @@ class GitRepository:
         if file_paths:
             for path in file_paths:
                 all_file_metrics[path] = {
-                    'added_timestamp': None, 'modifications': 0}
+                    'added_timestamp': None, 'modifications': 0, 'last_mod': 0}
 
         base_log_command = [
             'log', '--all', '--pretty=format:"%H %ct"', '--name-status', '--no-merges', '--no-renames',
@@ -376,6 +376,8 @@ class GitRepository:
                             if status == 'A' and metrics_dict[file_path]['added_timestamp'] is None:
                                 metrics_dict[file_path]['added_timestamp'] = current_commit_timestamp
                             metrics_dict[file_path]['modifications'] += 1
+                            if metrics_dict[file_path]['last_mod'] < current_commit_timestamp:
+                                metrics_dict[file_path]['last_mod'] = current_commit_timestamp
 
         if not file_paths:
             # Process the entire repository

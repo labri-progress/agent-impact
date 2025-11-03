@@ -94,11 +94,12 @@ class AnalysisResult:
     commit_use: bool
     ignored_tools: bool
     adoption_date: datetime|None
+    last_file_change: datetime|None
     ratio: float|None
     adoption_ratio:float|None
-    ai_commits: int | None
+    since_adoption_commits: int | None
     recent_ratio:float|None
-    recent_ai_commits: int|None
+    recent_commits: int|None
     sampled: bool
     duration: timedelta
     error: str
@@ -175,7 +176,7 @@ class RepoAnalyzer:
         return []
 
     def analyze_repo_for_files(self) -> list[ToolMetrics]:
-        if self.resume: return self._read_tool_metrics()
+        if False and self.resume: return self._read_tool_metrics()
         return self._analyze_repo_for_files()
 
     def _read_gitignore_matches(self) -> list[ToolMetrics]:
@@ -325,7 +326,7 @@ class RepoAnalyzer:
 
         if commit_stats is None:
             logging.info("Cache miss or not resuming. Computing commit stats from git.")
-            classified_prs, summary = analyze_pr_merges(pull_requests, commits, 15)
+            classified_prs, summary = analyze_pr_merges(pull_requests, commits, 50)
             repo = self.shallow_clone_repo()
             all_stats = repo.get_commit_stats(all_branches=False, include_merges=True, filter_orphan_commits=True)
             commit_stats = classify_commits_classified_prs(all_stats, classified_prs)
@@ -333,7 +334,7 @@ class RepoAnalyzer:
         else:
             logging.info(f"Loaded {len(commit_stats)} commit stats from cache.")
             # Still need the PR merge summary, but this is fast
-            _, summary = analyze_pr_merges(pull_requests, commits, 15)
+            _, summary = analyze_pr_merges(pull_requests, commits, 50)
 
         logging.info("computing commit ratios")
 
@@ -360,6 +361,7 @@ class RepoAnalyzer:
         tool_use = False
         ignored_tools = False
         adoption_date = None
+        last_file_change = None
         ratio = None
         adoption_ratio = None
         adoption_commits = None
@@ -418,6 +420,8 @@ class RepoAnalyzer:
                 if tool_results:
                     logging.info("repository is a tool adopter, selected for further analysis")
                     tool_use = True
+                    file_changes = [tr.last_modification for tr in tool_results]
+                    last_file_change = max(file_changes)
                     run_commit_analysis_internal(tool_results)
 
                     if sampled:
@@ -451,11 +455,12 @@ class RepoAnalyzer:
                     tool_use=tool_use,
                     ignored_tools=ignored_tools,
                     adoption_date = adoption_date,
+                    last_file_change=last_file_change,
                     ratio = ratio,
                     adoption_ratio = adoption_ratio,
-                    ai_commits= adoption_commits,
+                    since_adoption_commits= adoption_commits,
                     recent_ratio= recent_ratio,
-                    recent_ai_commits=recent_commits,
+                    recent_commits=recent_commits,
                     commit_use=commit_use,
                     sampled=sampled,
                     duration=(end - start),

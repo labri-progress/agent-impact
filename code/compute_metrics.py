@@ -279,9 +279,11 @@ def generate_periods(start: str|datetime, end: str|datetime, interval: TimeInter
     periods.append(end_dt)
     return periods
 
-def compute_all_ratios(stats: list[CommitStats], analysis_start: str, adoption_date: datetime|None) -> tuple[dict[str, RatioMetrics], list[RatioMetrics]]:
+def compute_all_ratios(stats_orig: list[CommitStats], analysis_start: str, adoption_date: datetime|None) -> tuple[dict[str, RatioMetrics], list[RatioMetrics]]:
     start = parse_date(analysis_start)
     end = datetime.now(timezone.utc)
+    stats = [s for s in stats_orig if not s.filter_out()]
+    logging.info(f"filtered {len(stats_orig) - len(stats)} out of {len(stats_orig)}, remaining: {len(stats)}")
     overall = compute_ratios_by_periods("overall", stats, [start, end], True, True)
     if adoption_date:
         recent = max(adoption_date, end - timedelta(days = 60))

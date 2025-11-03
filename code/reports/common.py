@@ -1,6 +1,7 @@
 # reports/common.py
 import pandas as pd
 import glob
+import argparse
 from pathlib import Path
 from typing import List, Dict, Optional
 import platform
@@ -10,6 +11,48 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.figure import Figure
 from utils.parallel import run_parallel
 
+def find_and_select_report(experiment_dir: Path) -> Path | None:
+    """Finds analysis reports and lets the user select one."""
+    reports = list(experiment_dir.glob('analysis_report_*.csv')) + \
+              list(experiment_dir.glob('tmp_analysis_*.csv'))
+
+    if not reports:
+        print("No analysis reports found to retry from.", file=sys.stderr)
+        return None
+
+    def sort_key(path: Path) -> int:
+        try:
+            # Extracts the number from filenames like 'analysis_report_12345.csv'
+            return int(path.stem.split('_')[-1])
+        except (ValueError, IndexError):
+            return 0
+
+    reports.sort(key=sort_key, reverse=True)
+
+    if len(reports) == 1:
+        print(f"Found one report: {reports[0].name}")
+        return reports[0]
+
+    print("Multiple reports found. Please choose one to use as a baseline:")
+    for i, report in enumerate(reports):
+        default_str = " (default)" if i == 0 else ""
+        print(f"  [{i+1}] {report.name}{default_str}")
+
+    while True:
+        try:
+            choice = input(f"Enter number (1-{len(reports)}) or press Enter for default: ").strip()
+            if not choice:
+                return reports[0]
+            choice_idx = int(choice) - 1
+            if 0 <= choice_idx < len(reports):
+                return reports[choice_idx]
+            else:
+                print("Invalid number.", file=sys.stderr)
+        except ValueError:
+            print("Please enter a valid number.", file=sys.stderr)
+        except (KeyboardInterrupt, EOFError):
+            print("\nSelection cancelled.", file=sys.stderr)
+            return None
 
 def find_files(directory: Path, filename: str) -> list[Path]:
     """Recursively finds all files with a given name in a directory."""
@@ -72,7 +115,7 @@ def process_subdirectory(task: dict) -> list:
     filename = task['filename']
     exclude_dirs = task.get('exclude_dirs', [])
     in_subfolder = task.get('in_subfolder', False)
-    keep_only_monthly = task.get('keep_only_monthly', False)
+    keep_only_monthly = task.get('keep_only_monthly', True)
     df_list = []
 
     for dirpath, dirnames, filenames in os.walk(subdirectory):
@@ -229,8 +272,15 @@ def calculate_metrics_for_group(df: pd.DataFrame, group_name: str) -> Dict:
     Returns a dictionary with all metric values.
     """
     def percent_df(dataframe, bool_metric, name):
-        if not dataframe.empty():
-            n_matching = df[bool_metric].sum()
+        if not dataframe.empty:
+            # Check if bool_metric is a string (column name) or a boolean array/Series
+            if isinstance(bool_metric, str):
+                n_matching = dataframe[bool_metric].sum()
+            else:
+                # bool_metric is already a boolean Series/array
+                n_matching = bool_metric.sum()
+
+            metrics[f"{name}_denominator"] = len(dataframe)
             metrics[f"{name}_count"] = n_matching
             metrics[f"{name}_percent"] = (n_matching / len(dataframe)) * 100
         else:
@@ -261,35 +311,59 @@ def calculate_metrics_for_group(df: pd.DataFrame, group_name: str) -> Dict:
     tool_use_true_df = df[df['tool_use']]
     percent_df(tool_use_true_df, 'commit_use', 'commit_use_in_tool')
 
-    # Metric 3: Percent of sampled=True and tool_use=False projects where commit_use is True
-    sampled_and_not_tool_use = df[(df['sampled']) & (~df['tool_use'])]
-    percent_df(sampled_and_not_tool_use, 'commit_use', 'sampled_commit_use')
+    # Metric 3: Percent of tool_use=False projects where ignored_tools is True
+    hidden_users = (~df['tool_use']) & (df['ignored_tools'])
+    percent_df(df, hidden_users, 'ignored_tools_only')
 
-    # Metrics 5-9: ignored_tools related
-    if 'ignored_tools' in df.columns:
-        percent_df(df, 'ignored_tools', 'ignored_tools')
+    # Metric 4: Percent of ignored_tools is True
+    percent_df(df, 'ignored_tools', 'ignored_tools_all')
 
-        # Metric 6: Percent of projects with tool_use=False but ignored_tools=True
-        hidden_users_count = df[(~df['tool_use']) & (df['ignored_tools'])].shape[0]
-        percent_df(hidden_users_count, 'ignored_tools', 'ignored_only')
+    # metric 4: total tool users (ignored and files)
+    # total_tool_users = df[(df['tool_use']) | (df['ignored_tools'])]
+    #percent_df(total_tool_users, 'ignored_tools', 'all_file_based_use')
+    total_tool_users_mask = (df['tool_use']) | (df['ignored_tools'])
+    percent_df(df,  total_tool_users_mask, 'all_file_based_use')
 
-        # Metric 8: Refined extrapolated overall % of users
-        known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
-        extrapolation_group_total = df[(~df['tool_use']) & (~df['ignored_tools'])].shape[0]
-        sampled_extrapolation_group = df[(df['sampled']) & (~df['tool_use']) & (~df['ignored_tools'])]
+    total_tool_users_mask = (df['tool_use']) | (df['ignored_tools'])
+    percent_df(df[total_tool_users_mask], 'commit_use' , 'commit_use_all_file_users')
 
-        commit_use_rate_in_sample = 0.0
-        if not sampled_extrapolation_group.empty:
-            commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
+    # Metric 5: Percent of sampled=True and tool_use=False projects where commit_use is True
+    #sampled_and_not_tool_use = df[(df['sampled']) & (~df['tool_use'])]
+    #percent_df(sampled_and_not_tool_use, 'commit_use', 'sampled_commit_use')
+
+    # Metric 5: Percent of sampled=True, tool_use=False, and ignored_tools=False projects where commit_use is True
+    sampled_and_not_tool_use_all = df[(df['sampled']) & (~df['tool_use'])  & (~df['ignored_tools'])]
+    percent_df(sampled_and_not_tool_use_all, 'commit_use', 'sampled_commit_use')
+
+    # Metric 8: Refined extrapolated overall % of users
+    known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
+    print("known users count", known_users_count)
+    extrapolation_group_total = df[(~df['tool_use']) & (~df['ignored_tools'])].shape[0]
+    metrics["extrapolation_group_count"] = extrapolation_group_total
+    sampled_extrapolation_group = df[(df['sampled']) & (~df['tool_use']) & (~df['ignored_tools'])]
+    print("sampled extrapolation group count", sampled_extrapolation_group.shape[0])
 
 
-        extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
-        metrics['extrapolated_commit_users'] = extrapolated_commit_users
+    commit_use_rate_in_sample = 0.0
+    if not sampled_extrapolation_group.empty:
+        commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
+        print("commit_use_rate_in_sample", commit_use_rate_in_sample)
 
-        total_users_refined = known_users_count + extrapolated_commit_users
-        metrics['known_users_count'] = known_users_count
-        metrics['total_users_refined'] = total_users_refined
-        metrics['overall_adoption_rate'] = (total_users_refined / total_projects) * 100
+
+    extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
+    print("Extrapolated commit users", extrapolated_commit_users)
+    metrics['extrapolated_commit_users'] = extrapolated_commit_users
+
+    total_users_refined = known_users_count + extrapolated_commit_users
+    metrics['known_users_count'] = known_users_count
+    metrics['all_total_users_estimate'] = total_users_refined
+    metrics['overall_adoption_rate_percent'] = (total_users_refined / total_projects) * 100
+
+    high_estimate_commit_users = extrapolated_commit_users / (metrics['commit_use_all_file_users_percent'] / 100)
+    high_estimate_total_users_refined = known_users_count + high_estimate_commit_users
+    metrics['high_estimate_commit_users'] = high_estimate_commit_users
+    metrics['high_estimate_total_users_estimate']  = high_estimate_total_users_refined
+    metrics['high_estimate_overall_adoption_rate_percent'] = (high_estimate_total_users_refined / total_projects) * 100
 
     return metrics
 
@@ -300,7 +374,7 @@ def calculate_metrics_for_group_old(df: pd.DataFrame, group_name: str) -> Dict:
     Returns a dictionary with all metric values.
     """
     def percent_df(dataframe, bool_metric, name):
-        if not dataframe.empty():
+        if not dataframe.empty:
             n_matching = df[bool_metric].sum()
             metrics[f"{name}_count"] = n_matching
             metrics[f"{name}_percent"] = (n_matching / len(dataframe)) * 100
@@ -385,3 +459,138 @@ def calculate_metrics_for_group_old(df: pd.DataFrame, group_name: str) -> Dict:
         metrics['ignored_no_use_count'] = no_tool_or_commit_use_with_ignored
 
     return metrics
+
+
+def metrics_to_latex(metrics):
+
+    # -*- coding: utf-8 -*-
+
+    print("\n%" + "="*80)
+    print("% LATEX COMMAND DEFINITIONS")
+    print("% GENERATED BY reports/common.py, can be updated")
+    print("\n%" + "="*80)
+
+    def to_camel_case(s: str) -> str:
+        """Convert snake_case to CamelCase."""
+        return ''.join(word.capitalize() for word in s.split('_'))
+
+    # Generate LaTeX command definitions
+    for key, value in metrics.items():
+        if key == 'group':
+            continue
+        cmd_name = to_camel_case(key)
+        if key.endswith('percent'):
+            # float formatting with commas and 2 decimal places (e.g. 12,345.67)
+            val_str = f"{value:,.2f}\\%"
+        else:
+            # integer-style formatting with commas (e.g. 12,345)
+            val_str = f"{int(round(value)):,}"
+
+        print(f"\\newcommand\\{cmd_name}{{{val_str}}}")
+
+    print("\n%" + "="*80)
+    print("% LATEX TABLE")
+    print("% GENERATED BY reports/common.py, but manually modified, best not to update if possible")
+    print("\n%" + "="*80)
+
+    # Define boolean column mapping logic
+    def bool_flags(name):
+        """Return (tool, ignored, sampled, commit) with checkmarks or crosses."""
+        tool = '\\checkmark' if 'tool' in name else '\\xmark'
+        ignored = '\\checkmark' if 'ignored' in name else '\\xmark'
+        sampled = '\\checkmark' if 'sampled' in name else '\\xmark'
+        commit = '\\checkmark' if 'commit' in name else '\\xmark'
+        return tool, ignored, sampled, commit
+
+    # Group metrics into denominator/count/percent sets
+    groups = {}
+    for key in metrics.keys():
+        if key == 'group':
+            continue
+        base = key
+        for suffix in ['_denominator', '_count', '_percent']:
+            if key.endswith(suffix):
+                base = key[: -len(suffix)]
+                groups.setdefault(base, {})[suffix[1:]] = key
+                break
+        else:
+            groups.setdefault(key, {})['single'] = key
+
+    # Split into grouped and single metrics
+    grouped_metrics = {b: g for b, g in groups.items() if any(k in g for k in ['denominator', 'count', 'percent'])}
+    single_metrics = {b: g for b, g in groups.items() if list(g.keys()) == ['single']}
+
+    print(r"\begin{tabular}{lccccccc}")
+    print(r"\toprule")
+    print(r"Metric & Tool & Ignored & Sampled & Commit & Count & Denominator & Percent \\")
+    print(r"\midrule")
+
+    # Print grouped metrics
+    for base, parts in sorted(grouped_metrics.items()):
+        tool, ignored, sampled, commit = bool_flags(base)
+        count_cmd = f"\\{to_camel_case(parts['count'])}" if 'count' in parts else "-"
+        denom_cmd = f"\\{to_camel_case(parts['denominator'])}" if 'denominator' in parts else "-"
+        percent_cmd = f"\\{to_camel_case(parts['percent'])}" if 'percent' in parts else "-"
+        metric_name = base.replace('_', ' ').title()
+        print(f"{metric_name} & {tool} & {ignored} & {sampled} & {commit} & {count_cmd} & {denom_cmd} & {percent_cmd} \\\\")
+
+    print(r"\midrule")
+    print(r"\multicolumn{8}{l}{\textbf{Other Metrics}} \\")
+    for base, parts in sorted(single_metrics.items()):
+        cmd_name = to_camel_case(base)
+        metric_name = base.replace('_', ' ').title()
+        print(f"{metric_name} & - & - & - & - & \\{cmd_name} & - & - \\\\")
+
+    print(r"\bottomrule")
+    print(r"\end{tabular}")
+    print("="*80)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Run the data visualization report")
+    parser.add_argument("input", help="CSV file or dir containing overall metrics of projects to analyse")
+    parser.add_argument('--exclude', type=str, default='', help='Comma-separated list of patterns to exclude from github_url')
+    parser.add_argument('--select', type=str, default='', help='Comma-separated list of patterns to select from github_url')
+    args = parser.parse_args()
+
+    path = find_and_select_report(Path(args.input))
+
+    df = pd.read_csv(path)
+
+    # Parse the lists
+    exclude_list = [item.strip() for item in args.exclude.split(',') if item.strip()]
+    select_list = [item.strip() for item in args.select.split(',') if item.strip()]
+
+    # Apply select filter first (if specified)
+    if select_list:
+        mask = df['github_url'].str.contains('|'.join(select_list), case=False, na=False, regex=False)
+        df = df[mask]
+        print(f"After select filter: {df.shape}")
+
+    if exclude_list:
+        mask = ~df['github_url'].str.contains('|'.join(exclude_list), case=False, na=False, regex=False)
+        df = df[mask]
+        print(f"After exclude filter: {df.shape}")
+
+
+    # Print basic report using the common function
+    metrics = calculate_metrics_for_group(df, 'Overall')
+    print("\n" + "="*80)
+    print("BASIC REPORT")
+    print("="*80)
+    for key, value in metrics.items():
+        if key != 'group':
+            print(f"{key.replace('_', ' ').title()}: {value:.2f}")
+    print("="*80)
+
+    if False:
+        metrics = calculate_metrics_for_group_old(df, 'Overall')
+        print("\n" + "="*80)
+        print("BASIC REPORT")
+        print("="*80)
+        for key, value in metrics.items():
+            if key != 'group':
+                print(f"{key.replace('_', ' ').title()}: {value:.2f}")
+        print("="*80)
+
+    metrics_to_latex(metrics)

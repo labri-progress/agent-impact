@@ -29,6 +29,7 @@ gpt-engineer,AI,GPT-Engineer
 codegen-sh,AI,Codegen
 hello@sketch.dev,AI,Sketch
 windsurf-bot,AI,Windsurf
+cascade@windsurf.ai,AI,Windsurf
 dev@fly.io,AI,Fly
 ChatGPT,AI,ChatGPT
 chatgpt@chatgpt.com,AI,ChatGPT
@@ -50,3 +51,5 @@ qwen-coder@alibabacloud.com,AI,Qwen Coder
 open-swe,AI,Langchain Open SWE
 noreply@warp.dev,AI,Warp
 no-reply@ona.com,AI,Ona
+AI [Aa]ssistant,AI,Generic
+seer-by-sentry,AI,Sentry

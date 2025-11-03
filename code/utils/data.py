@@ -56,6 +56,7 @@ class BasePullRequest:
     repo: str
     branch_name: str
     title: str
+    bodyText: str
     updated_at: datetime
     merged_at: datetime
     merge_commit_sha: str

@@ -115,8 +115,10 @@ class ToolMetrics:
     tool: str
     file_path: str
     added_timestamp: datetime
+    last_modification: datetime
     lines: int
     modifications: int
+
 
 # use this to get the gitignore
 # def get_file_content(
@@ -148,7 +150,7 @@ def get_gitignore_file_tools(repo_url: str, tool_output_dir: Path) -> list[ToolM
         with open(dest_file, 'w', encoding='utf-8') as f_out:
             _ = f_out.write(file_content)
         future_date = datetime.now(timezone.utc) + timedelta(days=36500)
-        tool_metrics = [ToolMetrics(tr.tool, tr.file_path, future_date, -1, -1) for tr in ignored_tools]
+        tool_metrics = [ToolMetrics(tr.tool, tr.file_path, future_date, future_date, -1, -1) for tr in ignored_tools]
         return tool_metrics
     except Exception as e:
         logging.error(f"❌ Failed to get gitignore for {owner}/{repo}: {e}")
@@ -195,12 +197,25 @@ def tool_file_stats(repo: GitRepository, matches: list[ToolResult], tool_output_
             n_lines = len(file_content.splitlines())
             added_ts = file_history.get('added_timestamp', 0)
             n_mods = file_history.get('modifications', 0)
+            last_mod = file_history.get('last_mod', 0)
+            # print(m.file_path, ": ", last_mod)
+            if added_ts is None:
+                print("added_ts is none!")
+                print(repo.repo_path)
+                print(m.file_path)
+                added_ts = datetime.now(timezone.utc) + timedelta(days=36500)
+            else:
+                added_ts = datetime.fromtimestamp(added_ts, tz=timezone.utc)
 
+            if last_mod is None:
+                    print("last_mod is none!")
+                    print(repo.repo_path)
+                    print(m.file_path)
             dest_file = tool_output_dir / f"{m.tool}_{encode_path(m.file_path)}"
             with open(dest_file, 'w', encoding='utf-8') as f_out:
                 _ = f_out.write(file_content)
 
-            metrics = ToolMetrics(m.tool,str(dest_file), datetime.fromtimestamp(added_ts, tz=timezone.utc), n_lines, n_mods )
+            metrics = ToolMetrics(m.tool,str(dest_file), added_ts, datetime.fromtimestamp(last_mod, tz=timezone.utc), n_lines, n_mods )
             file_metrics.append(metrics)
 
         return file_metrics

@@ -11,7 +11,7 @@ from reports.spiky import detect_spiky_activity
 import plotly.graph_objects as go
 
 
-MIN_COMMITS_PER_MONTH = 20
+MIN_COMMITS_PER_MONTH = 10
 
 
 def make_commit_ratio_sankey(

@@ -37,8 +37,9 @@ def search_pattern(pattern, search_path, context):
         pattern,
         search_path,
         '-g', '*.md',
-        '-C', str(context),
-        '--json'  # JSON output for easier parsing
+        '-C', str(context * 2),
+        '--json',  # JSON output for easier parsing,
+        '-L', # follow symlinks
     ]
 
     try:
@@ -57,14 +58,12 @@ def search_pattern(pattern, search_path, context):
         return ""
 
 
-def parse_ripgrep_json(json_output, pattern):
+def parse_ripgrep_json(json_output, pattern, context):
     """Parse ripgrep JSON output and extract match information."""
     import json
 
     matches = []
-    current_file = None
-    context_lines = []
-    match_line = None
+    files = {}
 
     for line in json_output.strip().split('\n'):
         if not line:
@@ -75,45 +74,65 @@ def parse_ripgrep_json(json_output, pattern):
             msg_type = data.get('type')
 
             if msg_type == 'begin':
-                # Start of a new file
                 current_file = data['data']['path']['text']
-                context_lines = []
-                match_line = None
+                files[current_file] = {'contexts': [], 'matches': []}
 
             elif msg_type == 'match':
-                # A match line
                 match_data = data['data']
-                match_line = match_data['lines']['text'].rstrip('\n')
-                line_number = match_data['line_number']
-
-                # Store match with context
-                file_path = Path(current_file)
-                # Get parent's parent directory
-                parent_parent = file_path.parent.parent.name if len(file_path.parent.parts) > 0 else ''
-
-                # Combine match line and context
-                full_context = '\n'.join(context_lines) if context_lines else ''
-                combined_text = f"{full_context}\n{match_line}" if full_context else match_line
-
-                matches.append({
-                    'pattern': pattern,
-                    'file': current_file,
-                    'parent_directory': parent_parent,
-                    'match_with_context': combined_text
-                })
-
-                context_lines = []
+                match_info = {
+                    'line': match_data['lines']['text'].rstrip('\n'),
+                    'line_number': match_data['line_number']
+                }
+                files[current_file]['matches'].append(match_info)
 
             elif msg_type == 'context':
-                # Context line (before or after match)
-                context_line = data['data']['lines']['text'].rstrip('\n')
-                context_lines.append(context_line)
+                context_info = {
+                    'line': data['data']['lines']['text'].rstrip('\n'),
+                    'line_number': data['data']['line_number']
+                }
+                files[current_file]['contexts'].append(context_info)
 
         except json.JSONDecodeError:
             continue
         except Exception as e:
             print(f"Warning: Error parsing line: {e}", file=sys.stderr)
             continue
+
+    # Now, for each file, associate contexts to matches
+    for file_path, file_data in files.items():
+        contexts = file_data['contexts']
+        matches_list = file_data['matches']
+
+        # Sort contexts by line_number
+        contexts.sort(key=lambda x: x['line_number'])
+
+        for match in matches_list:
+            match_line_num = match['line_number']
+            before = [c['line'] for c in contexts if c['line_number'] < match_line_num]
+            after = [c['line'] for c in contexts if c['line_number'] > match_line_num]
+
+            # Take last n before, first n after for context
+            n = context
+            before_selected = before[-n:] if len(before) > n else before
+            after_selected = after[:n] if len(after) > n else after
+
+            # For expanded, take 2*n
+            expanded_before = before[-(2*n):] if len(before) > 2*n else before
+            expanded_after = after[:(2*n)] if len(after) > 2*n else after
+
+            context_text = '\n'.join(before_selected + [match['line']] + after_selected)
+            expanded_context_text = '\n'.join(expanded_before + [match['line']] + expanded_after)
+
+            file_path_obj = Path(file_path)
+            parent_parent = file_path_obj.parent.parent.name if len(file_path_obj.parent.parts) > 0 else ''
+
+            matches.append({
+                'pattern': pattern,
+                'file': file_path,
+                'parent_directory': parent_parent,
+                'context': context_text,
+                'expanded_context': expanded_context_text
+            })
 
     return matches
 
@@ -124,10 +143,10 @@ def find_duplicates(results):
     for i, result in enumerate(results):
         result['id'] = i + 1
 
-    # Group by match_with_context
+    # Group by expanded_context
     content_groups = {}
     for result in results:
-        content = result['match_with_context']
+        content = result['expanded_context']
         if content not in content_groups:
             content_groups[content] = []
         content_groups[content].append(result)
@@ -172,7 +191,7 @@ def write_results(results, output_file):
 
     try:
         with open(output_file, 'w', newline='', encoding='utf-8') as f:
-            fieldnames = ['id', 'pattern', 'file', 'parent_directory', 'match_with_context', 'duplicates', 'selected']
+            fieldnames = ['id', 'pattern', 'file', 'parent_directory', 'context', 'expanded_context', 'duplicates', 'selected']
             writer = csv.DictWriter(f, fieldnames=fieldnames)
 
             writer.writeheader()
@@ -205,7 +224,7 @@ def main():
         '-c', '--context',
         type=int,
         default=2,
-        help='Number of context lines (default: 4)'
+        help='Number of context lines (default: 2)'
     )
     parser.add_argument(
         '-o', '--output',
@@ -232,7 +251,7 @@ def main():
         json_output = search_pattern(pattern, args.search_path, args.context)
 
         if json_output:
-            matches = parse_ripgrep_json(json_output, pattern)
+            matches = parse_ripgrep_json(json_output, pattern, args.context)
             all_results.extend(matches)
             print(f"  Found {len(matches)} match(es)")
 

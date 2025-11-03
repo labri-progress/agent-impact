@@ -317,10 +317,10 @@ def plot_comparison_bar_chart(data, range_labels, decile_metric, value_metric1, 
     # Loop over each ratio type to create a group of bars
     for i, ratio_type in enumerate(ratio_types):
         x_pos = x - total_width/2 + i*bar_width + bar_width/2
-        
+
         # Filter data for the current ratio type and ensure it's ordered correctly
         subset = percentages.xs(ratio_type, level='Ratio Type').reindex(range_labels, fill_value=0)
-        
+
         bottom = np.zeros(len(range_labels))
         # Loop over each distribution bin to stack them
         for j, bin_label in enumerate(bin_labels):
@@ -341,7 +341,7 @@ def plot_comparison_bar_chart(data, range_labels, decile_metric, value_metric1, 
 
     # Create a custom legend for both ratio types and distribution bins
     from matplotlib.patches import Patch
-    
+
     # Legend for colors (distribution bins)
     color_legend_handles = [Patch(facecolor=color, label=label) for color, label in zip(colors, bin_labels)]
     legend1 = ax.legend(handles=color_legend_handles, title='Ratio Bins', bbox_to_anchor=(1.02, 1), loc='upper left')
@@ -370,7 +370,7 @@ def all_metric_report(df, path: Path, name: str):
 
     figs_dist_chart = [plot_metric_chart(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio) for m in metrics_to_plot for ratio in ratio_metrics]
 
-    filter_dicts = [{'commit_use': True, 'recent_ai_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
+    filter_dicts = [{'commit_use': True, 'recent_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
 
     figs_comp = [plot_comparison_distribution(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
 
@@ -405,7 +405,7 @@ if __name__ == "__main__":
     df_copy = df.copy()
     df_copy['tool_use'] = df_copy['tool_use'] | df_copy['ignored_tools']
     all_metric_report(df_copy, dir_path, 'reports/adoption_report_ignored_tools.pdf')
-    
+
     # Print basic report using the common function
     metrics = calculate_metrics_for_group(df, 'Overall')
     print("\n" + "="*80)

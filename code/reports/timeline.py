@@ -32,7 +32,24 @@ def load_adoption_data(files: list[Path]) -> pd.DataFrame:
         return pd.DataFrame()
 
     combined_df = pd.concat(all_dfs, ignore_index=True)
-    combined_df['adoption'] = pd.to_datetime(combined_df['adoption'], utc=True)
+    combined_df['adoption'] = pd.to_datetime(combined_df['adoption'], format="mixed") # utc=True)
+
+    # Get current timestamp in UTC
+    now = pd.Timestamp.utcnow()
+
+    # Find rows where 'adoption' is in the future
+    future_mask = combined_df['adoption'] > now
+
+    # Count how many future dates there are
+    num_future = future_mask.sum()
+    print(f"Number of future dates: {num_future}")
+
+    # (Optional) View them
+    # print(combined_df.loc[future_mask, 'adoption'])
+
+    # Filter out future dates
+    combined_df = combined_df.loc[~future_mask].copy()
+
     return combined_df
 
 

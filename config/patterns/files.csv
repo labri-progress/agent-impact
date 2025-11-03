@@ -66,9 +66,20 @@ GEMINI.md,AI_FILE,Gemini
 .opencode/,AI_FILE,Opencode
 .opencode.json,AI_FILE,Opencode
 WARP.md,AI_FILE,Warp
+.warp/,AI_FILE,Warp
+.crush/,AI_FILE,Crush
+.amazonq/,AI_FILE,Amazon Q
+AmazonQ.md,AI_FILE,Amazon Q
+AMAZONQ.md,AI_FILE,Amazon Q
 CRUSH.md,AI_FILE,Crush
 QWEN.md,AI_FILE,Qwen Coder
 CODEBUDDY.md,AI_FILE,Codebuddy
 .comate/,AI_FILE,Baidu Comate
 .lingma/,AI_FILE,Alibaba Lingma
 .tessl/,AI_FILE,Tessl
+.serena/,AI_FILE,Serena
+.rulesync/,AI_FILE,Rulesync
+.factory/droids/,AI_FILE,Factory
+.factory/commands/,AI_FILE,Factory
+.factory/docs/,AI_FILE,Factory
+.qodo/,AI_FILE,Qodo
