@@ -1,0 +1,6 @@
+pandas
+pyyaml
+requests
+seaborn
+tqdm
+upsetplot
