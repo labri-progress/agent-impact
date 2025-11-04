@@ -8,20 +8,15 @@ import os
 import argparse
 from pathlib import Path
 import pltpublish as pub
-from reports.common import load_data, generate_visualization_report
+from reports.common import get_deciles, load_data, generate_visualization_report
 
 
 def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
     """
     Load tool_metrics.csv files from subdirectories and aggregate metrics per project.
-
-    Args:
-        base_dir: Root directory to search for tool_metrics.csv files
-
-    Returns:
-        DataFrame with columns: project, total_files, total_lines, total_changes
+    Args: base_dir: Root directory to search for tool_metrics.csv files
+    Returns: DataFrame with columns: project, total_files, total_lines, total_changes
     """
-    # Load data using common.load_data, but override filename
     df = load_data(base_dir, filename="tool_metrics.csv", in_subfolder=True)
 
     if df.empty:
@@ -41,7 +36,6 @@ def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
     ).reset_index()
 
     return aggregated
-
 
 def plot_histograms(df: pd.DataFrame) -> plt.Figure:
     """Create histograms with KDE for total_files, total_lines, total_changes."""
@@ -206,6 +200,11 @@ def plot_top_n(df: pd.DataFrame, n: int = 20) -> plt.Figure:
     return fig
 
 
+def to_deciles(df: pd.DataFrame, metric: str):
+    edges = pd.qcut(df[metric], q=10, duplicates='drop', retbins=True)[1]
+    df[f'{metric}_decile'] = pd.cut(df[metric], bins=edges, include_lowest=True, labels=False) + 1
+
+
 def generate_report(base_dir: str, output_pdf: str, output_csv: str):
     """Main function to generate the report."""
     print("Loading and aggregating data...")
@@ -215,16 +214,17 @@ def generate_report(base_dir: str, output_pdf: str, output_csv: str):
         print("No data to process.")
         return
 
+    file_metrics = ['total_files', 'total_lines', 'total_changes']
     print(f"Aggregated data for {len(df)} projects.")
     print(df.head())
     print("\nSummary Statistics:")
-    print(df[['total_files', 'total_lines', 'total_changes']].describe())
-    print("\nSkewness:")
-    for col in ['total_files', 'total_lines', 'total_changes']:
-        print(f"{col}: {stats.skew(df[col].dropna()):.2f}")
-    print("\nKurtosis:")
-    for col in ['total_files', 'total_lines', 'total_changes']:
-        print(f"{col}: {stats.kurtosis(df[col].dropna()):.2f}")
+    print(df[file_metrics].describe())
+    for m in file_metrics:
+        to_deciles(df, m)
+    df['file_intensity'] = df['total_files_decile'] + df['total_lines_decile'] + df['total_changes_decile']
+    s = df['file_intensity']
+    df['file_intensity'] = (s - s.min()) / (s.max() - s.min())
+
 
     # Save CSV
     df.to_csv(output_csv, index=False)
@@ -246,7 +246,7 @@ if __name__ == "__main__":
     pub.setup()
 
     parser = argparse.ArgumentParser(description="Generate tool metrics visualization report")
-    parser.add_argument("--base_dir", default="../temp/october-26", help="Base directory to search for tool_metrics.csv files")
+    parser.add_argument("base_dir", default="../temp/october-31", help="Base directory to search for tool_metrics.csv files")
     parser.add_argument("--output_pdf", default="tool_metrics_report.pdf", help="Output PDF file path")
     parser.add_argument("--output_csv", default="tool_metrics_aggregated.csv", help="Output CSV file path")
 

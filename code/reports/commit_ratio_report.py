@@ -162,7 +162,7 @@ if __name__ == "__main__":
     pub.setup()
 
     parser = argparse.ArgumentParser(description="Generate commit ratio relationship report")
-    parser.add_argument("--base_dir", default="../temp/october-26", help="Base directory to search for CSV files")
+    parser.add_argument("base_dir", default="../temp/october-26", help="Base directory to search for CSV files")
     parser.add_argument("--output_pdf", default="commit_ratio_report.pdf", help="Output PDF file path")
     parser.add_argument("--output_csv", default="commit_ratio_merged.csv", help="Output CSV file path")
 

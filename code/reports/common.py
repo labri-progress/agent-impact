@@ -2,16 +2,19 @@
 import pandas as pd
 import glob
 import argparse
+import re
 from pathlib import Path
-from typing import List, Dict, Optional
 import platform
 import os
+import sys
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.figure import Figure
 from utils.parallel import run_parallel
 
-def find_and_select_report(experiment_dir: Path) -> Path | None:
+
+
+def find_and_select_report(experiment_dir: Path, use_default=True) -> Path | None:
     """Finds analysis reports and lets the user select one."""
     reports = list(experiment_dir.glob('analysis_report_*.csv')) + \
               list(experiment_dir.glob('tmp_analysis_*.csv'))
@@ -31,6 +34,10 @@ def find_and_select_report(experiment_dir: Path) -> Path | None:
 
     if len(reports) == 1:
         print(f"Found one report: {reports[0].name}")
+        return reports[0]
+
+    if use_default:
+        print(f"Using default report: {reports[0].name}")
         return reports[0]
 
     print("Multiple reports found. Please choose one to use as a baseline:")
@@ -101,7 +108,7 @@ def load_data_old(folder: str, filename: str = "ratios.csv") -> pd.DataFrame:
 
     return combined_df
 
-def process_subdirectory(task: dict) -> list:
+def process_subdirectory(task: dict[str]) -> list[pd.DataFrame]:
     """
     Worker function to process all CSV files in a single subdirectory.
 
@@ -115,7 +122,7 @@ def process_subdirectory(task: dict) -> list:
     filename = task['filename']
     exclude_dirs = task.get('exclude_dirs', [])
     in_subfolder = task.get('in_subfolder', False)
-    keep_only_monthly = task.get('keep_only_monthly', True)
+    keep_only_monthly = task.get('keep_only_monthly', False)
     df_list = []
 
     for dirpath, dirnames, filenames in os.walk(subdirectory):
@@ -149,13 +156,13 @@ def process_subdirectory(task: dict) -> list:
     return df_list
 
 
-def load_data(
+def load_data_basic(
     folder: str,
     filename: str = "ratios.csv",
     max_workers: int = 8,
-    exclude_dirs: list = None,
+    exclude_dirs: list[str]|None = None,
     in_subfolder: bool = False
-) -> pd.DataFrame:
+) -> list[pd.DataFrame]:
     """
     Loads and merges data from CSV files in a directory structure using parallel I/O.
     Parallelizes at the subdirectory level for faster task collection.
@@ -207,16 +214,27 @@ def load_data(
     )
 
     # Phase 3: Flatten results (each result is a list of DataFrames)
-    df_list = []
+    df_list:list[pd.DataFrame] = []
     for result in results:
         if result:  # result is a list of DataFrames
             df_list.extend(result)
 
     if not df_list:
-        return pd.DataFrame()
+        return [pd.DataFrame()]
+
+    return df_list
+
+def load_data(
+    folder: str,
+    filename: str = "ratios.csv",
+    max_workers: int = 8,
+    exclude_dirs: list[str]|None = None,
+    in_subfolder: bool = False
+) -> pd.DataFrame:
+    dataframes = load_data_basic(folder, filename, max_workers, exclude_dirs, in_subfolder)
 
     # Phase 4: Merge all DataFrames
-    combined_df = pd.concat(df_list, ignore_index=True)
+    combined_df = pd.concat(dataframes, ignore_index=True)
 
     # Phase 5: Post-processing
     if "commit_ratio" in combined_df.columns:
@@ -234,6 +252,102 @@ def load_data(
         combined_df.drop(columns=["add_minus_del_ratio"], inplace=True)
 
     return combined_df
+
+def get_deciles(series: pd.Series) -> tuple[pd.Series, pd.Series|pd.Categorical]:
+    """Return both:
+      * bounds : pd.Series
+          Decile boundaries (as a float Series indexed by percentile).
+      * bucket : pd.Categorical or pd.Series
+        A Series of decile labels for each observation
+    """
+    bounds = series.quantile([i/10 for i in range(1, 10)])
+    bucket = pd.qcut(series, q=10,duplicates="drop")
+    return bounds, bucket
+
+def combine_seaborn_figures(fig_list: list[Figure], nrows: int | None = None,
+                           ncols: int | None = None,
+                           figsize: tuple[float, float] | None = None) -> Figure:
+    """
+    Combine multiple seaborn figures into a single figure by pickling/unpickling.
+    """
+    n_plots = len(fig_list)
+
+    if nrows is None and ncols is None:
+        ncols = min(3, n_plots)
+        nrows = (n_plots + ncols - 1) // ncols
+    elif nrows is None:
+        nrows = (n_plots + ncols - 1) // ncols
+    elif ncols is None:
+        ncols = (n_plots + nrows - 1) // nrows
+
+    if figsize is None:
+        figsize = (6 * ncols, 4 * nrows)
+
+    # Create new figure
+    combined_fig, axes = plt.subplots(nrows, ncols, figsize=figsize, squeeze=False)
+
+    for idx, fig in enumerate(fig_list):
+        if idx >= nrows * ncols:
+            break
+
+        row = idx // ncols
+        col = idx % ncols
+        target_ax = axes[row, col]
+
+        # Get original axis
+        if fig.axes:
+            orig_ax = fig.axes[0]
+
+            # Serialize and deserialize to clone the axis content
+            #buf = io.BytesIO()
+            #pickle.dump(orig_ax, buf)
+            #buf.seek(0)
+
+            try:
+                # This creates a copy of the axis
+                # cloned_ax = pickle.load(buf)
+
+                # Copy the content manually
+                target_ax.clear()
+                for line in orig_ax.get_lines():
+                    target_ax.plot(line.get_xdata(), line.get_ydata(),
+                                  color=line.get_color(), linewidth=line.get_linewidth(),
+                                  linestyle=line.get_linestyle(), marker=line.get_marker(),
+                                  label=line.get_label())
+
+                for patch in orig_ax.patches:
+                    from matplotlib.patches import Rectangle
+                    new_patch = Rectangle(patch.get_xy(), patch.get_width(), patch.get_height(),
+                                        facecolor=patch.get_facecolor(), edgecolor=patch.get_edgecolor(),
+                                        linewidth=patch.get_linewidth(), alpha=patch.get_alpha())
+                    target_ax.add_patch(new_patch)
+
+                # Copy text elements
+                target_ax.set_xlabel(orig_ax.get_xlabel())
+                target_ax.set_ylabel(orig_ax.get_ylabel())
+                target_ax.set_title(orig_ax.get_title())
+                target_ax.set_xlim(orig_ax.get_xlim())
+                target_ax.set_ylim(orig_ax.get_ylim())
+
+                # Copy legend
+                if orig_ax.get_legend():
+                    handles, labels = orig_ax.get_legend_handles_labels()
+                    if handles:
+                        target_ax.legend(handles, labels)
+
+            except Exception as e:
+                print(f"Warning: Could not fully copy plot {idx}: {e}")
+
+        plt.close(fig)
+
+    # Hide unused subplots
+    for i in range(n_plots, nrows * ncols):
+        row = i // ncols
+        col = i % ncols
+        axes[row, col].set_visible(False)
+
+    plt.tight_layout()
+    return combined_fig
 
 def generate_visualization_report(figures: list[Figure], output_path: Path):
     """
@@ -265,313 +379,51 @@ def generate_visualization_report(figures: list[Figure], output_path: Path):
         print(f"📄 Could not open PDF automatically. You can open it at: {e}")
 
 
-def calculate_metrics_for_group(df: pd.DataFrame, group_name: str) -> Dict:
-    """
-    Calculate all metrics from print_basic_report for a given group.
 
-    Returns a dictionary with all metric values.
-    """
-    def percent_df(dataframe, bool_metric, name):
-        if not dataframe.empty:
-            # Check if bool_metric is a string (column name) or a boolean array/Series
-            if isinstance(bool_metric, str):
-                n_matching = dataframe[bool_metric].sum()
-            else:
-                # bool_metric is already a boolean Series/array
-                n_matching = bool_metric.sum()
+def default_args(script_help: str) -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description=script_help)
+    _ = parser.add_argument("input", help="CSV file or dir containing overall metrics of projects to analyse")
+    _ = parser.add_argument('--exclude', type=str, default='', help='Comma-separated list of patterns to exclude from github_url')
+    _ = parser.add_argument('--select', type=str, default='', help='Comma-separated list of patterns to select from github_url')
+    return parser
 
-            metrics[f"{name}_denominator"] = len(dataframe)
-            metrics[f"{name}_count"] = n_matching
-            metrics[f"{name}_percent"] = (n_matching / len(dataframe)) * 100
-        else:
-            metrics[f"{name}_count"] = 0
-            metrics[f"{name}_percent"] = 0
-
-
-    # Ensure boolean columns
-    bool_columns = ['tool_use', 'commit_use', 'sampled', 'ignored_tools']
-    for col in bool_columns:
-        if col in df.columns:
-            df[col] = df[col].astype(bool)
-
-    metrics = {'group': group_name}
-
-    total_projects = len(df)
-    metrics['total_projects'] = total_projects
-
-    if total_projects == 0:
-        # Return zeros for empty groups
-        return {**metrics, **{f'metric_{i}': 0.0 for i in range(1, 10)}}
-
-
-    # Metric 1: Percent of projects where tool_use is True
-    percent_df(df, 'tool_use', 'tool_use')
-
-    # Metric 2: Percent of tool_use=True projects where commit_use is also True
-    tool_use_true_df = df[df['tool_use']]
-    percent_df(tool_use_true_df, 'commit_use', 'commit_use_in_tool')
-
-    # Metric 3: Percent of tool_use=False projects where ignored_tools is True
-    hidden_users = (~df['tool_use']) & (df['ignored_tools'])
-    percent_df(df, hidden_users, 'ignored_tools_only')
-
-    # Metric 4: Percent of ignored_tools is True
-    percent_df(df, 'ignored_tools', 'ignored_tools_all')
-
-    # metric 4: total tool users (ignored and files)
-    # total_tool_users = df[(df['tool_use']) | (df['ignored_tools'])]
-    #percent_df(total_tool_users, 'ignored_tools', 'all_file_based_use')
-    total_tool_users_mask = (df['tool_use']) | (df['ignored_tools'])
-    percent_df(df,  total_tool_users_mask, 'all_file_based_use')
-
-    total_tool_users_mask = (df['tool_use']) | (df['ignored_tools'])
-    percent_df(df[total_tool_users_mask], 'commit_use' , 'commit_use_all_file_users')
-
-    # Metric 5: Percent of sampled=True and tool_use=False projects where commit_use is True
-    #sampled_and_not_tool_use = df[(df['sampled']) & (~df['tool_use'])]
-    #percent_df(sampled_and_not_tool_use, 'commit_use', 'sampled_commit_use')
-
-    # Metric 5: Percent of sampled=True, tool_use=False, and ignored_tools=False projects where commit_use is True
-    sampled_and_not_tool_use_all = df[(df['sampled']) & (~df['tool_use'])  & (~df['ignored_tools'])]
-    percent_df(sampled_and_not_tool_use_all, 'commit_use', 'sampled_commit_use')
-
-    # Metric 8: Refined extrapolated overall % of users
-    known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
-    print("known users count", known_users_count)
-    extrapolation_group_total = df[(~df['tool_use']) & (~df['ignored_tools'])].shape[0]
-    metrics["extrapolation_group_count"] = extrapolation_group_total
-    sampled_extrapolation_group = df[(df['sampled']) & (~df['tool_use']) & (~df['ignored_tools'])]
-    print("sampled extrapolation group count", sampled_extrapolation_group.shape[0])
-
-
-    commit_use_rate_in_sample = 0.0
-    if not sampled_extrapolation_group.empty:
-        commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
-        print("commit_use_rate_in_sample", commit_use_rate_in_sample)
-
-
-    extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
-    print("Extrapolated commit users", extrapolated_commit_users)
-    metrics['extrapolated_commit_users'] = extrapolated_commit_users
-
-    total_users_refined = known_users_count + extrapolated_commit_users
-    metrics['known_users_count'] = known_users_count
-    metrics['all_total_users_estimate'] = total_users_refined
-    metrics['overall_adoption_rate_percent'] = (total_users_refined / total_projects) * 100
-
-    high_estimate_commit_users = extrapolated_commit_users / (metrics['commit_use_all_file_users_percent'] / 100)
-    high_estimate_total_users_refined = known_users_count + high_estimate_commit_users
-    metrics['high_estimate_commit_users'] = high_estimate_commit_users
-    metrics['high_estimate_total_users_estimate']  = high_estimate_total_users_refined
-    metrics['high_estimate_overall_adoption_rate_percent'] = (high_estimate_total_users_refined / total_projects) * 100
-
-    return metrics
-
-def calculate_metrics_for_group_old(df: pd.DataFrame, group_name: str) -> Dict:
-    """
-    Calculate all metrics from print_basic_report for a given group.
-
-    Returns a dictionary with all metric values.
-    """
-    def percent_df(dataframe, bool_metric, name):
-        if not dataframe.empty:
-            n_matching = df[bool_metric].sum()
-            metrics[f"{name}_count"] = n_matching
-            metrics[f"{name}_percent"] = (n_matching / len(dataframe)) * 100
-        else:
-            metrics[f"{name}_count"] = 0
-            metrics[f"{name}_percent"] = 0
-
-
-    # Ensure boolean columns
-    bool_columns = ['tool_use', 'commit_use', 'sampled', 'ignored_tools']
-    for col in bool_columns:
-        if col in df.columns:
-            df[col] = df[col].astype(bool)
-
-    metrics = {'group': group_name}
-
-    total_projects = len(df)
-    metrics['total_projects'] = total_projects
-
-    if total_projects == 0:
-        # Return zeros for empty groups
-        return {**metrics, **{f'metric_{i}': 0.0 for i in range(1, 10)}}
-
-    # Metric 1: Percent of projects where tool_use is True
-    tool_use_true_count = df['tool_use'].sum()
-    metrics['tool_use_percent'] = (tool_use_true_count / total_projects) * 100
-    metrics['tool_use_count'] = tool_use_true_count
-
-    # Metric 2: Percent of tool_use=True projects where commit_use is also True
-    tool_use_true_df = df[df['tool_use']]
-    if not tool_use_true_df.empty:
-        commit_use_and_tool_use_true = tool_use_true_df['commit_use'].sum()
-        metrics['commit_use_in_tool_percent'] = (commit_use_and_tool_use_true / len(tool_use_true_df)) * 100
-        metrics['commit_use_in_tool_count'] = commit_use_and_tool_use_true
-    else:
-        metrics['commit_use_in_tool_percent'] = 0.0
-        metrics['commit_use_in_tool_count'] = 0
-
-    # Metric 3: Percent of sampled=True and tool_use=False projects where commit_use is True
-    sampled_and_not_tool_use = df[(df['sampled']) & (~df['tool_use'])]
-    if not sampled_and_not_tool_use.empty:
-        commit_use_in_this_group = sampled_and_not_tool_use['commit_use'].sum()
-        metrics['sampled_commit_use_percent'] = (commit_use_in_this_group / len(sampled_and_not_tool_use)) * 100
-        metrics['sampled_commit_use_percent'] = len(sampled_and_not_tool_use)
-    else:
-        metrics['sampled_commit_use_percent'] = 0.0
-        metrics['sampled_commit_use_percent'] = 0
-
-    # Metrics 5-9: ignored_tools related
-    if 'ignored_tools' in df.columns:
-        ignored_tools_count = df['ignored_tools'].sum()
-        metrics['ignored_tools_percent'] = (ignored_tools_count / total_projects) * 100
-        metrics['ignored_tools_count'] = ignored_tools_count
-
-        # Metric 6: Percent of projects with tool_use=False but ignored_tools=True
-        hidden_users_count = df[(~df['tool_use']) & (df['ignored_tools'])].shape[0]
-        metrics['ignored_only_percent'] = (hidden_users_count / total_projects) * 100
-        metrics['ignored_only_count'] = hidden_users_count
-
-        # Metric 8: Refined extrapolated overall % of users
-        known_users_count = df[df['tool_use'] | df['ignored_tools']].shape[0]
-        extrapolation_group_total = df[(~df['tool_use']) & (~df['ignored_tools'])].shape[0]
-        sampled_extrapolation_group = df[(df['sampled']) & (~df['tool_use']) & (~df['ignored_tools'])]
-
-        commit_use_rate_in_sample = 0.0
-        if not sampled_extrapolation_group.empty:
-            commit_use_rate_in_sample = sampled_extrapolation_group['commit_use'].sum() / len(sampled_extrapolation_group)
-
-
-        extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
-        total_users_refined = known_users_count + extrapolated_commit_users
-        metrics['metric_8_pct_refined_users'] = (total_users_refined / total_projects) * 100
-        metrics['known_users_count'] = known_users_count
-        metrics['extrapolated_commit_refined'] = extrapolated_commit_users
-        metrics['total_users_refined'] = total_users_refined
-
-        # Metric 9: Projects with ignored_tools but no tool or commit use
-        no_tool_or_commit_use_with_ignored = df[
-            (df['ignored_tools']) & (~df['tool_use']) & (~df['commit_use'])
-        ].shape[0]
-        metrics['metric_9_pct_ignored_no_use'] = (no_tool_or_commit_use_with_ignored / total_projects) * 100
-        metrics['ignored_no_use_count'] = no_tool_or_commit_use_with_ignored
-
-    return metrics
-
-
-def metrics_to_latex(metrics):
-
-    # -*- coding: utf-8 -*-
-
-    print("\n%" + "="*80)
-    print("% LATEX COMMAND DEFINITIONS")
-    print("% GENERATED BY reports/common.py, can be updated")
-    print("\n%" + "="*80)
-
-    def to_camel_case(s: str) -> str:
-        """Convert snake_case to CamelCase."""
-        return ''.join(word.capitalize() for word in s.split('_'))
-
-    # Generate LaTeX command definitions
-    for key, value in metrics.items():
-        if key == 'group':
-            continue
-        cmd_name = to_camel_case(key)
-        if key.endswith('percent'):
-            # float formatting with commas and 2 decimal places (e.g. 12,345.67)
-            val_str = f"{value:,.2f}\\%"
-        else:
-            # integer-style formatting with commas (e.g. 12,345)
-            val_str = f"{int(round(value)):,}"
-
-        print(f"\\newcommand\\{cmd_name}{{{val_str}}}")
-
-    print("\n%" + "="*80)
-    print("% LATEX TABLE")
-    print("% GENERATED BY reports/common.py, but manually modified, best not to update if possible")
-    print("\n%" + "="*80)
-
-    # Define boolean column mapping logic
-    def bool_flags(name):
-        """Return (tool, ignored, sampled, commit) with checkmarks or crosses."""
-        tool = '\\checkmark' if 'tool' in name else '\\xmark'
-        ignored = '\\checkmark' if 'ignored' in name else '\\xmark'
-        sampled = '\\checkmark' if 'sampled' in name else '\\xmark'
-        commit = '\\checkmark' if 'commit' in name else '\\xmark'
-        return tool, ignored, sampled, commit
-
-    # Group metrics into denominator/count/percent sets
-    groups = {}
-    for key in metrics.keys():
-        if key == 'group':
-            continue
-        base = key
-        for suffix in ['_denominator', '_count', '_percent']:
-            if key.endswith(suffix):
-                base = key[: -len(suffix)]
-                groups.setdefault(base, {})[suffix[1:]] = key
-                break
-        else:
-            groups.setdefault(key, {})['single'] = key
-
-    # Split into grouped and single metrics
-    grouped_metrics = {b: g for b, g in groups.items() if any(k in g for k in ['denominator', 'count', 'percent'])}
-    single_metrics = {b: g for b, g in groups.items() if list(g.keys()) == ['single']}
-
-    print(r"\begin{tabular}{lccccccc}")
-    print(r"\toprule")
-    print(r"Metric & Tool & Ignored & Sampled & Commit & Count & Denominator & Percent \\")
-    print(r"\midrule")
-
-    # Print grouped metrics
-    for base, parts in sorted(grouped_metrics.items()):
-        tool, ignored, sampled, commit = bool_flags(base)
-        count_cmd = f"\\{to_camel_case(parts['count'])}" if 'count' in parts else "-"
-        denom_cmd = f"\\{to_camel_case(parts['denominator'])}" if 'denominator' in parts else "-"
-        percent_cmd = f"\\{to_camel_case(parts['percent'])}" if 'percent' in parts else "-"
-        metric_name = base.replace('_', ' ').title()
-        print(f"{metric_name} & {tool} & {ignored} & {sampled} & {commit} & {count_cmd} & {denom_cmd} & {percent_cmd} \\\\")
-
-    print(r"\midrule")
-    print(r"\multicolumn{8}{l}{\textbf{Other Metrics}} \\")
-    for base, parts in sorted(single_metrics.items()):
-        cmd_name = to_camel_case(base)
-        metric_name = base.replace('_', ' ').title()
-        print(f"{metric_name} & - & - & - & - & \\{cmd_name} & - & - \\\\")
-
-    print(r"\bottomrule")
-    print(r"\end{tabular}")
-    print("="*80)
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Run the data visualization report")
-    parser.add_argument("input", help="CSV file or dir containing overall metrics of projects to analyse")
-    parser.add_argument('--exclude', type=str, default='', help='Comma-separated list of patterns to exclude from github_url')
-    parser.add_argument('--select', type=str, default='', help='Comma-separated list of patterns to select from github_url')
-    args = parser.parse_args()
-
-    path = find_and_select_report(Path(args.input))
-
-    df = pd.read_csv(path)
-
+def filter_df(df: pd.DataFrame, args: argparse.Namespace, col: str = "github_url") -> pd.DataFrame:
     # Parse the lists
-    exclude_list = [item.strip() for item in args.exclude.split(',') if item.strip()]
-    select_list = [item.strip() for item in args.select.split(',') if item.strip()]
+    exclude_list: list[str] = [item.strip() for item in args.exclude.split(',') if item.strip()]
+    select_list: list[str] = [item.strip() for item in args.select.split(',') if item.strip()]
+
+    print(f"Original dataframe shape: {df.shape}")
+    print(f"Select list: {select_list}")
+    print(f"Exclude list: {exclude_list}")
 
     # Apply select filter first (if specified)
     if select_list:
-        mask = df['github_url'].str.contains('|'.join(select_list), case=False, na=False, regex=False)
+        # Escape special regex characters and join with |
+        import re
+        pattern = '|'.join(re.escape(item) for item in select_list)
+        mask = df[col].str.contains(pattern, case=False, na=False, regex=True)
         df = df[mask]
         print(f"After select filter: {df.shape}")
 
+    # Apply exclude filter (if specified)
     if exclude_list:
-        mask = ~df['github_url'].str.contains('|'.join(exclude_list), case=False, na=False, regex=False)
+        import re
+        pattern = '|'.join(re.escape(item) for item in exclude_list)
+        mask = ~df[col].str.contains(pattern, case=False, na=False, regex=True)
         df = df[mask]
         print(f"After exclude filter: {df.shape}")
 
+    return df
+
+
+if __name__ == "__main__":
+    parser = default_args("Computes basic adoption statistics ")
+    args = parser.parse_args()
+    # you could add report-specific args here
+    path = find_and_select_report(Path(args.input))
+
+    df: pd.DataFrame = pd.read_csv(path)
+    df = filter_df(df, args, "github_url")
 
     # Print basic report using the common function
     metrics = calculate_metrics_for_group(df, 'Overall')
@@ -582,15 +434,3 @@ if __name__ == "__main__":
         if key != 'group':
             print(f"{key.replace('_', ' ').title()}: {value:.2f}")
     print("="*80)
-
-    if False:
-        metrics = calculate_metrics_for_group_old(df, 'Overall')
-        print("\n" + "="*80)
-        print("BASIC REPORT")
-        print("="*80)
-        for key, value in metrics.items():
-            if key != 'group':
-                print(f"{key.replace('_', ' ').title()}: {value:.2f}")
-        print("="*80)
-
-    metrics_to_latex(metrics)

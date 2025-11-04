@@ -1,4 +1,6 @@
 # reports/repo_properties_report.py
+# python reports/repo_properties_report.py ../temp/october-26/analysis_report_129428.csv ../data/all-projects-labels-topics-languages.csv
+
 
 import pandas as pd
 import matplotlib.pyplot as plt

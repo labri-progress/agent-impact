@@ -8,8 +8,9 @@ import numpy as np
 import argparse
 from pathlib import Path
 from typing import List, Optional, Tuple
-from reports.common import generate_visualization_report, calculate_metrics_for_group
+from reports.common import combine_seaborn_figures, generate_visualization_report, find_and_select_report # calculate_metrics
 
+style = "white"
 
 def _prepare_and_filter_data(
     df: pd.DataFrame,
@@ -87,37 +88,37 @@ def merge_dataframes_by_github_url(file1_path: Path, file2_path: Path, how: Merg
     return pd.merge(df1, df2, on='github_url', how=how, suffixes=suffixes)
 
 
-def compute_adoption_by_metric(df, metric):
+def compute_adoption_by_metric(df, metric, target: str='tool_use'):
     """
     Computes tool adoption rate across deciles of a given metric.
     """
-    df = _prepare_and_filter_data(df, metrics=[metric], target='tool_use')
+    df = _prepare_and_filter_data(df, metrics=[metric], target=target)
     df, _ = _calculate_deciles(df, metric)
 
-    adoption_by_decile = df.groupby('range_label')['tool_use'].mean().reset_index()
-    adoption_by_decile['tool_adoption_rate'] = adoption_by_decile['tool_use'] * 100
+    adoption_by_decile = df.groupby('range_label')[target].mean().reset_index()
+    adoption_by_decile['tool_adoption_rate'] = adoption_by_decile[target] * 100
 
     print("\n" + "="*80)
     print(f"TOOL ADOPTION RATE BY {metric.upper()} DECILES (10 groups)")
     print("="*80)
     for _, row in adoption_by_decile.iterrows():
-        print(f"Decile: [{row['range_label']}] → {row['tool_adoption_rate']:.2f}% ({row['tool_use']:.4f} ratio)")
+        print(f"Decile: [{row['range_label']}] → {row['tool_adoption_rate']:.2f}% ({row[target]:.4f} ratio)")
 
     return adoption_by_decile
 
 
-def plot_adoption_by_metric(data, metric):
+def plot_adoption_by_metric(data, metric, legend = 'Tool Adoption Rate'):
     """
     Plots tool adoption rate from pre-computed decile data.
     """
-    sns.set_style("whitegrid")
+    sns.set_style(style)
     fig, ax = plt.subplots(figsize=(14, 8))
 
     sns.barplot(data=data, x='range_label', y='tool_adoption_rate', palette="viridis", edgecolor='black', linewidth=1, ax=ax)
 
-    ax.set_title(f'Tool Adoption Rate by {metric.replace("_", " ").title()} Deciles', fontsize=18, fontweight='bold')
+    ax.set_title(f'{legend} by {metric.replace("_", " ").title()} Deciles', fontsize=18, fontweight='bold')
     ax.set_xlabel(f'{metric.replace("_", " ").title()} Range', fontsize=14)
-    ax.set_ylabel('Tool Adoption Rate (%)', fontsize=14)
+    ax.set_ylabel(f'{legend} (%)', fontsize=14)
     plt.xticks(rotation=45, ha='right', fontsize=12)
 
     for i, v in enumerate(data['tool_adoption_rate']):
@@ -153,14 +154,14 @@ def plot_adoption_heatmap(pivot_adoption, pivot_count, x_range_labels, y_range_l
     Creates a clean heatmap of tool adoption rate from pre-computed data.
     """
     fig, ax = plt.subplots(figsize=figsize)
-    sns.heatmap(pivot_adoption, annot=pivot_count, fmt='f', cmap=cmap, cbar_kws={'label': 'Tool Adoption Rate', 'shrink': 0.8}, square=True, ax=ax, annot_kws={"size": 9, "color": "white", "fontweight": "bold"})
+    sns.heatmap(pivot_adoption, annot=pivot_count, fmt='d', cmap=cmap, cbar_kws={'label': 'Tool Adoption Rate', 'shrink': 0.8}, square=True, ax=ax, annot_kws={"size": 9, "color": "white", "fontweight": "bold"})
     ax.set_xticks(np.arange(len(x_range_labels)) + 0.5)
     ax.set_yticks(np.arange(len(y_range_labels)) + 0.5)
     ax.set_xticklabels(x_range_labels, rotation=45, ha='right', fontsize=9)
     ax.set_yticklabels(y_range_labels, rotation=0, fontsize=9)
     ax.set_xlabel(f'{metric_x.replace("_", " ").title()}', fontsize=12)
     ax.set_ylabel(f'{metric_y.replace("_", " ").title()}', fontsize=12)
-    ax.set_title(f'Tool Adoption Rate by {metric_x.replace("_", " ").title()} and {metric_y.replace("_", " ").title()} Deciles\n(Total projects: {total_projects:,})', fontsize=16, fontweight='bold', pad=20)
+    ax.set_title(f'Tool Adoption Rate by {metric_x.replace("_", " ").title()} and {metric_y.replace("_", " ").title()}', fontsize=16, fontweight='bold', pad=20)
     plt.tight_layout()
     return fig
 
@@ -183,7 +184,7 @@ def plot_metric_distribution(data, range_labels, decile_metric, value_metric, sh
     """
     Creates violin plots from pre-computed distribution data, with an option to show outliers.
     """
-    sns.set_style("whitegrid")
+    sns.set_style(style)
     fig, ax = plt.subplots(figsize=(16, 8))
 
     sns.violinplot(data=data, x='range_label', y=value_metric, hue='range_label', order=range_labels, palette="plasma", inner="box", linewidth=1.5, cut=0, ax=ax, inner_kws=dict(box_width=8, whis_width=2, color="darkgray"), legend=False)
@@ -221,7 +222,7 @@ def plot_metric_chart(data, range_labels, decile_metric, value_metric):
     """
     Creates a stacked bar chart of metric distribution by deciles using custom bins.
     """
-    sns.set_style("whitegrid")
+    sns.set_style(style)
     fig, ax = plt.subplots(figsize=(16, 8))
 
     # Define the custom bins and labels
@@ -242,7 +243,7 @@ def plot_metric_chart(data, range_labels, decile_metric, value_metric):
     ax.yaxis.set_major_formatter(PercentFormatter(xmax=100))
     plt.xticks(rotation=45, ha='right', fontsize=11)
     plt.yticks(fontsize=12)
-    ax.legend(title=f'{value_metric.replace("_", " ").title()} Bins', bbox_to_anchor=(1.02, 1), loc='upper left')
+    ax.legend(title=f'{value_metric.replace("_", " ").title()} Bins', loc='center left', bbox_to_anchor=(1.0, 0.5))
 
     plt.tight_layout()
     return fig
@@ -264,7 +265,7 @@ def plot_comparison_distribution(data, range_labels, decile_metric, value_metric
     """
     Creates split violin plots to compare two distributions side-by-side.
     """
-    sns.set_style("whitegrid")
+    sns.set_style(style)
     fig, ax = plt.subplots(figsize=(16, 8))
 
     sns.violinplot(data=data, x='range_label', y='Ratio Value', hue='Ratio Type', order=range_labels, split=True, palette="plasma", inner="quartile", linewidth=1.5, cut=0, ax=ax, inner_kws=dict(linewidth=2,color="white", alpha=0.8))
@@ -287,7 +288,7 @@ def plot_comparison_bar_chart(data, range_labels, decile_metric, value_metric1, 
     """
     Creates a grouped, stacked bar chart to compare the distribution of two metrics side-by-side.
     """
-    sns.set_style("whitegrid")
+    sns.set_style(style)
     fig, ax = plt.subplots(figsize=(16, 8))
 
     # Define the custom bins and labels for the distribution
@@ -357,26 +358,34 @@ def plot_comparison_bar_chart(data, range_labels, decile_metric, value_metric1, 
     return fig
 
 
-def all_metric_report(df, path: Path, name: str):
+def all_metric_report(df, path: Path, name: str, focus_metric='tool_use', focus_legend='Tool Adoption Rate'):
     metrics_to_plot = ['code_lines', 'age_years', 'contributors', 'commits', 'total_issues', 'total_pull_requests']
     heatmap_pairs = [('code_lines', 'age_years'), ('total_pull_requests', 'contributors'), ('code_lines', 'commits'), ('code_lines', 'contributors'), ('age_years', 'commits'), ('age_years', 'total_pull_requests'), ('total_pull_requests', 'commits'), ('total_issues', 'total_pull_requests')]
     ratio_metrics = ["adoption_ratio", "recent_ratio"]
+    ratio_adoption = ["adoption_ratio"]
 
-    figs_adoption = [plot_adoption_by_metric(compute_adoption_by_metric(df, m), m) for m in metrics_to_plot]
+    figs_adoption = [plot_adoption_by_metric(compute_adoption_by_metric(df, m, target=focus_metric), m, legend=focus_legend) for m in metrics_to_plot]
+    figs_adoption_small = [combine_seaborn_figures(figs_adoption)]
 
     figs_heatmaps = [plot_adoption_heatmap(*compute_adoption_heatmap_data(df, m1, m2), metric_x=m1, metric_y=m2) for m1, m2 in heatmap_pairs]
+    # figs_heatmaps = [plot_adoption_hexbin(df=df, metric_x=m1, metric_y=m2) for m1, m2 in heatmap_pairs]
+    # figs_heatmaps_small = [combine_seaborn_figures(figs_heatmaps, ncols=2)]
 
-    figs_dist = [plot_metric_distribution(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio, show_outliers=True) for m in metrics_to_plot for ratio in ratio_metrics]
+    figs_dist = [plot_metric_distribution(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio, show_outliers=True) for m in metrics_to_plot for ratio in ratio_adoption]
 
-    figs_dist_chart = [plot_metric_chart(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio) for m in metrics_to_plot for ratio in ratio_metrics]
+    filter1 = {'commit_use': True}
+    filter2 = {'tool_use': True}
+    figs_dist_chart = [plot_metric_chart(*compute_metric_distribution_data(df, m, ratio, filter_dict=fd), decile_metric=m, value_metric=ratio) for m in metrics_to_plot for ratio in ratio_adoption for fd in [filter1, filter2]]
+    figs_chart_small = [combine_seaborn_figures(figs_dist_chart, ncols=2)]
 
-    filter_dicts = [{'commit_use': True, 'recent_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
+    #filter_dicts = [{'commit_use': True, 'recent_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
 
-    figs_comp = [plot_comparison_distribution(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
+    #figs_comp = [plot_comparison_distribution(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
 
-    figs_comp_bar = [plot_comparison_bar_chart(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
+    #figs_comp_bar = [plot_comparison_bar_chart(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
 
-    all_figs = figs_adoption + figs_dist + figs_dist_chart + figs_heatmaps + figs_comp + figs_comp_bar
+    # all_figs = figs_adoption + figs_dist + figs_dist_chart + figs_heatmaps + figs_comp + figs_comp_bar
+    all_figs = figs_adoption_small + figs_chart_small + figs_heatmaps # figs_dist +  + figs_comp + figs_comp_bar
     generate_visualization_report(all_figs, path / name)
 
 
@@ -387,7 +396,8 @@ if __name__ == "__main__":
     parser.add_argument("--metric-file", default="../data/projects-29-08.csv", help="Path where project metrics are, if needed")
     args = parser.parse_args()
 
-    path = Path(args.input)
+    # path = Path(args.input)
+    path = find_and_select_report(Path(args.input))
     metrics_path = Path(args.metric_file)
 
     if path.is_file():
@@ -401,17 +411,19 @@ if __name__ == "__main__":
         report_path = dir_path / "metrics_report.csv"
         print(f"Loading metrics from {report_path}...")
         df = pd.read_csv(report_path)
-    all_metric_report(df, dir_path, 'reports/adoption_report.pdf')
+    # all_metric_report(df, dir_path, 'reports/adoption_report.pdf')
+
     df_copy = df.copy()
     df_copy['tool_use'] = df_copy['tool_use'] | df_copy['ignored_tools']
     all_metric_report(df_copy, dir_path, 'reports/adoption_report_ignored_tools.pdf')
+    # all_metric_report(df_copy, dir_path, 'reports/commit_use.pdf', 'commit_use', 'Commit Adoption Rate')
 
     # Print basic report using the common function
-    metrics = calculate_metrics_for_group(df, 'Overall')
-    print("\n" + "="*80)
-    print("BASIC REPORT")
-    print("="*80)
-    for key, value in metrics.items():
-        if key != 'group':
-            print(f"{key.replace('_', ' ').title()}: {value:.2f}")
-    print("="*80)
+    # metrics = calculate_metrics_for_group(df, 'Overall')
+    # print("\n" + "="*80)
+    # print("BASIC REPORT")
+    # print("="*80)
+    # for key, value in metrics.items():
+    #     if key != 'group':
+    #        print(f"{key.replace('_', ' ').title()}: {value:.2f}")
+    # print("="*80)
