@@ -3,39 +3,13 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
 import scipy.stats as stats
-import sys
-import os
 import argparse
 from pathlib import Path
 import pltpublish as pub
-from reports.common import get_deciles, load_data, generate_visualization_report
+from reports.common import generate_visualization_report, load_and_aggregate_tool_metrics
 
 
-def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
-    """
-    Load tool_metrics.csv files from subdirectories and aggregate metrics per project.
-    Args: base_dir: Root directory to search for tool_metrics.csv files
-    Returns: DataFrame with columns: project, total_files, total_lines, total_changes
-    """
-    df = load_data(base_dir, filename="tool_metrics.csv", in_subfolder=True)
 
-    if df.empty:
-        print("No tool_metrics.csv files found.")
-        return pd.DataFrame()
-
-    # Aggregate per project (project column is added by load_data based on subfolder_name)
-    if "project" not in df.columns:
-        print("Error: 'project' column not found in loaded data.")
-        return pd.DataFrame()
-
-    # Group by project and compute metrics
-    aggregated = df.groupby("project").agg(
-        total_files=("file_path", "count"),  # Count of rows (files)
-        total_lines=("lines", "sum"),
-        total_changes=("modifications", "sum")
-    ).reset_index()
-
-    return aggregated
 
 def plot_histograms(df: pd.DataFrame) -> plt.Figure:
     """Create histograms with KDE for total_files, total_lines, total_changes."""

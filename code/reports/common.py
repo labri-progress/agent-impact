@@ -253,16 +253,36 @@ def load_data(
 
     return combined_df
 
-def get_deciles(series: pd.Series) -> tuple[pd.Series, pd.Series|pd.Categorical]:
-    """Return both:
-      * bounds : pd.Series
-          Decile boundaries (as a float Series indexed by percentile).
-      * bucket : pd.Categorical or pd.Series
-        A Series of decile labels for each observation
+def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
     """
-    bounds = series.quantile([i/10 for i in range(1, 10)])
-    bucket = pd.qcut(series, q=10,duplicates="drop")
-    return bounds, bucket
+    Load tool_metrics.csv files from subdirectories and aggregate metrics per project.
+
+    Args:
+        base_dir: Root directory to search for tool_metrics.csv files
+
+    Returns:
+        DataFrame with columns: project, total_files, total_lines, total_changes
+    """
+    # Load data using common.load_data, but override filename, and go in tools subfolder
+    df = load_data(base_dir, filename="tool_metrics.csv", in_subfolder=True)
+
+    if df.empty:
+        print("No tool_metrics.csv files found.")
+        return pd.DataFrame()
+
+    # Aggregate per project (project column is added by load_data based on subfolder_name)
+    if "project" not in df.columns:
+        print("Error: 'project' column not found in loaded data.")
+        return pd.DataFrame()
+
+    # Group by project and compute metrics
+    aggregated = df.groupby("project").agg(
+        total_files=("file_path", "count"),  # Count of rows (files)
+        total_lines=("lines", "sum"),
+        total_changes=("modifications", "sum")
+    ).reset_index()
+
+    return aggregated
 
 def combine_seaborn_figures(fig_list: list[Figure], nrows: int | None = None,
                            ncols: int | None = None,
@@ -298,14 +318,7 @@ def combine_seaborn_figures(fig_list: list[Figure], nrows: int | None = None,
         if fig.axes:
             orig_ax = fig.axes[0]
 
-            # Serialize and deserialize to clone the axis content
-            #buf = io.BytesIO()
-            #pickle.dump(orig_ax, buf)
-            #buf.seek(0)
-
             try:
-                # This creates a copy of the axis
-                # cloned_ax = pickle.load(buf)
 
                 # Copy the content manually
                 target_ax.clear()
@@ -415,6 +428,58 @@ def filter_df(df: pd.DataFrame, args: argparse.Namespace, col: str = "github_url
 
     return df
 
+import re
+from functools import lru_cache
+from tqdm import tqdm
+
+# Compile regex once at module level
+NON_ALNUM = re.compile(r'[^a-z0-9]')
+GITHUB_PREFIX = re.compile(r'https?://github\.com/', re.IGNORECASE)
+
+@lru_cache(maxsize=None)
+def normalize(s: str) -> str:
+    """Normalize a string for comparison: lowercase, remove non-alphanumerics."""
+    return NON_ALNUM.sub('', s.lower())
+
+def best_match(name, urls_data):
+    """Find the best match for a given name among GitHub URLs.
+    Returns (url, index) or ('', -1) if no match."""
+    norm_name = normalize(name)
+
+    for idx, (url, norm_repo, norm_repo_name) in enumerate(urls_data):
+        if norm_repo in norm_name or norm_name in norm_repo:
+            return url, idx
+        if norm_repo_name == norm_name:
+            return url, idx
+    return '', -1
+
+def match_projects_to_urls(projects, urls):
+    """Match project directory names to GitHub URLs."""
+    # Preprocess all URLs once
+    urls_data = []
+    for url in urls:
+        repo_path = GITHUB_PREFIX.sub('', url)
+        norm_repo = normalize(repo_path)
+        repo_name = repo_path.split('/')[-1] if '/' in repo_path else repo_path
+        norm_repo_name = normalize(repo_name)
+        urls_data.append((url, norm_repo, norm_repo_name))
+
+    # Match with progress bar and URL removal
+    matches = []
+    unmatched = []
+    for project in tqdm(projects, desc="Matching projects"):
+        match_url, idx = best_match(project, urls_data)
+        matches.append({'project': project, 'github_url': match_url})
+
+        # Remove matched URL to avoid duplicate matches
+        if idx != -1:
+            urls_data.pop(idx)
+        else:
+            unmatched.append(project)
+
+    print(f"unmatched projects: {len(unmatched)}")
+    print(unmatched)
+    return pd.DataFrame(matches)
 
 if __name__ == "__main__":
     parser = default_args("Computes basic adoption statistics ")
