@@ -1,6 +1,8 @@
 import pandas as pd
 from pathlib import Path
 from reports.common import default_args, filter_df
+import subprocess
+
 
 def _prepare_and_filter_data(
     df: pd.DataFrame,
@@ -108,30 +110,36 @@ def format_number_compact(num: float) -> str:
         else:
             return f"{m_value:.0f}M"
 
-def generate_latex_table(df, metrics_to_plot, focus_metrics):
+def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_metrics: list[str], screen_names: dict[str,str], scale_factor: float = 2):
     """
     Generates a single LaTeX table with all metrics, including sparklines.
     """
     latex_commands = []
     table_rows = []
+    merge_size = len(focus_metrics) + 1
 
     # Collect all data first
     all_data = {}
-    for metric in metrics_to_plot:
-        all_data[metric] = {}
-        for focus_metric in focus_metrics:
+    plot_metric: list[str] = [sanitize_metric_name(m) for m in metrics_to_plot]
+    foc_metric: list[str] = [sanitize_metric_name(f) for f in focus_metrics]
+
+    for metric, sanitized_metric in zip(metrics_to_plot, plot_metric):
+        all_data[sanitized_metric] = {}
+        screen_names[sanitized_metric] = screen_names[metric]
+        for focus_metric, sanitized_focus_metric in zip(focus_metrics, foc_metric):
             adoption_data, bin_edges = compute_adoption_by_metric(df, metric, target=focus_metric)
-            all_data[metric][focus_metric] = {
+            all_data[sanitized_metric][sanitized_focus_metric] = {
                 'adoption': adoption_data,
                 'bin_edges': bin_edges
             }
+            screen_names[sanitized_focus_metric] = screen_names[focus_metric]
+
+
 
     # Generate LaTeX commands for values
-    for metric in metrics_to_plot:
-        metric_safe = sanitize_metric_name(metric)
+    for metric in plot_metric:
 
-        for focus_metric in focus_metrics:
-            focus_safe = sanitize_metric_name(focus_metric)
+        for focus_metric in foc_metric:
             data = all_data[metric][focus_metric]
             bin_edges = data['bin_edges']
             adoption = data['adoption']
@@ -139,97 +147,86 @@ def generate_latex_table(df, metrics_to_plot, focus_metrics):
             # Commands for bin edges (decile boundaries)
             for i in range(len(bin_edges) - 1):
                 decile_word = number_to_word(i)
-                cmd_name = f"\\{metric_safe}{focus_safe}Decile{decile_word}Boundary"
+                cmd_name = f"\\{metric}{focus_metric}Decile{decile_word}Boundary"
                 value = format_number_compact(bin_edges[i]) # i + 1 ? +1]:.0f}"
                 latex_commands.append(f"\\newcommand{{{cmd_name}}}{{{value}}}")
 
             # Commands for adoption rates
             for i, row in adoption.iterrows():
                 decile_word = number_to_word(i)
-                cmd_name = f"\\{metric_safe}{focus_safe}Decile{decile_word}"
+                cmd_name = f"\\{metric}{focus_metric}Decile{decile_word}"
                 value = f"{row['tool_adoption_rate']:.2f}\\%"
                 latex_commands.append(f"\\newcommand{{{cmd_name}}}{{{value}}}")
 
     # Generate sparkline commands
-    for metric in metrics_to_plot:
-        metric_safe = sanitize_metric_name(metric)
+    for metric in plot_metric:
 
-        # File adoption sparkline
-        file_data = all_data[metric]['total_files']['adoption']
-        file_values = [f"{row['tool_adoption_rate']:.2f}" for _, row in file_data.iterrows()]
-        file_coords = " ".join([f"({i},{val})" for i, val in enumerate(file_values)])
-        file_coords = ", ".join(file_values)
-        sparkline_cmd = f"\\newcommand{{\\{metric_safe}FileSparkline}}{{\\sparklineTikzBars{{{file_coords}}}}}"
-        latex_commands.append(sparkline_cmd)
-
-        # Commit adoption sparkline
-        commit_data = all_data[metric]['overall_r']['adoption']
-        commit_values = [f"{row['tool_adoption_rate']:.2f}" for _, row in commit_data.iterrows()]
-        commit_coords = " ".join([f"({i},{val})" for i, val in enumerate(commit_values)])
-        commit_coords = ", ".join(commit_values)
-        sparkline_cmd = f"\\newcommand{{\\{metric_safe}CommitSparkline}}{{\\sparklineTikzBars{{{commit_coords}}}}}"
-        latex_commands.append(sparkline_cmd)
+        for focus_metric in foc_metric:
+            # File adoption sparkline
+            data = all_data[metric][focus_metric]['adoption']
+            values = [f"{row['tool_adoption_rate'] * scale_factor:.2f}" for _, row in data.iterrows()]
+            # coords = " ".join([f"({i},{val})" for i, val in enumerate(values)])
+            coords = ", ".join(values)
+            sparkline_cmd = f"\\newcommand{{\\{metric}{focus_metric}Sparkline}}{{\\sparklineTikzBars{{{coords}}}}}"
+            latex_commands.append(sparkline_cmd)
 
     # Generate table header
-    table_header = "\\begin{table}\n\\scriptsize\n\\begin{tabular}{|l|l|" + "c|" * 10 + "c|}\n\\hline\n"
+    table_header = """
+\\begin{table}[ht]
+\\centering
+\\caption{File adoption statistics versus project-level metrics, by deciles}
+\\label{tab:file_adoption}
+\\scriptsize
+"""
+    table_header += "\\begin{tabular}{l|l|l|" + "c" * 10 + "}\n\\hline\n"
+    table_header += "\\toprule"
     table_header += "\\textbf{Metric} & \\textbf{Aspect} & "
     table_header += " \\textbf{Sparkline} & "
     table_header += " & ".join([f"\\textbf{{D{i+1}}}" for i in range(10)])
-    table_header += " \\\\\n\\hline\n"
+    table_header += " \\\\\n\\midrule\n"
 
     # Generate table rows
-    for metric in metrics_to_plot:
-        metric_safe = sanitize_metric_name(metric)
-        metric_display = metric.replace('_', ' ').title()
+    for metric in plot_metric:
+        metric_display = screen_names[metric] if metric in screen_names else metric.replace('_', ' ').title()
 
         # Get number of actual deciles (might be less than 10 due to duplicates)
-        first_focus = focus_metrics[0]
+        first_focus = foc_metric[0]
         n_deciles = len(all_data[metric][first_focus]['adoption'])
 
         # Row 1: Decile boundaries
-        row1 = f"\\multirow{{3}}{{*}}{{{metric_display}}} & Deciles & "
-        row1 += " \\multirow{3}{*}{} & "
+        row1 = "\\midrule\n"
+        row1 += f"\\multirow{{{merge_size}}}{{*}}{{{metric_display}}} & Deciles & "
+        row1 += f" \\multirow{{{merge_size}}}{{*}}{{}} & "
         decile_cells = []
         for i in range(n_deciles):
             decile_word = number_to_word(i)
-            decile_cells.append(f"\\{metric_safe}{sanitize_metric_name(first_focus)}Decile{decile_word}Boundary")
+            decile_cells.append(f"\\{metric}{first_focus}Decile{decile_word}Boundary")
         # Pad with empty cells if fewer than 10 deciles
         decile_cells.extend([''] * (10 - n_deciles))
         row1 += " & ".join(decile_cells)
         # row1 += " \\\\\n\\cline{3-13}\n"
         row1 += " \\\\\n " # \\cline{3-13}\n"
 
+        for focus_metric in foc_metric:
+            focus_metric_display = screen_names[focus_metric] if focus_metric in screen_names else focus_metric.replace('_', ' ').title()
 
-        # Row 2: File adoption ratio (total_files)
-        row2 = " & File & "
-        row2 += f" \\{metric_safe}FileSparkline & "
-        file_cells = []
-        for i in range(n_deciles):
-            decile_word = number_to_word(i)
-            file_cells.append(f"\\{metric_safe}{sanitize_metric_name('total_files')}Decile{decile_word}")
-        file_cells.extend([''] * (10 - n_deciles))
-        row2 += " & ".join(file_cells)
-        # row2 += f" \\\\\n\\cline{{3-13}}\n"
-        row2 += " \\\\\n " # \\cline{3-13}\n"
+            # Row 2: File adoption ratio (total_files)
+            row2 = f" & {focus_metric_display} & "
+            row2 += f" \\{metric}{focus_metric}Sparkline & "
+            cells = []
+            for i in range(n_deciles):
+                decile_word = number_to_word(i)
+                cells.append(f"\\{metric}{focus_metric}Decile{decile_word}")
+            cells.extend([''] * (10 - n_deciles))
+            row2 += " & ".join(cells)
+            # row2 += f" \\\\\n\\cline{{3-13}}\n"
+            row2 += " \\\\\n " # \\cline{3-13}\n"
+            row1 += row2
 
-
-        # Row 3: Commit adoption ratio (overall_r)
-        row3 = " & Commit & "
-        row3 += f" \\{metric_safe}CommitSparkline & "
-        commit_cells = []
-        for i in range(n_deciles):
-            decile_word = number_to_word(i)
-            commit_cells.append(f"\\{metric_safe}{sanitize_metric_name('overall_r')}Decile{decile_word}")
-        commit_cells.extend([''] * (10 - n_deciles))
-        row3 += " & ".join(commit_cells)
-        # row3 += f" \\\\\n\\hline\n"
-        row3 += " \\\\\n " # \\cline{3-13}\n"
-
-
-        table_rows.append(row1 + row2 + row3)
+        table_rows.append(row1)
 
     # Combine everything
-    table_end = "\\end{tabular}\n\\end{table}"
+    table_end = "\\bottomrule\n\\end{tabular}\n\\end{table}"
 
     full_latex = "% LaTeX Commands\n"
     full_latex += "\n".join(latex_commands)
@@ -245,9 +242,10 @@ def generate_latex_table(df, metrics_to_plot, focus_metrics):
 
 def all_metric_report(df):
     metrics_to_plot = ['code_lines', 'age_years', 'contributors', 'commits', 'total_issues', 'total_pull_requests']
-    focus_metrics = ('total_files', 'overall_r')
+    focus_metrics = ['total_files'] #, 'overall_r']
+    screen_names = {f'code_lines' : "LOC", 'age_years': "Age (years)", 'contributors': "Contributors", 'commits': "Commits", 'total_issues': "Issues", 'total_pull_requests': "Pull Request", 'total_files': "File", 'overall_r': "Commit"}
 
-    latex_output = generate_latex_table(df, metrics_to_plot, focus_metrics)
+    latex_output = generate_latex_table(df, metrics_to_plot, focus_metrics, screen_names, scale_factor=3.5)
     print(latex_output)
 
 
@@ -282,3 +280,5 @@ if __name__ == "__main__":
     df = filter_df(df, args, "github_url")
 
     all_metric_report(df)
+    subprocess.run("cat decile_report.tex | pbcopy", shell=True, check=True)
+    print("\n\n ready to paste!")
