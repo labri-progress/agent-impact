@@ -11,6 +11,7 @@ import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.figure import Figure
 from utils.parallel import run_parallel
+from pandas.core.reshape.merge import MergeHow, Suffixes
 
 
 
@@ -427,6 +428,20 @@ def filter_df(df: pd.DataFrame, args: argparse.Namespace, col: str = "github_url
         print(f"After exclude filter: {df.shape}")
 
     return df
+
+def merge_dataframes_by_github_url(file1_path: Path, file2_path: Path, how: MergeHow='inner', suffixes: Suffixes=('_left', '_right')):
+    """
+    Reads two CSV files as pandas DataFrames and merges them on the 'github_url' column.
+    """
+    df1 = pd.read_csv(file1_path)
+    df2 = pd.read_csv(file2_path)
+
+    if 'github_url' not in df1.columns:
+        raise ValueError(f"'github_url' column not found in {file1_path}")
+    if 'github_url' not in df2.columns:
+        raise ValueError(f"'github_url' column not found in {file2_path}")
+
+    return pd.merge(df1, df2, on='github_url', how=how, suffixes=suffixes)
 
 import re
 from functools import lru_cache

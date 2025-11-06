@@ -1,5 +1,4 @@
 import pandas as pd
-from pandas.core.reshape.merge import MergeHow, Suffixes
 import seaborn as sns
 import matplotlib.pyplot as plt
 from matplotlib.pyplot import Figure
@@ -8,7 +7,7 @@ import numpy as np
 import argparse
 from pathlib import Path
 from typing import List, Optional, Tuple
-from reports.common import combine_seaborn_figures, generate_visualization_report, find_and_select_report # calculate_metrics
+from reports.common import combine_seaborn_figures, generate_visualization_report, find_and_select_report, merge_dataframes_by_github_url # calculate_metrics
 
 style = "white"
 
@@ -72,20 +71,6 @@ def _calculate_deciles(df: pd.DataFrame, decile_metric: str) -> Tuple[pd.DataFra
 
     return df, range_labels
 
-
-def merge_dataframes_by_github_url(file1_path: Path, file2_path: Path, how: MergeHow='inner', suffixes: Suffixes=('_left', '_right')):
-    """
-    Reads two CSV files as pandas DataFrames and merges them on the 'github_url' column.
-    """
-    df1 = pd.read_csv(file1_path)
-    df2 = pd.read_csv(file2_path)
-
-    if 'github_url' not in df1.columns:
-        raise ValueError(f"'github_url' column not found in {file1_path}")
-    if 'github_url' not in df2.columns:
-        raise ValueError(f"'github_url' column not found in {file2_path}")
-
-    return pd.merge(df1, df2, on='github_url', how=how, suffixes=suffixes)
 
 
 def compute_adoption_by_metric(df, metric, target: str='tool_use'):
@@ -374,20 +359,22 @@ def all_metric_report(df, path: Path, name: str, focus_metric='tool_use', focus_
     figs_dist = [plot_metric_distribution(*compute_metric_distribution_data(df, m, ratio, filter_dict={'commit_use': True}), decile_metric=m, value_metric=ratio, show_outliers=True) for m in metrics_to_plot for ratio in ratio_adoption]
 
     filter1 = {'commit_use': True}
-    filter2 = {'tool_use': True}
-    figs_dist_chart = [plot_metric_chart(*compute_metric_distribution_data(df, m, ratio, filter_dict=fd), decile_metric=m, value_metric=ratio) for m in metrics_to_plot for ratio in ratio_adoption for fd in [filter1, filter2]]
+    # filter2 = {'tool_use': True}
+    figs_dist_chart = [plot_metric_chart(*compute_metric_distribution_data(df, m, ratio, filter_dict=fd), decile_metric=m, value_metric=ratio) for m in metrics_to_plot for ratio in ratio_adoption for fd in [filter1]]
     figs_chart_small = [combine_seaborn_figures(figs_dist_chart, ncols=2)]
 
-    #filter_dicts = [{'commit_use': True, 'recent_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
+    filter_dicts = [{'commit_use': True, 'recent_commits': {'min': x}} for x in [10]] #[0, 5, 10, 20]]
 
-    #figs_comp = [plot_comparison_distribution(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
+    figs_comp = [plot_comparison_distribution(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
 
-    #figs_comp_bar = [plot_comparison_bar_chart(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
+    figs_comp_bar = [plot_comparison_bar_chart(*compute_comparison_distribution_data(df, m, 'adoption_ratio', 'recent_ratio', filter_dict=fd), decile_metric=m, value_metric1='adoption_ratio', value_metric2='recent_ratio') for m in metrics_to_plot for fd in filter_dicts ]
 
-    # all_figs = figs_adoption + figs_dist + figs_dist_chart + figs_heatmaps + figs_comp + figs_comp_bar
-    all_figs = figs_adoption_small + figs_chart_small + figs_heatmaps # figs_dist +  + figs_comp + figs_comp_bar
+    all_figs = figs_adoption + figs_dist + figs_dist_chart + figs_heatmaps + figs_comp + figs_comp_bar
+    # all_figs = figs_adoption_small + figs_chart_small + figs_heatmaps # figs_dist +  + figs_comp + figs_comp_bar
     generate_visualization_report(all_figs, path / name)
 
+def exclude_young_projects(df: pd.DataFrame, age=1) -> pd.DataFrame:
+    return df[df['age_years'] > age]
 
 
 if __name__ == "__main__":
@@ -413,6 +400,7 @@ if __name__ == "__main__":
         df = pd.read_csv(report_path)
     # all_metric_report(df, dir_path, 'reports/adoption_report.pdf')
 
+    df = exclude_young_projects(df, age = 1)
     df_copy = df.copy()
     df_copy['tool_use'] = df_copy['tool_use'] | df_copy['ignored_tools']
     all_metric_report(df_copy, dir_path, 'reports/adoption_report_ignored_tools.pdf')

@@ -1,6 +1,6 @@
 import pandas as pd
 from pathlib import Path
-from reports.common import default_args, filter_df
+from reports.common import default_args, filter_df, find_and_select_report, merge_dataframes_by_github_url
 import subprocess
 
 
@@ -50,12 +50,38 @@ def _calculate_deciles(df: pd.DataFrame, decile_metric: str) -> tuple[pd.DataFra
     """
     Bins a metric into deciles and generates corresponding labels.
     Returns the dataframe, range labels, and bin edges.
+
+    Fix: Ensures unique category labels even when bin edges are close together.
     """
     bins = pd.qcut(df[decile_metric], q=10, duplicates='drop', retbins=True)
     decile_labels, bin_edges = bins[0], bins[1]
-    range_labels = [f"{bin_edges[i]:,.0f}–{bin_edges[i+1]:,.0f}" for i in range(len(bin_edges) - 1)]
+
+    # Create range labels with uniqueness guarantee
+    range_labels = []
+    seen_labels = set()
+
+    for i in range(len(bin_edges) - 1):
+        # Start with the formatted version
+        label = f"{bin_edges[i]:,.0f}–{bin_edges[i+1]:,.0f}"
+
+        # If duplicate, add more precision
+        if label in seen_labels:
+            # Try with 1 decimal place
+            label = f"{bin_edges[i]:,.1f}–{bin_edges[i+1]:,.1f}"
+
+            # If still duplicate, try 2 decimal places
+            if label in seen_labels:
+                label = f"{bin_edges[i]:,.2f}–{bin_edges[i+1]:,.2f}"
+
+                # Last resort: add index suffix
+                if label in seen_labels:
+                    label = f"{bin_edges[i]:,.2f}–{bin_edges[i+1]:,.2f} ({i})"
+
+        seen_labels.add(label)
+        range_labels.append(label)
+
     decile_to_range = dict(zip(decile_labels.cat.categories, range_labels))
-    df['range_label'] = df[decile_labels.name].map(decile_to_range)
+    df['range_label'] = decile_labels.map(decile_to_range)
     df['range_label'] = pd.Categorical(df['range_label'], categories=range_labels, ordered=True)
 
     return df, range_labels, bin_edges
@@ -93,7 +119,9 @@ def format_number_compact(num: float) -> str:
         1234567 -> "1.2M"
         12345678 -> "12M"
     """
-    if abs(num) < 1000:
+    if abs(num) < 10:
+        return f"{num:.1f}"
+    elif abs(num) < 1000:
         return f"{num:.0f}"
     elif abs(num) < 1_000_000:
         # Thousands
@@ -110,7 +138,7 @@ def format_number_compact(num: float) -> str:
         else:
             return f"{m_value:.0f}M"
 
-def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_metrics: list[str], screen_names: dict[str,str], scale_factor: float = 2):
+def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_metrics: list[str], screen_names: dict[str,str], scale_factor: float = 2, prefix:str="", sparkonly:bool=False):
     """
     Generates a single LaTeX table with all metrics, including sparklines.
     """
@@ -132,9 +160,25 @@ def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_met
                 'adoption': adoption_data,
                 'bin_edges': bin_edges
             }
-            screen_names[sanitized_focus_metric] = screen_names[focus_metric]
+            if focus_metric in screen_names:
+                screen_names[sanitized_focus_metric] = screen_names[focus_metric]
+            else:
+                screen_names[sanitized_focus_metric] = focus_metric
 
+    # Generate sparkline commands
+    for metric in plot_metric:
 
+        for focus_metric in foc_metric:
+            # File adoption sparkline
+            data = all_data[metric][focus_metric]['adoption']
+            values = [f"{row['tool_adoption_rate'] * scale_factor:.2f}" for _, row in data.iterrows()]
+            # coords = " ".join([f"({i},{val})" for i, val in enumerate(values)])
+            coords = ", ".join(values)
+            sparkline_cmd = f"\\newcommand{{\\{prefix}{metric}{focus_metric}Sparkline}}{{\\sparklineTikzBars{{{coords}}}}}"
+            latex_commands.append(sparkline_cmd)
+
+    if sparkonly:
+        return "\n".join(latex_commands)
 
     # Generate LaTeX commands for values
     for metric in plot_metric:
@@ -147,28 +191,18 @@ def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_met
             # Commands for bin edges (decile boundaries)
             for i in range(len(bin_edges) - 1):
                 decile_word = number_to_word(i)
-                cmd_name = f"\\{metric}{focus_metric}Decile{decile_word}Boundary"
+                cmd_name = f"\\{prefix}{metric}{focus_metric}Decile{decile_word}Boundary"
                 value = format_number_compact(bin_edges[i]) # i + 1 ? +1]:.0f}"
                 latex_commands.append(f"\\newcommand{{{cmd_name}}}{{{value}}}")
 
             # Commands for adoption rates
             for i, row in adoption.iterrows():
                 decile_word = number_to_word(i)
-                cmd_name = f"\\{metric}{focus_metric}Decile{decile_word}"
+                cmd_name = f"\\{prefix}{metric}{focus_metric}Decile{decile_word}"
                 value = f"{row['tool_adoption_rate']:.2f}\\%"
                 latex_commands.append(f"\\newcommand{{{cmd_name}}}{{{value}}}")
 
-    # Generate sparkline commands
-    for metric in plot_metric:
 
-        for focus_metric in foc_metric:
-            # File adoption sparkline
-            data = all_data[metric][focus_metric]['adoption']
-            values = [f"{row['tool_adoption_rate'] * scale_factor:.2f}" for _, row in data.iterrows()]
-            # coords = " ".join([f"({i},{val})" for i, val in enumerate(values)])
-            coords = ", ".join(values)
-            sparkline_cmd = f"\\newcommand{{\\{metric}{focus_metric}Sparkline}}{{\\sparklineTikzBars{{{coords}}}}}"
-            latex_commands.append(sparkline_cmd)
 
     # Generate table header
     table_header = """
@@ -200,7 +234,7 @@ def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_met
         decile_cells = []
         for i in range(n_deciles):
             decile_word = number_to_word(i)
-            decile_cells.append(f"\\{metric}{first_focus}Decile{decile_word}Boundary")
+            decile_cells.append(f"\\{prefix}{metric}{first_focus}Decile{decile_word}Boundary")
         # Pad with empty cells if fewer than 10 deciles
         decile_cells.extend([''] * (10 - n_deciles))
         row1 += " & ".join(decile_cells)
@@ -212,11 +246,11 @@ def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_met
 
             # Row 2: File adoption ratio (total_files)
             row2 = f" & {focus_metric_display} & "
-            row2 += f" \\{metric}{focus_metric}Sparkline & "
+            row2 += f" \\{prefix}{metric}{focus_metric}Sparkline & "
             cells = []
             for i in range(n_deciles):
                 decile_word = number_to_word(i)
-                cells.append(f"\\{metric}{focus_metric}Decile{decile_word}")
+                cells.append(f"\\{prefix}{metric}{focus_metric}Decile{decile_word}")
             cells.extend([''] * (10 - n_deciles))
             row2 += " & ".join(cells)
             # row2 += f" \\\\\n\\cline{{3-13}}\n"
@@ -237,23 +271,92 @@ def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_met
 
     return full_latex
 
+import pandas as pd
+
+def classify_by_thresholds(df: pd.DataFrame, metric: str, thresholds: dict[str,float]) -> pd.DataFrame:
+    """
+    Classify values in a DataFrame column into boolean columns based on thresholds.
+
+    Parameters
+    ----------
+    df : pd.DataFrame
+        The input DataFrame.
+    metric : str
+        The name of the numeric column to classify.
+    thresholds : dict
+        A dictionary mapping category names to maximum threshold values.
+        Example: {'low': 10, 'medium': 20, 'high': 30}
+
+    Returns
+    -------
+    pd.DataFrame
+        A copy of the DataFrame with new boolean columns for each category.
+    """
+    # Sort thresholds by ascending value to ensure correct order
+    thresholds = dict(sorted(thresholds.items(), key=lambda x: x[1]))
+
+    df = df.copy()
+    prev_max = float('-inf')
+
+    for category, max_val in thresholds.items():
+        # Boolean mask for the range
+        mask = (df[metric] > prev_max) & (df[metric] <= max_val)
+        # df[f"{metric}_{category}"] = mask
+        df[category] = mask
+        prev_max = max_val
+
+    # Optional: handle values above the last threshold
+    df[f"{metric}_above_max"] = df[metric] > prev_max
+
+    return df
 
 
+def exclude_young_projects(df: pd.DataFrame, age=1) -> pd.DataFrame:
+    return df[df['age_years'] > age]
 
-def all_metric_report(df):
-    metrics_to_plot = ['code_lines', 'age_years', 'contributors', 'commits', 'total_issues', 'total_pull_requests']
-    focus_metrics = ['total_files'] #, 'overall_r']
-    screen_names = {f'code_lines' : "LOC", 'age_years': "Age (years)", 'contributors': "Contributors", 'commits': "Commits", 'total_issues': "Issues", 'total_pull_requests': "Pull Request", 'total_files': "File", 'overall_r': "Commit"}
 
-    latex_output = generate_latex_table(df, metrics_to_plot, focus_metrics, screen_names, scale_factor=3.5)
+def all_metric_report(df, scale:float=2, prefix="", focus_metrics = ['tool_use'], sparkonly: bool=False):
+    metrics_to_plot = ['code_lines', 'contributors', 'commits', 'total_issues', 'total_pull_requests', 'age_years']
+    #focus_metrics = ['tool_use'] #, 'commit_use']
+    screen_names = {f'code_lines' : "LOC", 'age_years': "Age (years)", 'contributors': "Contributors", 'commits': "Commits", 'total_issues': "Issues", 'total_pull_requests': "Pull Request", 'tool_use': "File", 'commit_use': "Commit" }
+
+    latex_output = generate_latex_table(df, metrics_to_plot, focus_metrics, screen_names, scale_factor=scale, prefix=prefix, sparkonly=sparkonly)
     print(latex_output)
 
 
     # Optionally save to file
-    output_path = Path('decile_report.tex')
+    output_path = Path(f'{prefix}decile_report.tex')
     with open(output_path, 'w') as f:
         f.write(latex_output)
     print(f"\n\nLaTeX table saved to {output_path}")
+    subprocess.run(f"cat {prefix}decile_report.tex | pbcopy", shell=True, check=True)
+    print("\n\n ready to paste!")
+
+def main_report(df):
+    all_metric_report(df, 3.5)
+
+def no_young_report(df):
+     df = exclude_young_projects(df, 1)
+     all_metric_report(df, 2, prefix = 'oneplus', sparkonly=True)
+
+def no_young_report_2(df):
+     df = exclude_young_projects(df, 2)
+     all_metric_report(df, 2, prefix = 'twoplus', sparkonly=True)
+
+def commit_ratio_report(df):
+    thresholds = {'None': 0.0001, 'Experimental': 1, 'Limited': 5, 'Consistent': 20, 'Pervasive': 101}
+    df = classify_by_thresholds(df, 'adoption_ratio', thresholds)
+    df = df[df['tool_use']]
+    # df = df[df['ignored_tools']]
+    df = df[df['adoption_ratio'] > 0]
+    # df = df[df['commit_use'] & ~df['tool_use'] & ~df['ignored_tools']]
+    # df = df[df['since_adoption_commits'] > 20]
+    print(df.head(2))
+    print(df.shape)
+
+    metrics = list(thresholds.keys()) #[1:] # omit "None"
+    all_metric_report(df, 1.5, prefix='commit', focus_metrics=metrics)
+    print(df.shape)
 
 if __name__ == "__main__":
     # need to account for .gitignored files here!!!...
@@ -263,22 +366,20 @@ if __name__ == "__main__":
     # should have them with bools from the directories
     # change consolidate_metrics for this ...
     parser = default_args("Generates decile-based adoption statistics ")
+    parser.add_argument("--metric-file", default="../data/projects-29-08.csv", help="Path where project metrics are, if needed")
+
     args = parser.parse_args()
 
-    df1: pd.DataFrame = pd.read_csv(args.input)
-    full_project_list = pd.read_csv("../data/projects-29-08.csv")
-    #full_project_list = full_project_list[['github_url','project_name']]
-    df = pd.merge(df1, full_project_list, on='github_url', how="outer", suffixes=('_1', ''))
-    print(df.shape)
-    print(df.head())
-    print(df.columns)
+    path = find_and_select_report(Path(args.input))
+    metrics_path = Path(args.metric_file)
+    df = merge_dataframes_by_github_url(metrics_path, path)
 
-    df['total_files'] = df['total_files'].notna()
-    df['overall_r'] = df['overall_r'].notna()
-
-
+    # filter by organizations if needed
     df = filter_df(df, args, "github_url")
+    # also include ignored tools
+    df['tool_use'] = df['tool_use'] | df['ignored_tools']
 
-    all_metric_report(df)
-    subprocess.run("cat decile_report.tex | pbcopy", shell=True, check=True)
-    print("\n\n ready to paste!")
+    # main_report(df)
+    # no_young_report(df)
+    # no_young_report_2(df)
+    commit_ratio_report(df)
