@@ -142,23 +142,25 @@ def classify_by_thresholds(df: pd.DataFrame, metric: str, thresholds: dict[str,f
     pd.DataFrame
         A copy of the DataFrame with new boolean columns for each category.
     """
-    # Sort thresholds by ascending value to ensure correct order
     thresholds = dict(sorted(thresholds.items(), key=lambda x: x[1]))
-
     df = df.copy()
+    df[metric] = df[metric].fillna(-1)
     prev_max = float('-inf')
 
-    for category, max_val in thresholds.items():
-        # Boolean mask for the range
-        mask = (df[metric] > prev_max) & (df[metric] <= max_val)
-        # df[f"{metric}_{category}"] = mask
+    for i, (category, max_val) in enumerate(thresholds.items()):
+        if i == 0:
+            mask = df[metric] <= max_val
+        else:
+            mask = (df[metric] > prev_max) & (df[metric] <= max_val)
         df[category] = mask
         prev_max = max_val
 
-    # Optional: handle values above the last threshold
+    # Handle NaNs and values above the last threshold
+    df["Missing"] = df[metric].isna()
     df[f"{metric}_above_max"] = df[metric] > prev_max
 
     return df
+
 
 
 if __name__ == "__main__":
@@ -189,7 +191,7 @@ if __name__ == "__main__":
     thresholds = {'None': 0.0001, 'Experimental': 1, 'Limited': 5, 'Consistent': 20, 'Pervasive': 101}
     df = classify_by_thresholds(df, 'adoption_ratio', thresholds)
 
-    metrics = list(thresholds.keys())
+    metrics = list(thresholds.keys()) # + ["Missing", "adoption_ratio_above_max"]
 
     # Compute ratios
     result = compute_ratio_combinations(df, masks, metrics)
