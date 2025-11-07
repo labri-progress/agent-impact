@@ -136,6 +136,8 @@ def save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, specs, out_csv)
     final_df.to_csv(out_csv, index=False)
     print(f"Consolidated metrics saved to {out_csv}")
 
+# needs the analysis report for recent commits ... to filter out noise
+
 def main():
     parser = argparse.ArgumentParser(description="Consolidate metrics from tool metrics and commit ratios.")
     parser.add_argument("base_dir", help="Base directory with project subdirectories.")

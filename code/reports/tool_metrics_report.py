@@ -101,7 +101,7 @@ def plot_cdf(df: pd.DataFrame) -> plt.Figure:
 
 def plot_pairplot(df: pd.DataFrame) -> plt.Figure:
     """Pairwise scatter plots with KDE diagonals."""
-    sns.set_style("whitegrid")
+    sns.set_style("white")
     # Select relevant columns and filter for positive values
     pair_df = df[['total_files', 'total_lines', 'total_changes']].dropna()
     pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Ensure all values > 0 for log
@@ -114,6 +114,64 @@ def plot_pairplot(df: pd.DataFrame) -> plt.Figure:
         if ax:
             ax.set_xlabel(ax.get_xlabel() + " (log)")
             ax.set_ylabel(ax.get_ylabel() + " (log)")
+    return g.fig
+
+
+def plot_pairplot_hex(df: pd.DataFrame) -> plt.Figure:
+    """
+    Pairwise relationships between key codebase metrics.
+    Upper triangle: hexbin plots
+    Lower triangle: scatter plots
+    Diagonal: KDE distributions.
+    """
+    sns.set_theme(style="white")
+
+    # Select and rename columns for readability
+    rename_map = {
+        'total_files': 'Files',
+        'total_lines': 'Lines of Code',
+        'total_changes': 'Code Changes'
+    }
+    pair_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
+    pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Ensure all > 0 for log scale
+
+    # Log transform to make scales comparable
+    pair_df_log = pair_df.apply(np.log10)
+
+    # Create the PairGrid manually to customize upper/lower plots
+    g = sns.PairGrid(pair_df_log, diag_sharey=False)
+
+    # Lower triangle: scatter plots
+    g.map_lower(
+        sns.scatterplot,
+        alpha=0.4,
+        edgecolor=None,
+        s=15
+    )
+
+    # Upper triangle: hexbin plots
+    def hexbin_func(x, y, color, **kws):
+        plt.hexbin(x, y, gridsize=30, cmap="viridis", mincnt=1)
+    g.map_upper(hexbin_func)
+
+    # Diagonal: KDE plots
+    g.map_diag(sns.kdeplot, fill=True, color="steelblue")
+
+    # Label formatting
+    for ax in g.axes.flat:
+        if ax is not None:
+            ax.set_xlabel(ax.get_xlabel() + " (log10)")
+            ax.set_ylabel(ax.get_ylabel() + " (log10)")
+            ax.tick_params(axis='both', labelsize=8)
+
+    g.fig.suptitle(
+        "Pairwise Relationships Between Codebase Metrics (Log10 Scales)",
+        y=1.03,
+        fontsize=14,
+        fontweight='bold'
+    )
+
+    g.fig.tight_layout()
     return g.fig
 
 
@@ -142,10 +200,11 @@ def plot_binned_histograms(df: pd.DataFrame) -> plt.Figure:
         data = df[metric].dropna()
         binned = pd.cut(data, bins=bins, labels=labels, right=False)
         counts = binned.value_counts().reindex(labels, fill_value=0)
-        sns.barplot(x=counts.index, y=counts.values, ax=ax, palette="viridis")
+        percentages = (counts / counts.sum()) * 100
+        sns.barplot(x=counts.index, y=percentages.values, ax=ax, palette="viridis")
         ax.set_title(title, fontsize=16, fontweight='bold')
         ax.set_xlabel(metric.replace("_", " ").title(), fontsize=14)
-        ax.set_ylabel("Frequency", fontsize=14)
+        ax.set_ylabel("Percentage (%)", fontsize=14)
         plt.xticks(rotation=45, fontsize=12)
         plt.yticks(fontsize=12)
 
@@ -206,11 +265,12 @@ def generate_report(base_dir: str, output_pdf: str, output_csv: str):
 
     # Create figures
     figures = []
-    figures.append(plot_histograms(df))
-    figures.append(plot_binned_histograms(df))
-    figures.append(plot_scatter(df))
+    #figures.append(plot_histograms(df))
+    #figures.append(plot_binned_histograms(df))
+    #figures.append(plot_scatter(df))
     figures.append(plot_pairplot(df))
-    figures.append(plot_top_n(df))
+    figures.append(plot_pairplot_hex(df))
+    #figures.append(plot_top_n(df))
 
     # Generate PDF
     generate_visualization_report(figures, Path(output_pdf))
