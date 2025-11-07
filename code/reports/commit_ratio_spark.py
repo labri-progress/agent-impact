@@ -193,10 +193,8 @@ def render_ratio_table_latex(
                         sparkline_cmd = f"\\newcommand{{{cmd_name}}}{{\\sparklineTikzBars{{{coords}}}}}"
                         latex_commands.append(sparkline_cmd)
 
-    # Build table
-    latex = "% LaTeX Commands\n"
-    latex += "\n".join(latex_commands)
-    latex += "\n\n% Table\n"
+
+    latex = "\n\n% Table\n"
 
     latex += "\\begin{table}[ht]\n"
     latex += "\\scriptsize\n"
@@ -219,11 +217,23 @@ def render_ratio_table_latex(
     for idx, row in ratio_df.iterrows():
         mask_name = row['mask_name']
 
-        # Main row with overall ratios
         latex += f"{mask_name} & {row['count']:,} "
         for metric in metric_cols:
-            latex += f"& {row[metric]:.2f}\\% "
+            # Build safe command name, same naming convention as before
+            safe_mask = mask_name.replace(' ', '').replace('>', 'gt').replace('<', 'lt').replace('=', 'eq')
+            safe_table = metric.replace('_', '')
+
+            # Reference command for the main value
+            cmd_name = f"\\{safe_mask}{safe_table}Value"
+
+            # Generate the actual command definition once (above the table)
+            value_cmd = f"\\newcommand{{{cmd_name}}}{{{row[metric]:.2f}\\%}}"
+            latex_commands.append(value_cmd)
+
+            # Use the command in the table
+            latex += f"& {cmd_name} "
         latex += "\\\\\n"
+
 
         # Sparkline rows for each decile metric
         if decile_metrics and sparkline_data and mask_name in sparkline_data:
@@ -255,7 +265,12 @@ def render_ratio_table_latex(
     latex += "\\end{tabular}\n"
     latex += "\\end{table}\n"
 
-    return latex
+    # Build commands
+    latex_full = "% LaTeX Commands\n"
+    latex_full += "\n".join(latex_commands)
+    latex_full += latex
+
+    return latex_full
 
 
 def classify_by_thresholds(df: pd.DataFrame, metric: str, thresholds: dict[str,float]) -> pd.DataFrame:
@@ -316,6 +331,8 @@ if __name__ == "__main__":
     df = df[df['since_adoption_commits'] > 10]
 
     thresholds = {'None': 0.0001, 'Experimental': 1, 'Limited': 5, 'Consistent': 20, 'Pervasive': 101}
+    # thresholds = {'None': 0.0001, 'Experimental': 1, 'Limited': 5, 'Consistent': 20, 'Pervasive': 50, 'Majority': 75, 'Extreme': 101}
+
     df = classify_by_thresholds(df, 'adoption_ratio', thresholds)
 
     # Define masks as dictionary
