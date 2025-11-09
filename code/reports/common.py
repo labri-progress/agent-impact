@@ -12,6 +12,8 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.figure import Figure
 from utils.parallel import run_parallel
 from pandas.core.reshape.merge import MergeHow, Suffixes
+from functools import lru_cache
+from tqdm import tqdm
 
 
 
@@ -66,48 +68,6 @@ def find_files(directory: Path, filename: str) -> list[Path]:
     """Recursively finds all files with a given name in a directory."""
     search_pattern = str(directory / "**" / filename)
     return [Path(p) for p in glob.glob(search_pattern, recursive=True)]
-
-
-def load_data_old(folder: str, filename: str = "ratios.csv") -> pd.DataFrame:
-    """
-    Loads and merges data from CSV files in a directory structure.
-    """
-    df_list = []
-
-    for dirpath, _, filenames in os.walk(folder):
-        if filename in filenames:
-            file_path = os.path.join(dirpath, filename)
-            subfolder_name = os.path.basename(dirpath)
-            parent_folder_name = os.path.basename(os.path.dirname(dirpath))
-
-            if parent_folder_name == "working":
-                continue
-
-            df = pd.read_csv(file_path)
-            if "name" in df.columns and "monthly" in df["name"].values:
-                df = df[df["name"] == "monthly"].copy()
-                df.drop(columns=["name", "type", "period_end"], inplace=True, errors='ignore')
-
-            df["project"] = subfolder_name
-            df["class"] = parent_folder_name
-            df_list.append(df)
-
-    if not df_list:
-        return pd.DataFrame()
-
-    combined_df = pd.concat(df_list, ignore_index=True)
-    if "commit_ratio" in combined_df.columns:
-        combined_df["commit_ratio"].fillna(0, inplace=True)
-    if "period_start" in combined_df.columns:
-        combined_df["period_start"] = pd.to_datetime(combined_df["period_start"])
-    if "add_minus_del" in combined_df.columns:
-        combined_df["velocity"] = combined_df["add_minus_del"]
-        combined_df.drop(columns=["add_minus_del"], inplace=True)
-    if "add_minus_del_ratio" in combined_df.columns:
-        combined_df["velocity_ratio"] = combined_df["add_minus_del_ratio"]
-        combined_df.drop(columns=["add_minus_del_ratio"], inplace=True)
-
-    return combined_df
 
 def process_subdirectory(task: dict[str]) -> list[pd.DataFrame]:
     """
@@ -236,7 +196,10 @@ def load_data(
 
     # Phase 4: Merge all DataFrames
     combined_df = pd.concat(dataframes, ignore_index=True)
+    return post_process(combined_df)
 
+
+def post_process(combined_df):
     # Phase 5: Post-processing
     if "commit_ratio" in combined_df.columns:
         combined_df["commit_ratio"].fillna(0, inplace=True)
@@ -275,7 +238,9 @@ def load_and_aggregate_tool_metrics(base_dir: str) -> pd.DataFrame:
     if "project" not in df.columns:
         print("Error: 'project' column not found in loaded data.")
         return pd.DataFrame()
+    return aggregate_tool_metrics(df)
 
+def aggregate_tool_metrics(df):
     # Group by project and compute metrics
     aggregated = df.groupby("project").agg(
         total_files=("file_path", "count"),  # Count of rows (files)
@@ -393,14 +358,6 @@ def generate_visualization_report(figures: list[Figure], output_path: Path):
         print(f"📄 Could not open PDF automatically. You can open it at: {e}")
 
 
-
-def default_args(script_help: str) -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description=script_help)
-    _ = parser.add_argument("input", help="CSV file or dir containing overall metrics of projects to analyse")
-    _ = parser.add_argument('--exclude', type=str, default='', help='Comma-separated list of patterns to exclude from github_url')
-    _ = parser.add_argument('--select', type=str, default='', help='Comma-separated list of patterns to select from github_url')
-    return parser
-
 def filter_df(df: pd.DataFrame, args: argparse.Namespace, col: str = "github_url") -> pd.DataFrame:
     # Parse the lists
     exclude_list: list[str] = [item.strip() for item in args.exclude.split(',') if item.strip()]
@@ -443,9 +400,7 @@ def merge_dataframes_by_github_url(file1_path: Path, file2_path: Path, how: Merg
 
     return pd.merge(df1, df2, on='github_url', how=how, suffixes=suffixes)
 
-import re
-from functools import lru_cache
-from tqdm import tqdm
+
 
 # Compile regex once at module level
 NON_ALNUM = re.compile(r'[^a-z0-9]')
@@ -495,6 +450,25 @@ def match_projects_to_urls(projects, urls):
     print(f"unmatched projects: {len(unmatched)}")
     print(unmatched)
     return pd.DataFrame(matches)
+
+def load_from_report(args, columns=list[str]|None) -> pd.DataFrame:
+    path = find_and_select_report(Path(args.input))
+
+    df: pd.DataFrame = pd.read_csv(path)
+    df = filter_df(df, args, "github_url")
+    df['project'] = df['path'].apply(lambda path: path.split("/")[-1])
+    if columns:
+        columns.extend(['project', 'github_url'])
+        df = df[columns]
+    return df
+
+
+def default_args(script_help: str) -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description=script_help)
+    _ = parser.add_argument("input", default="../temp/october-31", help="CSV file or dir containing overall metrics of projects to analyse")
+    _ = parser.add_argument('--exclude', type=str, default='', help='Comma-separated list of patterns to exclude from github_url')
+    _ = parser.add_argument('--select', type=str, default='', help='Comma-separated list of patterns to select from github_url')
+    return parser
 
 if __name__ == "__main__":
     parser = default_args("Computes basic adoption statistics ")

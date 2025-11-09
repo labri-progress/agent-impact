@@ -6,7 +6,7 @@ import scipy.stats as stats
 import argparse
 from pathlib import Path
 import pltpublish as pub
-from reports.common import generate_visualization_report, load_and_aggregate_tool_metrics
+from reports.common import default_args, generate_visualization_report, load_and_aggregate_tool_metrics, load_from_report
 
 
 
@@ -130,7 +130,8 @@ def plot_pairplot_hex(df: pd.DataFrame) -> plt.Figure:
     rename_map = {
         'total_files': 'Files',
         'total_lines': 'Lines of Code',
-        'total_changes': 'Code Changes'
+        'total_changes': 'Code Changes',
+        'adoption_ratio': 'Commit ratio'
     }
     pair_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
     pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Ensure all > 0 for log scale
@@ -166,6 +167,86 @@ def plot_pairplot_hex(df: pd.DataFrame) -> plt.Figure:
 
     g.fig.suptitle(
         "Pairwise Relationships Between Codebase Metrics (Log10 Scales)",
+        y=1.03,
+        fontsize=14,
+        fontweight='bold'
+    )
+
+    g.fig.tight_layout()
+    return g.fig
+
+def plot_pairplot_hex_2(df: pd.DataFrame) -> plt.Figure:
+    """
+    Pairwise relationships between key codebase metrics.
+    Upper triangle: hexbin plots
+    Lower triangle: scatter plots
+    Diagonal: KDE distributions.
+    Automatically applies log scaling where appropriate,
+    but shows axis ticks as real (non-log) values.
+    """
+    sns.set_theme(style="white")
+
+    # Select and rename columns for readability
+    rename_map = {
+        'total_files': 'Files',
+        'total_lines': 'Lines of Code',
+        'total_changes': 'Code Changes',
+        'adoption_ratio': 'Commit Ratio'
+    }
+    pair_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
+    pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Remove nonpositive values
+
+    # --- 1️⃣ Smart log scaling decision ---
+    # Decide which columns to log-transform if they span > 3 orders of magnitude
+    use_log = []
+    for col in pair_df.columns:
+        rng = pair_df[col].max() / max(pair_df[col].min(), 1)
+        use_log.append(rng > 1e3)  # log-scale if range > 1000×
+
+    pair_df_scaled = pair_df.copy()
+    for col, log_it in zip(pair_df.columns, use_log):
+        if log_it:
+            pair_df_scaled[col] = np.log10(pair_df[col])
+    # Keep track of which are log scaled
+    log_cols = {col for col, log_it in zip(pair_df.columns, use_log) if log_it}
+
+    # --- 2️⃣ Plot grid ---
+    g = sns.PairGrid(pair_df_scaled, diag_sharey=False)
+
+    # Lower triangle: scatter plots
+    g.map_lower(sns.scatterplot, alpha=0.4, edgecolor=None, s=15)
+
+    # Upper triangle: hexbin plots
+    def hexbin_func(x, y, color, **kws):
+        plt.hexbin(x, y, gridsize=30, cmap="viridis", mincnt=1)
+    g.map_upper(hexbin_func)
+
+    # Diagonal: KDE plots
+    g.map_diag(sns.kdeplot, fill=True, color="steelblue")
+
+    # --- 3️⃣ Label formatting + axis ticks in real units ---
+    for i, row in enumerate(g.axes):
+        for j, ax in enumerate(row):
+            if ax is None:
+                continue
+            x_var = pair_df.columns[j]
+            y_var = pair_df.columns[i]
+
+            if x_var in log_cols:
+                ticks = ax.get_xticks()
+                ax.set_xticklabels([f"{10**t:.0f}" if t > 0 else f"{10**t:.2g}" for t in ticks])
+            if y_var in log_cols:
+                ticks = ax.get_yticks()
+                ax.set_yticklabels([f"{10**t:.0f}" if t > 0 else f"{10**t:.2g}" for t in ticks])
+
+            xlabel = x_var + (" (log scale)" if x_var in log_cols else "")
+            ylabel = y_var + (" (log scale)" if y_var in log_cols else "")
+            ax.set_xlabel(xlabel, fontsize=8)
+            ax.set_ylabel(ylabel, fontsize=8)
+            ax.tick_params(axis='both', labelsize=7)
+
+    g.fig.suptitle(
+        "Pairwise Relationships Between Codebase Metrics",
         y=1.03,
         fontsize=14,
         fontweight='bold'
@@ -238,10 +319,13 @@ def to_deciles(df: pd.DataFrame, metric: str):
     df[f'{metric}_decile'] = pd.cut(df[metric], bins=edges, include_lowest=True, labels=False) + 1
 
 
-def generate_report(base_dir: str, output_pdf: str, output_csv: str):
+def generate_report(args: argparse.Namespace, output_pdf: str, output_csv: str):
     """Main function to generate the report."""
     print("Loading and aggregating data...")
-    df = load_and_aggregate_tool_metrics(base_dir)
+    report = load_from_report(args, ['adoption_ratio', 'since_adoption_commits'])
+    df = load_and_aggregate_tool_metrics(args.input)
+    df = pd.merge(df, report, on='project', how='inner')
+
 
     if df.empty:
         print("No data to process.")
@@ -271,19 +355,30 @@ def generate_report(base_dir: str, output_pdf: str, output_csv: str):
     figures.append(plot_pairplot(df))
     figures.append(plot_pairplot_hex(df))
     #figures.append(plot_top_n(df))
+    df = df[df['since_adoption_commits'] > 10]
+    figures.append(plot_pairplot_hex(df))
+    df = df[df['since_adoption_commits'] > 20]
+    figures.append(plot_pairplot_hex_2(df))
+    df = df[df['since_adoption_commits'] > 50]
+    figures.append(plot_pairplot_hex_2(df))
+
 
     # Generate PDF
     generate_visualization_report(figures, Path(output_pdf))
 
+# load matched.csv
+# load analysis report
+# add commit ratio
+# add it to the pairwise relationship after filtering
+# add correlations there
+#
 
 if __name__ == "__main__":
     pub.setup()
-
-    parser = argparse.ArgumentParser(description="Generate tool metrics visualization report")
-    parser.add_argument("base_dir", default="../temp/october-31", help="Base directory to search for tool_metrics.csv files")
+    parser = default_args("Computes basic adoption statistics ")
     parser.add_argument("--output_pdf", default="tool_metrics_report.pdf", help="Output PDF file path")
     parser.add_argument("--output_csv", default="tool_metrics_aggregated.csv", help="Output CSV file path")
 
     args = parser.parse_args()
 
-    generate_report(args.base_dir, args.output_pdf, args.output_csv)
+    generate_report(args, args.output_pdf, args.output_csv)
