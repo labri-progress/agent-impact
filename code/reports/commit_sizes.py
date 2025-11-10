@@ -48,7 +48,7 @@ def get_include_dirs(base_dir: str, exclude_list: list[str]) -> list[str]:
     return include_dirs
 
 
-def prepare_distribution_data(commits_adopters: pd.DataFrame, commits_non_adopters: pd.DataFrame) -> dict:
+def prepare_distribution_data(commits_adopters: pd.DataFrame) -> dict:
     """
     Prepare data for distribution comparison.
 
@@ -65,24 +65,6 @@ def prepare_distribution_data(commits_adopters: pd.DataFrame, commits_non_adopte
         Dictionary with filtered DataFrames for each category
     """
     data = {}
-
-    # Non-adopters: separate Human and Bot commits
-    if commits_non_adopters is not None and not commits_non_adopters.empty:
-        non_adopters_human = commits_non_adopters[
-            commits_non_adopters['auth_type'] == 'Human'
-        ].copy()
-        non_adopters_bot = commits_non_adopters[
-            commits_non_adopters['auth_type'] == 'Bot'
-        ].copy()
-
-        # Calculate total files involved
-        file_cols = [col for col in commits_non_adopters.columns if col.startswith('files_')]
-        if file_cols:
-            non_adopters_human['total_files'] = non_adopters_human[file_cols].sum(axis=1)
-            non_adopters_bot['total_files'] = non_adopters_bot[file_cols].sum(axis=1)
-
-        data['non_adopters_human'] = non_adopters_human
-        data['non_adopters_bot'] = non_adopters_bot
 
     # Adopters: separate AI, Bot, and Human commits
     if commits_adopters is not None and not commits_adopters.empty:
@@ -183,11 +165,6 @@ def extract_metric_values(
     count = len(values)
     return values, count
 
-
-# ============================================================================
-# PHASE 2: Category Configuration System
-# ============================================================================
-
 def get_default_categories() -> list[tuple[str, str, str]]:
     """
     Get default category configuration.
@@ -196,13 +173,10 @@ def get_default_categories() -> list[tuple[str, str, str]]:
         List of (key, label, color) tuples
     """
     return [
-        ('non_adopters_human', 'Non-adopters\n(Human)', '#1f77b4'),
-        ('non_adopters_bot', 'Non-adopters\n(Bot)', '#2ca02c'),
-        ('adopters_human', 'Adopters\n(Human)', '#ff7f0e'),
-        ('adopters_bot', 'Adopters\n(Bot)', '#d62728'),
-        ('adopters_ai', 'Adopters\n(AI)', '#9467bd')
+        ('adopters_human', 'Human', '#ff7f0e'),
+        ('adopters_bot', 'Bot', '#d62728'),
+        ('adopters_ai', 'AI Assisted', '#9467bd')
     ]
-
 
 def iterate_categories_for_metric(
     data: dict,
@@ -240,15 +214,11 @@ def iterate_categories_for_metric(
     return results
 
 
-# ============================================================================
-# PHASE 3 & 4: Unified Plotting Functions
-# ============================================================================
-
 def plot_distribution_comparison(
     data: dict,
     filter_outliers: bool = True,
-    thresholds: dict[str, float] = None,
-    categories: list[tuple] = None
+    thresholds: dict[str, float]|None = None,
+    categories: list[tuple]|None = None
 ) -> plt.Figure:
     """
     Create boxplots comparing distributions with log scale.
@@ -382,11 +352,6 @@ def plot_distribution_comparison_violin(
 
     plt.tight_layout()
     return fig
-
-
-# ============================================================================
-# PHASE 5: Binned Plot with Configuration
-# ============================================================================
 
 def get_default_bins_config() -> dict:
     """
@@ -559,12 +524,12 @@ def compute_commit_statistics(files_df: pd.DataFrame, main_df: pd.DataFrame) -> 
 
     return commit_stats
 
-def generate_visualizations(args, commits_adopters, commits_non_adopters):
+def generate_visualizations(args, commits_adopters):
     print("="*80)
     print("Generating distribution comparisons...")
     print("="*80 + "\n")
 
-    dist_data = prepare_distribution_data(commits_adopters, commits_non_adopters)
+    dist_data = prepare_distribution_data(commits_adopters)
 
     figures = []
     if dist_data:
@@ -591,12 +556,8 @@ def generate_visualizations(args, commits_adopters, commits_non_adopters):
         generate_visualization_report(figures, Path(args.output_pdf))
         print(f"Saved visualizations to {args.output_pdf}\n")
 
-# ============================================================================
-# PHASE 6: Updated Main Function
-# ============================================================================
-
 def main():
-    parser = default_args("Analyzes commit sizes by category (adopters vs non-adopters)")
+    parser = default_args("Analyzes commit sizes by category (Human vs Bot vs AI))")
     parser.add_argument('--cache-dir', type=str, default='./commit_stats_cache',
                         help='Directory to cache computed commit statistics')
     parser.add_argument('--no-cache', action='store_true',
@@ -620,22 +581,19 @@ def main():
         print("Loading from cache...\n")
         try:
             commits_adopters = pd.read_csv(cache_adopters)
-            commits_non_adopters = pd.read_csv(cache_non_adopters)
             print(f"Loaded adopters commits: {commits_adopters.shape[0]} rows")
-            print(f"Loaded non-adopters commits: {commits_non_adopters.shape[0]} rows\n")
         except Exception as e:
             print(f"Warning: Could not load from cache: {e}\n")
             print("Recomputing statistics...\n")
 
     # If data was loaded from cache, generate visualizations and return
-    if commits_adopters is not None and commits_non_adopters is not None:
-        generate_visualizations(args, commits_adopters, commits_non_adopters)
+    if commits_adopters is not None:
+        generate_visualizations(args, commits_adopters)
 
         return
 
     # Get directories to include for adopters (everything except the excluded ones)
     exclude_dirs_1 = get_include_dirs(base_dir, ["tool_commit_adopters","ignored_tools_commit_adopters","commit_only_adopters"])
-    exclude_dirs_2 = get_include_dirs(base_dir, ["non_adopters"])
 
     # Load file-level stats for adopters
     print("Loading commit_stats_files.csv for adopters...")
@@ -655,35 +613,7 @@ def main():
     )
     print(f"Loaded {len(main_stats_adopters)} main stat DataFrames from adopters\n")
 
-    # Load file-level stats for non-adopters
-    print("Loading commit_stats_files.csv for non-adopters...")
-    non_adopters_path = os.path.join(base_dir, "non_adopters")
-    file_stats_non_adopters = load_data_basic(
-        non_adopters_path,
-        filename="commit_stats_files.csv",
-        exclude_dirs=exclude_dirs_2
-    )
-    print(f"Loaded {len(file_stats_non_adopters)} file stat DataFrames from non-adopters\n")
-
-    # Load aggregate stats for non-adopters
-    print("Loading commit_stats_main.csv for non-adopters...")
-    main_stats_non_adopters = load_data_basic(
-        non_adopters_path,
-        filename="commit_stats_main.csv",
-        exclude_dirs=exclude_dirs_2
-    )
-    print(f"Loaded {len(main_stats_non_adopters)} main stat DataFrames from non-adopters\n")
-
     # Combine and display basic stats
-    if file_stats_non_adopters:
-        file_non_adopters_combined = pd.concat(file_stats_non_adopters, ignore_index=True)
-        print(f"Non-adopters (file stats): {file_non_adopters_combined.shape[0]} rows")
-        print(f"  Columns: {list(file_non_adopters_combined.columns)}\n")
-
-    if main_stats_non_adopters:
-        main_non_adopters_combined = pd.concat(main_stats_non_adopters, ignore_index=True)
-        print(f"Non-adopters (main stats): {main_non_adopters_combined.shape[0]} rows")
-        print(f"  Columns: {list(main_non_adopters_combined.columns)}\n")
 
     if file_stats_adopters:
         file_adopters_combined = pd.concat(file_stats_adopters, ignore_index=True)
@@ -699,15 +629,6 @@ def main():
     print("="*80)
     print("Computing commit-level statistics...")
     print("="*80 + "\n")
-
-    if file_stats_non_adopters and main_stats_non_adopters:
-        print("Computing commit statistics for non-adopters...")
-        commits_non_adopters = compute_commit_statistics(
-            file_non_adopters_combined,
-            main_non_adopters_combined
-        )
-        print(f"Non-adopters (commit stats): {commits_non_adopters.shape[0]} commits")
-        print(f"  Columns: {list(commits_non_adopters.columns)}\n")
 
     if file_stats_adopters and main_stats_adopters:
         print("Computing commit statistics for adopters...")
@@ -725,16 +646,12 @@ def main():
 
     cache_dir.mkdir(parents=True, exist_ok=True)
 
-    if commits_non_adopters is not None and not commits_non_adopters.empty:
-        commits_non_adopters.to_csv(cache_non_adopters, index=False)
-        print(f"Saved non-adopters commits to {cache_non_adopters}\n")
-
     if commits_adopters is not None and not commits_adopters.empty:
         commits_adopters.to_csv(cache_adopters, index=False)
         print(f"Saved adopters commits to {cache_adopters}\n")
 
     # Generate distribution comparisons
-    generate_visualizations(args, commits_adopters, commits_non_adopters)
+    generate_visualizations(args, commits_adopters)
 
 if __name__ == "__main__":
     main()
