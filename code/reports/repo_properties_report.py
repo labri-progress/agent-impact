@@ -3,13 +3,15 @@
 
 
 import pandas as pd
+import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-import argparse
 from pathlib import Path
 import json
 from typing import Optional, Set
-from reports.common import generate_visualization_report
+from reports.common import default_args, find_and_select_report, generate_visualization_report
+from adjustText import adjust_text
+
 
 
 def load_and_merge_data(metrics_file: Path, repo_info_file: Path) -> pd.DataFrame:
@@ -63,7 +65,6 @@ def create_adoption_vs_frequency_plot(
     adoption_metric: str = 'uses_any_tool',
     intensity_metric: Optional[str] = 'estimated_numerical_intensity',
     languages_to_filter: Set[str] = set(),
-    size_by_frequency: bool = False
 ):
     """
     Generic function to plot adoption rate vs. frequency for a given column.
@@ -84,10 +85,6 @@ def create_adoption_vs_frequency_plot(
         return None
 
     overall_adoption_rate = df[adoption_metric].mean() * 100
-    overall_adoption_std = df[adoption_metric].std() * 100
-
-    lower_std = max(0, overall_adoption_rate - overall_adoption_std)
-    upper_std = min(100, overall_adoption_rate + overall_adoption_std)
 
     df_exploded = None
     plot_column_name = column_name
@@ -142,46 +139,12 @@ def create_adoption_vs_frequency_plot(
         print(f"Skipping plot for '{column_name}': No items met the frequency threshold of {threshold}.")
         return None
 
-    # --- Bubble Sizing Logic ---
-    if size_by_frequency:
-        # Size by frequency (number of projects) with 3x radius (9x area) constraint
-        min_val = merged_data['frequency'].min()
-        max_val = merged_data['frequency'].max()
-        MIN_BUBBLE_AREA = 50
-        MAX_BUBBLE_AREA = 9 * MIN_BUBBLE_AREA # 450
-
-        if max_val == min_val:
-            # Use a mid-range value for the internal size column
-            merged_data['bubble_size'] = 150
-        else:
-            # Normalize frequency to the internal size range (10 to 300)
-            MIN_INTERNAL_SIZE = 10
-            MAX_INTERNAL_SIZE = 300
-            range_internal = MAX_INTERNAL_SIZE - MIN_INTERNAL_SIZE
-            merged_data['bubble_size'] = MIN_INTERNAL_SIZE + (merged_data['frequency'] - min_val) / (max_val - min_val) * range_internal
-
-        sizes_param = (MIN_BUBBLE_AREA, MAX_BUBBLE_AREA)
-    else:
-        # Original logic: Size by intensity
-        min_intensity = merged_data['avg_intensity'].min()
-        max_intensity = merged_data['avg_intensity'].max()
-
-        if max_intensity == min_intensity:
-            merged_data['bubble_size'] = 50
-        else:
-            merged_data['bubble_size'] = 10 + (merged_data['avg_intensity'] - min_intensity) / (max_intensity - min_intensity) * 290
-
-        sizes_param = (50, 1000)
-    # --- End Bubble Sizing Logic ---
-
     fig, ax = plt.subplots(figsize=(14, 10))
     sns.scatterplot(
         data=merged_data,
         x='adoption_rate',
         y='frequency',
         hue=plot_column_name,
-        size='bubble_size',
-        sizes=sizes_param,
         alpha=0.7,
         ax=ax,
         legend=False
@@ -192,20 +155,193 @@ def create_adoption_vs_frequency_plot(
     ax.set_ylabel('Number of Projects (Frequency)', fontsize=12)
     ax.set_yscale('log')
 
+    texts = []
     # Add text labels for each point
     for i, row in merged_data.iterrows():
-        ax.text(row['adoption_rate'], row['frequency'], row[plot_column_name], fontsize=9)
+        txt = ax.text(row['adoption_rate'], row['frequency'], row[plot_column_name], fontsize=9)
+        texts.append(txt)
+
+    adjust_text(texts, arrowprops=dict(arrowstyle='->', color='darkgray', lw=1))
 
     ax.axvline(overall_adoption_rate, color='red', linestyle='--', linewidth=2, label=f'Overall Adoption ({overall_adoption_rate:.1f}%)')
-
-    # Add standard deviation lines
-    ax.axvline(lower_std, color='gray', linestyle='--', linewidth=1, label=f'-1 Std Dev ({lower_std:.1f}%)')
-    ax.axvline(upper_std, color='green', linestyle='--', linewidth=1, label=f'+1 Std Dev ({upper_std:.1f}%)')
-
     ax.legend()
 
     plt.tight_layout()
     return fig
+
+
+def create_adoption_vs_frequency_plot_zoom(
+    data: pd.DataFrame,
+    column_name: str,
+    threshold: int = 100,
+    processing_type: str = 'split',
+    min_lang_percentage: float = 0.05,
+    adoption_metric: str = 'uses_any_tool',
+    intensity_metric: Optional[str] = 'estimated_numerical_intensity',
+    languages_to_filter: Set[str] = set(),
+    break_point: float = 20.0,        # New: where to break the x-axis (%)
+    zoom_low: float = 3.0,            # New: horizontal zoom for low side
+    zoom_high: float = 0.5,           # New: horizontal zoom for high side
+):
+    """
+    Generic function to plot adoption rate vs. frequency for a given column,
+    with an optional broken x-axis to emphasize low-adoption clustering.
+    """
+
+    df = data.copy()
+    use_intensity = intensity_metric is not None
+    required_cols = [adoption_metric]
+    if use_intensity:
+        required_cols.append(intensity_metric)
+
+    if column_name not in df.columns:
+        print(f"Skipping plot for '{column_name}' due to missing column.")
+        return None
+    if not all(col in df.columns for col in required_cols):
+        print(f"Skipping plot for '{column_name}' due to missing required metrics columns.")
+        return None
+
+    overall_adoption_rate = df[adoption_metric].mean() * 100
+
+    # ---- Data processing ----
+    if processing_type == 'split':
+        df_col = df.dropna(subset=[column_name]).copy()
+        df_col[column_name] = df_col[column_name].astype(str).str.split(';')
+        df_exploded = df_col.explode(column_name)
+        df_exploded[column_name] = df_exploded[column_name].str.strip()
+        df_exploded = df_exploded[df_exploded[column_name] != '']
+
+        if languages_to_filter:
+            df_exploded = df_exploded[
+                ~df_exploded[column_name].str.lower().isin(languages_to_filter)
+            ]
+    elif processing_type == 'language':
+        plot_column_name = 'significant_languages'
+        df_lang = df.copy()
+        df_lang[plot_column_name] = df_lang.apply(
+            lambda row: get_significant_languages(row, min_lang_percentage), axis=1
+        )
+        df_exploded = df_lang.explode(plot_column_name).dropna(subset=[plot_column_name])
+        df_exploded = df_exploded[df_exploded[plot_column_name] != '']
+    else:
+        raise ValueError(f"Unknown processing type: {processing_type}")
+
+    if df_exploded is None or df_exploded.empty:
+        print(f"No data to plot for '{column_name}' after processing.")
+        return None
+
+    item_frequency = df_exploded.groupby(column_name).size().reset_index(name='frequency')
+    item_adoption = (
+        df_exploded.groupby(column_name)[adoption_metric].mean().mul(100).reset_index(name='adoption_rate')
+    )
+
+    merged_data = pd.merge(item_frequency, item_adoption, on=column_name)
+
+    if use_intensity:
+        adopters_exploded = df_exploded[df_exploded[adoption_metric] == True].copy()
+        item_intensity = adopters_exploded.groupby(column_name)[intensity_metric].mean().reset_index(name='avg_intensity')
+        merged_data = pd.merge(merged_data, item_intensity, on=column_name, how='left')
+        merged_data['avg_intensity'] = merged_data['avg_intensity'].fillna(0)
+    else:
+        merged_data['avg_intensity'] = 1.0
+
+    merged_data = merged_data[merged_data['frequency'] >= threshold]
+    if merged_data.empty:
+        print(f"Skipping plot for '{column_name}': No items met the frequency threshold of {threshold}.")
+        return None
+
+    # ---- Plot with broken x-axis ----
+    fig, (ax_low, ax_high) = plt.subplots(
+        1, 2, sharey=True, figsize=(14, 10),
+        gridspec_kw={'width_ratios': [zoom_low, zoom_high]}
+    )
+
+    sns.scatterplot(
+        data=merged_data, x='adoption_rate', y='frequency',
+        hue=column_name, alpha=0.7, ax=ax_low, legend=False
+    )
+    sns.scatterplot(
+        data=merged_data, x='adoption_rate', y='frequency',
+        hue=column_name, alpha=0.7, ax=ax_high, legend=False
+    )
+
+    # Set limits for each subplot
+    ax_low.set_xlim(0, break_point)
+    ax_high.set_xlim(break_point, merged_data['adoption_rate'].max() * 1.05)
+
+    for ax in (ax_low, ax_high):
+        ax.set_yscale('log')
+        ax.set_ylabel('Number of Projects (Frequency)')
+        ax.set_xlabel('AI Adoption Rate (%)')
+        ax.grid(True, alpha=0.3)
+
+    # Remove spines between the two x-axes
+    ax_low.spines['right'].set_visible(False)
+    ax_high.spines['left'].set_visible(False)
+    ax_low.yaxis.tick_left()
+    ax_high.yaxis.tick_right()
+
+    # Draw slanted diagonal marks
+    d = .015  # diagonal size
+    kwargs = dict(transform=ax_low.transAxes, color='k', clip_on=False)
+    ax_low.plot((1-d, 1+d), (-d, +d), **kwargs)
+    ax_low.plot((1-d, 1+d), (1-d, 1+d), **kwargs)
+    kwargs.update(transform=ax_high.transAxes)
+    ax_high.plot((-d, +d), (-d, +d), **kwargs)
+    ax_high.plot((-d, +d), (1-d, 1+d), **kwargs)
+
+    # Add labels and adjust text for each subplot
+    # ---- Separate adjust_text for each axis ----
+    texts_low, texts_high = [], []
+    for i, row in merged_data.iterrows():
+        if row['adoption_rate'] <= break_point:
+            texts_low.append(
+                ax_low.text(row['adoption_rate'], row['frequency'], row[column_name],
+                            fontsize=9, ha='center', va='center')
+            )
+        else:
+            texts_high.append(
+                ax_high.text(row['adoption_rate'], row['frequency'], row[column_name],
+                             fontsize=9, ha='center', va='center')
+            )
+
+    # Adjust labels independently for each subplot
+    from adjustText import adjust_text
+
+    if texts_low:
+        adjust_text(
+            texts_low, ax=ax_low,
+            only_move={'points': 'y', 'text': 'xy'},
+            expand_points=(1.2, 1.4),
+            expand_text=(1.2, 1.4),
+            arrowprops=dict(arrowstyle='->', color='darkgray', lw=1, alpha=0.7)
+        )
+
+    if texts_high:
+        adjust_text(
+            texts_high, ax=ax_high,
+            only_move={'points': 'y', 'text': 'xy'},
+            expand_points=(1.2, 1.4),
+            expand_text=(1.2, 1.4),
+            arrowprops=dict(arrowstyle='->', color='darkgray', lw=1, alpha=0.7)
+        )
+
+
+    # Add overall adoption rate line
+    for ax in (ax_low, ax_high):
+        ax.axvline(overall_adoption_rate, color='red', linestyle='--', linewidth=2,
+                   label=f'Overall Adoption ({overall_adoption_rate:.1f}%)')
+
+    ax_high.legend(loc='upper right')
+    fig.suptitle(
+        f'AI Adoption Rate vs. Project Frequency for {column_name.replace("_", " ").title()} (Frequency ≥ {threshold})',
+        fontsize=16
+    )
+
+    plt.tight_layout()
+    return fig
+
+
 
 def generate_figs(df, args, output):
 
@@ -223,8 +359,11 @@ def generate_figs(df, args, output):
 
     figures = []
 
+    # add this label that is not very informative to increase vertical resolution
+    all_languages.add('hacktoberfest')
+
     # Plot for topics
-    fig_topics = create_adoption_vs_frequency_plot(
+    fig_topics = create_adoption_vs_frequency_plot_zoom(
         data=df,
         column_name='topics',
         threshold=args.topic_threshold,
@@ -232,24 +371,23 @@ def generate_figs(df, args, output):
         adoption_metric=args.adoption_metric,
         intensity_metric=intensity_metric,
         languages_to_filter=all_languages,
-        size_by_frequency=args.size_by_frequency
     )
     if fig_topics:
         figures.append(fig_topics)
 
-    # Plot for labels
-    fig_labels = create_adoption_vs_frequency_plot(
-        data=df,
-        column_name='labels',
-        threshold=args.label_threshold,
-        processing_type='split',
-        adoption_metric=args.adoption_metric,
-        intensity_metric=intensity_metric,
-        languages_to_filter=all_languages,
-        size_by_frequency=args.size_by_frequency
-    )
-    if fig_labels:
-        figures.append(fig_labels)
+    if False:
+        # Plot for labels
+        fig_labels = create_adoption_vs_frequency_plot(
+            data=df,
+            column_name='labels',
+            threshold=args.label_threshold,
+            processing_type='split',
+            adoption_metric=args.adoption_metric,
+            intensity_metric=intensity_metric,
+            languages_to_filter=all_languages,
+        )
+        if fig_labels:
+            figures.append(fig_labels)
 
     # Plot for languages
     fig_languages = create_adoption_vs_frequency_plot(
@@ -261,7 +399,6 @@ def generate_figs(df, args, output):
         adoption_metric=args.adoption_metric,
         intensity_metric=intensity_metric,
         languages_to_filter=set(), # No filtering for languages plot
-        size_by_frequency=args.size_by_frequency
     )
     if fig_languages:
         figures.append(fig_languages)
@@ -272,11 +409,10 @@ def generate_figs(df, args, output):
         print("No figures were generated.")
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate a report on repository properties and AI tool adoption.")
-    parser.add_argument("metrics_file", type=Path, help="Path to the CSV file with project metrics.")
-    parser.add_argument("repo_info_file", type=Path, help="Path to the CSV file with repo topics, languages, and labels.")
+    parser = default_args("Computes basic adoption statistics ")
+    parser.add_argument("--repo_info_file", type=Path, default='../data/all-projects-labels-topics-languages.csv', help="Path to the CSV file with repo topics, languages, and labels.")
     parser.add_argument("--output", type=Path, default="repo_properties_report.pdf", help="Output PDF file name.")
-    parser.add_argument("--topic-threshold", type=int, default=250, help="Minimum frequency for a topic to be plotted.")
+    parser.add_argument("--topic-threshold", type=int, default=350, help="Minimum frequency for a topic to be plotted.")
     parser.add_argument("--label-threshold", type=int, default=250, help="Minimum frequency for a label to be plotted.")
     parser.add_argument("--lang-threshold", type=int, default=100, help="Minimum frequency for a language to be plotted.")
     parser.add_argument("--lang-per-threshold", type=float, default=0.05, help="Minimum percentage for a language to be considered significant in a project.")
@@ -288,27 +424,28 @@ def main():
     output_path = Path("../temp/reports")
 
     args = parser.parse_args()
+    report = find_and_select_report(Path(args.input))
 
-    df = load_and_merge_data(args.metrics_file, args.repo_info_file)
+    df = load_and_merge_data(report, args.repo_info_file)
 
     if df.empty:
         print("No data after merging. Exiting.")
         return
 
-    generate_figs(df, args, output_path / args.output)
+    #generate_figs(df, args, output_path / args.output)
 
     df_copy = df.copy()
     df_copy['tool_use'] = df_copy['tool_use'] | df_copy['ignored_tools']
 
     generate_figs(df_copy, args, output_path / (f"ignored_{args.output}"))
 
-    df_copy_2 = df.copy()
-    df_copy_2['tool_use'] = df_copy_2['tool_use'] | df_copy_2['ignored_tools'] | df_copy_2['commit_use']
+    #df_copy_2 = df.copy()
+    #df_copy_2['tool_use'] = df_copy_2['tool_use'] | df_copy_2['ignored_tools'] | df_copy_2['commit_use']
 
-    generate_figs(df_copy_2, args, output_path / (f"all_{args.output}"))
+    #generate_figs(df_copy_2, args, output_path / (f"all_{args.output}"))
 
-    args.adoption_metric = 'commit_use'
-    generate_figs(df, args, output_path / f"commit_{args.output}")
+    #args.adoption_metric = 'commit_use'
+    #generate_figs(df, args, output_path / f"commit_{args.output}")
 
 
 

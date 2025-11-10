@@ -2993,7 +2993,8 @@ Hack:
     - ".php"
   tm_scope: source.hack
   color: "#878787"
-  language_id: 153
+  language_id: 1533
+# changed to 1533 conflict with PHP
 Haml:
   type: markup
   color: "#ece2a9"
@@ -5451,7 +5452,8 @@ PLSQL:
     - ".tps"
     - ".trg"
     - ".vw"
-  language_id: 273
+  language_id: 334
+# changed from 273 to 334: conflict with SQL
 PLpgSQL:
   type: programming
   color: "#336790"
@@ -6434,6 +6436,7 @@ RenderScript:
   tm_scope: none
   ace_mode: text
   language_id: 3233
+# changed to 3233: conflict with Rust
 Rez:
   type: programming
   extensions:

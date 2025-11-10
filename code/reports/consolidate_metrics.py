@@ -29,8 +29,11 @@ from reports.common import default_args, load_data_basic, load_and_aggregate_too
 DEFAULT_SPECS = [
     ("overall_r", "since_adoption", "overall", "commit_ratio"),
     ("code_r", "since_adoption", "source_code", "commit_ratio"),
+    ("code_c", "since_adoption", "source_code", "commits"),
     ("documentation_r", "since_adoption", "documentation", "commit_ratio"),
+    ("documentation_c", "since_adoption", "documentation", "commits"),
     ("configuration_r", "since_adoption", "configuration", "commit_ratio"),
+    ("configuration_c", "since_adoption", "configuration", "commits"),
     ("files_r", "since_adoption", "overall", "files_ratio"),
     ("contributors_r", "since_adoption", "source_code", "contributor_ratio"),
     ("lines_added_r", "since_adoption", "overall", "added_lines_ratio"),
@@ -39,17 +42,18 @@ DEFAULT_SPECS = [
     # Add more as needed
 ]
 
-languages = ["JavaScript", "TypeScript", "Go", "Rust", "Java", "Pascal", "HTML", "CSS", "JSON", "PHP", "Kotlin", "Swift", "Ruby", "Dart", "TSX", "Markdown"]
+languages = ["JavaScript", "TypeScript", "Shell", "Text", "Python", "HTML", "TSX", "Go", "PLSQL", "Rust", "C", "SCSS", "Batchfile", "C++", "Java", "C#", "Ruby", "PowerShell", "Kotlin", "Vue", "Jupyter Notebook", "Swift", "Hack", "GraphQL", "Lua", "Assembly", "Starlark", "Svelte", "Dart", "Objective-C++", "Groovy", "Solidity", "fish", "R", "GLSL", "Perl", "EJS", "Scala", "Elixir", "Cuda", "Scheme", "Julia", "Vim Script", "Common Lisp", "XSLT", "Clojure", "F#", "Zig", "Haskell", "Fortran Free Form"]
 
-PL_SPECS = []
+PL_SPECS = [("code_r", "since_adoption", "source_code", "commit_ratio"), ("code_c", "since_adoption", "source_code", "commits")]
 
 for l in languages:
     PL_SPECS.extend([
         (f"{l}_r", "since_adoption", l, "commit_ratio"),
-        (f"{l}_f", "since_adoption", l, "files_ratio"),
-        (f"{l}_add", "since_adoption", l, "added_lines_ratio"),
-        (f"{l}_del", "since_adoption", l, "deleted_lines_ratio"),
-        (f"{l}_vel", "since_adoption", l, "add_minus_del_ratio"),
+        (f"{l}_c", "since_adoption", l, "commits"),
+        #(f"{l}_f", "since_adoption", l, "files_ratio"),
+        #(f"{l}_add", "since_adoption", l, "added_lines_ratio"),
+        #(f"{l}_del", "since_adoption", l, "deleted_lines_ratio"),
+        #(f"{l}_vel", "since_adoption", l, "add_minus_del_ratio"),
     ])
 
 def parse_specs(specs_str):
@@ -153,6 +157,13 @@ def main():
 
     # Load full ratios
     df_ratios =  load_data_basic(args.input, filename="ratios.csv", in_subfolder=False)
+    # this is to print the top languages and make a list
+    if False:
+        df = pd.concat(df_ratios, ignore_index=True)
+
+        counts = df['type'].value_counts()
+        counts.to_csv("pl_counts.csv")
+        return 0
 
 
 
