@@ -114,6 +114,63 @@ def filter_outliers_iqr(data: np.ndarray, multiplier: float = 1.5) -> np.ndarray
 
     return data[(data >= lower_bound) & (data <= upper_bound)]
 
+def generate_latex_commands(box_data: list, labels: list, metrics: list) -> str:
+    """
+    Generate LaTeX commands for boxplot statistics.
+
+    Args:
+        box_data: List of arrays for each metric and category
+        labels: Category labels
+        metrics: Metric names
+
+    Returns:
+        String containing LaTeX command definitions
+    """
+    latex_commands = []
+    latex_commands.append("% LaTeX commands for boxplot statistics")
+    latex_commands.append("% Usage: \\commandname in your LaTeX document\n")
+
+    # Mapping for clean names
+    label_map = {
+        'Human': 'Human',
+        'Bot': 'Bot',
+        'AI Assisted': 'AI'
+    }
+
+    metric_map = {
+        'added_lines': 'AddedLines',
+        'deleted_lines': 'DeletedLines',
+        'total_files': 'TotalFiles'
+    }
+
+    for metric_idx, metric in enumerate(metrics):
+        metric_clean = metric_map.get(metric, metric.replace('_', ''))
+
+        for cat_idx, label in enumerate(labels):
+            label_clean = label_map.get(label, label.replace(' ', ''))
+
+            # Get the data for this category and metric
+            data_idx = metric_idx * len(labels) + cat_idx
+            if data_idx < len(box_data):
+                values = box_data[data_idx]
+
+                if len(values) > 0:
+                    q1 = np.percentile(values, 25)
+                    median = np.percentile(values, 50)
+                    q3 = np.percentile(values, 75)
+                    iqr = q3 - q1
+                    # Upper whisker: Q3 + 1.5*IQR or max value, whichever is smaller
+                    upper_whisker = min(np.max(values), q3 + 1.5 * iqr)
+
+                    # Generate commands
+                    prefix = f"{metric_clean}{label_clean}"
+                    latex_commands.append(f"\\newcommand{{\\{prefix}Median}}{{{median:.0f}}}")
+                    latex_commands.append(f"\\newcommand{{\\{prefix}QOne}}{{{q1:.0f}}}")
+                    latex_commands.append(f"\\newcommand{{\\{prefix}QThree}}{{{q3:.0f}}}")
+                    latex_commands.append(f"\\newcommand{{\\{prefix}UpperWhisker}}{{{upper_whisker:.0f}}}")
+                    latex_commands.append("")
+
+    return "\n".join(latex_commands)
 
 # ============================================================================
 # PHASE 1: Core Data Extraction Helper
@@ -219,7 +276,7 @@ def plot_distribution_comparison(
     filter_outliers: bool = True,
     thresholds: dict[str, float]|None = None,
     categories: list[tuple]|None = None
-) -> plt.Figure:
+) -> tuple[plt.Figure, str]:
     """
     Create boxplots comparing distributions with log scale.
 
@@ -231,7 +288,7 @@ def plot_distribution_comparison(
         categories: List of (key, label, color) tuples. If None, uses defaults.
 
     Returns:
-        matplotlib Figure object
+        Tuple of (matplotlib Figure object, LaTeX commands string)
     """
     if thresholds is None:
         thresholds = {}
@@ -241,6 +298,9 @@ def plot_distribution_comparison(
 
     fig, axes = plt.subplots(1, 3, figsize=(16, 5))
     metrics = ['added_lines', 'deleted_lines', 'total_files']
+
+    all_box_data = []
+    all_labels = []
 
     for ax, metric in zip(axes, metrics):
         threshold = thresholds.get(metric, 0)
@@ -255,6 +315,11 @@ def plot_distribution_comparison(
         labels = [label for _, label, _, _ in category_data]
         colors = [color for _, _, color, _ in category_data]
         counts = [count for _, _, _, count in category_data]
+
+        # Store for LaTeX generation
+        all_box_data.extend(box_data)
+        if not all_labels:
+            all_labels = labels
 
         # Create boxplot
         bp = ax.boxplot(box_data, labels=labels, patch_artist=True, showfliers=False)
@@ -282,7 +347,12 @@ def plot_distribution_comparison(
         ax.grid(axis='y', alpha=0.3, which='both')
 
     plt.tight_layout()
-    return fig
+
+    # Generate LaTeX commands
+    latex_commands = generate_latex_commands(all_box_data, all_labels, metrics)
+
+
+    return fig, latex_commands
 
 
 def plot_distribution_comparison_violin(
@@ -362,25 +432,24 @@ def get_default_bins_config() -> dict:
     """
     return {
         'added_lines': {
-            'bins': [0, 1, 5, 20, 50, 100, 500, 1000, float('inf')],
-            'labels': ['<1', '1-5', '5-20', '20-50', '50-100', '100-500', '500-1000', '1000+']
+            'bins': [1, 5, 20, 50, 100, 500, 1000, float('inf')],
+            'labels': ['1-5', '6-20', '21-50', '51-100', '101-500', '501-1000', '1001+']
         },
         'deleted_lines': {
-            'bins': [0, 1, 5, 20, 50, 100, 500, 1000, float('inf')],
-            'labels': ['<1', '1-5', '5-20', '20-50', '50-100', '100-500', '500-1000', '1000+']
+            'bins': [1, 5, 20, 50, 100, 500, 1000, float('inf')],
+            'labels': ['1-5', '6-20', '21-50', '51-100', '101-500', '501-1000', '1001+']
         },
         'total_files': {
-            'bins': [0, 1, 2, 5, 10, 20, 50, float('inf')],
-            'labels': ['<1', '1-2', '2-5', '5-10', '10-20', '20-50', '50+']
+            'bins': [1, 2, 3, 5, 10, 20, 50, float('inf')],
+            'labels': ['1', '2', '3-5', '6-10', '11-20', '21-50', '51+']
         }
     }
-
 
 def plot_distribution_comparison_binned(
     data: dict,
     bins_config: dict = None,
     categories: list[tuple] = None
-) -> plt.Figure:
+) -> tuple[plt.Figure, str]:
     """
     Create binned bar charts comparing distributions.
 
@@ -391,7 +460,7 @@ def plot_distribution_comparison_binned(
         categories: List of (key, label, color) tuples. If None, uses defaults.
 
     Returns:
-        matplotlib Figure object
+        Tuple of (matplotlib Figure object, LaTeX commands string)
     """
     if bins_config is None:
         bins_config = get_default_bins_config()
@@ -403,10 +472,35 @@ def plot_distribution_comparison_binned(
     fig, axes = plt.subplots(1, 3, figsize=(18, 7))
     metrics = ['added_lines', 'deleted_lines', 'total_files']
 
+    # Storage for LaTeX commands
+    latex_commands = []
+    latex_commands.append("% LaTeX commands for binned distribution statistics")
+    latex_commands.append("% Usage: \\commandname in your LaTeX document\n")
+
+    # Mapping for clean names
+    label_map = {
+        'Human': 'Human',
+        'Bot': 'Bot',
+        'AI Assisted': 'AI'
+    }
+
+    metric_map = {
+        'added_lines': 'AddedLines',
+        'deleted_lines': 'DeletedLines',
+        'total_files': 'TotalFiles'
+    }
+
+    # Digit to word mapping
+    digit_map = {
+        '0': 'Zero', '1': 'One', '2': 'Two', '3': 'Three', '4': 'Four',
+        '5': 'Five', '6': 'Six', '7': 'Seven', '8': 'Eight', '9': 'Nine'
+    }
+
     for ax, metric in zip(axes, metrics):
         config = bins_config[metric]
         bins = config['bins']
         bin_labels = config['labels']
+        metric_clean = metric_map.get(metric, metric.replace('_', ''))
 
         # Collect binned data for each category
         bin_percentages = {label: [] for label in bin_labels}
@@ -432,6 +526,19 @@ def plot_distribution_comparison_binned(
                 bin_percentages[label].append(pct)
 
             category_labels.append(category_label)
+
+            # Generate LaTeX commands for this category
+            label_clean = label_map.get(category_label, category_label.replace(' ', ''))
+            for bin_label, pct in zip(bin_labels, percentages):
+                # Clean bin label for command name (remove special characters)
+                bin_clean = bin_label.replace('<', 'Lt').replace('>', 'Gt').replace('-', 'To').replace('+', 'Plus')
+                # Replace digits with words
+                for digit, word in digit_map.items():
+                    bin_clean = bin_clean.replace(digit, word)
+                command_name = f"{metric_clean}{label_clean}Bin{bin_clean}"
+                latex_commands.append(f"\\newcommand{{\\{command_name}}}{{{pct:.2f}}}")
+
+        latex_commands.append("")  # Blank line between metrics
 
         # Create grouped bar chart
         if not category_labels:
@@ -468,8 +575,277 @@ def plot_distribution_comparison_binned(
         ax.set_ylim(0, 100)
 
     plt.tight_layout()
+
+    latex_str = "\n".join(latex_commands)
+    return fig, latex_str
+
+def plot_distribution_comparison_binned_grouped(
+    data: dict,
+    bins_config: dict|None = None,
+    categories: list[tuple]|None = None
+) -> plt.Figure:
+    """
+    Create binned bar charts with bins grouped together (Human/Bot/AI for each bin).
+
+    Args:
+        data: Dictionary with filtered DataFrames from prepare_distribution_data()
+        bins_config: Dict mapping metric to {'bins': [...], 'labels': [...]}
+                    If None, uses default configuration.
+        categories: List of (key, label, color) tuples. If None, uses defaults.
+
+    Returns:
+        matplotlib Figure object
+    """
+    if bins_config is None:
+        bins_config = get_default_bins_config()
+
+    if categories is None:
+        categories = get_default_categories()
+
+    sns.set_style("white")
+    fig, axes = plt.subplots(1, 3, figsize=(18, 7))
+    metrics = ['added_lines', 'deleted_lines', 'total_files']
+
+    for ax, metric in zip(axes, metrics):
+        config = bins_config[metric]
+        bins = config['bins']
+        bin_labels = config['labels']
+
+        # Collect binned data for each category
+        category_data = {}
+        for key, category_label, color in categories:
+            values, _ = extract_metric_values(
+                data, key, metric,
+                filter_positives=True,
+                filter_outliers=False,
+                threshold=0
+            )
+
+            if len(values) == 0:
+                category_data[category_label] = {'percentages': [0] * len(bin_labels), 'color': color}
+                continue
+
+            # Bin the values
+            binned = pd.cut(values, bins=bins, labels=bin_labels, right=False)
+            counts = binned.value_counts().reindex(bin_labels, fill_value=0)
+            percentages = (counts / len(values) * 100).values
+
+            category_data[category_label] = {'percentages': percentages, 'color': color}
+
+        if not category_data:
+            continue
+
+        # Create grouped bar chart (bins on x-axis, categories grouped within each bin)
+        num_bins = len(bin_labels)
+        num_categories = len(category_data)
+        x = np.arange(num_bins)
+        bar_width = 0.8 / num_categories
+
+        for cat_idx, (category_label, cat_info) in enumerate(category_data.items()):
+            x_offset = x + (cat_idx - num_categories / 2 + 0.5) * bar_width
+            ax.bar(
+                x_offset,
+                cat_info['percentages'],
+                bar_width,
+                label=category_label,
+                color=cat_info['color'],
+                edgecolor='black',
+                linewidth=0.5,
+                alpha=0.8
+            )
+
+        ax.set_xticks(x)
+        ax.set_xticklabels(bin_labels, fontsize=10)
+        ax.set_xlabel(f'{metric.replace("_", " ").title()} Bins', fontsize=12, fontweight='bold')
+        ax.set_ylabel('Percentage of Commits (%)', fontsize=13, fontweight='bold')
+        ax.set_title(metric.replace('_', ' ').title(), fontsize=14, fontweight='bold')
+        ax.legend(fontsize=10, title='Category', title_fontsize=11)
+        ax.grid(axis='y', alpha=0.3, linestyle='--')
+        ax.set_ylim(0, max(100, ax.get_ylim()[1]))
+
+    plt.tight_layout()
     return fig
 
+def compute_bin_percentage_differences(
+    data: dict,
+    bins_config: dict = None,
+    categories: list[tuple] = None
+) -> dict:
+    """
+    Compute relative percentage differences between AI and Human bins.
+
+    Relative difference = ((AI_pct - Human_pct) / Human_pct) * 100
+    Positive values mean AI has higher percentage in that bin.
+
+    Args:
+        data: Dictionary with filtered DataFrames from prepare_distribution_data()
+        bins_config: Dict mapping metric to {'bins': [...], 'labels': [...]}
+        categories: List of (key, label, color) tuples
+
+    Returns:
+        Dict with structure: {
+            'added_lines': {
+                'bin_labels': ['<1', '1-5', ...],
+                'human_pct': [10.5, 20.3, ...],
+                'ai_pct': [5.2, 25.8, ...],
+                'relative_diff': [-50.5, 26.9, ...]  # relative % change
+            },
+            'deleted_lines': {...},
+            'total_files': {...}
+        }
+    """
+    if bins_config is None:
+        bins_config = get_default_bins_config()
+
+    metrics = ['added_lines', 'deleted_lines', 'total_files']
+    results = {}
+
+    for metric in metrics:
+        config = bins_config[metric]
+        bins = config['bins']
+        bin_labels = config['labels']
+
+        # Get Human data
+        human_values, _ = extract_metric_values(
+            data, 'adopters_human', metric,
+            filter_positives=True,
+            filter_outliers=False,
+            threshold=0
+        )
+
+        # Get AI data
+        ai_values, _ = extract_metric_values(
+            data, 'adopters_ai', metric,
+            filter_positives=True,
+            filter_outliers=False,
+            threshold=0
+        )
+
+        if len(human_values) == 0 or len(ai_values) == 0:
+            continue
+
+        # Bin the values
+        human_binned = pd.cut(human_values, bins=bins, labels=bin_labels, right=False)
+        human_counts = human_binned.value_counts().reindex(bin_labels, fill_value=0)
+        human_pct = (human_counts / len(human_values) * 100).values
+
+        ai_binned = pd.cut(ai_values, bins=bins, labels=bin_labels, right=False)
+        ai_counts = ai_binned.value_counts().reindex(bin_labels, fill_value=0)
+        ai_pct = (ai_counts / len(ai_values) * 100).values
+
+        # Compute relative difference: ((AI - Human) / Human) * 100
+        # Handle division by zero
+        relative_diff = np.zeros_like(human_pct, dtype=float)
+        for i in range(len(human_pct)):
+            if human_pct[i] > 0:
+                relative_diff[i] = ((ai_pct[i] - human_pct[i]) / human_pct[i]) * 100
+            elif ai_pct[i] > 0:
+                # If human is 0 but AI isn't, it's effectively infinite increase
+                relative_diff[i] = float('inf')
+            else:
+                # Both are 0
+                relative_diff[i] = 0.0
+
+        results[metric] = {
+            'bin_labels': bin_labels,
+            'human_pct': human_pct,
+            'ai_pct': ai_pct,
+            'relative_diff': relative_diff,
+            'absolute_diff': ai_pct - human_pct  # Also include absolute difference
+        }
+
+    return results
+
+def plot_bin_percentage_differences(
+    diff_results: dict,
+    figsize: tuple = (18, 6)
+) -> plt.Figure:
+    """
+    Plot relative percentage differences between AI and Human bins.
+
+    Creates a bar chart showing relative percentage change for each bin,
+    with positive values (AI > Human) and negative values (AI < Human).
+
+    Args:
+        diff_results: Output from compute_bin_percentage_differences()
+        figsize: Figure size (width, height)
+
+    Returns:
+        matplotlib Figure object
+    """
+    sns.set_style("white")
+    fig, axes = plt.subplots(1, 3, figsize=figsize)
+    metrics = ['added_lines', 'deleted_lines', 'total_files']
+
+    metric_titles = {
+        'added_lines': 'Added Lines',
+        'deleted_lines': 'Deleted Lines',
+        'total_files': 'Total Files'
+    }
+
+    for ax, metric in zip(axes, metrics):
+        if metric not in diff_results:
+            continue
+
+        data = diff_results[metric]
+        bin_labels = data['bin_labels']
+        relative_diff = data['relative_diff']
+
+        # Filter out infinite values for plotting
+        plot_diff = np.copy(relative_diff)
+        has_inf = np.isinf(plot_diff)
+        if np.any(has_inf):
+            # Replace inf with a large value for visualization
+            max_finite = np.max(np.abs(plot_diff[~has_inf])) if np.any(~has_inf) else 100
+            plot_diff[has_inf] = np.sign(plot_diff[has_inf]) * max_finite * 1.5
+
+        # Color bars: green for positive (AI higher), red for negative (AI lower)
+        colors = ['#2ca02c' if x >= 0 else '#d62728' for x in plot_diff]
+
+        # Create bar chart
+        x_pos = np.arange(len(bin_labels))
+        bars = ax.bar(x_pos, plot_diff, color=colors, edgecolor='black', linewidth=0.8, alpha=0.8)
+
+        # Add a horizontal line at y=0
+        ax.axhline(y=0, color='black', linestyle='-', linewidth=1.5)
+
+        # Add value labels on bars
+        for i, (bar, val) in enumerate(zip(bars, relative_diff)):
+            height = bar.get_height()
+            if np.isinf(val):
+                label = '∞' if val > 0 else '-∞'
+            else:
+                label = f'{val:.1f}%'
+
+            # Position label above/below bar depending on sign
+            va = 'bottom' if height >= 0 else 'top'
+            y_offset = 2 if height >= 0 else -2
+            ax.text(bar.get_x() + bar.get_width()/2., height + y_offset,
+                    label, ha='center', va=va, fontsize=9, fontweight='bold')
+
+        # Styling
+        ax.set_xticks(x_pos)
+        ax.set_xticklabels(bin_labels, fontsize=10, rotation=45, ha='right')
+        ax.set_ylabel('Relative Difference (%)', fontsize=12, fontweight='bold')
+        ax.set_title(f'{metric_titles[metric]}\n(AI vs Human)',
+                    fontsize=13, fontweight='bold')
+        ax.grid(axis='y', alpha=0.3, linestyle='--')
+
+        # Extend ylim to fit labels (add 15% margin)
+        current_ylim = ax.get_ylim()
+        y_range = current_ylim[1] - current_ylim[0]
+        ax.set_ylim(current_ylim[0] - 0.15 * y_range, current_ylim[1] + 0.15 * y_range)
+
+        # Add legend in bottom right
+        from matplotlib.patches import Patch
+        legend_elements = [
+            Patch(facecolor='#2ca02c', edgecolor='black', label='AI > Human'),
+            Patch(facecolor='#d62728', edgecolor='black', label='AI < Human')
+        ]
+        ax.legend(handles=legend_elements, loc='lower right', fontsize=9)
+
+    plt.tight_layout()
+    return fig
 
 # ============================================================================
 # Data Processing Functions (Unchanged)
@@ -532,29 +908,52 @@ def generate_visualizations(args, commits_adopters):
     dist_data = prepare_distribution_data(commits_adopters)
 
     figures = []
+    latex_commands = ""
+
     if dist_data:
-        # Standard distribution
-        fig_boxplot = plot_distribution_comparison(dist_data)
+        # Standard distribution (with LaTeX commands)
+        fig_boxplot, latex_cmds = plot_distribution_comparison(dist_data)
         figures.append(fig_boxplot)
+        latex_commands = latex_cmds
 
-        # Filtered distribution
-        #fig_filtered = plot_distribution_comparison(
-        #    dist_data,
-        #    thresholds={'added_lines': 10, 'deleted_lines': 10, 'total_files': 1}
-        #)
-        #figures.append(fig_filtered)
-
-        # Violin plot
-        #fig_violin = plot_distribution_comparison_violin(dist_data)
-        #figures.append(fig_violin)
-
-        # Binned plot
-        fig_binned = plot_distribution_comparison_binned(dist_data)
+        # Binned plot (original style)
+        fig_binned, latex_cmds_binned = plot_distribution_comparison_binned(dist_data)
         figures.append(fig_binned)
+        latex_commands += "\n\n" + latex_cmds_binned
+
+        # Binned plot (grouped by bins)
+        fig_binned_grouped = plot_distribution_comparison_binned_grouped(dist_data)
+        figures.append(fig_binned_grouped)
+
+        diff_results = compute_bin_percentage_differences(dist_data)
+        fig_diff = plot_bin_percentage_differences(diff_results)
+        figures.append(fig_diff)
+
+
+
 
     if figures:
-        generate_visualization_report(figures, Path(args.output_pdf))
+        generate_visualization_report(figures, Path(args.output_pdf), separate_files=True)
         print(f"Saved visualizations to {args.output_pdf}\n")
+
+    # Print LaTeX commands
+    if latex_commands:
+        print("="*80)
+        print("LaTeX Commands for Boxplot Statistics")
+        print("="*80)
+        print(latex_commands)
+        print("="*80 + "\n")
+
+    # In your main code or generate_visualizations:
+
+    # Print the results
+    for metric, data in diff_results.items():
+        print(f"\n{metric.upper()}:")
+        print(f"{'Bin':<15} {'Human %':>10} {'AI %':>10} {'Abs Diff':>10} {'Rel Diff %':>12}")
+        print("-" * 60)
+        for i, bin_label in enumerate(data['bin_labels']):
+            print(f"{bin_label:<15} {data['human_pct'][i]:>10.2f} {data['ai_pct'][i]:>10.2f} "
+                  f"{data['absolute_diff'][i]:>10.2f} {data['relative_diff'][i]:>12.2f}")
 
 def main():
     parser = default_args("Analyzes commit sizes by category (Human vs Bot vs AI))")

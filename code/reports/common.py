@@ -328,9 +328,15 @@ def combine_seaborn_figures(fig_list: list[Figure], nrows: int | None = None,
     plt.tight_layout()
     return combined_fig
 
-def generate_visualization_report(figures: list[Figure], output_path: Path):
+def generate_visualization_report(figures: list[Figure], output_path: Path, separate_files: bool = False):
     """
-    Generates a multi-page PDF report with one matplotlib Figure per page.
+    Generates a PDF report with matplotlib Figures.
+    
+    Args:
+        figures: List of matplotlib Figure objects
+        output_path: Path where to save the PDF (or directory if separate_files=True)
+        separate_files: If True, save each figure in an individual PDF file. 
+                       If False (default), save all figures in a single multi-page PDF.
     """
     output_path.parent.mkdir(parents=True, exist_ok=True)
     if not isinstance(figures, list) or not all(isinstance(fig, plt.Figure) for fig in figures):
@@ -338,24 +344,50 @@ def generate_visualization_report(figures: list[Figure], output_path: Path):
     if not figures:
         raise ValueError("No figures provided. Cannot generate empty report.")
 
-    print(f"📊 Generating PDF report with {len(figures)} visualizations...")
-    with PdfPages(output_path) as pdf:
+    if separate_files:
+        # Create a directory for individual PDFs
+        pdf_dir = output_path.parent / output_path.stem
+        pdf_dir.mkdir(parents=True, exist_ok=True)
+        print(f"📊 Generating {len(figures)} individual PDF files...")
+        
         for i, fig in enumerate(figures):
-            print(f"🖼️  Adding page {i+1}...")
-            pdf.savefig(fig, bbox_inches='tight', dpi=300)
+            pdf_path = pdf_dir / f"{output_path.stem}_{i+1:03d}.pdf"
+            print(f"🖼️  Saving figure {i+1}/{len(figures)} to {pdf_path.name}...")
+            fig.savefig(pdf_path, bbox_inches='tight', dpi=300)
             plt.close(fig)
-    print(f"✅ Multi-page report saved as: {output_path}")
+        
+        print(f"✅ Individual PDF files saved to: {pdf_dir}")
+        
+        try:
+            if platform.system() == "Darwin":
+                os.system(f"open '{pdf_dir}'")
+            elif platform.system() == "Windows":
+                os.startfile(str(pdf_dir))
+            elif platform.system() == "Linux":
+                os.system(f"xdg-open '{pdf_dir}'")
+            print("🔓 PDF directory opened automatically.")
+        except Exception as e:
+            print(f"📄 Could not open directory automatically. You can open it at: {e}")
+    else:
+        # Original behavior: single multi-page PDF
+        print(f"📊 Generating PDF report with {len(figures)} visualizations...")
+        with PdfPages(output_path) as pdf:
+            for i, fig in enumerate(figures):
+                print(f"🖼️  Adding page {i+1}...")
+                pdf.savefig(fig, bbox_inches='tight', dpi=300)
+                plt.close(fig)
+        print(f"✅ Multi-page report saved as: {output_path}")
 
-    try:
-        if platform.system() == "Darwin":
-            os.system(f"open '{output_path}'")
-        elif platform.system() == "Windows":
-            os.startfile(str(output_path))
-        elif platform.system() == "Linux":
-            os.system(f"xdg-open '{output_path}'")
-        print("🔓 PDF opened automatically.")
-    except Exception as e:
-        print(f"📄 Could not open PDF automatically. You can open it at: {e}")
+        try:
+            if platform.system() == "Darwin":
+                os.system(f"open '{output_path}'")
+            elif platform.system() == "Windows":
+                os.startfile(str(output_path))
+            elif platform.system() == "Linux":
+                os.system(f"xdg-open '{output_path}'")
+            print("🔓 PDF opened automatically.")
+        except Exception as e:
+            print(f"📄 Could not open PDF automatically. You can open it at: {e}")
 
 
 def filter_df(df: pd.DataFrame, args: argparse.Namespace, col: str = "github_url") -> pd.DataFrame:
