@@ -178,14 +178,13 @@ def plot_pairplot_hex(df: pd.DataFrame) -> plt.Figure:
 def plot_pairplot_hex_2(df: pd.DataFrame) -> plt.Figure:
     """
     Pairwise relationships between key codebase metrics.
-    Upper triangle: hexbin plots
+    Upper triangle: hexbin plots with correlation coefficients
     Lower triangle: scatter plots
     Diagonal: KDE distributions.
     Automatically applies log scaling where appropriate,
     but shows axis ticks as real (non-log) values.
     """
     sns.set_theme(style="white")
-
     # Select and rename columns for readability
     rename_map = {
         'total_files': 'Files',
@@ -195,35 +194,37 @@ def plot_pairplot_hex_2(df: pd.DataFrame) -> plt.Figure:
     }
     pair_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
     pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Remove nonpositive values
-
     # --- 1️⃣ Smart log scaling decision ---
     # Decide which columns to log-transform if they span > 3 orders of magnitude
     use_log = []
     for col in pair_df.columns:
         rng = pair_df[col].max() / max(pair_df[col].min(), 1)
         use_log.append(rng > 1e3)  # log-scale if range > 1000×
-
     pair_df_scaled = pair_df.copy()
     for col, log_it in zip(pair_df.columns, use_log):
         if log_it:
             pair_df_scaled[col] = np.log10(pair_df[col])
     # Keep track of which are log scaled
     log_cols = {col for col, log_it in zip(pair_df.columns, use_log) if log_it}
-
     # --- 2️⃣ Plot grid ---
     g = sns.PairGrid(pair_df_scaled, diag_sharey=False)
-
     # Lower triangle: scatter plots
     g.map_lower(sns.scatterplot, alpha=0.4, edgecolor=None, s=15)
-
-    # Upper triangle: hexbin plots
-    def hexbin_func(x, y, color, **kws):
+    # Upper triangle: hexbin plots with correlation
+    def hexbin_with_corr(x, y, **kws):
         plt.hexbin(x, y, gridsize=30, cmap="viridis", mincnt=1)
-    g.map_upper(hexbin_func)
-
+        # Calculate correlation and add text
+        corr = np.corrcoef(x, y)[0, 1]
+        ax = plt.gca()
+        ax.text(0.95, 0.95, f'r = {corr:.3f}',
+                transform=ax.transAxes,
+                fontsize=10,
+                verticalalignment='top',
+                horizontalalignment='right',
+                bbox=dict(boxstyle='round', facecolor='white', alpha=0.8))
+    g.map_upper(hexbin_with_corr)
     # Diagonal: KDE plots
     g.map_diag(sns.kdeplot, fill=True, color="steelblue")
-
     # --- 3️⃣ Label formatting + axis ticks in real units ---
     for i, row in enumerate(g.axes):
         for j, ax in enumerate(row):
@@ -231,30 +232,25 @@ def plot_pairplot_hex_2(df: pd.DataFrame) -> plt.Figure:
                 continue
             x_var = pair_df.columns[j]
             y_var = pair_df.columns[i]
-
             if x_var in log_cols:
                 ticks = ax.get_xticks()
                 ax.set_xticklabels([f"{10**t:.0f}" if t > 0 else f"{10**t:.2g}" for t in ticks])
             if y_var in log_cols:
                 ticks = ax.get_yticks()
                 ax.set_yticklabels([f"{10**t:.0f}" if t > 0 else f"{10**t:.2g}" for t in ticks])
-
             xlabel = x_var + (" (log scale)" if x_var in log_cols else "")
             ylabel = y_var + (" (log scale)" if y_var in log_cols else "")
             ax.set_xlabel(xlabel, fontsize=8)
             ax.set_ylabel(ylabel, fontsize=8)
             ax.tick_params(axis='both', labelsize=7)
-
-    g.fig.suptitle(
-        "Pairwise Relationships Between Codebase Metrics",
-        y=1.03,
-        fontsize=14,
-        fontweight='bold'
-    )
-
+    #g.fig.suptitle(
+    #    "Pairwise Relationships Between Codebase Metrics",
+    #    y=1.03,
+    #    fontsize=14,
+    #    fontweight='bold'
+    #)
     g.fig.tight_layout()
     return g.fig
-
 
 def plot_binned_histograms(df: pd.DataFrame) -> plt.Figure:
     """Binned histograms for total_files, total_lines, total_changes."""
@@ -352,19 +348,19 @@ def generate_report(args: argparse.Namespace, output_pdf: str, output_csv: str):
     #figures.append(plot_histograms(df))
     #figures.append(plot_binned_histograms(df))
     #figures.append(plot_scatter(df))
-    figures.append(plot_pairplot(df))
-    figures.append(plot_pairplot_hex(df))
+    #figures.append(plot_pairplot(df))
+    #figures.append(plot_pairplot_hex(df))
     #figures.append(plot_top_n(df))
     df = df[df['since_adoption_commits'] > 10]
-    figures.append(plot_pairplot_hex(df))
-    df = df[df['since_adoption_commits'] > 20]
     figures.append(plot_pairplot_hex_2(df))
-    df = df[df['since_adoption_commits'] > 50]
-    figures.append(plot_pairplot_hex_2(df))
+    #df = df[df['since_adoption_commits'] > 20]
+    #figures.append(plot_pairplot_hex_2(df))
+    #df = df[df['since_adoption_commits'] > 50]
+    #figures.append(plot_pairplot_hex_2(df))
 
 
     # Generate PDF
-    generate_visualization_report(figures, Path(output_pdf))
+    generate_visualization_report(figures, Path(output_pdf), separate_files=True)
 
 # load matched.csv
 # load analysis report

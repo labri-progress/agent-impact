@@ -1,6 +1,6 @@
 import pandas as pd
 from pathlib import Path
-from reports.common import default_args, filter_df, load_and_aggregate_tool_metrics
+from reports.common import default_args, filter_df, load_and_aggregate_tool_metrics, load_from_report
 import subprocess
 
 def number_to_word(n: int) -> str:
@@ -54,7 +54,12 @@ def render_binned_histogram_latex(
     # Compute binned data and percentages for each metric
     binned_data = {}
     for metric, config in metrics_config.items():
-        data = df[metric].dropna()
+        if "filter" in config:
+            filter_metric, threshold = config["filter"]
+            df2 = df[df[filter_metric] > threshold]
+            data = df2[metric].dropna()
+        else:
+            data = df[metric].dropna()
         binned = pd.cut(data, bins=config['bins'], labels=config['labels'], right=False)
         counts = binned.value_counts().reindex(config['labels'], fill_value=0)
         percentages = (counts / counts.sum()) * 100
@@ -177,13 +182,19 @@ def render_project_metrics_binned_table(df: pd.DataFrame) -> str:
             'bins': [1, 2, 6, 11, 21, float('inf')],
             'labels': ['1', '2-5', '6-10', '11-20', '21+'],
             'display_name': 'Total Changes'
+        },
+        'adoption_ratio': {
+            'bins': [0, 0.0001, 1, 5, 20, 101],
+            'labels': ['None', 'Experimental', 'Limited', 'Consistent', 'Pervasive'],
+            'display_name': 'Adoption Ratio',
+            'filter': ['since_adoption_commits', -1]
         }
     }
 
     return render_binned_histogram_latex(
         df=df,
         metrics_config=metrics_config,
-        caption="Binned distributions of file level adoption metrics",
+        caption="Binned distributions of file and commit level adoption metrics",
         label="tab:binned_adoption_metrics",
         scale_factor=2.0,
         command_prefix="binfile"
@@ -194,6 +205,10 @@ def generate_report(base_dir: str, output_tex: str):
     """Main function to generate the report."""
     print("Loading and aggregating data...")
     df = load_and_aggregate_tool_metrics(base_dir)
+    report = load_from_report(args, ['adoption_ratio', 'since_adoption_commits'])
+    df = pd.merge(df, report, on='project', how='inner')
+
+
 
     # filter by organizations if needed
     df = filter_df(df, args, "github_url")
