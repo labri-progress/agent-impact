@@ -104,14 +104,25 @@ def compute_adoption_by_metric(df, metric, target: str='tool_use'):
 def print_adoption_by_metric(df, metric, target):
 
     adoption_by_decile_full = df.groupby('range_label')[target].agg(['mean', 'count', 'sum']).reset_index()
-    count_sum = df.groupby('range_label')[target].count().sum()
-    adoption_by_decile_full['expected_ratio'] = (adoption_by_decile_full['count'] / count_sum).round(2)
+    
+    projects_sum = adoption_by_decile_full['count'].sum()
+    adoptors_sum = adoption_by_decile_full['sum'].sum()
+
+    adoption_by_decile_full['expected_ratio'] = adoption_by_decile_full['count'] / projects_sum
+    adoption_by_decile_full['expected_frequency'] = (adoption_by_decile_full['expected_ratio'] * adoptors_sum)
+
+    # observed_sum = adoption_by_decile_full['sum'].sum()
+    # expected_sum = adoption_by_decile_full['expected_ratio'].sum()
+    # print(observed_sum, expected_sum)
 
     print(metric)
-    frequency = adoption_by_decile_full['count'].tolist()
-    expected_ratio = adoption_by_decile_full['expected_ratio'].tolist()
-    print(f'frequency_{metric}={frequency}')
-    print(f'expected_ratio_{metric}={expected_ratio}')
+    observed_frequency = adoption_by_decile_full['sum'].tolist()
+    expected_frequency = adoption_by_decile_full['expected_frequency'].tolist()
+
+    print(sum(observed_frequency), sum(expected_frequency))
+
+    print(f'observed_frequency_{metric}={observed_frequency}')
+    print(f'expected_frequency_{metric}={expected_frequency}')
     print(adoption_by_decile_full)
 
 def sanitize_metric_name(name: str) -> str:
