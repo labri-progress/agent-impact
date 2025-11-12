@@ -97,7 +97,22 @@ def compute_adoption_by_metric(df, metric, target: str='tool_use'):
     adoption_by_decile = df.groupby('range_label')[target].mean().reset_index()
     adoption_by_decile['tool_adoption_rate'] = adoption_by_decile[target] * 100
 
+    print_adoption_by_metric(df, metric, target)
+
     return adoption_by_decile, bin_edges
+
+def print_adoption_by_metric(df, metric, target):
+
+    adoption_by_decile_full = df.groupby('range_label')[target].agg(['mean', 'count', 'sum']).reset_index()
+    count_sum = df.groupby('range_label')[target].count().sum()
+    adoption_by_decile_full['expected_ratio'] = (adoption_by_decile_full['count'] / count_sum).round(2)
+
+    print(metric)
+    frequency = adoption_by_decile_full['count'].tolist()
+    expected_ratio = adoption_by_decile_full['expected_ratio'].tolist()
+    print(f'frequency_{metric}={frequency}')
+    print(f'expected_ratio_{metric}={expected_ratio}')
+    print(adoption_by_decile_full)
 
 def sanitize_metric_name(name: str) -> str:
     """Convert metric name to valid LaTeX command name."""
@@ -156,6 +171,7 @@ def generate_latex_table(df: pd.DataFrame, metrics_to_plot: list[str], focus_met
         screen_names[sanitized_metric] = screen_names[metric]
         for focus_metric, sanitized_focus_metric in zip(focus_metrics, foc_metric):
             adoption_data, bin_edges = compute_adoption_by_metric(df, metric, target=focus_metric)
+
             all_data[sanitized_metric][sanitized_focus_metric] = {
                 'adoption': adoption_data,
                 'bin_edges': bin_edges
@@ -379,7 +395,7 @@ if __name__ == "__main__":
     # also include ignored tools
     df['tool_use'] = df['tool_use'] | df['ignored_tools']
 
-    # main_report(df)
+    main_report(df)
     # no_young_report(df)
     # no_young_report_2(df)
-    commit_ratio_report(df)
+    # commit_ratio_report(df)
