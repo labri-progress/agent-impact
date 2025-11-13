@@ -33,6 +33,8 @@ def compute_ratio_combinations(
     results = []
     sparkline_data = {}
 
+    print('########################')
+
     for mask_name, mask in masks.items():
         row_data = {'mask_name': mask_name}
 
@@ -41,6 +43,7 @@ def compute_ratio_combinations(
         row_data['count'] = len(df_filtered)
 
         # Calculate ratio for each metric
+        abs_values = []
         for metric in metrics:
             if metric not in df.columns:
                 raise ValueError(f"Metric column '{metric}' not found in DataFrame.")
@@ -52,9 +55,14 @@ def compute_ratio_combinations(
                 metric_col = df_filtered[metric].astype(bool)
                 ratio = metric_col.mean() * 100
 
+                col_sum = int(metric_col.sum())
+                print(mask_name, metric, col_sum)
+                abs_values.append(col_sum)
+
             row_data[metric] = ratio
 
         results.append(row_data)
+        print(mask_name, abs_values)
 
         # Compute decile-based sparklines if requested
         if decile_metrics:
@@ -81,6 +89,8 @@ def compute_ratio_combinations(
     # Reorder columns: mask_name, count, then metrics
     cols = ['mask_name', 'count'] + metrics
     result_df = result_df[cols]
+
+    # print(result_df)
 
     return result_df, sparkline_data
 
@@ -310,7 +320,11 @@ def classify_by_thresholds(df: pd.DataFrame, metric: str, thresholds: dict[str,f
     df[f"{metric}_above_max"] = df[metric] > prev_max
 
     return df
-    return df
+
+def run_tests(masks):
+    print("##########################")
+
+    print(len(masks['All Files']))
 
 if __name__ == "__main__":
 

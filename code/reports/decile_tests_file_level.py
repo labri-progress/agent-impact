@@ -46,7 +46,7 @@ def run_chi2_tests():
         std_residuals = (observed - expected) / np.sqrt(expected)
         effect_size = chisquare_effectsize(observed, expected)
 
-        print(f"{metric}, Chi-squared Statistic: {chi2_stat:.4f}, p-value: {p_value:.4f}, Effect Size: {effect_size:.4f}, {effect_size_interpretation(effect_size)}")
+        print(f"{metric}, Chi-squared Statistic: {chi2_stat:.4f}, p-value: {p_value}, Effect Size: {effect_size:.4f}, Interpretation: {effect_size_interpretation(effect_size)}")
         # print("Standardized residuals:", np.round(std_residuals, 2))
 
 def effect_size_interpretation(effect_size):

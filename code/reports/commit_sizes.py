@@ -18,8 +18,8 @@ Results in 4 lists of DataFrames:
 - main_stats_adopters: Aggregate stats for adopters
 """
 
-import pandas as pd
 import os
+import pandas as pd
 from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
@@ -993,7 +993,10 @@ def run_statistical_tests(dist_data):
 
         # Cliffs delta effect size
         delta, interpretation = cliffs_delta(ai_assisted, human)
-        print(f"Cliffs delta: delta={delta:.3f} {interpretation}\n")
+        print(f"Cliffs delta: delta={delta:.3f} {interpretation}")
+        # ef = pg.compute_effsize(ai_assisted, human, eftype='cohen')
+        # print(f"Cohen's d: {ef}\n")
+
 
 def main():
     parser = default_args("Analyzes commit sizes by category (Human vs Bot vs AI))")
