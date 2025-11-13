@@ -10,7 +10,8 @@ dependencies = [
     "pyyaml",
     "tqdm",
     "upsetplot",
-    "adjustText"
+    "adjustText",
+    "emoji"
 ]
 
 [build-system]
