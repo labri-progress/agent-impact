@@ -26,6 +26,9 @@ import numpy as np
 import seaborn as sns
 from reports.common import default_args, load_data_basic, generate_visualization_report
 
+from scipy.stats import shapiro, normaltest, mannwhitneyu
+from cliffs_delta import cliffs_delta
+
 
 def get_include_dirs(base_dir: str, exclude_list: list[str]) -> list[str]:
     """
@@ -900,6 +903,8 @@ def compute_commit_statistics(files_df: pd.DataFrame, main_df: pd.DataFrame) -> 
 
     return commit_stats
 
+
+
 def generate_visualizations(args, commits_adopters):
     print("="*80)
     print("Generating distribution comparisons...")
@@ -929,9 +934,6 @@ def generate_visualizations(args, commits_adopters):
         fig_diff = plot_bin_percentage_differences(diff_results)
         figures.append(fig_diff)
 
-
-
-
     if figures:
         generate_visualization_report(figures, Path(args.output_pdf), separate_files=True)
         print(f"Saved visualizations to {args.output_pdf}\n")
@@ -954,6 +956,44 @@ def generate_visualizations(args, commits_adopters):
         for i, bin_label in enumerate(data['bin_labels']):
             print(f"{bin_label:<15} {data['human_pct'][i]:>10.2f} {data['ai_pct'][i]:>10.2f} "
                   f"{data['absolute_diff'][i]:>10.2f} {data['relative_diff'][i]:>12.2f}")
+            
+    # Run statistical tests
+    run_statistical_tests(dist_data)
+            
+
+def run_statistical_tests(dist_data):
+
+    print("##### Running statistical tests #####")
+    print(dist_data.keys())
+    adopters_human = dist_data['adopters_human']
+    adopters_ai = dist_data['adopters_ai']
+
+    metrics = ['added_lines', 'deleted_lines', 'total_files']
+
+    for metric in metrics:
+
+        print(f"=== Metric: {metric} ===")
+
+        human = adopters_human[metric]
+        ai_assisted = adopters_ai[metric]
+
+        # Normality tests
+        stat, p = shapiro(human)
+        print(f"Shapiro-Wilk human: stat={stat:.3f}, p={p}")
+        stat, p = shapiro(ai_assisted)
+        print(f"Shapiro-Wilk AI-assisted: stat={stat:.3f}, p={p}")
+        stat, p = normaltest(human)
+        print(f"Normaltest human: stat={stat:.3f}, p={p}")
+        stat, p = normaltest(ai_assisted)
+        print(f"Normaltest AI-assisted: stat={stat:.3f}, p={p}")
+
+        # Mann-Whitney U test
+        stat, p = mannwhitneyu(ai_assisted, human)
+        print(f"Mannwhitneyu: t={stat:.3f}, p={p}")
+
+        # Cliffs delta effect size
+        delta, interpretation = cliffs_delta(ai_assisted, human)
+        print(f"Cliffs delta: delta={delta:.3f} {interpretation}\n")
 
 def main():
     parser = default_args("Analyzes commit sizes by category (Human vs Bot vs AI))")
