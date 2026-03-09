@@ -65,6 +65,7 @@ GEMINI.md,AI_FILE,Gemini
 .kilocodeignore,AI_FILE,Kilo Code
 .opencode/,AI_FILE,Opencode
 .opencode.json,AI_FILE,Opencode
+opencode.json,AI_FILE,Opencode
 WARP.md,AI_FILE,Warp
 .warp/,AI_FILE,Warp
 .crush/,AI_FILE,Crush
@@ -85,3 +86,9 @@ CODEBUDDY.md,AI_FILE,Codebuddy
 .qodo/,AI_FILE,Qodo
 .verdent/,AI_FILE,Verdent
 .marscode/,AI_FILE,Trae
+.charlie/instructions/,AI_FILE,Charlie
+.kimi/,AI_FILE, Kimi Code
+.pi/,AI_FILE,Pi
+.pi/prompts/,AI_FILE,Pi
+.pi/extensions/,AI_FILE,Pi
+.rovodev/,AI_FILE, Atlassian Rovodev

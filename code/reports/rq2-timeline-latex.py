@@ -331,7 +331,6 @@ def plot_stacked_adoption_by_organization(df: pd.DataFrame, min_date: pd.Timesta
     """Plots adoption for organizations with extracted counts."""
     return plot_adoption_split(df, group_col='org', label='Organization', min_date=min_date, top_x=10, top_y=25, plot_type=plot_type, show_others=False)
 
-
 def plot_coadoption_upset(
     df: pd.DataFrame,
     min_subset_size: int = 10,
@@ -354,8 +353,31 @@ def plot_coadoption_upset(
         )
         return fig, counts
 
+    # Get all unique projects before filtering
+    all_projects = df["project_id"].unique()
+    counts['totalProjects'] = len(all_projects)
+
+    # Calculate how many tools each project uses (before any filtering)
+    tools_per_project = df.groupby("project_id")["tool"].nunique()
+
+    # Store distribution of tool counts across all projects
+    tool_count_distribution = tools_per_project.value_counts().sort_index()
+    for num_tools, project_count in tool_count_distribution.items():
+        counts[f'projectsUsing{num_tools}Tools'] = int(project_count)
+
+    # Summary stats for tool usage
+    counts['meanToolsPerProject'] = float(tools_per_project.mean())
+    counts['medianToolsPerProject'] = float(tools_per_project.median())
+    counts['maxToolsPerProject'] = int(tools_per_project.max())
+    counts['minToolsPerProject'] = int(tools_per_project.min())
+
     # Filter to keep only tools above frequency threshold
     df = df[df["tool"].map(df["tool"].value_counts()) > min_freq]
+
+    # Track how many projects were kept after filtering
+    filtered_projects = df["project_id"].unique()
+    counts['projectsAfterFiltering'] = len(filtered_projects)
+    counts['projectsFilteredOut'] = counts['totalProjects'] - counts['projectsAfterFiltering']
 
     # Map each tool to the list of project IDs
     tool_to_projects = {
@@ -376,14 +398,20 @@ def plot_coadoption_upset(
 
     # Filter intersections that meet the minimum subset size
     significant_intersections = intersection_sizes[intersection_sizes >= min_subset_size].sort_values(ascending=False)
+    filtered_out_intersections = intersection_sizes[intersection_sizes < min_subset_size]
+
+    # Track projects in filtered vs shown intersections
+    counts['projectsInShownIntersections'] = int(significant_intersections.sum())
+    counts['projectsInFilteredIntersections'] = int(filtered_out_intersections.sum())
 
     # Debug output
     print(f"Total intersections: {len(intersection_sizes)}")
     print(f"Min subset size: {min_subset_size}")
     print(f"Intersection sizes range: {intersection_sizes.min()} to {intersection_sizes.max()}")
     print(f"Significant intersections: {len(significant_intersections)}")
+    print(f"Projects in shown intersections: {counts['projectsInShownIntersections']}")
+    print(f"Projects in filtered intersections: {counts['projectsInFilteredIntersections']}")
     print(f"First few significant intersections:\n{significant_intersections.head()}")
-
 
     counts['projectsWithMultipleTools'] = len(significant_intersections)
 
@@ -423,12 +451,12 @@ def plot_coadoption_upset(
         counts[f'intersection{safe_name}Size'] = int(size)
         counts[f'intersection{safe_name}ToolCount'] = len(tools)
 
-    # Summary statistics
+    # Summary statistics for shown intersections
     if len(significant_intersections) > 0:
         counts['meanIntersectionSize'] = int(significant_intersections.mean())
         counts['medianIntersectionSize'] = int(significant_intersections.median())
 
-        # Count by number of tools in intersection
+        # Count by number of tools in intersection (only for shown intersections)
         intersection_tool_counts = {}
         for intersection_idx in significant_intersections.index:
             if isinstance(intersection_idx, tuple):
@@ -438,7 +466,7 @@ def plot_coadoption_upset(
             intersection_tool_counts[num_tools] = intersection_tool_counts.get(num_tools, 0) + 1
 
         for num_tools, count in sorted(intersection_tool_counts.items()):
-            counts[f'intersections{num_tools}Tools'] = count
+            counts[f'shownIntersections{num_tools}Tools'] = count
 
     # Create figure
     figsize = (15, 8) if orientation == "horizontal" else (8, 15)

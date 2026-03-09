@@ -9,7 +9,7 @@ import seaborn as sns
 from pathlib import Path
 import json
 from typing import Optional, Set
-from reports.common import default_args, find_and_select_report, generate_visualization_report
+from reports.common import default_args, find_and_select_report, generate_visualization_report, filter_df
 from adjustText import adjust_text
 
 
@@ -333,17 +333,17 @@ def create_adoption_vs_frequency_plot_zoom(
                    label=f'Overall Adoption ({overall_adoption_rate:.1f}%)')
 
     ax_high.legend(loc='upper right')
-    fig.suptitle(
-        f'AI Adoption Rate vs. Project Frequency for {column_name.replace("_", " ").title()} (Frequency ≥ {threshold})',
-        fontsize=16
-    )
+    #fig.suptitle(
+    #    f'AI Adoption Rate vs. Project Frequency for {column_name.replace("_", " ").title()} (Frequency ≥ {threshold})',
+    #    fontsize=16
+    #)
 
     plt.tight_layout()
     return fig
 
 
 
-def generate_figs(df, args, output):
+def generate_figs(df, args, output, commit_use=False):
 
     intensity_metric = args.intensity_metric
     if intensity_metric and intensity_metric.lower() == 'none':
@@ -360,18 +360,33 @@ def generate_figs(df, args, output):
     figures = []
 
     # add this label that is not very informative to increase vertical resolution
-    all_languages.add('hacktoberfest')
+    for l in ['hacktoberfest','golang', 'cpp', 'python3', 'csharp', 'c-plus-plus']:
+        all_languages.add(l)
 
     # Plot for topics
-    fig_topics = create_adoption_vs_frequency_plot_zoom(
-        data=df,
-        column_name='topics',
-        threshold=args.topic_threshold,
-        processing_type='split',
-        adoption_metric=args.adoption_metric,
-        intensity_metric=intensity_metric,
-        languages_to_filter=all_languages,
-    )
+    if commit_use:
+        fig_topics = create_adoption_vs_frequency_plot_zoom(
+            data=df,
+            column_name='topics',
+            threshold=args.topic_threshold,
+            processing_type='split',
+            adoption_metric=args.adoption_metric,
+            intensity_metric=intensity_metric,
+            languages_to_filter=all_languages,
+            break_point = 40.0,        # New: where to break the x-axis (%)
+            zoom_low = 2.0,            # New: horizontal zoom for low side
+            zoom_high = 0.5,           # New: horizontal zoom for high side
+        )
+    else:
+        fig_topics = create_adoption_vs_frequency_plot_zoom(
+            data=df,
+            column_name='topics',
+            threshold=args.topic_threshold,
+            processing_type='split',
+            adoption_metric=args.adoption_metric,
+            intensity_metric=intensity_metric,
+            languages_to_filter=all_languages,
+        )
     if fig_topics:
         figures.append(fig_topics)
 
@@ -404,7 +419,7 @@ def generate_figs(df, args, output):
         figures.append(fig_languages)
 
     if figures:
-        generate_visualization_report(figures, output)
+        generate_visualization_report(figures, output, separate_files=True)
     else:
         print("No figures were generated.")
 
@@ -428,6 +443,9 @@ def main():
 
     df = load_and_merge_data(report, args.repo_info_file)
 
+    # filter by organizations if needed
+    df = filter_df(df, args, "github_url")
+
     if df.empty:
         print("No data after merging. Exiting.")
         return
@@ -438,6 +456,12 @@ def main():
     df_copy['tool_use'] = df_copy['tool_use'] | df_copy['ignored_tools']
 
     generate_figs(df_copy, args, output_path / (f"ignored_{args.output}"))
+
+    df_copy2 = df.copy()
+    df_copy2['tool_use'] = df_copy2['tool_use'] | df_copy2['ignored_tools'] | df_copy2['commit_use']
+
+    generate_figs(df_copy2, args, output_path / (f"all_{args.output}"), commit_use=True)
+
 
     #df_copy_2 = df.copy()
     #df_copy_2['tool_use'] = df_copy_2['tool_use'] | df_copy_2['ignored_tools'] | df_copy_2['commit_use']

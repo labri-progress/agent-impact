@@ -5,6 +5,7 @@ from pathlib import Path
 from datetime import datetime, timedelta
 from dataclasses import dataclass, asdict, fields
 from collections import defaultdict
+import shutil
 
 from utils import logging
 from utils.metrics import AuthorType, CommitStats, FileStats
@@ -20,6 +21,7 @@ from compute_metrics import classify_commits_classified_prs, compute_all_ratios,
 from heuristics import is_commit_adopter
 from utils.data import BasePullRequest, LogCommit, PRCommit, PullRequest, Author
 from pr_merge_types import PullRequestStats, analyze_pr_merges, empty_pr_stats
+
 
 ## Next:
 # Fix 1000 PR limit (check if this is done or not??)
@@ -404,6 +406,14 @@ class RepoAnalyzer:
                     logging.info(f"{k}: {v}")
                 for k, v in summary.percent.items():
                     logging.info(f"{k}: {v}")
+            else:
+                logging.info("this project is not a tool or commit adopter, deleting clones")
+                if "december-1st" in str(self.clone_dir()):
+                    logging.info(f"deleting: {str(self.clone_dir())}")
+                    shutil.rmtree(self.clone_dir())
+                else:
+                    logging.info(f"NOT deleting: {str(self.clone_dir())}")
+
 
 
         # Use context manager for automatic cleanup

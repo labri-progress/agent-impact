@@ -807,4 +807,4 @@ if __name__ == "__main__":
     for f in figs:
         print(f)
     # Generate PDF report
-    generate_visualization_report(figs, output_path)
+    generate_visualization_report(figs, output_path, separate_files=True)

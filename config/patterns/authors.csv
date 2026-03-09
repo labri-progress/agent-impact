@@ -55,3 +55,23 @@ AI [Aa]ssistant,AI,Generic
 seer-by-sentry,AI,Sentry
 agent@abacus.ai,AI,Abacus
 abacus-ai-automation[bot],AI,Abacus
+vibe@mistral.ai,AI,Mistral Vibe
+noreply@letta.com,AI,Letta Code
+factory-droid[bot],AI,Factory Droid
+Claude Opus 4.5,AI,Claude Code
+Claude Opus 4.6,AI,Claude Code
+Claude Haiku 4.5,AI,Claude Code
+Claude Sonnet 4.5,AI,Claude Code
+Codex (gpt-5.2-codex),AI,Codex
+codex@openai.com,AI,Codex
+Claude (glm-4.7),AI,Claude Code
+Claude (GLM-4.7),AI,Claude Code
+Claude (glm-4.6),AI,Claude Code
+Claude (GLM-4.6),AI,Claude Code
+Claude (kimi-for-coding),AI,Claude Code
+Claude (kimi-k2.5),AI,Claude Code
+Claude (MiniMax-M2.1),AI,Claude Code
+kiro@aws.amazon.com,AI,Kiro
+kiro-noreply@amazon.com,AI,Kiro
+kiro-agent@amazon.com,AI,Kiro
+microsoft-amplifier@users.noreply.github.com,AI, Microsoft Amplifier

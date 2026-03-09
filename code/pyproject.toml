@@ -11,7 +11,8 @@ dependencies = [
     "tqdm",
     "upsetplot",
     "adjustText",
-    "emoji"
+    "emoji",
+    "cliffs_delta"
 ]
 
 [build-system]

@@ -356,7 +356,7 @@ if __name__ == "__main__":
          "File level": (df['adoption_ratio'] > 0) & df['tool_use'],
          "Files ignored only": (df['adoption_ratio'] > 0) &  df['ignored_tools']  & ~df['tool_use'],
          "Commits only": df['commit_use'] & ~df['tool_use'] & ~df['ignored_tools'],
-          #"All": df['commit_use'] | df['tool_use'] | df['ignored_tools']
+          # "All": df['commit_use'] | df['tool_use'] | df['ignored_tools']
     }
 
     metrics = list(thresholds.keys())
