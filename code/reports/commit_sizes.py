@@ -52,7 +52,7 @@ def get_include_dirs(base_dir: str, exclude_list: list[str]) -> list[str]:
     return include_dirs
 
 
-def prepare_distribution_data(commits_adopters: pd.DataFrame) -> dict:
+def prepare_distribution_data(commits_adopters: pd.DataFrame, time_periods: list[str] = None) -> dict:
     """
     Prepare data for distribution comparison.
 
@@ -64,6 +64,8 @@ def prepare_distribution_data(commits_adopters: pd.DataFrame) -> dict:
     Args:
         commits_adopters: DataFrame with adopter commits
         commits_non_adopters: DataFrame with non-adopter commits
+        time_periods: Optional list of time periods to filter by (e.g., ['2023', '2024']).
+                     If None, uses all commits.
 
     Returns:
         Dictionary with filtered DataFrames for each category
@@ -72,15 +74,29 @@ def prepare_distribution_data(commits_adopters: pd.DataFrame) -> dict:
 
     # Adopters: separate AI, Bot, and Human commits
     if commits_adopters is not None and not commits_adopters.empty:
-        adopters_ai = commits_adopters[
-            commits_adopters['auth_type'] == 'AI'
-        ].copy()
-        adopters_bot = commits_adopters[
-            commits_adopters['auth_type'] == 'Bot'
-        ].copy()
-        adopters_human = commits_adopters[
-            commits_adopters['auth_type'] == 'Human'
-        ].copy()
+        if time_periods is None:
+            adopters_ai = commits_adopters[
+                commits_adopters['auth_type'] == 'AI'
+            ].copy()
+            adopters_bot = commits_adopters[
+                commits_adopters['auth_type'] == 'Bot'
+            ].copy()
+            adopters_human = commits_adopters[
+                commits_adopters['auth_type'] == 'Human'
+            ].copy()
+        else:
+            adopters_ai = commits_adopters[
+                (commits_adopters['auth_type'] == 'AI') &
+                (commits_adopters['commit_date'].dt.year.isin(time_periods))
+            ].copy()
+            adopters_bot = commits_adopters[
+                (commits_adopters['auth_type'] == 'Bot') &
+                (commits_adopters['commit_date'].dt.year.isin(time_periods))
+            ].copy()
+            adopters_human = commits_adopters[
+                (commits_adopters['auth_type'] == 'Human') &
+                (commits_adopters['commit_date'].dt.year.isin(time_periods))
+            ].copy()
 
         # Calculate total files involved
         file_cols = [col for col in commits_adopters.columns if col.startswith('files_')]
@@ -858,64 +874,64 @@ def plot_commit_type_distribution(
 ) -> plt.Figure:
     """
     Create histograms showing commit type distribution by author type.
-    
+
     Creates 3 side-by-side bar charts (Human, Bot, AI Assisted) showing
     the percentage of commits by conventional commit type.
-    
+
     Args:
         commits_df: DataFrame with 'auth_type' and 'commit_type' columns
         include_none: If True, include 'none' category for unmatched commits
         figsize: Figure size (width, height)
-    
+
     Returns:
         matplotlib Figure object
     """
     sns.set_style("white")
     fig, axes = plt.subplots(1, 3, figsize=figsize)
-    
+
     categories = ['Human', 'Bot', 'AI Assisted']
     type_categories = get_commit_type_categories()
     commit_types = type_categories['all'] if include_none else type_categories['types']
-    
+
     # Map 'none' category to empty string in the DataFrame
     commits_df_copy = commits_df.copy()
     commits_df_copy['commit_type'] = commits_df_copy['commit_type'].fillna('').replace('', 'none')
     commits_df_copy.loc[commits_df_copy['commit_type'].isnull(), 'commit_type'] = 'none'
-    
+
     # Color scheme for commit types
     colors = plt.cm.Set3(np.linspace(0, 1, len(commit_types)))
     color_map = {ct: colors[i] for i, ct in enumerate(commit_types)}
-    
+
     for ax, category in zip(axes, categories):
         # Filter by auth_type
         auth_type_map = {'Human': 'Human', 'Bot': 'Bot', 'AI Assisted': 'AI'}
         filtered_df = commits_df_copy[commits_df_copy['auth_type'] == auth_type_map[category]]
-        
+
         if filtered_df.empty:
-            ax.text(0.5, 0.5, f'No data for {category}', 
+            ax.text(0.5, 0.5, f'No data for {category}',
                    ha='center', va='center', transform=ax.transAxes)
             continue
-        
+
         # Count commits by type
         type_counts = filtered_df['commit_type'].value_counts().reindex(
             commit_types, fill_value=0
         )
-        
+
         # Convert to percentages
         type_pct = (type_counts / type_counts.sum() * 100).values
-        
+
         # Create bar chart
         bar_colors = [color_map[ct] for ct in commit_types]
-        bars = ax.bar(range(len(commit_types)), type_pct, color=bar_colors, 
+        bars = ax.bar(range(len(commit_types)), type_pct, color=bar_colors,
                      edgecolor='black', linewidth=0.8, alpha=0.85)
-        
+
         # Add percentage labels on bars
         for bar, pct in zip(bars, type_pct):
             height = bar.get_height()
             if height > 0:
                 ax.text(bar.get_x() + bar.get_width()/2., height + 1,
                        f'{pct:.1f}%', ha='center', va='bottom', fontsize=9, fontweight='bold')
-        
+
         # Styling
         ax.set_xticks(range(len(commit_types)))
         ax.set_xticklabels(commit_types, rotation=45, ha='right', fontsize=10)
@@ -923,12 +939,12 @@ def plot_commit_type_distribution(
         ax.set_title(f'{category}\n(n={len(filtered_df)})', fontsize=12, fontweight='bold')
         ax.set_ylim(0, max(type_pct) * 1.15)
         ax.grid(axis='y', alpha=0.3, linestyle='--')
-    
+
     title = 'Commit Type Distribution by Author Type'
     if not include_none:
         title += ' (Excluding Unmatched)'
     fig.suptitle(title, fontsize=14, fontweight='bold', y=1.02)
-    
+
     plt.tight_layout()
     return fig
 
@@ -980,13 +996,13 @@ def compute_commit_statistics(files_df: pd.DataFrame, main_df: pd.DataFrame) -> 
     merge_cols = ['commit_sha', 'auth_type']
     if 'message' in main_df.columns:
         merge_cols.append('message')
-    
+
     commit_stats = commit_stats.merge(
         main_df[merge_cols],
         on='commit_sha',
         how='left'
     )
-    
+
     # Extract commit type from message
     if 'message' in commit_stats.columns:
         commit_stats['commit_type'] = commit_stats['message'].apply(extract_commit_type)
@@ -1025,24 +1041,24 @@ def generate_visualizations(args, commits_adopters):
         diff_results = compute_bin_percentage_differences(dist_data)
         fig_diff = plot_bin_percentage_differences(diff_results)
         figures.append(fig_diff)
-    
+
     # Commit type distributions
     if commits_adopters is not None and not commits_adopters.empty:
         if 'commit_type' in commits_adopters.columns:
             print("="*80)
             print("Generating commit type distributions...")
             print("="*80 + "\n")
-            
+
             # With 'none' category
             fig_commit_type_with_none = plot_commit_type_distribution(
-                commits_adopters, 
+                commits_adopters,
                 include_none=True
             )
             figures.append(fig_commit_type_with_none)
-            
+
             # Without 'none' category
             fig_commit_type_without_none = plot_commit_type_distribution(
-                commits_adopters, 
+                commits_adopters,
                 include_none=False
             )
             figures.append(fig_commit_type_without_none)
@@ -1069,10 +1085,10 @@ def generate_visualizations(args, commits_adopters):
         for i, bin_label in enumerate(data['bin_labels']):
             print(f"{bin_label:<15} {data['human_pct'][i]:>10.2f} {data['ai_pct'][i]:>10.2f} "
                   f"{data['absolute_diff'][i]:>10.2f} {data['relative_diff'][i]:>12.2f}")
-            
+
     # Run statistical tests
     run_statistical_tests(dist_data)
-            
+
 
 def run_statistical_tests(dist_data):
 
@@ -1106,9 +1122,13 @@ def run_statistical_tests(dist_data):
 
         # Cliffs delta effect size
         delta, interpretation = cliffs_delta(ai_assisted, human)
-        print(f"Cliffs delta: delta={delta:.3f} {interpretation}")
-        # ef = pg.compute_effsize(ai_assisted, human, eftype='cohen')
-        # print(f"Cohen's d: {ef}\n")
+        print(f"Cliffs delta: delta={delta:.3f} {interpretation}\n")
+        logai = np.log1p(ai_assisted)
+        loghuman=np.log1p(human)
+        delta, interpretation = cliffs_delta(logai, loghuman)
+        print(f"Cliffs delta on logged: delta={delta:.3f} {interpretation}\n")
+
+
 
 
 def main():
