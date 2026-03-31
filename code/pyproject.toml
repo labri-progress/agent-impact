@@ -12,7 +12,9 @@ dependencies = [
     "upsetplot",
     "adjustText",
     "emoji",
-    "cliffs_delta"
+    "cliffs_delta",
+    "statsmodels",
+    "scikit-learn"
 ]
 
 [build-system]

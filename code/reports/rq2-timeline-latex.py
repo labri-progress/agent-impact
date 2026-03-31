@@ -1,25 +1,41 @@
+import re
+from pathlib import Path
+from typing import Dict, List, Literal, Tuple
+
+import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 import seaborn as sns
-import numpy as np
-import matplotlib.pyplot as plt
 from matplotlib.figure import Figure
-from typing import Literal, Tuple, Dict, List
-from pathlib import Path
 from reports.common import default_args, load_data_basic, load_from_report
-import re
 
 try:
     import upsetplot
 except ImportError:
-    print("Warning: 'upsetplot' library not found. To generate the co-adoption plot, please install it with 'pip install upsetplot'")
+    print(
+        "Warning: 'upsetplot' library not found. To generate the co-adoption plot, please install it with 'pip install upsetplot'"
+    )
     upsetplot = None
 
 
 def number_to_word(n: int) -> str:
     """Convert number to word for LaTeX command names."""
-    words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
+    words = [
+        "zero",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+    ]
     digits = [words[int(d)] for d in str(n)]
     return "".join(digits)
+
 
 def sanitize_latex_command(name: str) -> str:
     """Sanitize a string to be a valid LaTeX command name.
@@ -29,7 +45,7 @@ def sanitize_latex_command(name: str) -> str:
     - Ensure it starts with a letter
     """
     # Replace spaces and underscores with nothing (we'll use camelCase)
-    name = name.replace('_', ' ').replace('-', ' ')
+    name = name.replace("_", " ").replace("-", " ")
 
     # Split into words and capitalize appropriately for camelCase
     words = name.split()
@@ -37,68 +53,87 @@ def sanitize_latex_command(name: str) -> str:
         return "invalidName"
 
     # First word lowercase, rest title case
-    camel = words[0].lower() + ''.join(w.capitalize() for w in words[1:])
+    camel = words[0].lower() + "".join(w.capitalize() for w in words[1:])
 
     # Remove any non-alphanumeric characters
-    camel = re.sub(r'[^a-zA-Z]', '', camel)
+    camel = re.sub(r"[^a-zA-Z]", "", camel)
 
     # Ensure it starts with a letter
     if not camel or not camel[0].isalpha():
-        camel = 'fig' + camel
+        camel = "fig" + camel
 
     return camel
 
 
 def load_top_organizations() -> set:
     """Loads the top organizations from 'config/patterns/top-orgs.csv'."""
-    top_orgs_path = '../config/patterns/top-orgs.csv'
+    top_orgs_path = "../config/patterns/top-orgs.csv"
     file_path = Path(top_orgs_path).resolve()
 
     try:
-        with open(file_path, 'r') as f:
+        with open(file_path, "r") as f:
             return set(line.strip() for line in f if line.strip())
     except FileNotFoundError:
-        print(f"Warning: Top organizations file '{file_path}' not found. Proceeding without it.")
+        print(
+            f"Warning: Top organizations file '{file_path}' not found. Proceeding without it."
+        )
         return set()
 
 
-def plot_overall_adoption(df: pd.DataFrame, min_date: pd.Timestamp) -> Tuple[Figure, Dict[str, any]]:
+def plot_overall_adoption(
+    df: pd.DataFrame, min_date: pd.Timestamp
+) -> Tuple[Figure, Dict[str, any]]:
     """Plots the cumulative adoption of any tool across all projects.
 
     Returns:
         (Figure, dict): Figure object and counts dictionary
     """
-    earliest_adoptions = df.loc[df.groupby('project_id')['adoption'].idxmin()]
-    earliest_adoptions = earliest_adoptions.sort_values('adoption').reset_index()
-    earliest_adoptions['cumulative_projects'] = range(1, len(earliest_adoptions) + 1)
+    earliest_adoptions = df.loc[df.groupby("project_id")["adoption"].idxmin()]
+    earliest_adoptions = earliest_adoptions.sort_values("adoption").reset_index()
+    earliest_adoptions["cumulative_projects"] = range(1, len(earliest_adoptions) + 1)
 
     counts = {
-        'totalAdoptingProjects': len(earliest_adoptions),
-        'firstAdoptionDate': '',
-        'lastAdoptionDate': '',
-        'adoptionTimeSpanDays': 0
+        "totalAdoptingProjects": len(earliest_adoptions),
+        "firstAdoptionDate": "",
+        "lastAdoptionDate": "",
+        "adoptionTimeSpanDays": 0,
     }
 
     if not earliest_adoptions.empty:
-        last_adoption_date = df['adoption'].max()
-        first_adoption_date = df['adoption'].min()
-        counts['firstAdoptionDate'] = first_adoption_date.strftime('%Y-%m-%d')
-        counts['lastAdoptionDate'] = last_adoption_date.strftime('%Y-%m-%d')
-        counts['adoptionTimeSpanDays'] = (last_adoption_date - first_adoption_date).days
+        last_adoption_date = df["adoption"].max()
+        first_adoption_date = df["adoption"].min()
+        counts["firstAdoptionDate"] = first_adoption_date.strftime("%Y-%m-%d")
+        counts["lastAdoptionDate"] = last_adoption_date.strftime("%Y-%m-%d")
+        counts["adoptionTimeSpanDays"] = (last_adoption_date - first_adoption_date).days
 
-        zero_point = pd.DataFrame([{'adoption': min_date, 'cumulative_projects': 0}])
-        end_point = pd.DataFrame([{'adoption': last_adoption_date, 'cumulative_projects': earliest_adoptions['cumulative_projects'].iloc[-1]}])
-        plot_data = pd.concat([zero_point, earliest_adoptions, end_point], ignore_index=True)
+        zero_point = pd.DataFrame([{"adoption": min_date, "cumulative_projects": 0}])
+        end_point = pd.DataFrame(
+            [
+                {
+                    "adoption": last_adoption_date,
+                    "cumulative_projects": earliest_adoptions[
+                        "cumulative_projects"
+                    ].iloc[-1],
+                }
+            ]
+        )
+        plot_data = pd.concat(
+            [zero_point, earliest_adoptions, end_point], ignore_index=True
+        )
     else:
-        plot_data = pd.DataFrame([{'adoption': min_date, 'cumulative_projects': 0}])
+        plot_data = pd.DataFrame([{"adoption": min_date, "cumulative_projects": 0}])
 
     fig, ax = plt.subplots(figsize=(12, 7))
-    ax.plot(plot_data['adoption'], plot_data['cumulative_projects'], drawstyle='steps-post')
-    ax.fill_between(plot_data['adoption'], plot_data['cumulative_projects'], step='post', alpha=0.3)
-    ax.set_xlabel('Date', fontsize=12)
-    ax.set_ylabel('Cumulative Number of Adopting Projects', fontsize=12)
+    ax.plot(
+        plot_data["adoption"], plot_data["cumulative_projects"], drawstyle="steps-post"
+    )
+    ax.fill_between(
+        plot_data["adoption"], plot_data["cumulative_projects"], step="post", alpha=0.3
+    )
+    ax.set_xlabel("Date", fontsize=12)
+    ax.set_ylabel("Cumulative Number of Adopting Projects", fontsize=12)
     if not df.empty:
-        ax.set_xlim(min_date, df['adoption'].max())
+        ax.set_xlim(min_date, df["adoption"].max())
     plt.tight_layout()
 
     return fig, counts
@@ -113,13 +148,21 @@ def build_cumulative(df_subset: pd.DataFrame, group_col: str, min_date: pd.Times
     cumulative_data = {}
 
     for item in df_subset[group_col].unique():
-        item_df = df_subset[df_subset[group_col] == item].sort_values("adoption").reset_index(drop=True)
+        item_df = (
+            df_subset[df_subset[group_col] == item]
+            .sort_values("adoption")
+            .reset_index(drop=True)
+        )
         item_df["cumulative_count"] = range(1, len(item_df) + 1)
         final_count = len(item_df)
-        anchored = pd.DataFrame({
-            "adoption": [min_date] + item_df["adoption"].tolist() + [last_date],
-            "cumulative_count": [0] + item_df["cumulative_count"].tolist() + [final_count],
-        })
+        anchored = pd.DataFrame(
+            {
+                "adoption": [min_date] + item_df["adoption"].tolist() + [last_date],
+                "cumulative_count": [0]
+                + item_df["cumulative_count"].tolist()
+                + [final_count],
+            }
+        )
         cumulative_data[item] = anchored
 
     return cumulative_data, last_date
@@ -176,7 +219,9 @@ def plot_adoption_panel(
     elif plot_type == "ridgeline":
         overlap = 0.7
         y_ticks, y_labels = [], []
-        max_adoptions = max(data["cumulative_count"].iloc[-1] for data in cumulative_data.values())
+        max_adoptions = max(
+            data["cumulative_count"].iloc[-1] for data in cumulative_data.values()
+        )
 
         for i, item in enumerate(reversed(sorted_items)):
             plot_data = cumulative_data[item]
@@ -186,7 +231,13 @@ def plot_adoption_panel(
             pretty_item = item.replace("_", " ").title()
 
             ax.plot(plot_data["adoption"], y + vertical_offset, color=color, lw=1.5)
-            ax.fill_between(plot_data["adoption"], vertical_offset, y + vertical_offset, alpha=0.5, color=color)
+            ax.fill_between(
+                plot_data["adoption"],
+                vertical_offset,
+                y + vertical_offset,
+                alpha=0.5,
+                color=color,
+            )
 
             final_count = plot_data["cumulative_count"].iloc[-1]
             ax.text(
@@ -250,33 +301,45 @@ def plot_adoption_split(
     others_left = sorted_items[top_x:]
     others_right = sorted_items[top_y:]
 
+    if show_others:
+        displayedItems = len(sorted_items)
+    else:
+        displayedItems = top_x + top_y
+
     # Build counts dictionary
     counts = {
-        f'total{label}Adoptions': len(df),
-        f'unique{label}s': len(sorted_items),
+        f"total{label}Adoptions": len(df),
+        f"unique{label}s": len(sorted_items),
+        f"displayed{label}s": displayedItems,
     }
 
     # Top tier items
     if sorted_items:
-        counts[f'top{label}Name'] = sorted_items[0]
-        counts[f'top{label}Count'] = int(counts_series.iloc[0])
+        counts[f"top{label}Name"] = sorted_items[0]
+        counts[f"top{label}Count"] = int(counts_series.iloc[0])
 
     # Individual top tier counts
     for item in top_x_items + next_items:
         safe_name = sanitize_latex_command(item)
-        counts[f'{safe_name}Count'] = int(counts_series[item])
+        counts[f"{safe_name}Count"] = int(counts_series[item])
 
     # Others count
     if show_others and others_right:
-        counts[f'other{label}sCount'] = sum(counts_series[item] for item in others_right)
+        counts[f"other{label}sCount"] = sum(
+            counts_series[item] for item in others_right
+        )
 
     # ===== Build Subsets =====
     df_topx = df[df[group_col].isin(top_x_items)]
     df_next = df[df[group_col].isin(next_items)]
 
     if show_others:
-        df_others_left = df[df[group_col].isin(others_left)].assign(**{group_col: "Other"})
-        df_others_right = df[df[group_col].isin(others_right)].assign(**{group_col: "Other"})
+        df_others_left = df[df[group_col].isin(others_left)].assign(
+            **{group_col: "Other"}
+        )
+        df_others_right = df[df[group_col].isin(others_right)].assign(
+            **{group_col: "Other"}
+        )
         df_topx_with_other = pd.concat([df_topx, df_others_left])
         df_next_with_other = pd.concat([df_next, df_others_right])
     else:
@@ -284,8 +347,12 @@ def plot_adoption_split(
         df_next_with_other = df_next
 
     # ===== Build cumulative data =====
-    data_left, last_date_left = build_cumulative(df_topx_with_other, group_col, min_date)
-    data_right, last_date_right = build_cumulative(df_next_with_other, group_col, min_date)
+    data_left, last_date_left = build_cumulative(
+        df_topx_with_other, group_col, min_date
+    )
+    data_right, last_date_right = build_cumulative(
+        df_next_with_other, group_col, min_date
+    )
     last_date = max(last_date_left, last_date_right)
 
     # ===== Color map =====
@@ -314,7 +381,7 @@ def plot_adoption_split(
         label,
         min_date,
         last_date,
-        f"Ranks {top_x+1}–{top_y}" + (" + Others" if show_others else ""),
+        f"Ranks {top_x + 1}–{top_y}" + (" + Others" if show_others else ""),
         color_map,
     )
 
@@ -322,14 +389,42 @@ def plot_adoption_split(
     return fig, counts
 
 
-def plot_stacked_adoption_by_tool(df: pd.DataFrame, min_date: pd.Timestamp, top_n: int = 10, plot_type: str = "stacked") -> Tuple[Figure, Dict[str, any]]:
+def plot_stacked_adoption_by_tool(
+    df: pd.DataFrame,
+    min_date: pd.Timestamp,
+    top_n: int = 10,
+    plot_type: str = "stacked",
+) -> Tuple[Figure, Dict[str, any]]:
     """Plots adoption for tools with extracted counts."""
-    return plot_adoption_split(df, group_col='tool', label='Tool', min_date=min_date, top_x=6, top_y=20, plot_type=plot_type)
+    return plot_adoption_split(
+        df,
+        group_col="tool",
+        label="Tool",
+        min_date=min_date,
+        top_x=6,
+        top_y=20,
+        plot_type=plot_type,
+    )
 
 
-def plot_stacked_adoption_by_organization(df: pd.DataFrame, min_date: pd.Timestamp, top_n: int = 10, plot_type: str = "stacked") -> Tuple[Figure, Dict[str, any]]:
+def plot_stacked_adoption_by_organization(
+    df: pd.DataFrame,
+    min_date: pd.Timestamp,
+    top_n: int = 10,
+    plot_type: str = "stacked",
+) -> Tuple[Figure, Dict[str, any]]:
     """Plots adoption for organizations with extracted counts."""
-    return plot_adoption_split(df, group_col='org', label='Organization', min_date=min_date, top_x=10, top_y=25, plot_type=plot_type, show_others=False)
+    return plot_adoption_split(
+        df,
+        group_col="org",
+        label="Organization",
+        min_date=min_date,
+        top_x=10,
+        top_y=25,
+        plot_type=plot_type,
+        show_others=False,
+    )
+
 
 def plot_coadoption_upset(
     df: pd.DataFrame,
@@ -340,22 +435,26 @@ def plot_coadoption_upset(
     """Plots an upset plot of tool co-adoption with extracted counts."""
 
     counts = {
-        'minSubsetSize': min_subset_size,
-        'minFrequency': min_freq,
+        "minSubsetSize": min_subset_size,
+        "minFrequency": min_freq,
     }
 
     if upsetplot is None:
         fig, ax = plt.subplots()
         ax.text(
-            0.5, 0.5,
+            0.5,
+            0.5,
             "upsetplot library not installed.\\nRun 'pip install upsetplot'",
-            ha="center", va="center", fontsize=12, color="red"
+            ha="center",
+            va="center",
+            fontsize=12,
+            color="red",
         )
         return fig, counts
 
     # Get all unique projects before filtering
     all_projects = df["project_id"].unique()
-    counts['totalProjects'] = len(all_projects)
+    counts["totalProjects"] = len(all_projects)
 
     # Calculate how many tools each project uses (before any filtering)
     tools_per_project = df.groupby("project_id")["tool"].nunique()
@@ -363,21 +462,23 @@ def plot_coadoption_upset(
     # Store distribution of tool counts across all projects
     tool_count_distribution = tools_per_project.value_counts().sort_index()
     for num_tools, project_count in tool_count_distribution.items():
-        counts[f'projectsUsing{num_tools}Tools'] = int(project_count)
+        counts[f"projectsUsing{num_tools}Tools"] = int(project_count)
 
     # Summary stats for tool usage
-    counts['meanToolsPerProject'] = float(tools_per_project.mean())
-    counts['medianToolsPerProject'] = float(tools_per_project.median())
-    counts['maxToolsPerProject'] = int(tools_per_project.max())
-    counts['minToolsPerProject'] = int(tools_per_project.min())
+    counts["meanToolsPerProject"] = float(tools_per_project.mean())
+    counts["medianToolsPerProject"] = float(tools_per_project.median())
+    counts["maxToolsPerProject"] = int(tools_per_project.max())
+    counts["minToolsPerProject"] = int(tools_per_project.min())
 
     # Filter to keep only tools above frequency threshold
     df = df[df["tool"].map(df["tool"].value_counts()) > min_freq]
 
     # Track how many projects were kept after filtering
     filtered_projects = df["project_id"].unique()
-    counts['projectsAfterFiltering'] = len(filtered_projects)
-    counts['projectsFilteredOut'] = counts['totalProjects'] - counts['projectsAfterFiltering']
+    counts["projectsAfterFiltering"] = len(filtered_projects)
+    counts["projectsFilteredOut"] = (
+        counts["totalProjects"] - counts["projectsAfterFiltering"]
+    )
 
     # Map each tool to the list of project IDs
     tool_to_projects = {
@@ -385,46 +486,60 @@ def plot_coadoption_upset(
         for tool in df["tool"].unique()
     }
 
-    counts['toolsAnalyzed'] = len(tool_to_projects)
+    counts["toolsAnalyzed"] = len(tool_to_projects)
 
     # Build upset data
     upset_data = upsetplot.from_contents(tool_to_projects)
 
     # Count how many projects are in each intersection (group by the multi-index)
-    intersection_sizes = upset_data.groupby(level=list(range(len(tool_to_projects)))).size()
+    intersection_sizes = upset_data.groupby(
+        level=list(range(len(tool_to_projects)))
+    ).size()
     intersection_sizes = intersection_sizes.sort_values(ascending=False)
 
-    counts['totalIntersections'] = len(intersection_sizes)
+    counts["totalIntersections"] = len(intersection_sizes)
 
     # Filter intersections that meet the minimum subset size
-    significant_intersections = intersection_sizes[intersection_sizes >= min_subset_size].sort_values(ascending=False)
-    filtered_out_intersections = intersection_sizes[intersection_sizes < min_subset_size]
+    significant_intersections = intersection_sizes[
+        intersection_sizes >= min_subset_size
+    ].sort_values(ascending=False)
+    filtered_out_intersections = intersection_sizes[
+        intersection_sizes < min_subset_size
+    ]
 
     # Track projects in filtered vs shown intersections
-    counts['projectsInShownIntersections'] = int(significant_intersections.sum())
-    counts['projectsInFilteredIntersections'] = int(filtered_out_intersections.sum())
+    counts["projectsInShownIntersections"] = int(significant_intersections.sum())
+    counts["projectsInFilteredIntersections"] = int(filtered_out_intersections.sum())
 
     # Debug output
     print(f"Total intersections: {len(intersection_sizes)}")
     print(f"Min subset size: {min_subset_size}")
-    print(f"Intersection sizes range: {intersection_sizes.min()} to {intersection_sizes.max()}")
+    print(
+        f"Intersection sizes range: {intersection_sizes.min()} to {intersection_sizes.max()}"
+    )
     print(f"Significant intersections: {len(significant_intersections)}")
     print(f"Projects in shown intersections: {counts['projectsInShownIntersections']}")
-    print(f"Projects in filtered intersections: {counts['projectsInFilteredIntersections']}")
+    print(
+        f"Projects in filtered intersections: {counts['projectsInFilteredIntersections']}"
+    )
     print(f"First few significant intersections:\n{significant_intersections.head()}")
 
-    counts['projectsWithMultipleTools'] = len(significant_intersections)
+    counts["projectsWithMultipleTools"] = len(significant_intersections)
 
     if len(intersection_sizes) > 0:
         largest_idx = intersection_sizes.idxmax()
-        counts['largestIntersectionSize'] = int(intersection_sizes.max())
+        counts["largestIntersectionSize"] = int(intersection_sizes.max())
         # Get tool names from the multi-index
         if isinstance(largest_idx, tuple):
             tool_list = list(tool_to_projects.keys())
-            tools_in_intersection = [tool_list[i] for i, val in enumerate(largest_idx) if val]
-            counts['largestIntersectionTools'] = ', '.join(str(t) for t in tools_in_intersection)
+            tools_in_intersection = [
+                tool_list[i] for i, val in enumerate(largest_idx) if val
+            ]
+            counts["largestIntersectionTools"] = ", ".join(
+                str(t) for t in tools_in_intersection
+            )
         else:
-            counts['largestIntersectionTools'] = 'N/A'
+            counts["largestIntersectionTools"] = "N/A"
 
     # Save individual intersection data using sanitized tool names
     for intersection_idx, size in significant_intersections.items():
@@ -439,22 +554,22 @@ def plot_coadoption_upset(
             continue
 
         # Create sanitized command name from all tool names
-        safe_name = sanitize_latex_command('_'.join(tools))
+        safe_name = sanitize_latex_command("_".join(tools))
 
         # Create the LaTeX formatted output: tool1 \cap tool2 (count)
-        latex_tools = ' $\\cap$ '.join(tools)
+        latex_tools = " $\\cap$ ".join(tools)
         latex_output = f"{latex_tools} ({int(size)})"
         print(latex_output)
 
         # Store with sanitized name as key
-        counts[f'intersection{safe_name}'] = latex_output
-        counts[f'intersection{safe_name}Size'] = int(size)
-        counts[f'intersection{safe_name}ToolCount'] = len(tools)
+        counts[f"intersection{safe_name}"] = latex_output
+        counts[f"intersection{safe_name}Size"] = int(size)
+        counts[f"intersection{safe_name}ToolCount"] = len(tools)
 
     # Summary statistics for shown intersections
     if len(significant_intersections) > 0:
-        counts['meanIntersectionSize'] = int(significant_intersections.mean())
-        counts['medianIntersectionSize'] = int(significant_intersections.median())
+        counts["meanIntersectionSize"] = int(significant_intersections.mean())
+        counts["medianIntersectionSize"] = int(significant_intersections.median())
 
         # Count by number of tools in intersection (only for shown intersections)
         intersection_tool_counts = {}
@@ -463,10 +578,12 @@ def plot_coadoption_upset(
                 num_tools = sum(intersection_idx)
             else:
                 num_tools = 1
-            intersection_tool_counts[num_tools] = intersection_tool_counts.get(num_tools, 0) + 1
+            intersection_tool_counts[num_tools] = (
+                intersection_tool_counts.get(num_tools, 0) + 1
+            )
 
         for num_tools, count in sorted(intersection_tool_counts.items()):
-            counts[f'shownIntersections{num_tools}Tools'] = count
+            counts[f"shownIntersections{num_tools}Tools"] = count
 
     # Create figure
     figsize = (15, 8) if orientation == "horizontal" else (8, 15)
@@ -487,7 +604,7 @@ def plot_coadoption_upset(
 
 def save_figure_to_pdf(fig: Figure, filepath: Path):
     """Save a matplotlib figure to PDF."""
-    fig.savefig(filepath, format='pdf', bbox_inches='tight')
+    fig.savefig(filepath, format="pdf", bbox_inches="tight")
     plt.close(fig)
 
 
@@ -506,28 +623,44 @@ def generate_latex_commands(all_counts: Dict[str, Dict[str, any]], output_path: 
 
             # Format the value appropriately
             if isinstance(value, (int, np.integer)):
-                formatted_value = f"{value:,}".replace(",", "\\,")  # LaTeX thin space for thousands
+                formatted_value = f"{value:,}".replace(
+                    ",", "\\,"
+                )  # LaTeX thin space for thousands
             elif isinstance(value, str):
                 # Check if string already contains LaTeX math mode ($ symbols)
-                if '$' in value:
+                if "$" in value:
                     # Don't escape $ signs that are part of math mode
-                    formatted_value = value.replace('_', '\\_').replace('&', '\\&').replace('%', '\\%')
-                    formatted_value = formatted_value.replace('#', '\\#')
+                    formatted_value = (
+                        value.replace("_", "\\_")
+                        .replace("&", "\\&")
+                        .replace("%", "\\%")
+                    )
+                    formatted_value = formatted_value.replace("#", "\\#")
                 else:
                     # Escape special LaTeX characters including $
-                    formatted_value = value.replace('_', '\\_').replace('&', '\\&').replace('%', '\\%')
-                    formatted_value = formatted_value.replace('#', '\\#').replace('$', '\\$')
+                    formatted_value = (
+                        value.replace("_", "\\_")
+                        .replace("&", "\\&")
+                        .replace("%", "\\%")
+                    )
+                    formatted_value = formatted_value.replace("#", "\\#").replace(
+                        "$", "\\$"
+                    )
             else:
                 formatted_value = str(value)
 
             commands.append(f"\\newcommand{{\\{cmd_name}}}{{{formatted_value}}}")
         commands.append("")  # Blank line between figures
 
-    output_path.write_text('\n'.join(commands))
+    output_path.write_text("\n".join(commands))
     print(f"Generated LaTeX commands: {output_path}")
 
 
-def generate_latex_document(figure_metadata: List[Dict], output_path: Path, counts_file: str = "figure_counts.tex"):
+def generate_latex_document(
+    figure_metadata: List[Dict],
+    output_path: Path,
+    counts_file: str = "figure_counts.tex",
+):
     """Generate main LaTeX document that includes all figures."""
 
     lines = []
@@ -549,11 +682,11 @@ def generate_latex_document(figure_metadata: List[Dict], output_path: Path, coun
     for meta in figure_metadata:
         lines.append("\\begin{figure}[H]")
         lines.append("    \\centering")
-        width = meta.get('width', '0.9\\textwidth')
+        width = meta.get("width", "0.9\\textwidth")
         lines.append(f"    \\includegraphics[width={width}]{{{meta['filename']}}}")
 
         # Generate caption with embedded counts if available
-        caption = meta.get('caption', meta['title'])
+        caption = meta.get("caption", meta["title"])
         lines.append(f"    \\caption{{{caption}}}")
         lines.append(f"    \\label{{{meta['label']}}}")
         lines.append("\\end{figure}")
@@ -561,38 +694,52 @@ def generate_latex_document(figure_metadata: List[Dict], output_path: Path, coun
 
     lines.append("\\end{document}")
 
-    output_path.write_text('\n'.join(lines))
+    output_path.write_text("\n".join(lines))
     print(f"Generated LaTeX document: {output_path}")
 
 
 def load_file_new(args):
-    report = load_from_report(args, ['commit_use', 'tool_use', 'ignored_tools', 'since_adoption_commits', 'adoption_ratio'])
+    report = load_from_report(
+        args,
+        [
+            "commit_use",
+            "tool_use",
+            "ignored_tools",
+            "since_adoption_commits",
+            "adoption_ratio",
+        ],
+    )
     dataframes = load_data_basic(args.input, "adoption_dates.csv")
     df = pd.concat(dataframes, ignore_index=True)
-    df['adoption'] = pd.to_datetime(df['adoption'], format="mixed")
+    df["adoption"] = pd.to_datetime(df["adoption"], format="mixed")
     now = pd.Timestamp.utcnow()
-    df = df[(df['adoption'] >= args.min_date) & (df['adoption'] < now)].copy()
+    df = df[(df["adoption"] >= args.min_date) & (df["adoption"] < now)].copy()
 
-    df = pd.merge(df, report, on='project', how='inner')
+    df = pd.merge(df, report, on="project", how="inner")
     top_orgs = load_top_organizations()
     top_orgs = {x.lower() for x in top_orgs}
 
     orgs_to_groups = pd.read_csv("../data/org_repo_counts.csv")
-    orgs_to_groups = orgs_to_groups.applymap(lambda x: x.lower() if isinstance(x, str) else x)
+    orgs_to_groups = orgs_to_groups.applymap(
+        lambda x: x.lower() if isinstance(x, str) else x
+    )
 
-    orgs_with_groups = orgs_to_groups[orgs_to_groups['group'].notna()]
-    group_dict = dict(zip(orgs_with_groups['organization'], orgs_with_groups['group']))
+    orgs_with_groups = orgs_to_groups[orgs_to_groups["group"].notna()]
+    group_dict = dict(zip(orgs_with_groups["organization"], orgs_with_groups["group"]))
 
-    def get_org(github_url): return github_url.split("/")[3].lower()
+    def get_org(github_url):
+        return github_url.split("/")[3].lower()
+
     def org_or_group(github_url):
         org = get_org(github_url)
-        if org in group_dict: return group_dict[org]
+        if org in group_dict:
+            return group_dict[org]
         return org
 
-    df['org'] = df['github_url'].apply(lambda url: org_or_group(url))
-    df['top_org'] = df['github_url'].apply(lambda url: get_org(url) in top_orgs)
-    df['project_id'] = df['project']
-    df['adoption'] = pd.to_datetime(df['adoption'], format="mixed")
+    df["org"] = df["github_url"].apply(lambda url: org_or_group(url))
+    df["top_org"] = df["github_url"].apply(lambda url: get_org(url) in top_orgs)
+    df["project_id"] = df["project"]
+    df["adoption"] = pd.to_datetime(df["adoption"], format="mixed")
     df.to_csv(args.time_file)
     return df
 
@@ -600,51 +747,76 @@ def load_file_new(args):
 def main():
     """Main function to generate individual PDF figures and LaTeX document."""
     parser = default_args("Make timeline figures and LaTeX report")
-    parser.add_argument("--output-dir", type=str, default="figures", help="Output directory for figures and LaTeX.")
-    parser.add_argument("--min-date", type=str, default="2025-01-01", help="Start date for analysis (YYYY-MM-DD).")
-    parser.add_argument("--min-upset-size", type=int, default=30, help="Minimum intersection size for upset plot.")
-    parser.add_argument("--read-file", action='store_true', default=False)
+    parser.add_argument(
+        "--output-dir",
+        type=str,
+        default="figures",
+        help="Output directory for figures and LaTeX.",
+    )
+    parser.add_argument(
+        "--min-date",
+        type=str,
+        default="2025-01-01",
+        help="Start date for analysis (YYYY-MM-DD).",
+    )
+    parser.add_argument(
+        "--min-upset-size",
+        type=int,
+        default=30,
+        help="Minimum intersection size for upset plot.",
+    )
+    parser.add_argument("--read-file", action="store_true", default=False)
     parser.add_argument("--time-file", type=str, default="timeline_info.csv")
-    parser.add_argument("--latex-only", action='store_true', help="Only regenerate LaTeX files without replotting")
+    parser.add_argument(
+        "--latex-only",
+        action="store_true",
+        help="Only regenerate LaTeX files without replotting",
+    )
 
     args = parser.parse_args()
-    min_date = pd.to_datetime(args.min_date).tz_localize('UTC')
+    min_date = pd.to_datetime(args.min_date).tz_localize("UTC")
     input_path = Path(args.input)
     output_dir = input_path / args.output_dir
     output_dir.mkdir(exist_ok=True)
 
     if args.read_file or args.latex_only:
         df = pd.read_csv(args.time_file)
-        df['adoption'] = pd.to_datetime(df['adoption'], format="mixed")
+        df["adoption"] = pd.to_datetime(df["adoption"], format="mixed")
     else:
         df = load_file_new(args)
 
     # Define all figures with metadata
     figure_specs = [
         {
-            'name': 'overall_adoption',
-            'title': 'Overall Tool Adoption Curve',
-            'caption': 'Cumulative adoption of any tool across all \\totalAdoptingProjects\\ projects from \\firstAdoptionDate\\ to \\lastAdoptionDate.',
-            'generator': lambda: plot_overall_adoption(df, min_date),
+            "name": "overall_adoption",
+            "title": "Overall Tool Adoption Curve",
+            "caption": "Cumulative adoption of any tool across all \\totalAdoptingProjects\\ projects from \\firstAdoptionDate\\ to \\lastAdoptionDate.",
+            "generator": lambda: plot_overall_adoption(df, min_date),
         },
         {
-            'name': 'tool_adoption',
-            'title': 'Tool Adoption by Category',
-            'caption': 'Ridgeline plot showing adoption patterns for the top \\uniqueTools\\ tools, with \\topToolName\\ being the most adopted (\\topToolCount\\ projects).',
-            'generator': lambda: plot_stacked_adoption_by_tool(df, min_date, plot_type='ridgeline'),
+            "name": "tool_adoption",
+            "title": "Tool Adoption by Category",
+            "caption": "Ridgeline plot showing adoption patterns for the \\displayedTools\\ tools, with \\topToolName\\ being the most adopted (\\topToolCount\\ projects).",
+            "generator": lambda: plot_stacked_adoption_by_tool(
+                df, min_date, plot_type="ridgeline"
+            ),
         },
         {
-            'name': 'organization_adoption',
-            'title': 'Organization Adoption Patterns',
-            'caption': 'Adoption patterns across \\uniqueOrganizations\\ organizations, with \\topOrganizationName\\ leading at \\topOrganizationCount\\ adoptions.',
-            'generator': lambda: plot_stacked_adoption_by_organization(df, min_date, plot_type='ridgeline'),
+            "name": "organization_adoption",
+            "title": "Organization Adoption Patterns",
+            "caption": "Adoption patterns across the top \\displayedOrganizations\\ organizations, with \\topOrganizationName\\ leading at \\topOrganizationCount\\ adoptions.",
+            "generator": lambda: plot_stacked_adoption_by_organization(
+                df, min_date, plot_type="ridgeline"
+            ),
         },
         {
-            'name': 'tool_coadoption',
-            'title': 'Tool Co-Adoption Matrix',
-            'caption': 'UpSet plot showing tool co-adoption patterns among \\toolsAnalyzed\\ tools with at least \\minSubsetSize\\ projects per intersection.',
-            'generator': lambda: plot_coadoption_upset(df, min_subset_size=30, min_freq=100, orientation="horizontal"),
-            'width': '1.0\\textwidth',
+            "name": "tool_coadoption",
+            "title": "Tool Co-Adoption Matrix",
+            "caption": "UpSet plot showing tool co-adoption patterns among \\toolsAnalyzed\\ tools with at least \\minSubsetSize\\ projects per intersection.",
+            "generator": lambda: plot_coadoption_upset(
+                df, min_subset_size=40, min_freq=250, orientation="horizontal"
+            ),
+            "width": "1.0\\textwidth",
         },
     ]
 
@@ -656,33 +828,37 @@ def main():
         print("Generating figures...")
         for spec in figure_specs:
             print(f"  - {spec['name']}")
-            fig, counts = spec['generator']()
+            fig, counts = spec["generator"]()
 
             # Save figure
             pdf_path = output_dir / f"figure_{spec['name']}.pdf"
             save_figure_to_pdf(fig, pdf_path)
 
             # Store counts
-            all_counts[spec['name']] = counts
+            all_counts[spec["name"]] = counts
 
             # Build metadata
-            figure_metadata.append({
-                'filename': f"figure_{spec['name']}.pdf",
-                'label': f"fig:{spec['name'].replace('_', '-')}",
-                'title': spec['title'],
-                'caption': spec.get('caption', spec['title']),
-                'width': spec.get('width', '0.9\\textwidth'),
-            })
+            figure_metadata.append(
+                {
+                    "filename": f"figure_{spec['name']}.pdf",
+                    "label": f"fig:{spec['name'].replace('_', '-')}",
+                    "title": spec["title"],
+                    "caption": spec.get("caption", spec["title"]),
+                    "width": spec.get("width", "0.9\\textwidth"),
+                }
+            )
     else:
         # Just build metadata without regenerating figures
         for spec in figure_specs:
-            figure_metadata.append({
-                'filename': f"figure_{spec['name']}.pdf",
-                'label': f"fig:{spec['name'].replace('_', '-')}",
-                'title': spec['title'],
-                'caption': spec.get('caption', spec['title']),
-                'width': spec.get('width', '0.9\\textwidth'),
-            })
+            figure_metadata.append(
+                {
+                    "filename": f"figure_{spec['name']}.pdf",
+                    "label": f"fig:{spec['name'].replace('_', '-')}",
+                    "title": spec["title"],
+                    "caption": spec.get("caption", spec["title"]),
+                    "width": spec.get("width", "0.9\\textwidth"),
+                }
+            )
 
     # Generate LaTeX files
     if not args.latex_only:
