@@ -52,7 +52,7 @@ open-swe,AI,Langchain Open SWE
 noreply@warp.dev,AI,Warp
 no-reply@ona.com,AI,Ona
 AI [Aa]ssistant,AI,Generic
-seer-by-sentry,AI,Sentry
+seer-by-sentry,AI,Sentry Seer
 agent@abacus.ai,AI,Abacus
 abacus-ai-automation[bot],AI,Abacus
 vibe@mistral.ai,AI,Mistral Vibe
@@ -64,6 +64,7 @@ Claude Haiku 4.5,AI,Claude Code
 Claude Sonnet 4.5,AI,Claude Code
 Codex (gpt-5.2-codex),AI,Codex
 codex@openai.com,AI,Codex
+opencode-agent,AI,Opencode
 Claude (glm-4.7),AI,Claude Code
 Claude (GLM-4.7),AI,Claude Code
 Claude (glm-4.6),AI,Claude Code
@@ -75,3 +76,5 @@ kiro@aws.amazon.com,AI,Kiro
 kiro-noreply@amazon.com,AI,Kiro
 kiro-agent@amazon.com,AI,Kiro
 microsoft-amplifier@users.noreply.github.com,AI, Microsoft Amplifier
+verdent@verdent.ai,AI,Verdent
+noreply@verdent.ai,AI,Verd
