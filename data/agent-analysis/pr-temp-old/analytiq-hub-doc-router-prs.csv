@@ -1,5 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-analytiq-hub/doc-router,22,open,False,cla2,,2025-07-06T12:12:39Z,1,322ca449cfa970b9a5ea86e9dacea9fffd040daf
-analytiq-hub/doc-router,21,closed,False,cla1,,2025-07-06T11:45:30Z,1,2860241529e41bd5e4516631b06dd5d1c002dc4c
-analytiq-hub/doc-router,20,closed,False,cla-test,,2025-07-06T11:11:28Z,4,179ac62a5e24b453cb78546ae5dad6f7ad6abafb;3014e932a9cac51c8bc4f3c26a9352d30aa766c7;5db9073ab370c650bd7888d69a5b4795d08df44f;a61a110aa72c884c77fe0b5d877e502d259cbfa2
-analytiq-hub/doc-router,19,open,False,feature/issue-13-seed-data,,2025-06-20T20:19:15Z,1,254c2d5ac125ea647b5210616b7e9a907915143d

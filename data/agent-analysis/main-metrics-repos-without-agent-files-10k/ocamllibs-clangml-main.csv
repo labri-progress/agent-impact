@@ -1,2 +1,0 @@
-owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
-ocamllibs/clangml,main,"Seb Hinderer, <sebastien.hinderer@inria.fr>","Seb Hinderer, <sebastien.hinderer@inria.fr>",,f5ad257e122febfebb6818f904d27edc28bbbdce,https://github.com/ocamllibs/clangml/commit/f5ad257e122febfebb6818f904d27edc28bbbdce,2025-06-20,1,2,1,1

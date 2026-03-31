@@ -1,4 +1,0 @@
-owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
-bitcoinjs/tiny-secp256k1,main,"Jonathan Underwood, <junderwood@bitcoinbank.co.jp>","GitHub, <noreply@github.com>",,361345152124012ad5a30861479ddecf62563192,https://github.com/bitcoinjs/tiny-secp256k1/commit/361345152124012ad5a30861479ddecf62563192,2025-06-21,1,6,3,3
-bitcoinjs/tiny-secp256k1,main,"Jonathan Underwood, <junderwood@bitcoinbank.co.jp>","GitHub, <noreply@github.com>",,a90f18b16e738265a4f00b1b6d72bd3b795badcd,https://github.com/bitcoinjs/tiny-secp256k1/commit/a90f18b16e738265a4f00b1b6d72bd3b795badcd,2025-06-21,1,6,3,3
-bitcoinjs/tiny-secp256k1,main,"Jonathan Underwood, <junderwood@bitcoinbank.co.jp>","GitHub, <noreply@github.com>",,1ab2fee6048ca01b2c2954698a17e40a8e868392,https://github.com/bitcoinjs/tiny-secp256k1/commit/1ab2fee6048ca01b2c2954698a17e40a8e868392,2025-06-21,1,4,2,2

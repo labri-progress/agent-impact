@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-ThingsPanel/thingspanel-backend-community,264,open,False,main,,2025-06-06T04:07:56Z,1,e76a31981f6a3be4179f2d15233fbefed48acf5a
-ThingsPanel/thingspanel-backend-community,262,closed,True,service_access_id,,2024-06-22T11:19:15Z,1,21c7282d5e201d82e9afe447ccf0af1e6b5b7eb9

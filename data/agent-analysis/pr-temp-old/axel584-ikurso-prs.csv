@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-axel584/ikurso,1043,closed,True,master,,2025-06-06T07:40:54Z,1,81cbccd2541b6e8329a8bc0c9d09689f13496034
-axel584/ikurso,1041,closed,False,correction,,2024-08-28T19:06:55Z,1,c9ec4341f29c4300c2c301fbbff96640f16196b2

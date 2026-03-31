@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-aicoding-caret/caret,14,closed,True,dev-login,,2025-07-31T19:03:27Z,2,20e55fcf70dc92d979a4f718908249ef365d7eb3;78e9ba96436567fd3594261a53e0668f2c50c70b

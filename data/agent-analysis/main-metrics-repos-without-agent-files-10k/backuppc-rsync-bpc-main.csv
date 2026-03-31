@@ -1,4 +1,0 @@
-owner_repo,origin,commit_author,commit_committer,commit_coauthors,commit_hash,commit_url,commit_date,files,lines,insertions,deletions
-backuppc/rsync-bpc,main,"Andreas Hasenack, <andreas.hasenack@canonical.com>","Andreas Hasenack, <andreas.hasenack@canonical.com>",,7ea8fe71a2e2f0ed4013cb9dcdea046c846e3c14,https://github.com/backuppc/rsync-bpc/commit/7ea8fe71a2e2f0ed4013cb9dcdea046c846e3c14,2024-04-17,1,1,1,0
-backuppc/rsync-bpc,main,"Dennis Eisele, <kernlpanic@dennis-eisele.de>","Dennis Eisele, <kernlpanic@dennis-eisele.de>",,f31696ea58bac1e24c6a64fb854cba3441690c20,https://github.com/backuppc/rsync-bpc/commit/f31696ea58bac1e24c6a64fb854cba3441690c20,2025-07-06,2,7,4,3
-backuppc/rsync-bpc,main,"Dennis Eisele, <kernlpanic@dennis-eisele.de>","Dennis Eisele, <kernlpanic@dennis-eisele.de>",,6466b0b0c537d135cf10fecb598bfd6d40194e37,https://github.com/backuppc/rsync-bpc/commit/6466b0b0c537d135cf10fecb598bfd6d40194e37,2025-07-06,1,2,1,1

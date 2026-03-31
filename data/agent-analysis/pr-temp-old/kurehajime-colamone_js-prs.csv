@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-kurehajime/colamone_js,109,closed,True,replace-recoil-with-context,,2025-06-22T09:07:52Z,2,ef2aa30e09f00399b83aee19108f2528949330a7;6336536ca721271803e967e4f2d1869cc8f1337f

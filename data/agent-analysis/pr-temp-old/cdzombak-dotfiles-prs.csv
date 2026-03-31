@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-cdzombak/dotfiles,23,closed,True,patch-1,,2024-02-23T07:35:19Z,1,5c8c9f43937f2ec0f34e38d994bdee7c6bf42918

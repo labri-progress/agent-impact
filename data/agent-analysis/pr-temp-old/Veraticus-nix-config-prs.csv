@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-Veraticus/nix-config,5,closed,True,patch-1,,2025-07-10T00:52:31Z,1,253a59cd08405cd9dcc35145b214fe28f6101800

@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-sshh12/spark-stack,5,closed,True,issue-3,,2025-01-02T16:17:59Z,1,38626f95d29ecfc522bae0ce0e6af1be8f8815be
-sshh12/spark-stack,4,closed,True,issue-2,,2025-01-02T16:17:05Z,1,c6ccede73f9f213434475c493145113437cdc635

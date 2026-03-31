@@ -1,4 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-gustavscirulis/snapgrid,3,closed,True,revert-pre-grid-updates,,2025-03-21T17:21:51Z,1,088f7bc837101887973be6017333071be7d7c3cd
-gustavscirulis/snapgrid,2,closed,True,Fix-AI-identified-pattern-saving,,2025-03-10T09:02:39Z,1,c40b0ba45fec7898f6977ccc1b9cf2538c691a3b
-gustavscirulis/snapgrid,1,closed,True,test,,2025-03-10T08:12:04Z,1,46d067a48338aa7424607fc2a8ab1a82d4b17d24

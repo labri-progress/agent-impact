@@ -1,8 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-russellporter/openskidata-processor,31,closed,True,dependabot/npm_and_yarn/multi-2f20eee292,dependencies;javascript,2025-06-03T06:52:28Z,1,89a41b8cf5428512f1478f78c24a015eac252f12
-russellporter/openskidata-processor,30,closed,True,dependabot/npm_and_yarn/multi-c4aa49ad94,dependencies;javascript,2025-05-15T19:34:02Z,1,cf680efa64c23a3b16404edf43ae2b805e1b816b
-russellporter/openskidata-processor,29,closed,True,dependabot/npm_and_yarn/undici-5.29.0,dependencies;javascript,2025-05-15T16:31:38Z,1,8e467e4a8c05a0eab34daa63179826a292bb0163
-russellporter/openskidata-processor,28,closed,True,dependabot/npm_and_yarn/undici-5.28.5,dependencies,2025-01-22T00:15:17Z,1,b6af1c47902d36be5ebf2e3c4e23571ab70c7cff
-russellporter/openskidata-processor,27,closed,True,dependabot/npm_and_yarn/cross-spawn-7.0.6,dependencies,2024-11-18T22:43:46Z,1,f733d0d8a6243885b4023357d07415c54e1efa05
-russellporter/openskidata-processor,25,closed,True,dependabot/npm_and_yarn/multi-8df0a36570,dependencies,2024-06-11T14:00:09Z,2,92f4517bca2761e727bd7193833a62af4124b9c5;bb709fc9e48ff9d6ea2ee2290966df27ac4addaa
-russellporter/openskidata-processor,23,closed,True,dependabot/npm_and_yarn/tar-6.2.1,dependencies,2024-04-11T09:03:26Z,1,1cb16a811a25bc2e1caa21f5bcbb0e5672e922e0

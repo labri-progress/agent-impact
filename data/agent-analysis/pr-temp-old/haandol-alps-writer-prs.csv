@@ -1,7 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-haandol/alps-writer,6,closed,True,dependabot/npm_and_yarn/form-data-4.0.4,dependencies;javascript,2025-07-22T13:59:35Z,1,afa7db3d223c4ffb4202ee98ee131dc66fc90757
-haandol/alps-writer,5,closed,True,dependabot/npm_and_yarn/packages/infra/aws-cdk-lib-2.189.1,dependencies;javascript,2025-04-15T15:08:39Z,1,461d31b03390828fcc1b1d22aa1691380a50a830
-haandol/alps-writer,4,closed,True,dependabot/npm_and_yarn/aws-cdk-lib-2.184.0,dependencies;javascript,2025-03-24T16:47:43Z,1,cd5f292825cbb823451934bbc4ee5a8606e3a899
-haandol/alps-writer,3,closed,True,dependabot/npm_and_yarn/aws-cdk-2.178.2,dependencies;javascript,2025-03-23T16:41:00Z,1,b712b7e9baf932677379bffda3306cf9cd5992af
-haandol/alps-writer,2,closed,True,dependabot/npm_and_yarn/packages/infra/aws-cdk-2.178.2,dependencies;javascript,2025-03-21T17:46:44Z,1,6708071b3e8203826d9394c00b37168c7f87a63b
-haandol/alps-writer,1,closed,True,dependabot/npm_and_yarn/axios-1.8.3,dependencies;javascript,2025-03-14T00:59:20Z,1,7e8fd137b45a8ab1d7cde2053e1c19947952d29d

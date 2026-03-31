@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-archetect/archetect,23,closed,True,fix/linux-arm64,,2025-06-06T16:03:25Z,2,c3d0ce7eb9d61aab71ff56ef97f49e5591275143;acec36758778fa9e1fcfa7a25fbf84531a1a5ccf

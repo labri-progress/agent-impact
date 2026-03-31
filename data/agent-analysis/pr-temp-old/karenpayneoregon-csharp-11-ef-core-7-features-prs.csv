@@ -1,2 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-karenpayneoregon/csharp-11-ef-core-7-features,1,open,False,master,,2024-01-14T11:43:15Z,2,92e746d926a60ab22350aa86fbd3713ba96fd343;883ebbd0304f8546862f7aae2a42fb916b0e4c7b

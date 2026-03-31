@@ -1,7 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-hivesolutions/netius,45,open,False,codex/handle-task-from-github-issue-#36,risky ❕;codex,2025-06-08T17:58:31Z,3,4b5c694e011cd0e42994e3443cd34e1df24efdd1;222aae35670bded62d76133fefb57554c0313542;13ec28958e7e390270fb6e1d0bf9f91c78cd3ecd
-hivesolutions/netius,44,closed,True,codex/run-all-unit-tests,p-medium;codex,2025-06-08T16:12:18Z,4,c88fcc9d44c2db56c938c7c058022a3289ed4e48;e9849f48691841ccf1c7317f4ddbd7b161c07517;8c479b31e96698760fa209f82aa8be84df3f8df8;0af7b0d24efbf29d991dbeb142c98c747dc59adc
-hivesolutions/netius,43,open,False,protocols/server,enhancement,2024-04-26T11:24:17Z,2,852a63650851b152cfe0cf0c8e7c9331df172bee;54cf62b674c3c030ce2c67defe305212c51324f6
-hivesolutions/netius,42,closed,True,fix/smtp-multiple,bug,2024-04-23T10:17:59Z,2,5ca2a6241641ed4122627d86b80074f2c56d031f;cbac767e34ac7bdfc291bcee6720e32eee523f07
-hivesolutions/netius,41,closed,True,joamag/logstash,enhancement;p-medium,2024-04-22T17:08:37Z,5,319686d8acd1a9faa5791f43a8e1c360072ff534;cd69241a6a558686f770aeadd202cc4cc473c3a9;3c95e67056e08188c10b753b5abc1ec3c2640a4f;788d0603f4cb5b992e80d4360118997d6a2cb159;81b9567bf05119ba03e6e2b497a79e5aa9531003
-hivesolutions/netius,39,closed,True,joamag/ssl-exploration,bug;p-high,2024-01-18T11:18:00Z,2,233b5eb431971dcb2a12840c94104763acb88f59;9a50cc5ae481699803a7fa133e3b7114a6b51bb0

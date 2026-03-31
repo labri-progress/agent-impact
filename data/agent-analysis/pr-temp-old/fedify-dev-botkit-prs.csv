@@ -1,5 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-fedify-dev/botkit,8,closed,True,poll,enhancement,2025-06-30T09:03:40Z,5,ffe7c046fa0dfba8cb0c6a484147c0705ab98ce2;703d52bf079912dc1c4f2a6392a2a55f12ea879a;70a401fa28d6d3ace452cfcd280a475fe62c2a75;d719ad739f00e98d9ec49c835e4060d8706ab916;4eae51f505dc6c12d39de8b4def29a9e16591134
-fedify-dev/botkit,6,closed,True,allow-env-when-testing,,2025-06-19T16:52:19Z,1,ef321fa1dd96fd6e77fb32b7de1a2531309d82ca
-fedify-dev/botkit,5,closed,True,bump-fedify-1.6.1,,2025-06-19T04:05:18Z,1,92f900369cefa567a2b4f4eafa3a094bb134f525
-fedify-dev/botkit,1,closed,True,patch-1,,2025-01-13T14:36:56Z,2,a87b1a22bfb544c5a42765634a2421d166acf54c;de29f91ff9e5ba943184d574507e6113caca2fe5

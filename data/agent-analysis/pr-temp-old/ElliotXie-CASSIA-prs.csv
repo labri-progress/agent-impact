@@ -1,3 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-ElliotXie/CASSIA,2,closed,True,LC-branch,,2024-09-25T11:47:39Z,1,44663dc7a37e2a3966d1c746bea430b17d8ecb4f
-ElliotXie/CASSIA,1,closed,True,LC-branch,,2024-09-20T21:08:21Z,1,9a343f954209879f1cf853ba512716d68a80420d

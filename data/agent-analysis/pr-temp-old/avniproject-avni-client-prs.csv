@@ -1,8 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-avniproject/avni-client,1678,open,False,dmp-2025-signature-capture,,2025-06-22T22:58:23Z,2,125e8a041c6d4d5c74bcfcee1ab60d6ff6655324;c72ff90727082ac324b4ee8306cdcccc96355d4d
-avniproject/avni-client,1449,closed,True,Work_In_Progress,,2024-07-03T02:58:37Z,1,8815624f1cb315789199f6cf2634d37a90579696
-avniproject/avni-client,1429,closed,True,genymotion-fix,,2024-06-12T12:26:22Z,1,f76adb954340600362be8f285bdc4b5a74a6cb2b
-avniproject/avni-client,1322,closed,False,auto-select-mandatory-option-in-LocationHierarchyFormElement,,2024-02-26T11:58:15Z,1,374d3fcf05d165b41a6b306ce73901b79ca79b01
-avniproject/avni-client,1306,closed,True,fix_multi_select_file_ui,,2024-02-17T06:10:01Z,1,b980b840bcb7c684b283ab8f09711a735ae25c62
-avniproject/avni-client,1296,closed,True,patch-1,,2024-02-11T18:45:51Z,1,dea56febde58e9d211906f49c0055dc4935cf367
-avniproject/avni-client,1284,closed,True,change_password_UI_changes,,2024-01-28T10:36:12Z,1,2e0ebbd0741f7ba50491b96e94eaaef1c66b969c

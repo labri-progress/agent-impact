@@ -1,8 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-drallgood/audiobookshelf-hardcover-sync,18,closed,True,patch-1,,2025-07-17T00:54:29Z,1,4af756600bc3930f1e83fc1c48522ae794230eb3
-drallgood/audiobookshelf-hardcover-sync,15,closed,True,dependabot/github_actions/aquasecurity/trivy-action-0.32.0,dependencies;github_actions,2025-07-07T01:41:22Z,1,8ceb039d5d9f45fdfa18d013ff6e8503567b940a
-drallgood/audiobookshelf-hardcover-sync,14,closed,True,fix/ticket-13-progress-field,,2025-07-01T14:16:22Z,2,4f18f42b3ce50cbcebedda9d61adfaae98613d8a;27bfa2a2f69d8f7d37a7289e7b6375bb0f094040
-drallgood/audiobookshelf-hardcover-sync,8,closed,True,dependabot/go_modules/github.com/rs/zerolog-1.34.0,dependencies;go,2025-06-23T02:03:58Z,1,4632820a5583aff1351f94624c49b12fa89a0846
-drallgood/audiobookshelf-hardcover-sync,6,closed,True,dependabot/github_actions/aquasecurity/trivy-action-0.31.0,dependencies;github_actions,2025-06-09T02:47:54Z,1,b66e4ca76bd68c31093909804571dbf101db36e7
-drallgood/audiobookshelf-hardcover-sync,2,closed,True,dependabot/github_actions/aquasecurity/trivy-action-0.30.0,dependencies;github_actions,2025-06-01T16:50:35Z,1,14513e2244e565e711534449a8d0f35721fef2a7
-drallgood/audiobookshelf-hardcover-sync,1,closed,True,dependabot/github_actions/docker/build-push-action-6,dependencies;github_actions,2025-06-01T16:50:32Z,1,879ffa60016b3b97429b484f3ba5019f59e5bce2

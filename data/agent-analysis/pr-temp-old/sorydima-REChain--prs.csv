@@ -1,7 +1,0 @@
-owner_repo,pr_id,pr_state,pr_is_merged,pr_branch_name,pr_labels,pr_date,commits,commit_hashes
-sorydima/REChain-,24,closed,True,dependabot/bundler/integration_test/dendrite/dendrite/docs/nokogiri-1.18.9,dependencies;ruby,2025-07-22T05:13:58Z,1,5dc25aa77dbf00d375528a013444d28b5e48b4fa
-sorydima/REChain-,23,closed,True,dependabot/bundler/integration_test/dendrite/dendrite/docs/rexml-3.3.9,dependencies;ruby,2025-07-10T09:05:35Z,1,5ba2fd37d32e9e83435fc3f9a20061555c734f36
-sorydima/REChain-,15,closed,True,dependabot/bundler/ios/rexml-3.3.9,dependencies,2024-10-28T18:40:50Z,1,005f07d119919c11e545d33eb6487e62db63567e
-sorydima/REChain-,13,closed,True,dependabot/bundler/ios/webrick-1.8.2,dependencies,2024-09-27T16:21:47Z,1,a45d4adb472ada417c62342b7360386674c4377a
-sorydima/REChain-,12,closed,True,dependabot/bundler/ios/rexml-3.3.6,dependencies,2024-08-22T20:38:36Z,1,a600116838369bfb89c85e630d1aed45876219b9
-sorydima/REChain-,8,closed,True,dependabot/bundler/ios/rexml-3.2.8,dependencies,2024-05-16T20:25:29Z,1,887c8f511a7a1d153e6887bb51ba65fb525fa4d1
