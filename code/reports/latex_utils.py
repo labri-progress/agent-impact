@@ -134,6 +134,59 @@ def generate_sparkline_command(
         return f"\\newcommand{{{command_name}}}{{\\sparklineTikzLine{{{coords}}}}}"
 
 
+def generate_nested_sparkline_commands(
+    data_dict: dict,
+    name_builder,
+    scale_factor: float = 2.0,
+) -> list[str]:
+    """
+    Generate LaTeX sparkline commands from nested dict structures.
+    
+    Recursively walks a nested dictionary of numeric values and generates
+    sparkline commands for each leaf list/array.
+    
+    Parameters
+    ----------
+    data_dict : dict
+        Nested dictionary where leaf values are lists of numbers.
+        Can be any depth: {a: [values]} or {a: {b: [values]}} or {a: {b: {c: [values]}}}
+    name_builder : callable
+        Function that takes a list of keys (the path to this data) and returns
+        the full LaTeX command name (without backslash). Should handle the nesting
+        structure appropriately.
+        Example: lambda keys: f"metric{keys[0]}Sparkline" for flat dict
+                 lambda keys: f"mask{keys[0]}decile{keys[1]}Sparkline" for nested dict
+    scale_factor : float
+        Scale factor to apply to values (default 2.0)
+    
+    Returns
+    -------
+    list[str]
+        List of LaTeX command definitions
+    """
+    commands = []
+    
+    def recurse(node, path):
+        if isinstance(node, dict):
+            # Recurse into nested dict
+            for key, value in node.items():
+                recurse(value, path + [key])
+        elif isinstance(node, (list, tuple)):
+            # Leaf node: generate sparkline command
+            if len(node) > 0:
+                # Scale values
+                scaled_values = [f"{v * scale_factor:.2f}" for v in node]
+                coords = ", ".join(scaled_values)
+                
+                # Build command name from path
+                cmd_name = name_builder(path)
+                cmd_def = f"\\newcommand{{\\{cmd_name}}}{{\\sparklineTikzBars{{{coords}}}}}"
+                commands.append(cmd_def)
+    
+    recurse(data_dict, [])
+    return commands
+
+
 def format_chi2_results_as_latex(chi2_results: list[dict]) -> str:
     """
     Format chi-squared test results as LaTeX table.

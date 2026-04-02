@@ -8,6 +8,8 @@ from reports.common import default_args, filter_df, find_and_select_report, merg
 from reports.latex_utils import (
     effect_size_interpretation,
     format_chi2_results_as_latex,
+    sanitize_latex_command_name,
+    generate_nested_sparkline_commands,
 )
 import subprocess
 
@@ -249,23 +251,20 @@ def render_ratio_table_latex(
     latex_commands = []
 
     if decile_metrics and sparkline_data:
-        for mask_name in ratio_df['mask_name']:
-            for decile_metric in decile_metrics:
-                for table_metric in metric_cols:
-                    adoption_rates = sparkline_data[mask_name][decile_metric][table_metric]
-                    if adoption_rates:
-                        # Scale values
-                        scaled_values = [f"{rate * scale_factor:.2f}" for rate in adoption_rates]
-                        coords = ", ".join(scaled_values)
-
-                        # Create safe command name
-                        safe_mask = mask_name.replace(' ', '').replace('>', 'gt').replace('<', 'lt').replace('=', 'eq')
-                        safe_decile = decile_metric.replace('_', '')
-                        safe_table = table_metric.replace('_', '')
-
-                        cmd_name = f"\\{safe_mask}{safe_decile}{safe_table}Sparkline"
-                        sparkline_cmd = f"\\newcommand{{{cmd_name}}}{{\\sparklineTikzBars{{{coords}}}}}"
-                        latex_commands.append(sparkline_cmd)
+        # Use generic sparkline builder with custom naming
+        def build_sparkline_name(path):
+            mask_name, decile_metric, table_metric = path
+            safe_mask = sanitize_latex_command_name(mask_name)
+            safe_decile = sanitize_latex_command_name(decile_metric)
+            safe_table = sanitize_latex_command_name(table_metric)
+            return f"{safe_mask}{safe_decile}{safe_table}Sparkline"
+        
+        sparkline_cmds = generate_nested_sparkline_commands(
+            sparkline_data,
+            build_sparkline_name,
+            scale_factor=scale_factor
+        )
+        latex_commands.extend(sparkline_cmds)
 
 
     latex = "\n\n% Table\n"

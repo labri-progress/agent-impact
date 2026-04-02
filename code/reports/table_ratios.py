@@ -18,6 +18,8 @@ from reports.latex_utils import (
     number_to_word,
     effect_size_interpretation,
     format_chi2_results_as_latex,
+    sanitize_latex_command_name,
+    generate_nested_sparkline_commands,
 )
 
 
@@ -261,18 +263,29 @@ def generate_latex_table(
                  screen_names[sanitized_focus_metric] = focus_metric
 
     # Generate sparkline commands
+    # Build a nested dict with values extracted from adoption DataFrames
+    sparkline_data = {}
     for metric in plot_metric:
+        sparkline_data[metric] = {}
         for focus_metric in foc_metric:
-            # File adoption sparkline
-            data = all_data[metric][focus_metric]["adoption"]
+            adoption_df = all_data[metric][focus_metric]["adoption"]
             values = [
-                f"{row['tool_adoption_rate'] * scale_factor:.2f}"
-                for _, row in data.iterrows()
+                row['tool_adoption_rate'] * scale_factor
+                for _, row in adoption_df.iterrows()
             ]
-            # coords = " ".join([f"({i},{val})" for i, val in enumerate(values)])
-            coords = ", ".join(values)
-            sparkline_cmd = f"\\newcommand{{\\{prefix}{metric}{focus_metric}Sparkline}}{{\\sparklineTikzBars{{{coords}}}}}"
-            latex_commands.append(sparkline_cmd)
+            sparkline_data[metric][focus_metric] = values
+    
+    # Use generic sparkline builder
+    def build_table_sparkline_name(path):
+        metric, focus_metric = path
+        return f"{prefix}{metric}{focus_metric}Sparkline"
+    
+    sparkline_cmds = generate_nested_sparkline_commands(
+        sparkline_data,
+        build_table_sparkline_name,
+        scale_factor=1.0  # Already scaled above
+    )
+    latex_commands.extend(sparkline_cmds)
 
     if sparkonly:
         return "\n".join(latex_commands)

@@ -10,7 +10,7 @@ from reports.common import (
     set_input_path,
     write_file,
 )
-from reports.latex_utils import number_to_word
+from reports.latex_utils import number_to_word, generate_nested_sparkline_commands
 
 
 def render_binned_histogram_latex(
@@ -76,18 +76,29 @@ def render_binned_histogram_latex(
     # Generate LaTeX commands
     latex_commands = []
 
-    # Generate sparkline and value commands for each metric
+    # Generate sparkline commands using generic builder
+    sparkline_data = {}
+    for metric, data in binned_data.items():
+        percentages = data["percentages"].values.tolist()
+        sparkline_data[metric] = percentages
+    
+    def build_tool_sparkline_name(path):
+        metric = path[0]
+        return f"{command_prefix}{metric.replace('_', '').replace(' ', '')}Sparkline"
+    
+    sparkline_cmds = generate_nested_sparkline_commands(
+        sparkline_data,
+        build_tool_sparkline_name,
+        scale_factor=scale_factor
+    )
+    latex_commands.extend(sparkline_cmds)
+    
+    # Continue with value commands for each metric
     for metric, data in binned_data.items():
         safe_metric = metric.replace("_", "").replace(" ", "")
 
-        # Sparkline command with all percentage values
-        percentages = data["percentages"].values
-        scaled_values = [f"{pct * scale_factor:.2f}" for pct in percentages]
-        coords = ", ".join(scaled_values)
-        sparkline_cmd = f"\\newcommand{{\\{command_prefix}{safe_metric}Sparkline}}{{\\sparklineTikzBars{{{coords}}}}}"
-        latex_commands.append(sparkline_cmd)
-
         # Value commands for each bin
+        percentages = data["percentages"].values
         for i, (bin_label, pct) in enumerate(zip(data["labels"], percentages)):
             safe_bin = number_to_word(
                 i
