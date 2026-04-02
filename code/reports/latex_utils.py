@@ -6,21 +6,52 @@ Consolidates duplicated functionality across multiple report scripts.
 
 
 def number_to_word(n: int) -> str:
-    """Convert number to word for LaTeX command names."""
-    words = [
-        "zero",
-        "one",
-        "two",
-        "three",
-        "four",
-        "five",
-        "six",
-        "seven",
-        "eight",
-        "nine",
-        "ten",
+    """
+    Convert number to word for LaTeX command names.
+    
+    Handles 0-99 with proper names, then digit-by-digit for >= 100.
+    
+    Examples:
+        0 -> "zero"
+        5 -> "five"
+        10 -> "ten"
+        11 -> "eleven"
+        15 -> "fifteen"
+        20 -> "twenty"
+        25 -> "twentyfive"
+        30 -> "thirty"
+        42 -> "fortytwo"
+        99 -> "ninetynine"
+        100 -> "onezerozero"
+        1234 -> "onetwothreefour"
+    """
+    ones = [
+        "zero", "one", "two", "three", "four", "five",
+        "six", "seven", "eight", "nine", "ten", "eleven",
+        "twelve", "thirteen", "fourteen", "fifteen", "sixteen",
+        "seventeen", "eighteen", "nineteen"
     ]
-    return words[n] if n < len(words) else str(n)
+    
+    tens = [
+        "", "", "twenty", "thirty", "forty", "fifty",
+        "sixty", "seventy", "eighty", "ninety"
+    ]
+    
+    # Handle 0-19
+    if n < 20:
+        return ones[n]
+    
+    # Handle 20-99
+    if n < 100:
+        tens_digit = n // 10
+        ones_digit = n % 10
+        if ones_digit == 0:
+            return tens[tens_digit]
+        else:
+            return tens[tens_digit] + ones[ones_digit]
+    
+    # For numbers >= 100, convert digit by digit
+    return "".join(ones[int(d)] for d in str(n))
 
 
 def effect_size_interpretation(effect_size: float) -> str:
@@ -37,18 +68,36 @@ def effect_size_interpretation(effect_size: float) -> str:
 
 def sanitize_latex_command_name(name: str) -> str:
     """
-    Convert a string to a valid LaTeX command name.
+    Convert a string to a valid LaTeX command name (letters only).
     
-    Removes/replaces problematic characters:
-    - underscores
-    - spaces
-    - comparison operators (>, <, =)
-    - hyphens
+    LaTeX command names can only contain letters a-z (case-insensitive).
+    This function:
+    - Replaces comparison operators (>, <, =) with words (gt, lt, eq)
+    - Converts any digits to words using number_to_word()
+    - Removes spaces, underscores, hyphens
+    
+    Examples:
+        "my_metric" -> "mymetric"
+        "foo bar" -> "foobar"
+        "x>5" -> "xgtfive"
+        "category<10" -> "categoryltonezero"
+        "metric2025" -> "metrictwozerotwofive"
     """
-    name = name.replace(" ", "").replace("_", "")
+    # Replace comparison operators
     name = name.replace(">", "gt").replace("<", "lt").replace("=", "eq")
-    name = name.replace("-", "")
-    return name
+    
+    # Convert any digits to words
+    result = ""
+    for char in name:
+        if char.isdigit():
+            result += number_to_word(int(char))
+        else:
+            result += char
+    
+    # Remove spaces, underscores, hyphens
+    result = result.replace(" ", "").replace("_", "").replace("-", "")
+    
+    return result
 
 
 def generate_sparkline_command(
