@@ -16,7 +16,15 @@ python reports/tool_metrics_report.py --exclude dotfiles --output_pdf $ADOP/figu
 python reports/table_ratios.py --exclude dotfiles $ADOP
 # then paste into tables/ratio_tables.tex
 
+#then the analyses excluding one year and two years
+uv run python reports/table_ratios.py --exclude dotfiles $ADOP --no-one-year
+uv run python reports/table_ratios.py --exclude dotfiles $ADOP --no-two-year
+# and paste into data/adoption_sparklines.tex
+
 # TODO: see how andre does for the statistical tests here
+uv run python reports/table_ratios.py --exclude dotfiles $ADOP 2>null | grep "observed\|expected"
+#then copy the output in reports/decile_tests_file_level
+uv run python reports/decile_tests_file_level.py
 
 
 # table 4, commit adoption by project categories
@@ -26,6 +34,9 @@ python reports/commit_ratio_spark.py --exclude dotfiles $ADOP
 # then copy the lines \AllFileswithcommitsMajorityValue and \AllFileswithcommitsExtremeValue into rq2_project_characteristics.tex
 
 # TODO: see how andre does for the statistical tests here
+
+# then copy the lines "All Files ..." ... "Commits only" inside reports/decile_tests_commit_level.py 
+uv run python reports/decile_tests_commit_level.py
 
 # top 20 organizations
 python reports/top_organizations.py --exclude dotfiles $ADOP

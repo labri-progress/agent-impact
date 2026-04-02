@@ -14,7 +14,9 @@ dependencies = [
     "emoji",
     "cliffs_delta",
     "statsmodels",
-    "scikit-learn"
+    "scikit-learn",
+    "pltpublish",
+    "plotly"
 ]
 
 [build-system]

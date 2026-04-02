@@ -6,7 +6,7 @@ import pandas as pd
 import seaborn as sns
 from matplotlib.pyplot import Figure
 from matplotlib.ticker import PercentFormatter
-from reports.common import default_args, generate_visualization_report
+from reports.common import default_args, generate_visualization_report, set_input_path, read_dataframe
 
 style = "white"
 
@@ -1144,9 +1144,11 @@ def trials(figs, df, selection):
 if __name__ == "__main__":
     """Main function to find data, generate plots, and create a report."""
     parser = default_args("Analyse commit ratios")
+    parser.add_argument("--input-file", default="consolidated_metrics_pl.csv", help="Input CSV file name in rq3/ directory")
     args = parser.parse_args()
 
-    df = pd.read_csv(args.input)
+    set_input_path(args.input)
+    df = read_dataframe(f"rq3/{args.input_file}")
     df = df[df["commit_use"]]
     df = df[df["adoption_ratio"] > 0]
     df["Overall_r"] = df["adoption_ratio"]
@@ -1210,8 +1212,7 @@ if __name__ == "__main__":
         deltas.append(add_delta_metric(df, m))
 
     # Generate PDF report
-    dir_path = Path(args.input).parent
-    output_path = dir_path / "reports/ratio_category_report.pdf"
+    output_path = "rq3/ratio_category_report.pdf"
     figs = []
 
     n = 50

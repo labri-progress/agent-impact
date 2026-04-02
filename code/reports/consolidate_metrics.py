@@ -23,7 +23,7 @@ import argparse
 import pandas as pd
 import os
 from pathlib import Path
-from reports.common import default_args, load_data_basic, load_and_aggregate_tool_metrics, load_from_report, match_projects_to_urls
+from reports.common import default_args, load_data_basic, load_and_aggregate_tool_metrics, load_from_report, match_projects_to_urls, set_input_path, write_dataframe, import_metric_file, find_and_select_report
 
 # Default commit ratio specs: list of (name, type, metric)
 DEFAULT_SPECS = [
@@ -125,7 +125,7 @@ def extract_commit_ratios(df_ratios_list: list[pd.DataFrame], specs:tuple[str,st
 
     return df_extracted
 
-def save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, df_report, specs, out_csv):
+def save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, df_report, specs, partial_path):
     # Extract specified commit ratios
     ratios_extracted = extract_commit_ratios(df_ratios, specs)
 
@@ -140,18 +140,19 @@ def save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, df_report, spec
 
     # Now merge with df_metric on github_url
     final_df = pd.merge(df_metric, merged, on='github_url', how='inner')
-    final_df.to_csv(out_csv, index=False)
-    print(f"Consolidated metrics saved to {out_csv}")
+    write_dataframe(partial_path, final_df)
+    print(f"Consolidated metrics saved to {partial_path}")
 
 # needs the analysis report for recent commits ... to filter out noise
 
 def main():
     parser = default_args("consolidate metrics for RQ3")
-    parser.add_argument("output_csv", help="Output CSV path for consolidated metrics.")
+    parser.add_argument("--output-csv", default="consolidated_metrics", help="Output CSV base name (without extension) for consolidated metrics.")
     parser.add_argument("--metric-file", default="../data/projects-29-08.csv", help="Path where project metrics are, if needed")
     # parser.add_argument("--specs", default=','.join([f"{n},{t},{m}" for n,t,m in DEFAULT_SPECS]),
     #                    help="Comma-separated list of commit ratio specs as 'name,type,metric'.")
     args = parser.parse_args()
+    set_input_path(args.input)
 
     # specs = parse_specs(args.specs)
 
@@ -167,8 +168,12 @@ def main():
 
 
 
-    # Load existing metrics
+    # Load and normalize metrics file
     df_metric = pd.read_csv(args.metric_file)
+    df_metric = import_metric_file(df_metric, args.metric_file)
+    
+    # Load adoption report
+    report = find_and_select_report(Path(args.input))
     df_report = load_from_report(args, ['commit_use', 'tool_use', 'ignored_tools', 'since_adoption_commits', 'adoption_ratio'])
 
     if 'github_url' not in df_metric.columns:
@@ -187,8 +192,8 @@ def main():
         return
     print(df_matched.head(6))
 
-    save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, df_report, DEFAULT_SPECS, f"{args.output_csv}_main.csv")
-    save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, df_report, PL_SPECS, f"{args.output_csv}_pl.csv")
+    save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, df_report, DEFAULT_SPECS, f"rq3/{args.output_csv}_main.csv")
+    save_df_for_specs(df_metric, df_ratios, df_tool, df_matched, df_report, PL_SPECS, f"rq3/{args.output_csv}_pl.csv")
 
     # Save to output
     #final_df.to_csv(args.output_csv, index=False)

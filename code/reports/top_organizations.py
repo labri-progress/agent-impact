@@ -6,12 +6,10 @@ import re
 from pathlib import Path
 import subprocess
 
-from reports.common import merge_dataframes_by_github_url, default_args, filter_df, find_and_select_report
+from reports.common import merge_dataframes_by_github_url, default_args, filter_df, find_and_select_report, set_input_path, write_file
 
 # === Input file paths ===
 orgs_file = "../config/patterns/top-orgs.csv"         # CSV with org names (no header)
-repos_file = "../data/projects-29-08.csv"                # CSV with column 'github_url'
-adoption_file = "../temp/october-31/analysis_report_129698.csv"
 groups_file = "../data/org_repo_counts.csv"     # Output CSV
 output_file = "../temp/org_adoption.csv"
 
@@ -20,13 +18,14 @@ output_file = "../temp/org_adoption.csv"
 parser = default_args("Generates decile-based adoption statistics ")
 parser.add_argument("--metric-file", default="../data/projects-29-08.csv", help="Path where project metrics are, if needed")
 args = parser.parse_args()
+set_input_path(args.input)
 adoption_file = find_and_select_report(Path(args.input))
 
 
 
 # === Read input files ===
 groups_df = pd.read_csv(groups_file)
-repos_df = merge_dataframes_by_github_url(repos_file, adoption_file)
+repos_df = merge_dataframes_by_github_url(args.metric_file, adoption_file)
 repos_df = filter_df(repos_df, args, "github_url")
 
 
@@ -72,23 +71,47 @@ result_df.to_csv(output_file, index=False)
 
 print(f"✅ Done! Results saved to {output_file}")
 
+# === Compute overall adoption rate (same logic as basic_stats.py) ===
+total_projects = len(repos_df)
+known_users_count = repos_df[repos_df["tool_use"] | repos_df["ignored_tools"]].shape[0]
+extrapolation_group_total = repos_df[(~repos_df["tool_use"]) & (~repos_df["ignored_tools"])].shape[0]
+sampled_extrapolation_group = repos_df[
+    (repos_df["sampled"]) & (~repos_df["tool_use"]) & (~repos_df["ignored_tools"])
+]
+
+commit_use_rate_in_sample = 0.0
+if not sampled_extrapolation_group.empty:
+    commit_use_rate_in_sample = sampled_extrapolation_group["commit_use"].sum() / len(sampled_extrapolation_group)
+
+extrapolated_commit_users = extrapolation_group_total * commit_use_rate_in_sample
+total_users_refined = known_users_count + extrapolated_commit_users
+overall_adoption_rate = (total_users_refined / total_projects) * 100
+
 # === Compute macro and micro averages ===
-result_df = result_df.head(30)
+result_df = result_df.head(20)  # Top 20 organizations
 macro_avg = result_df["tool_use_percentage"].mean()
 micro_avg = (result_df["tool_use_percentage"] * result_df["repo_count"]).sum() / result_df["repo_count"].sum()
+
+# === Compute relative difference ===
+relative_diff_macro = ((macro_avg - overall_adoption_rate) / overall_adoption_rate) * 100
+relative_diff_micro = ((micro_avg - overall_adoption_rate) / overall_adoption_rate) * 100
 
 # === Print numeric summary ===
 print("\n=== Summary of tool_use adoption ===")
 print(f"Macro average (unweighted): {macro_avg:.2f}%")
 print(f"Micro average (weighted by repo count): {micro_avg:.2f}%")
+print(f"Overall adoption rate: {overall_adoption_rate:.2f}%")
+print(f"Relative difference (macro): {relative_diff_macro:+.2f}%")
+print(f"Relative difference (micro): {relative_diff_micro:+.2f}%")
 
 # === Define LaTeX commands for inclusion in paper ===
-latex_macros = f"""
-% ==========================================
+latex_macros = f"""% ==========================================
 % LaTeX command definitions for averages
 % ==========================================
-\\newcommand{{\\TopTwentyMacroToolUse}}{{{macro_avg:.2f}\\%}}
-\\newcommand{{\\TopTwentyMicroToolUse}}{{{micro_avg:.2f}\\%}}
+\\newcommand{{\\TopOrganizationsMacroToolUse}}{{{macro_avg:.2f}\\%}}
+\\newcommand{{\\TopOrganizationsMicroToolUse}}{{{micro_avg:.2f}\\%}}
+\\newcommand{{\\TopOrganizationsRelativeDiffMacro}}{{{relative_diff_macro:+.2f}\\%}}
+\\newcommand{{\\TopOrganizationsRelativeDiffMicro}}{{{relative_diff_micro:+.2f}\\%}}
 """
 
 print(latex_macros)
@@ -131,38 +154,45 @@ right = latex_df.iloc[mid:].reset_index(drop=True)
 while len(right) < len(left):
     right.loc[len(right)] = [None] * len(right.columns)
 
-# Combine into one table with duplicate column sets
-combined = pd.DataFrame({
-    "Group_1": left["GroupName"],
-    "ToolUse_1": left["ToolUseCmd"],
-    "Repos_1": left["RepoCountCmd"],
-    "Group_2": right["GroupName"],
-    "ToolUse_2": right["ToolUseCmd"],
-    "Repos_2": right["RepoCountCmd"]
-})
+# Build custom LaTeX table with better header
+latex_table = "\\begin{table}[ht]\n"
+latex_table += "\\scriptsize\n"
+latex_table += "\\centering\n"
+latex_table += "\\caption{File-based adoption for top 20 organizations}\n"
+latex_table += "\\label{tab:organization_adoption}\n"
+latex_table += "\\begin{tabular}{l|rr@{\\hspace{0.5cm}}|@{\\hspace{0.5cm}}l|rr}\n"
+latex_table += "\\toprule\n"
+latex_table += "\\textbf{Organization} & \\textbf{Adoption pct} & \\textbf{Repositories} & \\textbf{Organization} & \\textbf{Adoption pct} & \\textbf{Repositories} \\\\\n"
+latex_table += "\\midrule\n"
 
-# Convert to LaTeX table
-latex_table = combined.to_latex(
-    index=False,
-    escape=False,
-    column_format="lrlrlr",
-    caption="Tool use percentage by group (two-column layout, using LaTeX macros)",
-    label="tab:tool_use_by_group_twocol"
-)
+# Add data rows
+for i in range(len(left)):
+    left_org = left.iloc[i]["GroupName"] if pd.notna(left.iloc[i]["GroupName"]) else ""
+    left_adopt = left.iloc[i]["ToolUseCmd"] if pd.notna(left.iloc[i]["ToolUseCmd"]) else ""
+    left_repos = left.iloc[i]["RepoCountCmd"] if pd.notna(left.iloc[i]["RepoCountCmd"]) else ""
+    
+    right_org = right.iloc[i]["GroupName"] if pd.notna(right.iloc[i]["GroupName"]) else ""
+    right_adopt = right.iloc[i]["ToolUseCmd"] if pd.notna(right.iloc[i]["ToolUseCmd"]) else ""
+    right_repos = right.iloc[i]["RepoCountCmd"] if pd.notna(right.iloc[i]["RepoCountCmd"]) else ""
+    
+    latex_table += f"{left_org} & {left_adopt} & {left_repos} & {right_org} & {right_adopt} & {right_repos} \\\\\n"
+
+latex_table += "\\bottomrule\n"
+latex_table += "\\end{tabular}\n"
+latex_table += "\\end{table}\n"
 
 print("\n=== LaTeX table (two-column layout, capitalized, macro-based) ===")
 print(latex_table)
 
 
-# Optionally save to file
-output_path = Path(f'organization_adoption.tex')
-with open(output_path, 'w') as f:
-        f.write("% Generated by reports/top_organizations.py\n")
-        f.write(latex_macros)
-        f.write("\n\n")
-        f.write(latex_cmd_block)
-        f.write("\n\n %====== \n\n")
-        f.write(latex_table)
-print(f"\n\nLaTeX table saved to {output_path}")
-subprocess.run(f"cat organization_adoption.tex | pbcopy", shell=True, check=True)
-print("\n\n ready to paste!")
+# Build complete output
+output_content = "% Generated by reports/top_organizations.py\n"
+output_content += latex_macros
+output_content += "\n\n"
+output_content += latex_cmd_block
+output_content += "\n\n%====== \n\n"
+output_content += latex_table
+
+# Save using write_file
+write_file("rq3/organization_adoption.tex", output_content)
+print(f"\n\nLaTeX table saved to rq3/organization_adoption.tex")

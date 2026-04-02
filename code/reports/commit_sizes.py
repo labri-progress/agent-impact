@@ -24,7 +24,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import seaborn as sns
-from reports.common import default_args, load_data_basic, generate_visualization_report
+from reports.common import default_args, load_data_basic, generate_visualization_report, set_input_path, write_file
 from utils.commit_type_classifier import extract_commit_type, get_commit_type_categories
 
 from scipy.stats import shapiro, normaltest, mannwhitneyu
@@ -45,9 +45,9 @@ def get_include_dirs(base_dir: str, exclude_list: list[str]) -> list[str]:
     include_dirs = []
     try:
         for entry in os.scandir(base_dir):
-            if entry.is_dir() and entry.name not in exclude_list:
+            if entry.is_dir(follow_symlinks=False) and entry.name not in exclude_list:
                 include_dirs.append(entry.name)
-    except PermissionError:
+    except (PermissionError, OSError):
         pass
     return include_dirs
 
@@ -1064,16 +1064,17 @@ def generate_visualizations(args, commits_adopters):
             figures.append(fig_commit_type_without_none)
 
     if figures:
-        generate_visualization_report(figures, Path(args.output_pdf), separate_files=True)
-        print(f"Saved visualizations to {args.output_pdf}\n")
+         generate_visualization_report(figures, f"rq5/{args.output_pdf}", separate_files=True)
+         print(f"Saved visualizations to rq5/{args.output_pdf}\n")
 
-    # Print LaTeX commands
+    # Save and print LaTeX commands
     if latex_commands:
-        print("="*80)
-        print("LaTeX Commands for Boxplot Statistics")
-        print("="*80)
-        print(latex_commands)
-        print("="*80 + "\n")
+         write_file("rq5/commit_sizes_boxplot_stats.tex", latex_commands)
+         print("="*80)
+         print("LaTeX Commands for Boxplot Statistics")
+         print("="*80)
+         print(latex_commands)
+         print("="*80 + "\n")
 
     # In your main code or generate_visualizations:
 
@@ -1134,12 +1135,13 @@ def run_statistical_tests(dist_data):
 def main():
     parser = default_args("Analyzes commit sizes by category (Human vs Bot vs AI))")
     parser.add_argument('--cache-dir', type=str, default='./commit_stats_cache',
-                        help='Directory to cache computed commit statistics')
+                         help='Directory to cache computed commit statistics')
     parser.add_argument('--no-cache', action='store_true',
-                        help='Skip loading from cache and recompute statistics')
+                         help='Skip loading from cache and recompute statistics')
     parser.add_argument('--output-pdf', type=str, default='commit_sizes_report.pdf',
-                        help='Output PDF file path for visualizations')
+                         help='Output PDF file name (will be saved to rq5/)')
     args = parser.parse_args()
+    set_input_path(args.input)
 
     base_dir = args.input
     cache_dir = Path(args.cache_dir)

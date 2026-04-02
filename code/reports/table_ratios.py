@@ -1,12 +1,18 @@
 import subprocess
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
+from scipy.stats import chisquare
+from statsmodels.stats.gof import chisquare_effectsize
+
 from reports.common import (
     default_args,
     filter_df,
     find_and_select_report,
     merge_dataframes_by_github_url,
+    set_input_path,
+    write_file,
 )
 
 
@@ -101,50 +107,81 @@ def _calculate_deciles(
 
 
 def compute_adoption_by_metric(df, metric, target: str = "tool_use"):
-    """
-    Computes tool adoption rate across deciles of a given metric.
-    Returns adoption data and bin edges.
-    """
-    df = _prepare_and_filter_data(df, metrics=[metric], target=target)
-    df, range_labels, bin_edges = _calculate_deciles(df, metric)
+     """
+     Computes tool adoption rate across deciles of a given metric.
+     Returns adoption data, bin edges, and chi-squared test results.
+     """
+     df = _prepare_and_filter_data(df, metrics=[metric], target=target)
+     df, range_labels, bin_edges = _calculate_deciles(df, metric)
 
-    adoption_by_decile = df.groupby("range_label")[target].mean().reset_index()
-    adoption_by_decile["tool_adoption_rate"] = adoption_by_decile[target] * 100
+     adoption_by_decile = df.groupby("range_label")[target].mean().reset_index()
+     adoption_by_decile["tool_adoption_rate"] = adoption_by_decile[target] * 100
 
-    print_adoption_by_metric(df, metric, target)
+     test_result = print_adoption_by_metric(df, metric, target)
 
-    return adoption_by_decile, bin_edges
+     return adoption_by_decile, bin_edges, test_result
+
+
+def effect_size_interpretation(effect_size):
+    """Interpret chi-squared effect size."""
+    if effect_size < 0.1:
+        return "Negligible"
+    elif effect_size < 0.3:
+        return "Small"
+    elif effect_size < 0.5:
+        return "Medium"
+    else:
+        return "Large"
+
+
+def run_chi2_test(metric_name, observed, expected):
+    """Run chi-squared test and return results."""
+    chi2_stat, p_value = chisquare(observed, expected)
+    effect_size = chisquare_effectsize(observed, expected)
+    return {
+        "metric": metric_name,
+        "chi2": chi2_stat,
+        "p_value": p_value,
+        "effect_size": effect_size,
+        "interpretation": effect_size_interpretation(effect_size),
+    }
 
 
 def print_adoption_by_metric(df, metric, target):
 
-    adoption_by_decile_full = (
-        df.groupby("range_label")[target].agg(["mean", "count", "sum"]).reset_index()
-    )
+     adoption_by_decile_full = (
+         df.groupby("range_label")[target].agg(["mean", "count", "sum"]).reset_index()
+     )
 
-    projects_sum = adoption_by_decile_full["count"].sum()
-    adoptors_sum = adoption_by_decile_full["sum"].sum()
+     projects_sum = adoption_by_decile_full["count"].sum()
+     adoptors_sum = adoption_by_decile_full["sum"].sum()
 
-    adoption_by_decile_full["expected_ratio"] = (
-        adoption_by_decile_full["count"] / projects_sum
-    )
-    adoption_by_decile_full["expected_frequency"] = (
-        adoption_by_decile_full["expected_ratio"] * adoptors_sum
-    )
+     adoption_by_decile_full["expected_ratio"] = (
+         adoption_by_decile_full["count"] / projects_sum
+     )
+     adoption_by_decile_full["expected_frequency"] = (
+         adoption_by_decile_full["expected_ratio"] * adoptors_sum
+     )
 
-    # observed_sum = adoption_by_decile_full['sum'].sum()
-    # expected_sum = adoption_by_decile_full['expected_ratio'].sum()
-    # print(observed_sum, expected_sum)
+     # observed_sum = adoption_by_decile_full['sum'].sum()
+     # expected_sum = adoption_by_decile_full['expected_ratio'].sum()
+     # print(observed_sum, expected_sum)
 
-    print(metric)
-    observed_frequency = adoption_by_decile_full["sum"].tolist()
-    expected_frequency = adoption_by_decile_full["expected_frequency"].tolist()
+     print(metric)
+     observed_frequency = adoption_by_decile_full["sum"].tolist()
+     expected_frequency = adoption_by_decile_full["expected_frequency"].tolist()
 
-    print(sum(observed_frequency), sum(expected_frequency))
+     print(sum(observed_frequency), sum(expected_frequency))
 
-    print(f"observed_frequency_{metric}={observed_frequency}")
-    print(f"expected_frequency_{metric}={expected_frequency}")
-    print(adoption_by_decile_full)
+     print(f"observed_frequency_{metric}={observed_frequency}")
+     print(f"expected_frequency_{metric}={expected_frequency}")
+     print(adoption_by_decile_full)
+
+     # Run chi-squared test
+     test_result = run_chi2_test(metric, np.array(observed_frequency), np.array(expected_frequency))
+     print(f"Chi-squared: {test_result['chi2']:.4f}, p-value: {test_result['p_value']:.6f}, Effect: {test_result['interpretation']}")
+
+     return test_result
 
 
 def sanitize_metric_name(name: str) -> str:
@@ -202,20 +239,22 @@ def format_number_compact(num: float) -> str:
 
 
 def generate_latex_table(
-    df: pd.DataFrame,
-    metrics_to_plot: list[str],
-    focus_metrics: list[str],
-    screen_names: dict[str, str],
-    scale_factor: float = 2,
-    prefix: str = "",
-    sparkonly: bool = False,
+     df: pd.DataFrame,
+     metrics_to_plot: list[str],
+     focus_metrics: list[str],
+     screen_names: dict[str, str],
+     scale_factor: float = 2,
+     prefix: str = "",
+     sparkonly: bool = False,
 ):
     """
     Generates a single LaTeX table with all metrics, including sparklines.
+    Returns tuple of (latex_code, chi2_results).
     """
     latex_commands = []
     table_rows = []
     merge_size = len(focus_metrics) + 1
+    chi2_results = []
 
     # Collect all data first
     all_data = {}
@@ -223,21 +262,22 @@ def generate_latex_table(
     foc_metric: list[str] = [sanitize_metric_name(f) for f in focus_metrics]
 
     for metric, sanitized_metric in zip(metrics_to_plot, plot_metric):
-        all_data[sanitized_metric] = {}
-        screen_names[sanitized_metric] = screen_names[metric]
-        for focus_metric, sanitized_focus_metric in zip(focus_metrics, foc_metric):
-            adoption_data, bin_edges = compute_adoption_by_metric(
-                df, metric, target=focus_metric
-            )
+         all_data[sanitized_metric] = {}
+         screen_names[sanitized_metric] = screen_names[metric]
+         for focus_metric, sanitized_focus_metric in zip(focus_metrics, foc_metric):
+             adoption_data, bin_edges, test_result = compute_adoption_by_metric(
+                 df, metric, target=focus_metric
+             )
+             chi2_results.append(test_result)
 
-            all_data[sanitized_metric][sanitized_focus_metric] = {
-                "adoption": adoption_data,
-                "bin_edges": bin_edges,
-            }
-            if focus_metric in screen_names:
-                screen_names[sanitized_focus_metric] = screen_names[focus_metric]
-            else:
-                screen_names[sanitized_focus_metric] = focus_metric
+             all_data[sanitized_metric][sanitized_focus_metric] = {
+                 "adoption": adoption_data,
+                 "bin_edges": bin_edges,
+             }
+             if focus_metric in screen_names:
+                 screen_names[sanitized_focus_metric] = screen_names[focus_metric]
+             else:
+                 screen_names[sanitized_focus_metric] = focus_metric
 
     # Generate sparkline commands
     for metric in plot_metric:
@@ -354,7 +394,7 @@ def generate_latex_table(
     full_latex += "".join(table_rows)
     full_latex += table_end
 
-    return full_latex
+    return full_latex, chi2_results
 
 
 import pandas as pd
@@ -401,11 +441,39 @@ def classify_by_thresholds(
 
 
 def exclude_young_projects(df: pd.DataFrame, age=1) -> pd.DataFrame:
-    return df[df["age_years"] > age]
+     return df[df["age_years"] > age]
+
+
+def format_chi2_results_as_latex(chi2_results: list[dict]) -> str:
+     """Format chi-squared test results as LaTeX table."""
+     latex = "% Chi-Squared Test Results\n\n"
+     latex += "\\begin{table}[ht]\n"
+     latex += "\\centering\n"
+     latex += "\\caption{Chi-squared goodness-of-fit tests for metric-adoption relationships}\n"
+     latex += "\\label{tab:chi2_results}\n"
+     latex += "\\begin{tabular}{lrrrl}\n"
+     latex += "\\toprule\n"
+     latex += "\\textbf{Metric} & \\textbf{Chi-squared} & \\textbf{p-value} & \\textbf{Effect Size} & \\textbf{Interpretation} \\\\\n"
+     latex += "\\midrule\n"
+
+     for result in chi2_results:
+         metric = result["metric"].replace("_", " ").title()
+         chi2 = f"{result['chi2']:.4f}"
+         p_value = f"{result['p_value']:.6f}"
+         effect_size = f"{result['effect_size']:.4f}"
+         interpretation = result["interpretation"]
+
+         latex += f"{metric} & {chi2} & {p_value} & {effect_size} & {interpretation} \\\\\n"
+
+     latex += "\\bottomrule\n"
+     latex += "\\end{tabular}\n"
+     latex += "\\end{table}\n"
+
+     return latex
 
 
 def all_metric_report(
-    df, scale: float = 2, prefix="", focus_metrics=["tool_use"], sparkonly: bool = False
+    df, scale: float = 2, prefix="", focus_metrics=["tool_use"], sparkonly: bool = False, partial_path: str | None = None
 ):
     metrics_to_plot = [
         "code_lines",
@@ -427,7 +495,7 @@ def all_metric_report(
         "commit_use": "Commit",
     }
 
-    latex_output = generate_latex_table(
+    latex_output, chi2_results = generate_latex_table(
         df,
         metrics_to_plot,
         focus_metrics,
@@ -438,27 +506,36 @@ def all_metric_report(
     )
     print(latex_output)
 
-    # Optionally save to file
-    output_path = Path(f"{prefix}decile_report.tex")
-    with open(output_path, "w") as f:
-        f.write(latex_output)
-    print(f"\n\nLaTeX table saved to {output_path}")
-    subprocess.run(f"cat {prefix}decile_report.tex | pbcopy", shell=True, check=True)
-    print("\n\n ready to paste!")
+    # Save to file using write_file if partial_path is provided, else use old behavior
+    if partial_path:
+        write_file(partial_path, latex_output)
+        print(f"\n\nLaTeX table saved to {partial_path}")
+
+        # Also save chi-squared results
+        chi2_latex = format_chi2_results_as_latex(chi2_results)
+        write_file("rq2/file_effect_sizes.tex", chi2_latex)
+        print(f"Chi-squared results saved to rq2/file_effect_sizes.tex")
+    else:
+        output_path = Path(f"{prefix}decile_report.tex")
+        with open(output_path, "w") as f:
+            f.write(latex_output)
+        print(f"\n\nLaTeX table saved to {output_path}")
+        subprocess.run(f"cat {prefix}decile_report.tex | pbcopy", shell=True, check=True)
+        print("\n\n ready to paste!")
 
 
 def main_report(df):
-    all_metric_report(df, 3.5)
+    all_metric_report(df, 3.5, partial_path="rq2/ratio_tables.tex")
 
 
 def no_young_report(df):
-    df = exclude_young_projects(df, 1)
-    all_metric_report(df, 1.5, prefix="oneplus", sparkonly=True)
+     df = exclude_young_projects(df, 1)
+     all_metric_report(df, 1.5, prefix="oneplus", sparkonly=True, partial_path="rq2/adoption_sparklines_oneplus.tex")
 
 
 def no_young_report_2(df):
-    df = exclude_young_projects(df, 2)
-    all_metric_report(df, 1.5, prefix="twoplus", sparkonly=True)
+     df = exclude_young_projects(df, 2)
+     all_metric_report(df, 1.5, prefix="twoplus", sparkonly=True, partial_path="rq2/adoption_sparklines_twoplus.tex")
 
 
 def commit_ratio_report(df):
@@ -484,45 +561,46 @@ def commit_ratio_report(df):
 
 
 if __name__ == "__main__":
-    # need to account for .gitignored files here!!!...
-    # maybe just take the original file for this, not the combined bla bla...
-    # consolidated data does not have gitignore only files
-    # or commit only files.
-    # should have them with bools from the directories
-    # change consolidate_metrics for this ...
-    parser = default_args("Generates decile-based adoption statistics ")
-    parser.add_argument(
-        "--metric-file",
-        default="../data/projects-29-08.csv",
-        help="Path where project metrics are, if needed",
-    )
-    parser.add_argument(
-        "--no-one-year",
-        action="store_true",
-        help="if set, exclude projects younger than one year",
-    )
-    parser.add_argument(
-        "--no-two-year",
-        action="store_true",
-        help="if set, exclude projects younger than two years",
-    )
+     # need to account for .gitignored files here!!!...
+     # maybe just take the original file for this, not the combined bla bla...
+     # consolidated data does not have gitignore only files
+     # or commit only files.
+     # should have them with bools from the directories
+     # change consolidate_metrics for this ...
+     parser = default_args("Generates decile-based adoption statistics ")
+     parser.add_argument(
+         "--metric-file",
+         default="../data/projects-29-08.csv",
+         help="Path where project metrics are, if needed",
+     )
+     parser.add_argument(
+         "--no-one-year",
+         action="store_true",
+         help="if set, exclude projects younger than one year",
+     )
+     parser.add_argument(
+         "--no-two-year",
+         action="store_true",
+         help="if set, exclude projects younger than two years",
+     )
 
-    args = parser.parse_args()
+     args = parser.parse_args()
+     set_input_path(args.input)
 
-    path = find_and_select_report(Path(args.input))
-    metrics_path = Path(args.metric_file)
-    df = merge_dataframes_by_github_url(metrics_path, path)
+     path = find_and_select_report(Path(args.input))
+     metrics_path = Path(args.metric_file)
+     df = merge_dataframes_by_github_url(metrics_path, path)
 
-    # filter by organizations if needed
-    df = filter_df(df, args, "github_url")
-    # also include ignored tools
-    df["tool_use"] = df["tool_use"] | df["ignored_tools"]
+     # filter by organizations if needed
+     df = filter_df(df, args, "github_url")
+     # also include ignored tools
+     df["tool_use"] = df["tool_use"] | df["ignored_tools"]
 
-    if args.no_one_year:
-        no_young_report(df)
-    elif args.no_two_year:
-        no_young_report_2(df)
-    else:
-        main_report(df)
+     if args.no_one_year:
+         no_young_report(df)
+     elif args.no_two_year:
+         no_young_report_2(df)
+     else:
+         main_report(df)
 
-    # commit_ratio_report(df)
+     # commit_ratio_report(df)

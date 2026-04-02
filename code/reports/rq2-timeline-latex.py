@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 from matplotlib.figure import Figure
-from reports.common import default_args, load_data_basic, load_from_report
+from reports.common import default_args, load_data_basic, load_from_report, set_input_path, write_file, get_report_path
 
 try:
     import upsetplot
@@ -608,7 +608,7 @@ def save_figure_to_pdf(fig: Figure, filepath: Path):
     plt.close(fig)
 
 
-def generate_latex_commands(all_counts: Dict[str, Dict[str, any]], output_path: Path):
+def generate_latex_commands(all_counts: Dict[str, Dict[str, any]], output_path: Path = None):
     """Generate LaTeX commands file from counts dictionaries."""
 
     commands = []
@@ -652,15 +652,15 @@ def generate_latex_commands(all_counts: Dict[str, Dict[str, any]], output_path: 
             commands.append(f"\\newcommand{{\\{cmd_name}}}{{{formatted_value}}}")
         commands.append("")  # Blank line between figures
 
-    output_path.write_text("\n".join(commands))
-    print(f"Generated LaTeX commands: {output_path}")
+    write_file("rq4/figure_counts.tex", "\n".join(commands))
+    print(f"Generated LaTeX commands: rq4/figure_counts.tex")
 
 
 def generate_latex_document(
-    figure_metadata: List[Dict],
-    output_path: Path,
-    counts_file: str = "figure_counts.tex",
-):
+     figure_metadata: List[Dict],
+     output_path: Path = None,
+     counts_file: str = "figure_counts.tex",
+ ):
     """Generate main LaTeX document that includes all figures."""
 
     lines = []
@@ -694,8 +694,8 @@ def generate_latex_document(
 
     lines.append("\\end{document}")
 
-    output_path.write_text("\n".join(lines))
-    print(f"Generated LaTeX document: {output_path}")
+    write_file("rq4/figures.tex", "\n".join(lines))
+    print(f"Generated LaTeX document: rq4/figures.tex")
 
 
 def load_file_new(args):
@@ -774,10 +774,10 @@ def main():
     )
 
     args = parser.parse_args()
+    set_input_path(args.input)
     min_date = pd.to_datetime(args.min_date).tz_localize("UTC")
-    input_path = Path(args.input)
-    output_dir = input_path / args.output_dir
-    output_dir.mkdir(exist_ok=True)
+    output_dir = get_report_path("rq4/figures")
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     if args.read_file or args.latex_only:
         df = pd.read_csv(args.time_file)
@@ -862,11 +862,9 @@ def main():
 
     # Generate LaTeX files
     if not args.latex_only:
-        counts_file = output_dir / "figure_counts.tex"
-        generate_latex_commands(all_counts, counts_file)
+         generate_latex_commands(all_counts, None)
 
-    latex_file = output_dir / "figures.tex"
-    generate_latex_document(figure_metadata, latex_file)
+    generate_latex_document(figure_metadata, None)
 
     print(f"\n✓ All outputs saved to: {output_dir}")
     print(f"  - {len(figure_specs)} PDF figures")

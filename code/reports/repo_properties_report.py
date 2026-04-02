@@ -15,7 +15,10 @@ from reports.common import (
     default_args,
     filter_df,
     find_and_select_report,
+    merge_dataframes_by_github_url,
     generate_visualization_report,
+    set_input_path,
+    write_file,
 )
 
 
@@ -426,7 +429,7 @@ def create_adoption_vs_frequency_plot_zoom(
     return fig
 
 
-def generate_figs(df, args, output, commit_use=False):
+def generate_figs(df, args, partial_path, commit_use=False):
 
     intensity_metric = args.intensity_metric
     if intensity_metric and intensity_metric.lower() == "none":
@@ -509,100 +512,99 @@ def generate_figs(df, args, output, commit_use=False):
         figures.append(fig_languages)
 
     if figures:
-        generate_visualization_report(figures, output, separate_files=True)
+        generate_visualization_report(figures, partial_path, separate_files=True)
     else:
         print("No figures were generated.")
 
 
 def main():
-    parser = default_args("Computes basic adoption statistics ")
-    parser.add_argument(
-        "--repo_info_file",
-        type=Path,
-        default="../data/all-projects-labels-topics-languages.csv",
-        help="Path to the CSV file with repo topics, languages, and labels.",
-    )
-    parser.add_argument(
-        "--output",
-        type=Path,
-        default="repo_properties_report.pdf",
-        help="Output PDF file name.",
-    )
-    parser.add_argument(
-        "--topic-threshold",
-        type=int,
-        default=250,
-        help="Minimum frequency for a topic to be plotted.",
-    )
-    parser.add_argument(
-        "--label-threshold",
-        type=int,
-        default=150,
-        help="Minimum frequency for a label to be plotted.",
-    )
-    parser.add_argument(
-        "--lang-threshold",
-        type=int,
-        default=100,
-        help="Minimum frequency for a language to be plotted.",
-    )
-    parser.add_argument(
-        "--lang-per-threshold",
-        type=float,
-        default=0.05,
-        help="Minimum percentage for a language to be considered significant in a project.",
-    )
-    parser.add_argument(
-        "--adoption-metric",
-        type=str,
-        default="tool_use",
-        help="Metric to use for adoption rate.",
-    )
-    parser.add_argument(
-        "--intensity-metric",
-        type=str,
-        default="none",
-        help="Metric to use for intensity (bubble size). Set to 'none' to use a uniform intensity of 1.",
-    )
-    parser.add_argument(
-        "--size-by-frequency",
-        action="store_true",
-        help="If set, the bubble size will be proportional to the item's frequency instead of the intensity metric.",
-    )
-    parser.add_argument(
-        "--second-adoption-metric",
-        type=str,
-        default=None,
-        help="Optional second metric to compare against the first adoption metric in a dual-plot visualization.",
-    )
+     parser = default_args("Computes basic adoption statistics ")
+     parser.add_argument(
+         "--metric-file",
+         type=Path,
+         default="../data/all-projects-labels-topics-languages.csv",
+         help="Path to the CSV file with repo topics, languages, and labels.",
+     )
+     parser.add_argument(
+         "--output",
+         type=Path,
+         default="repo_properties_report.pdf",
+         help="Output PDF file name.",
+     )
+     parser.add_argument(
+         "--topic-threshold",
+         type=int,
+         default=250,
+         help="Minimum frequency for a topic to be plotted.",
+     )
+     parser.add_argument(
+         "--label-threshold",
+         type=int,
+         default=150,
+         help="Minimum frequency for a label to be plotted.",
+     )
+     parser.add_argument(
+         "--lang-threshold",
+         type=int,
+         default=100,
+         help="Minimum frequency for a language to be plotted.",
+     )
+     parser.add_argument(
+         "--lang-per-threshold",
+         type=float,
+         default=0.05,
+         help="Minimum percentage for a language to be considered significant in a project.",
+     )
+     parser.add_argument(
+         "--adoption-metric",
+         type=str,
+         default="tool_use",
+         help="Metric to use for adoption rate.",
+     )
+     parser.add_argument(
+         "--intensity-metric",
+         type=str,
+         default="none",
+         help="Metric to use for intensity (bubble size). Set to 'none' to use a uniform intensity of 1.",
+     )
+     parser.add_argument(
+         "--size-by-frequency",
+         action="store_true",
+         help="If set, the bubble size will be proportional to the item's frequency instead of the intensity metric.",
+     )
+     parser.add_argument(
+         "--second-adoption-metric",
+         type=str,
+         default=None,
+         help="Optional second metric to compare against the first adoption metric in a dual-plot visualization.",
+     )
 
-    output_path = Path("../temp/reports")
+     args = parser.parse_args()
+     set_input_path(args.input)
+     report = find_and_select_report(Path(args.input))
 
-    args = parser.parse_args()
-    report = find_and_select_report(Path(args.input))
+     df = merge_dataframes_by_github_url(args.metric_file, report)
 
-    df = load_and_merge_data(report, args.repo_info_file)
+     # filter by organizations if needed
+     df = filter_df(df, args, "github_url")
 
-    # filter by organizations if needed
-    df = filter_df(df, args, "github_url")
+     if df.empty:
+         print("No data after merging. Exiting.")
+         return
 
-    if df.empty:
-        print("No data after merging. Exiting.")
-        return
+     # generate_figs(df, args, "rq3/repo_properties_report.pdf")
 
-    # generate_figs(df, args, output_path / args.output)
+     # df_copy = df.copy()
+     # df_copy["tool_use"] = df_copy["tool_use"] | df_copy["ignored_tools"]
 
-    # df_copy = df.copy()
-    # df_copy["tool_use"] = df_copy["tool_use"] | df_copy["ignored_tools"]
+     # generate_figs(df_copy, args, "rq3/ignored_repo_properties_report.pdf")
 
-    # generate_figs(df_copy, args, output_path / (f"ignored_{args.output}"))
+     df_copy2 = df.copy()
+     df_copy2["tool_use"] = (
+         df_copy2["tool_use"] | df_copy2["ignored_tools"] | df_copy2["commit_use"]
+     )
 
-    df_copy2 = df.copy()
-    df_copy2["tool_use"] = (
-        df_copy2["tool_use"] | df_copy2["ignored_tools"] | df_copy2["commit_use"]
-    )
-
-    generate_figs(df_copy2, args, output_path / (f"all_{args.output}"), commit_use=True)
+     generate_figs(df_copy2, args, f"rq3/all_{args.output}", commit_use=True)
 
     # df_copy_2 = df.copy()
     # df_copy_2['tool_use'] = df_copy_2['tool_use'] | df_copy_2['ignored_tools'] | df_copy_2['commit_use']

@@ -1,5 +1,5 @@
 
-from reports.common import default_args, generate_visualization_report
+from reports.common import default_args, generate_visualization_report, set_input_path, read_dataframe
 import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
@@ -342,11 +342,13 @@ def plot_binned_histogram_ref(df: pd.DataFrame, metrics: list[str], bins: list[f
 
 
 if __name__ == "__main__":
-    """Main function to find data, generate plots, and create a report."""
-    parser = default_args("Analyse commit ratios")
-    args = parser.parse_args()
+     """Main function to find data, generate plots, and create a report."""
+     parser = default_args("Analyse commit ratios")
+     parser.add_argument("--input-file", default="consolidated_metrics_main.csv", help="Input CSV file name in rq3/ directory")
+     args = parser.parse_args()
 
-    df = pd.read_csv(args.input)
+     set_input_path(args.input)
+     df = read_dataframe(f"rq3/{args.input_file}")
     df = df[df['commit_use']]
     df = df[df['overall_r'] > 0]
     print(df.head())
@@ -361,8 +363,7 @@ if __name__ == "__main__":
     #    deltas.append(add_delta_metric(df, m))
 
     # Generate PDF report
-    dir_path = Path(args.input).parent
-    output_path = dir_path / 'reports/ratio_category_report.pdf'
+    output_path = "rq3/ratio_category_report.pdf"
     figs = []
     for min in [0, 10, 20, 50]:
         df = df[df['since_adoption_commits'] > min]

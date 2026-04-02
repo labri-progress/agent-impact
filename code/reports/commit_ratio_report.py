@@ -8,7 +8,7 @@ import sys
 import os
 import argparse
 from pathlib import Path
-from reports.common import generate_visualization_report, default_args, filter_df
+from reports.common import generate_visualization_report, default_args, filter_df, set_input_path, read_dataframe, get_report_path
 
 def to_deciles(df: pd.DataFrame, metric: str):
     edges = pd.qcut(df[metric], q=10, duplicates='drop', retbins=True)[1]
@@ -252,9 +252,22 @@ def generate_report_pl(df: pd.DataFrame, output_pdf: str):
     # Create figures
     figures = []
     lits = ["r", "f", "add", "del"]
-    figures.append(plot_binned_histograms(df, [f"{lg}_{lit}"  for lit in lits for lg in languages], [1, 5, 10, 20, 50, 100]))
+    
+    # Filter to only columns that exist in the dataframe
+    available_cols = [f"{lg}_{lit}" for lit in lits for lg in languages if f"{lg}_{lit}" in df.columns]
+    
+    if not available_cols:
+        print(f"Warning: No language columns found. Available columns: {df.columns.tolist()}")
+        print(f"Expected pattern: {{language}}_{{lit}} where lit in {lits}")
+        return
+    
+    print(f"Found {len(available_cols)} language metric columns")
+    
+    figures.append(plot_binned_histograms(df, available_cols, [1, 5, 10, 20, 50, 100]))
     for lit in lits:
-        figures.append(plot_binned_histograms_by_bin(df,  [f"{lg}_{lit}" for lg in languages], [1, 5, 10, 20, 50, 100]))
+        lit_cols = [f"{lg}_{lit}" for lg in languages if f"{lg}_{lit}" in df.columns]
+        if lit_cols:
+            figures.append(plot_binned_histograms_by_bin(df, lit_cols, [1, 5, 10, 20, 50, 100]))
 
     #figures.append(plot_correlation_heatmap(df, ['total_files', 'total_lines', 'total_changes',  'file_intensity', 'overall_r']))
 
@@ -263,13 +276,37 @@ def generate_report_pl(df: pd.DataFrame, output_pdf: str):
 
 
 if __name__ == "__main__":
-    parser = default_args("Computes basic adoption statistics ")
-    _ = parser.add_argument('--output', type=str, default='../temp/reports/commit_ratio_report', help='Comma-separated list of patterns to select from github_url')
+    parser = default_args("Computes commit ratio statistics ")
+    parser.add_argument('--main', action='store_true', default=False, help='Generate main report only')
+    parser.add_argument('--pl', action='store_true', default=False, help='Generate programming language report only')
 
     args = parser.parse_args()
-    df: pd.DataFrame = pd.read_csv(args.input)
-    df = filter_df(df, args, "github_url")
-    if "main" in args.input:
-        generate_report(df, f"{args.output}_main.pdf")
-    else:
-        generate_report_pl(df, f"{args.output}_pl.pdf")
+    
+    # Set input path for common.py functions
+    set_input_path(args.input)
+    
+    # Default: generate both if neither flag specified
+    gen_main = args.main or (not args.main and not args.pl)
+    gen_pl = args.pl or (not args.main and not args.pl)
+    
+    if gen_main:
+        print("Generating main report...")
+        try:
+            df_main = read_dataframe("rq3/consolidated_metrics_main.csv")
+            df_main = filter_df(df_main, args, "github_url")
+            output_main = get_report_path("extra/commit_ratio_report_main.pdf")
+            generate_report(df_main, str(output_main))
+            print(f"✅ Main report generated")
+        except Exception as e:
+            print(f"❌ Error generating main report: {e}")
+    
+    if gen_pl:
+        print("Generating programming language report...")
+        try:
+            df_pl = read_dataframe("rq3/consolidated_metrics_pl.csv")
+            df_pl = filter_df(df_pl, args, "github_url")
+            output_pl = get_report_path("extra/commit_ratio_report_pl.pdf")
+            generate_report_pl(df_pl, str(output_pl))
+            print(f"✅ Programming language report generated")
+        except Exception as e:
+            print(f"❌ Error generating PL report: {e}")

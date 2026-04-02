@@ -6,7 +6,7 @@ import scipy.stats as stats
 import argparse
 from pathlib import Path
 import pltpublish as pub
-from reports.common import default_args, generate_visualization_report, load_and_aggregate_tool_metrics, load_from_report
+from reports.common import default_args, generate_visualization_report, load_and_aggregate_tool_metrics, load_from_report, set_input_path, write_file
 
 
 
@@ -315,52 +315,52 @@ def to_deciles(df: pd.DataFrame, metric: str):
     df[f'{metric}_decile'] = pd.cut(df[metric], bins=edges, include_lowest=True, labels=False) + 1
 
 
-def generate_report(args: argparse.Namespace, output_pdf: str, output_csv: str):
-    """Main function to generate the report."""
-    print("Loading and aggregating data...")
-    report = load_from_report(args, ['adoption_ratio', 'since_adoption_commits'])
-    df = load_and_aggregate_tool_metrics(args.input)
-    df = pd.merge(df, report, on='project', how='inner')
+def generate_report(args: argparse.Namespace):
+     """Main function to generate the report."""
+     print("Loading and aggregating data...")
+     report = load_from_report(args, ['adoption_ratio', 'since_adoption_commits'])
+     df = load_and_aggregate_tool_metrics(args.input)
+     df = pd.merge(df, report, on='project', how='inner')
 
 
-    if df.empty:
-        print("No data to process.")
-        return
+     if df.empty:
+         print("No data to process.")
+         return
 
-    file_metrics = ['total_files', 'total_lines', 'total_changes']
-    print(f"Aggregated data for {len(df)} projects.")
-    print(df.head())
-    print("\nSummary Statistics:")
-    print(df[file_metrics].describe())
-    for m in file_metrics:
-        to_deciles(df, m)
-    df['file_intensity'] = df['total_files_decile'] + df['total_lines_decile'] + df['total_changes_decile']
-    s = df['file_intensity']
-    df['file_intensity'] = (s - s.min()) / (s.max() - s.min())
-
-
-    # Save CSV
-    df.to_csv(output_csv, index=False)
-    print(f"Aggregated data saved to {output_csv}")
-
-    # Create figures
-    figures = []
-    #figures.append(plot_histograms(df))
-    #figures.append(plot_binned_histograms(df))
-    #figures.append(plot_scatter(df))
-    #figures.append(plot_pairplot(df))
-    #figures.append(plot_pairplot_hex(df))
-    #figures.append(plot_top_n(df))
-    df = df[df['since_adoption_commits'] > 10]
-    figures.append(plot_pairplot_hex_2(df))
-    #df = df[df['since_adoption_commits'] > 20]
-    #figures.append(plot_pairplot_hex_2(df))
-    #df = df[df['since_adoption_commits'] > 50]
-    #figures.append(plot_pairplot_hex_2(df))
+     file_metrics = ['total_files', 'total_lines', 'total_changes']
+     print(f"Aggregated data for {len(df)} projects.")
+     print(df.head())
+     print("\nSummary Statistics:")
+     print(df[file_metrics].describe())
+     for m in file_metrics:
+         to_deciles(df, m)
+     df['file_intensity'] = df['total_files_decile'] + df['total_lines_decile'] + df['total_changes_decile']
+     s = df['file_intensity']
+     df['file_intensity'] = (s - s.min()) / (s.max() - s.min())
 
 
-    # Generate PDF
-    generate_visualization_report(figures, Path(output_pdf), separate_files=True)
+     # Save CSV
+     write_file("rq2/file_metrics_aggregated.csv", df.to_csv(index=False))
+     print(f"Aggregated data saved to rq2/file_metrics_aggregated.csv")
+
+     # Create figures
+     figures = []
+     #figures.append(plot_histograms(df))
+     #figures.append(plot_binned_histograms(df))
+     #figures.append(plot_scatter(df))
+     #figures.append(plot_pairplot(df))
+     #figures.append(plot_pairplot_hex(df))
+     #figures.append(plot_top_n(df))
+     df = df[df['since_adoption_commits'] > 10]
+     figures.append(plot_pairplot_hex_2(df))
+     #df = df[df['since_adoption_commits'] > 20]
+     #figures.append(plot_pairplot_hex_2(df))
+     #df = df[df['since_adoption_commits'] > 50]
+     #figures.append(plot_pairplot_hex_2(df))
+
+
+     # Generate PDF
+     generate_visualization_report(figures, "rq2/file_vs_commit_ratio.pdf", separate_files=True)
 
 # load matched.csv
 # load analysis report
@@ -370,11 +370,10 @@ def generate_report(args: argparse.Namespace, output_pdf: str, output_csv: str):
 #
 
 if __name__ == "__main__":
-    pub.setup()
-    parser = default_args("Computes basic adoption statistics ")
-    parser.add_argument("--output_pdf", default="tool_metrics_report.pdf", help="Output PDF file path")
-    parser.add_argument("--output_csv", default="tool_metrics_aggregated.csv", help="Output CSV file path")
+     pub.setup()
+     parser = default_args("Computes basic adoption statistics ")
 
-    args = parser.parse_args()
+     args = parser.parse_args()
+     set_input_path(args.input)
 
-    generate_report(args, args.output_pdf, args.output_csv)
+     generate_report(args)
