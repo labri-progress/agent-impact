@@ -8,6 +8,7 @@ import pandas as pd
 import seaborn as sns
 from matplotlib.figure import Figure
 from reports.common import default_args, load_data_basic, load_from_report, set_input_path, write_file, get_report_path
+from reports.latex_utils import number_to_word
 
 try:
     import upsetplot
@@ -18,23 +19,7 @@ except ImportError:
     upsetplot = None
 
 
-def number_to_word(n: int) -> str:
-    """Convert number to word for LaTeX command names."""
-    words = [
-        "zero",
-        "one",
-        "two",
-        "three",
-        "four",
-        "five",
-        "six",
-        "seven",
-        "eight",
-        "nine",
-        "ten",
-    ]
-    digits = [words[int(d)] for d in str(n)]
-    return "".join(digits)
+
 
 
 def sanitize_latex_command(name: str) -> str:

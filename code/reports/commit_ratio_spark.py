@@ -5,6 +5,10 @@ from scipy.stats import chisquare
 from statsmodels.stats.gof import chisquare_effectsize
 
 from reports.common import default_args, filter_df, find_and_select_report, merge_dataframes_by_github_url, set_input_path, write_file
+from reports.latex_utils import (
+    effect_size_interpretation,
+    format_chi2_results_as_latex,
+)
 import subprocess
 
 def compute_ratio_combinations(
@@ -140,16 +144,7 @@ def _compute_decile_adoption(
         return [overall_rate]
 
 
-def effect_size_interpretation(effect_size):
-    """Interpret chi-squared effect size."""
-    if effect_size < 0.1:
-        return "Negligible"
-    elif effect_size < 0.3:
-        return "Small"
-    elif effect_size < 0.5:
-        return "Medium"
-    else:
-        return "Large"
+
 
 
 def run_chi2_test_on_ratio_df(ratio_df: pd.DataFrame, metric_cols: list[str]) -> list[dict]:
@@ -198,32 +193,7 @@ def run_chi2_test_on_ratio_df(ratio_df: pd.DataFrame, metric_cols: list[str]) ->
     return results
 
 
-def format_chi2_results_as_latex(chi2_results: list[dict]) -> str:
-    """Format chi-squared test results as LaTeX table."""
-    latex = "% Chi-Squared Test Results\n\n"
-    latex += "\\begin{table}[ht]\n"
-    latex += "\\centering\n"
-    latex += "\\caption{Chi-squared goodness-of-fit tests for adoption ratio distributions}\n"
-    latex += "\\label{tab:chi2_commit_results}\n"
-    latex += "\\begin{tabular}{lrrrl}\n"
-    latex += "\\toprule\n"
-    latex += "\\textbf{Category} & \\textbf{Chi-squared} & \\textbf{p-value} & \\textbf{Effect Size} & \\textbf{Interpretation} \\\\\n"
-    latex += "\\midrule\n"
 
-    for result in chi2_results:
-        mask_name = result["mask_name"]
-        chi2 = f"{result['chi2']:.4f}"
-        p_value = f"{result['p_value']:.6f}"
-        effect_size = f"{result['effect_size']:.4f}"
-        interpretation = result["interpretation"]
-
-        latex += f"{mask_name} & {chi2} & {p_value} & {effect_size} & {interpretation} \\\\\n"
-
-    latex += "\\bottomrule\n"
-    latex += "\\end{tabular}\n"
-    latex += "\\end{table}\n"
-
-    return latex
 
 
 def render_ratio_table_latex(
@@ -414,11 +384,6 @@ def classify_by_thresholds(df: pd.DataFrame, metric: str, thresholds: dict[str,f
     df[f"{metric}_above_max"] = df[metric] > prev_max
 
     return df
-
-def run_tests(masks):
-    print("##########################")
-
-    print(len(masks['All Files']))
 
 if __name__ == "__main__":
 

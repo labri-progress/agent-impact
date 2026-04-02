@@ -14,6 +14,11 @@ from reports.common import (
     set_input_path,
     write_file,
 )
+from reports.latex_utils import (
+    number_to_word,
+    effect_size_interpretation,
+    format_chi2_results_as_latex,
+)
 
 
 def _prepare_and_filter_data(
@@ -122,16 +127,7 @@ def compute_adoption_by_metric(df, metric, target: str = "tool_use"):
      return adoption_by_decile, bin_edges, test_result
 
 
-def effect_size_interpretation(effect_size):
-    """Interpret chi-squared effect size."""
-    if effect_size < 0.1:
-        return "Negligible"
-    elif effect_size < 0.3:
-        return "Small"
-    elif effect_size < 0.5:
-        return "Medium"
-    else:
-        return "Large"
+
 
 
 def run_chi2_test(metric_name, observed, expected):
@@ -189,22 +185,7 @@ def sanitize_metric_name(name: str) -> str:
     return name.replace("_", "").replace("-", "")
 
 
-def number_to_word(n: int) -> str:
-    """Convert number to word for LaTeX command names."""
-    words = [
-        "zero",
-        "one",
-        "two",
-        "three",
-        "four",
-        "five",
-        "six",
-        "seven",
-        "eight",
-        "nine",
-        "ten",
-    ]
-    return words[n] if n < len(words) else str(n)
+
 
 
 def format_number_compact(num: float) -> str:
@@ -444,32 +425,7 @@ def exclude_young_projects(df: pd.DataFrame, age=1) -> pd.DataFrame:
      return df[df["age_years"] > age]
 
 
-def format_chi2_results_as_latex(chi2_results: list[dict]) -> str:
-     """Format chi-squared test results as LaTeX table."""
-     latex = "% Chi-Squared Test Results\n\n"
-     latex += "\\begin{table}[ht]\n"
-     latex += "\\centering\n"
-     latex += "\\caption{Chi-squared goodness-of-fit tests for metric-adoption relationships}\n"
-     latex += "\\label{tab:chi2_results}\n"
-     latex += "\\begin{tabular}{lrrrl}\n"
-     latex += "\\toprule\n"
-     latex += "\\textbf{Metric} & \\textbf{Chi-squared} & \\textbf{p-value} & \\textbf{Effect Size} & \\textbf{Interpretation} \\\\\n"
-     latex += "\\midrule\n"
 
-     for result in chi2_results:
-         metric = result["metric"].replace("_", " ").title()
-         chi2 = f"{result['chi2']:.4f}"
-         p_value = f"{result['p_value']:.6f}"
-         effect_size = f"{result['effect_size']:.4f}"
-         interpretation = result["interpretation"]
-
-         latex += f"{metric} & {chi2} & {p_value} & {effect_size} & {interpretation} \\\\\n"
-
-     latex += "\\bottomrule\n"
-     latex += "\\end{tabular}\n"
-     latex += "\\end{table}\n"
-
-     return latex
 
 
 def all_metric_report(
@@ -537,27 +493,6 @@ def no_young_report_2(df):
      df = exclude_young_projects(df, 2)
      all_metric_report(df, 1.5, prefix="twoplus", sparkonly=True, partial_path="rq2/adoption_sparklines_twoplus.tex")
 
-
-def commit_ratio_report(df):
-    thresholds = {
-        "None": 0.0001,
-        "Experimental": 1,
-        "Limited": 5,
-        "Consistent": 20,
-        "Pervasive": 101,
-    }
-    df = classify_by_thresholds(df, "adoption_ratio", thresholds)
-    df = df[df["tool_use"]]
-    # df = df[df['ignored_tools']]
-    df = df[df["adoption_ratio"] > 0]
-    # df = df[df['commit_use'] & ~df['tool_use'] & ~df['ignored_tools']]
-    # df = df[df['since_adoption_commits'] > 20]
-    print(df.head(2))
-    print(df.shape)
-
-    metrics = list(thresholds.keys())  # [1:] # omit "None"
-    all_metric_report(df, 1.5, prefix="commit", focus_metrics=metrics)
-    print(df.shape)
 
 
 if __name__ == "__main__":

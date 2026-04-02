@@ -10,24 +10,7 @@ from reports.common import (
     set_input_path,
     write_file,
 )
-
-
-def number_to_word(n: int) -> str:
-    """Convert number to word for LaTeX command names."""
-    words = [
-        "zero",
-        "one",
-        "two",
-        "three",
-        "four",
-        "five",
-        "six",
-        "seven",
-        "eight",
-        "nine",
-        "ten",
-    ]
-    return words[n] if n < len(words) else str(n)
+from reports.latex_utils import number_to_word
 
 
 def render_binned_histogram_latex(
