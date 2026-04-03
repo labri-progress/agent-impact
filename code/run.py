@@ -219,7 +219,8 @@ def signal_handler(sig, frame):
     raise KeyboardInterrupt
 
 def read_urls_from_csv(filepath: str) -> set[str]:
-    """Reads a set of URLs from a CSV file, assuming a 'github_url' column."""
+    """Reads a set of URLs from a CSV file, assuming a 'github_url' column.
+    If github_url is missing, reconstructs from 'project_name' or 'name' column."""
     if not os.path.exists(filepath):
         print(f"Error: Input file not found at {filepath}", file=sys.stderr)
         return set()
@@ -228,12 +229,31 @@ def read_urls_from_csv(filepath: str) -> set[str]:
     try:
         with open(filepath, 'r', newline='', encoding='utf-8') as csvfile:
             reader = csv.DictReader(csvfile)
-            required_cols = {"github_url"}
-            if not required_cols.issubset(reader.fieldnames or []):
-                print(f"Error: CSV file {filepath} must have columns: {required_cols}", file=sys.stderr)
+            fieldnames = reader.fieldnames or []
+            
+            # Check available columns
+            has_github_url = "github_url" in fieldnames
+            has_project_name = "project_name" in fieldnames
+            has_name = "name" in fieldnames
+            
+            if not has_github_url and not has_project_name and not has_name:
+                print(f"Error: CSV file {filepath} must have 'github_url', 'project_name', or 'name' column", file=sys.stderr)
                 return set()
+            
+            if not has_github_url:
+                source_col = "project_name" if has_project_name else "name"
+                print(f"Warning: 'github_url' column not found in {filepath}. Reconstructing from '{source_col}'.", file=sys.stderr)
+            
             for row in reader:
-                if row.get('github_url'): urls.add(row['github_url'])
+                url = row.get('github_url')
+                if url:
+                    urls.add(url)
+                else:
+                    # Try project_name first, then name
+                    project_name = row.get('project_name') if has_project_name else row.get('name')
+                    if project_name:
+                        reconstructed_url = f"https://www.github.com/{project_name}"
+                        urls.add(reconstructed_url)
     except Exception as e:
         print(f"Error reading {filepath}: {e}", file=sys.stderr)
     return urls
@@ -303,15 +323,24 @@ def main():
 
     parser = argparse.ArgumentParser(description="Run the data analysis experiment")
     parser.add_argument("project_list", help="CSV file containing github_url of projects to analyse")
-    parser.add_argument("sample_list", help="CSV file containing github_url of projects to sample for further analysis")
+    parser.add_argument("sample_list", nargs='?', help="CSV file containing github_url of projects to sample for further analysis (optional with --analyze-all)")
     parser.add_argument("experiment_name", help="name of the experiment")
     parser.add_argument('--max-workers', type=int, default=os.cpu_count(), help="Number of projects to process in parallel.")
     parser.add_argument('--analysis-date', type=str, default='2025-01-01', help="Default start of analysis date in YYYY-MM-DD format.")
     parser.add_argument('--output-dir', type=str, default='../temp', help="Base directory for experiment output.")
+    parser.add_argument("--analyze-all", action="store_true", help="Analyze all projects, not just a sample. If set, sample_list is optional and defaults to project_list.")
     parser.add_argument("--resume", action="store_true",help="Resume the analysis")
     parser.add_argument("--retry", action="store_true", help="Retry failed or missing projects from a previous run.")
 
     args = parser.parse_args()
+
+    # Determine sample list
+    if args.analyze_all:
+        if not args.sample_list:
+            args.sample_list = args.project_list
+    elif not args.sample_list:
+        print("Error: sample_list is required unless --analyze-all is specified", file=sys.stderr)
+        return
 
     sample_urls = read_urls_from_csv(args.sample_list)
     tasks = []
