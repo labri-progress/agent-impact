@@ -2,15 +2,31 @@
 
 Empirical study on the adoption and usage of software engineering agents in Github. Code and initial data for the paper: "Agentic Much? Adoption of Coding Agents on GitHub" (https://arxiv.org/abs/2601.18341). The data produced by the mining, used in the paper, is available on Zenodo (https://zenodo.org/records/19256968).
 
-- code contains the code and its configuration; see GEMINI.md there for an overview
+- code contains the code and its configuration; see AGENTS.md there for an overview
 - data contains projects lists to kick start the analysis
 - config contains the patterns we look for, your github tokens, the github yaml linguist stuff
-- legacy contains old visualization scripts, possibly some things to reuse
 - a temp directory is generated with all the data generated
+
+## Setup
+
+The recommended way to set up the project is using [uv](https://docs.astral.sh/uv/):
+
+```bash
+cd code
+uv sync
+```
+
+This will install all dependencies from `pyproject.toml`.
+
+For manual setup with pip:
+
+```bash
+pip install -r ../requirements.txt
+```
 
 ## Dependencies
 
-(PyPI / pip package names)
+Requires Python 3.12+. Key dependencies include:
 
 - pandas
 - pyyaml
@@ -18,6 +34,12 @@ Empirical study on the adoption and usage of software engineering agents in Gith
 - seaborn
 - tqdm
 - upsetplot
+- cliffs_delta
+- adjustText
+- emoji
+- statsmodels
+- scikit-learn
+- plotly
 
 ## How to run the data gathering
 
