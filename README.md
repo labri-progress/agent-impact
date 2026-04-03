@@ -21,14 +21,39 @@ Empirical study on the adoption and usage of software engineering agents in Gith
 ## How to run the data gathering
 
 - add one or more github tokens in config/tokens.ini, following config/tokens.ini.template
-- in the code directory, run the following for a small test (20 projects, a couple of minutes)
+
+### Quick Start: Using `full_reproduction.sh`
+
+The recommended way to run the full pipeline (analysis + reports):
+
+```bash
+cd code
+./full_reproduction.sh ../data/projects.csv ../temp/my_experiment
+```
+
+This runs both `run.py` (data gathering) and `run_analysis.sh` (report generation) in sequence.
+
+Options:
+```bash
+./full_reproduction.sh ../data/projects.csv ../temp/my_experiment --num-workers 24 --analysis-date 2024-08-01
+```
+
+### Manual Run: Using `run.py` directly
+
+- in the code directory, run the following for a small test (20 projects, a couple of minutes):
 ```
 python run.py ../data/claude-test.csv ../data/claude-test.csv git-test
 ```
 - the first argument is the list of projects to analyze; the second is the list of projects to sample; the third is the name of the directory in ../temp
-- to run on all the data, run (overnight, maybe start early, and you'll need ~300 GBs :-) ):
+
+- to run on all the data (overnight, maybe start early, ~300 GBs):
 ```
 python run.py ../data/projects-29-08.csv ../data/non_adopters_10k.csv <dir_name>
+```
+
+- or for full analysis of all projects (no sampling):
+```
+python run.py ../data/projects.csv <dir_name> --analyze-all
 ```
 - this generates a lot of data:
 	- an overall analysis report with the main petrics
@@ -49,28 +74,4 @@ python run.py ../data/projects-29-08.csv ../data/non_adopters_10k.csv <dir_name>
 	- commit statistics
 	- computed metrics and commit ratios
 
-## How to run the visalizations
 
-- once some data is generated (some visualizations may not work if the data is very small)
-- for the adoption overview:
-```
-python reports/viz_ratio.py ../temp/<dir_name>/analyzis_report_<N>.csv
-```
-
-- for the timeline report:
-```
-python reports/timeline.py ../temp/<dir_name>
-```
-- this shows how to get data from all the project subdirectories in a single dataframe for analysis
-
-- for the velocity report:
-
-```
-python reports/velocity.py ../temp/<dir_name>
-```
-
-- for the sankey/adoption evolution report:
-
-```
-python reports/sankey.py ../temp/<dir_name>
-```
