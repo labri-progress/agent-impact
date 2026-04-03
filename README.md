@@ -1,5 +1,6 @@
-# agent-impact
-Empirical study on the adoption and usage of software engineering agents in Github
+# Agent Adoption Study
+
+Empirical study on the adoption and usage of software engineering agents in Github. Code and initial data for the paper: "Agentic Much? Adoption of Coding Agents on GitHub" (https://arxiv.org/abs/2601.18341). The data produced by the mining, used in the paper, is available on Zenodo (https://zenodo.org/records/19256968).
 
 - code contains the code and its configuration; see GEMINI.md there for an overview
 - data contains projects lists to kick start the analysis
@@ -43,6 +44,9 @@ The data directories has several datasets to run on:
 - `data/projects-aug-25-feb-26.csv`: a more recent sample of projects
 - `data/new_600.csv`: first 600 lines of the previous, for a quicker check.
 
+### Running the analysis only
+This is possible if you already have some data, for instance if you download the data from Zenodo (https://zenodo.org/records/19256968).
+
 ### Manual Run: Using `run.py` directly
 
 - in the code directory, run the following for a small test (20 projects, a couple of minutes):
@@ -71,7 +75,7 @@ python run.py ../data/projects.csv <dir_name> --analyze-all
 	- tool_commit_adopters
 	- non_adopters
 
-- in each proejct directory, you will have:
+- in each project directory, you will have:
 	- file lists
 	- file matching a file heuristic checked out
 	- pull request data
