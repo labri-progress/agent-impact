@@ -28,15 +28,20 @@ The recommended way to run the full pipeline (analysis + reports):
 
 ```bash
 cd code
-./full_reproduction.sh ../data/projects.csv ../temp/my_experiment
+./full_reproduction.sh ../data/<project csv> ../temp/my_experiment
 ```
 
-This runs both `run.py` (data gathering) and `run_analysis.sh` (report generation) in sequence.
+This runs both `run.py` (data gathering) and `run_analysis.sh` (report generation) in sequence. When the number of repositories is large (e.g. 130k repositories), the data gathering phase can be very long, and consume a lot of space (more than one terabyte).
 
 Options:
 ```bash
-./full_reproduction.sh ../data/projects.csv ../temp/my_experiment --num-workers 24 --analysis-date 2024-08-01
+./full_reproduction.sh ../data/<project csv> ../temp/my_experiment --num-workers 24 --analysis-date 2025-01-01
 ```
+
+The data directories has several datasets to run on:
+- `data/projects-29-08.csv`: dataset used in the paper.
+- `data/projects-aug-25-feb-26.csv`: a more recent sample of projects
+- `data/new_600.csv`: first 600 lines of the previous, for a quicker check.
 
 ### Manual Run: Using `run.py` directly
 
