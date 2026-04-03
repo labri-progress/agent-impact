@@ -517,74 +517,6 @@ def plot_ai_commits_by_period(
     plt.tight_layout()
     return fig
 
-def plot_distribution_comparison_violin(
-    data: dict,
-    filter_outliers: bool = True,
-    categories: list[tuple]|None = None
-) -> plt.Figure:
-    """
-    Create violin plots comparing distributions with log scale.
-
-    Args:
-        data: Dictionary with filtered DataFrames from prepare_distribution_data()
-        filter_outliers: If True, filter outliers using IQR method
-        categories: List of (key, label, color) tuples. If None, uses defaults.
-
-    Returns:
-        matplotlib Figure object
-    """
-    if categories is None:
-        categories = get_default_categories()
-
-    sns.set_style("white")
-    fig, axes = plt.subplots(1, 3, figsize=(18, 7))
-    metrics = ['added_lines', 'deleted_lines', 'total_files']
-
-    for ax, metric in zip(axes, metrics):
-        # Extract data for all categories
-        category_data = iterate_categories_for_metric(
-            data, metric, categories, filter_outliers
-        )
-
-        plot_data = [values for values, _, _, _ in category_data]
-        labels = [label for _, label, _, _ in category_data]
-        colors = [color for _, _, color, _ in category_data]
-
-        if not plot_data:
-            continue
-
-        # Create violin plot
-        parts = ax.violinplot(
-            plot_data,
-            positions=range(len(plot_data)),
-            showmeans=True,
-            showmedians=True,
-            widths=0.7
-        )
-
-        # Apply colors and styling
-        for i, pc in enumerate(parts['bodies']):
-            pc.set_facecolor(colors[i])
-            pc.set_alpha(0.8)
-            pc.set_edgecolor('black')
-            pc.set_linewidth(1)
-
-        # Style other elements
-        for partname in ('cbars', 'cmins', 'cmaxes', 'cmedians', 'cmeans'):
-            if partname in parts:
-                parts[partname].set_edgecolor('black')
-                parts[partname].set_linewidth(1.5)
-
-        ax.set_xticks(range(len(labels)))
-        ax.set_xticklabels(labels, fontsize=11)
-        ax.set_yscale('log')
-        ax.set_ylabel(metric.replace('_', ' ').title(), fontsize=13, fontweight='bold')
-        ax.set_title(metric.replace('_', ' ').title(), fontsize=14, fontweight='bold')
-        ax.grid(axis='y', alpha=0.3, which='both', linestyle='--')
-
-    plt.tight_layout()
-    return fig
-
 def get_default_bins_config() -> dict:
     """
     Get default bin configurations for each metric.
@@ -1166,26 +1098,36 @@ def generate_visualizations(args, commits_adopters):
     dist_data = prepare_distribution_data(commits_adopters)
 
     figures = []
+    captions = []
+    fig_labels = []
     latex_commands = ""
 
     if dist_data:
         # Standard distribution (with LaTeX commands)
         fig_boxplot, latex_cmds = plot_distribution_comparison(dist_data)
         figures.append(fig_boxplot)
+        captions.append("Boxplot comparison of added lines, deleted lines, and total files across human, bot, and AI-assisted commits.")
+        fig_labels.append("fig:commit-sizes-boxplot-comparison")
         latex_commands = latex_cmds
 
         # Binned plot (original style)
         fig_binned, latex_cmds_binned = plot_distribution_comparison_binned(dist_data)
         figures.append(fig_binned)
+        captions.append("Percentage distribution of commits across size bins for human, bot, and AI-assisted authorship categories.")
+        fig_labels.append("fig:commit-sizes-binned-distribution")
         latex_commands += "\n\n" + latex_cmds_binned
 
         # Binned plot (grouped by bins)
         fig_binned_grouped = plot_distribution_comparison_binned_grouped(dist_data)
         figures.append(fig_binned_grouped)
+        captions.append("Per-bin analysis comparing how each size category is populated across authorship types.")
+        fig_labels.append("fig:commit-sizes-grouped-bins")
 
         diff_results = compute_bin_percentage_differences(dist_data)
         fig_diff = plot_bin_percentage_differences(diff_results)
         figures.append(fig_diff)
+        captions.append("Absolute and relative percentage differences in bin distributions between AI-assisted and human commits, highlighting divergent patterns.")
+        fig_labels.append("fig:commit-sizes-bin-differences")
 
         periods = [
             ("2025-01", "2025-05"),
@@ -1201,6 +1143,8 @@ def generate_visualizations(args, commits_adopters):
             thresholds={'added_lines': 1},
         )
         figures.append(fig)
+        captions.append("Temporal evolution of AI-assisted commit characteristics across three six-month periods, showing metric distributions over time.")
+        fig_labels.append("fig:ai-commits-temporal-trends")
 
     # Commit type distributions
     if commits_adopters is not None and not commits_adopters.empty:
@@ -1215,6 +1159,8 @@ def generate_visualizations(args, commits_adopters):
                 include_none=True
             )
             figures.append(fig_commit_type_with_none)
+            captions.append("Distribution of commit types identified from commit messages, including unclassified commits.")
+            fig_labels.append("fig:commit-types-distribution-all")
 
             # Without 'none' category
             fig_commit_type_without_none = plot_commit_type_distribution(
@@ -1222,9 +1168,11 @@ def generate_visualizations(args, commits_adopters):
                 include_none=False
             )
             figures.append(fig_commit_type_without_none)
+            captions.append("Distribution of classified commit types, excluding unclassified commits for focused analysis.")
+            fig_labels.append("fig:commit-types-distribution-classified")
 
     if figures:
-        generate_visualization_report(figures, Path(args.output_pdf), separate_files=True)
+        generate_visualization_report(figures, Path(args.output_pdf), separate_files=True, captions=captions, labels=fig_labels)
         print(f"Saved visualizations to {args.output_pdf}\n")
 
     # Print LaTeX commands

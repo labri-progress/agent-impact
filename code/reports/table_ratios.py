@@ -182,9 +182,7 @@ def print_adoption_by_metric(df, metric, target):
      return test_result
 
 
-def sanitize_metric_name(name: str) -> str:
-    """Convert metric name to valid LaTeX command name."""
-    return name.replace("_", "").replace("-", "")
+
 
 
 
@@ -241,8 +239,8 @@ def generate_latex_table(
 
     # Collect all data first
     all_data = {}
-    plot_metric: list[str] = [sanitize_metric_name(m) for m in metrics_to_plot]
-    foc_metric: list[str] = [sanitize_metric_name(f) for f in focus_metrics]
+    plot_metric: list[str] = [sanitize_latex_command_name(m) for m in metrics_to_plot]
+    foc_metric: list[str] = [sanitize_latex_command_name(f) for f in focus_metrics]
 
     for metric, sanitized_metric in zip(metrics_to_plot, plot_metric):
          all_data[sanitized_metric] = {}

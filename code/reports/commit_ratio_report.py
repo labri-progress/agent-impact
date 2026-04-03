@@ -22,25 +22,6 @@ def add_intensity_metric(df):
     s = df['file_intensity']
     df['file_intensity'] = (s - s.min()) / (s.max() - s.min())
 
-def plot_scatter_vs_ratio(df: pd.DataFrame, metrics) -> plt.Figure:
-    """Scatter plots of each tool metric vs commit_ratio."""
-    sns.set_style("white")
-    fig, axes = plt.subplots(2, 2, figsize=(18, 6))
-
-    for i, metric in enumerate(metrics):
-        ax = axes[i]
-        plot_data = df[df[metric] > 0].copy()  # Ensure positive for log
-        sns.regplot(data=plot_data, x=metric, y="overall_r", ax=ax, scatter_kws={'alpha':0.5}, line_kws={'color':'red'})
-        ax.set_xscale('log')
-        ax.set_xlabel(f"{metric.replace('_', ' ').title()} (log)", fontsize=14)
-        ax.set_title(f"{metric.replace('_', ' ').title()} vs Commit Ratio", fontsize=16, fontweight='bold')
-        ax.set_ylabel("Commit Ratio", fontsize=14)
-        plt.xticks(fontsize=12)
-        plt.yticks(fontsize=12)
-
-    plt.tight_layout()
-    return fig
-
 
 def plot_correlation_heatmap(df: pd.DataFrame, metrics) -> plt.Figure:
     """Correlation heatmap of all metrics."""
@@ -53,22 +34,6 @@ def plot_correlation_heatmap(df: pd.DataFrame, metrics) -> plt.Figure:
 
     plt.tight_layout()
     return fig
-
-def plot_violin(df: pd.DataFrame, metrics) -> plt.Figure:
-    """Violin plot comparing distributions of the three metrics."""
-    fig, ax = plt.subplots(figsize=(10, 6))
-
-    # Melt for seaborn
-    melted = df[metrics].melt(var_name='Metric', value_name='Value')
-    sns.violinplot(data=melted, x='Metric', y='Value', ax=ax, inner='quartile')
-    ax.set_title("Comparison of Metric Distributions", fontsize=14, weight="bold")
-    ax.set_ylabel("Values (log for Lines/Changes)")
-    ax.grid(axis="y", linestyle="--", alpha=0.4)
-
-    plt.tight_layout()
-    return fig
-
-
 
 def plot_violin_sep(df: pd.DataFrame, metrics, sharey=False, trim_outliers=True) -> plt.Figure:
     """
@@ -231,18 +196,34 @@ def generate_report(df: pd.DataFrame, output_pdf: str):
     df = df[df['overall_r'] > 0]
     # Create figures
     figures = []
+    captions = []
+    fig_labels = []
+    
     figures.append(plot_violin_sep(df,  ['total_files', 'total_lines', 'total_changes',  'file_intensity', 'overall_r']))
+    captions.append("Comparative distributions of total files, lines of code, changes, and derived file intensity metric.")
+    fig_labels.append("fig:file-metrics-violin-distributions")
+    
     figures.append(plot_violin_sep(df,  ['overall_r', 'code_r', 'documentation_r',  'configuration_r', 'files_r',
             'contributors_r','lines_added_r', 'lines_deleted_r', 'velocity_r']))
+    captions.append("Violin plots showing distributions of code, documentation, configuration, and contributor commit ratios.")
+    fig_labels.append("fig:ratio-metrics-violin-distributions")
+    
     figures.append(plot_binned_histograms(df,  ['overall_r', 'code_r', 'documentation_r',  'configuration_r', 'files_r',
             'contributors_r','lines_added_r', 'lines_deleted_r', 'velocity_r'], [0, 1, 5, 10, 20, 50, 100]))
+    captions.append("Percentage distribution of projects across bins for each commit ratio metric, enabling comparative analysis of adoption intensities.")
+    fig_labels.append("fig:ratio-binned-histograms-metrics")
+    
     figures.append(plot_binned_histograms_by_bin(df,  ['overall_r', 'code_r', 'documentation_r',  'configuration_r', 'files_r',
             'contributors_r','lines_added_r', 'lines_deleted_r', 'velocity_r'], [0, 1, 5, 10, 20, 50, 100]))
+    captions.append("Per-bin analysis showing metric distributions within each adoption intensity category.")
+    fig_labels.append("fig:ratio-binned-histograms-bins")
 
     figures.append(plot_correlation_heatmap(df, ['total_files', 'total_lines', 'total_changes',  'file_intensity', 'overall_r']))
+    captions.append("Pearson correlation heatmap of total files, lines, code changes, and intensity metrics.")
+    fig_labels.append("fig:file-metrics-correlation-heatmap")
 
     # Generate PDF
-    generate_visualization_report(figures, Path(output_pdf))
+    generate_visualization_report(figures, Path(output_pdf), captions=captions, labels=fig_labels)
 
 languages = ["JavaScript", "TypeScript", "Go", "Rust", "Java", "Pascal", "HTML", "CSS", "JSON", "PHP", "Kotlin", "Swift", "Ruby", "Dart", "TSX", "Markdown"]
 

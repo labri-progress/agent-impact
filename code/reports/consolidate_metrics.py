@@ -56,37 +56,6 @@ for l in languages:
         #(f"{l}_vel", "since_adoption", l, "add_minus_del_ratio"),
     ])
 
-def parse_specs(specs_str):
-    """Parse comma-separated specs into list of tuples."""
-    specs = []
-    parts = [p.strip() for p in specs_str.split(',')]
-    if len(parts) % 3 != 0:
-        raise ValueError("Number of spec elements must be divisible by 3")
-    for i in range(0, len(parts), 3):
-        specs.append((parts[i], parts[i+1], parts[i+2]))
-    return specs
-
-def get_project_dirs(base_dir):
-    """Get list of project directories (excluding excluded ones)."""
-    exclude_dirs = ["non_adopters", "analysis_error"]
-    subdirs = []
-    try:
-        for entry in os.scandir(base_dir):
-            if entry.is_dir() and entry.name not in exclude_dirs:
-                subdirs.append(entry.name)
-    except PermissionError:
-        pass
-    return subdirs
-
-
-
-def load_full_ratios(base_dir):
-    """Load full ratios data without aggregation."""
-    dfs = load_data_basic(base_dir, filename="ratios.csv", in_subfolder=False)
-    combined_df = pd.concat(dfs, ignore_index=True)
-    # Add project column as in load_data, but keep all rows
-    # Assuming the structure from load_data_basic: it adds 'project' column
-    return combined_df
 
 def extract_commit_ratios(df_ratios_list: list[pd.DataFrame], specs:tuple[str,str,str]):
 

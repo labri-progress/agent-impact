@@ -11,169 +11,7 @@ from reports.common import default_args, generate_visualization_report, load_and
 
 
 
-def plot_histograms(df: pd.DataFrame) -> plt.Figure:
-    """Create histograms with KDE for total_files, total_lines, total_changes."""
-    sns.set_style("whitegrid")
-    fig, axes = plt.subplots(3, 1, figsize=(14, 12))
 
-    metrics = ["total_files", "total_lines", "total_changes"]
-    titles = ["Distribution of Total Files per Project", "Distribution of Total Lines per Project", "Distribution of Total Changes per Project"]
-
-    for i, (metric, title) in enumerate(zip(metrics, titles)):
-        ax = axes[i]
-        data = df[metric].dropna()
-        if not data.empty:
-            # Use log scale for all skewed metrics
-            log_scale = True
-            sns.histplot(data, bins=50, kde=True, ax=ax, log_scale=log_scale, alpha=0.7)
-            # Add median and mean lines
-            median_val = data.median()
-            mean_val = data.mean()
-            ax.axvline(median_val, color='red', linestyle='--', label=f'Median: {median_val:.0f}')
-            ax.axvline(mean_val, color='blue', linestyle='--', label=f'Mean: {mean_val:.0f}')
-            ax.legend()
-        ax.set_title(f"{title} (Skew: {stats.skew(data):.2f})", fontsize=16, fontweight='bold')
-        ax.set_xlabel(metric.replace("_", " ").title(), fontsize=14)
-        ax.set_ylabel("Density", fontsize=14)
-        plt.xticks(fontsize=12)
-        plt.yticks(fontsize=12)
-
-    plt.tight_layout()
-    return fig
-
-
-def plot_scatter(df: pd.DataFrame) -> plt.Figure:
-    """Scatter plot of total_lines vs total_changes with log scales."""
-    sns.set_style("whitegrid")
-    fig, ax = plt.subplots(figsize=(14, 8))
-
-    x = df["total_lines"]
-    y = df["total_changes"]
-
-    # Use regplot on log-transformed data, filtering both
-    valid = (x > 0) & (y > 0)
-    x_log = np.log10(x[valid])
-    y_log = np.log10(y[valid])
-    sns.regplot(x=x_log, y=y_log, ax=ax, scatter_kws={'alpha':0.5}, line_kws={'color':'red'})
-    ax.set_xlabel("Total Lines (log)", fontsize=14)
-    ax.set_ylabel("Total Changes (log)", fontsize=14)
-    ax.set_title("Total Lines vs Total Changes per Project (Log-Log)", fontsize=16, fontweight='bold')
-    plt.xticks(fontsize=12)
-    plt.yticks(fontsize=12)
-
-    plt.tight_layout()
-    return fig
-
-
-def plot_violin(df: pd.DataFrame) -> plt.Figure:
-    """Violin plot comparing distributions of the three metrics."""
-    fig, ax = plt.subplots(figsize=(10, 6))
-
-    # Melt for seaborn
-    melted = df[['total_files', 'total_lines', 'total_changes']].melt(var_name='Metric', value_name='Value')
-    sns.violinplot(data=melted, x='Metric', y='Value', ax=ax, inner='quartile')
-    ax.set_title("Comparison of Metric Distributions", fontsize=14, weight="bold")
-    ax.set_ylabel("Values (log for Lines/Changes)")
-    ax.grid(axis="y", linestyle="--", alpha=0.4)
-
-    plt.tight_layout()
-    return fig
-
-
-def plot_cdf(df: pd.DataFrame) -> plt.Figure:
-    """Cumulative distribution function for the three metrics."""
-    fig, ax = plt.subplots(figsize=(10, 6))
-
-    for col in ['total_files', 'total_lines', 'total_changes']:
-        data = df[col].dropna()
-        if not data.empty:
-            sns.ecdfplot(data=data, ax=ax, label=col.replace('_', ' ').title())
-
-    ax.set_title("Cumulative Distribution of Metrics", fontsize=14, weight="bold")
-    ax.set_xlabel("Value")
-    ax.set_ylabel("Cumulative Probability")
-    ax.legend()
-    ax.grid(linestyle="--", alpha=0.4)
-
-    plt.tight_layout()
-    return fig
-
-
-def plot_pairplot(df: pd.DataFrame) -> plt.Figure:
-    """Pairwise scatter plots with KDE diagonals."""
-    sns.set_style("white")
-    # Select relevant columns and filter for positive values
-    pair_df = df[['total_files', 'total_lines', 'total_changes']].dropna()
-    pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Ensure all values > 0 for log
-    # Log transform
-    pair_df_log = pair_df.apply(np.log10)
-    g = sns.pairplot(pair_df_log, diag_kind='kde', plot_kws={'alpha':0.5})
-    g.fig.suptitle("Pairwise Relationships Between Metrics (Log Scales)", y=1.02, fontsize=16, fontweight='bold')
-    # Set axis labels to indicate log
-    for ax in g.axes.flat:
-        if ax:
-            ax.set_xlabel(ax.get_xlabel() + " (log)")
-            ax.set_ylabel(ax.get_ylabel() + " (log)")
-    return g.fig
-
-
-def plot_pairplot_hex(df: pd.DataFrame) -> plt.Figure:
-    """
-    Pairwise relationships between key codebase metrics.
-    Upper triangle: hexbin plots
-    Lower triangle: scatter plots
-    Diagonal: KDE distributions.
-    """
-    sns.set_theme(style="white")
-
-    # Select and rename columns for readability
-    rename_map = {
-        'total_files': 'Files',
-        'total_lines': 'Lines of Code',
-        'total_changes': 'Code Changes',
-        'adoption_ratio': 'Commit ratio'
-    }
-    pair_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
-    pair_df = pair_df[(pair_df > 0).all(axis=1)]  # Ensure all > 0 for log scale
-
-    # Log transform to make scales comparable
-    pair_df_log = pair_df.apply(np.log10)
-
-    # Create the PairGrid manually to customize upper/lower plots
-    g = sns.PairGrid(pair_df_log, diag_sharey=False)
-
-    # Lower triangle: scatter plots
-    g.map_lower(
-        sns.scatterplot,
-        alpha=0.4,
-        edgecolor=None,
-        s=15
-    )
-
-    # Upper triangle: hexbin plots
-    def hexbin_func(x, y, color, **kws):
-        plt.hexbin(x, y, gridsize=30, cmap="viridis", mincnt=1)
-    g.map_upper(hexbin_func)
-
-    # Diagonal: KDE plots
-    g.map_diag(sns.kdeplot, fill=True, color="steelblue")
-
-    # Label formatting
-    for ax in g.axes.flat:
-        if ax is not None:
-            ax.set_xlabel(ax.get_xlabel() + " (log10)")
-            ax.set_ylabel(ax.get_ylabel() + " (log10)")
-            ax.tick_params(axis='both', labelsize=8)
-
-    g.fig.suptitle(
-        "Pairwise Relationships Between Codebase Metrics (Log10 Scales)",
-        y=1.03,
-        fontsize=14,
-        fontweight='bold'
-    )
-
-    g.fig.tight_layout()
-    return g.fig
 
 def plot_pairplot_hex_2(df: pd.DataFrame) -> plt.Figure:
     """
@@ -289,27 +127,6 @@ def plot_binned_histograms(df: pd.DataFrame) -> plt.Figure:
     return fig
 
 
-def plot_top_n(df: pd.DataFrame, n: int = 20) -> plt.Figure:
-    """Bar chart of top-N projects by total_files."""
-    sns.set_style("whitegrid")
-    fig, ax = plt.subplots(figsize=(14, 8))
-
-    top_df = df.nlargest(n, "total_files")
-    sns.barplot(data=top_df, y="project", x="total_files", palette="viridis", ax=ax)
-    ax.set_xlabel("Total Files", fontsize=14)
-    ax.set_ylabel("Project", fontsize=14)
-    ax.set_title(f"Top {n} Projects by Total Files", fontsize=16, fontweight='bold')
-    plt.xticks(fontsize=12)
-    plt.yticks(fontsize=10)
-
-    # Add text annotations
-    for i, v in enumerate(top_df["total_files"]):
-        ax.text(v + 0.5, i, f"{v:.0f}", ha='left', va='center', fontsize=12, fontweight='bold')
-
-    plt.tight_layout()
-    return fig
-
-
 def to_deciles(df: pd.DataFrame, metric: str):
     edges = pd.qcut(df[metric], q=10, duplicates='drop', retbins=True)[1]
     df[f'{metric}_decile'] = pd.cut(df[metric], bins=edges, include_lowest=True, labels=False) + 1
@@ -345,14 +162,20 @@ def generate_report(args: argparse.Namespace):
 
      # Create figures
      figures = []
+     captions = []
+     fig_labels = []
      #figures.append(plot_histograms(df))
-     #figures.append(plot_binned_histograms(df))
+     figures.append(plot_binned_histograms(df))
+     captions.append("Binned analysis showing project distribution across intensity categories for files, lines, and changes.")
+     fig_labels.append("fig:codebase-metrics-binned-distribution")
      #figures.append(plot_scatter(df))
      #figures.append(plot_pairplot(df))
      #figures.append(plot_pairplot_hex(df))
      #figures.append(plot_top_n(df))
      df = df[df['since_adoption_commits'] > 10]
      figures.append(plot_pairplot_hex_2(df))
+     captions.append("Hexbin pairplot showing correlations (upper triangle), scatter relationships (lower triangle), and distributions (diagonal) of key metrics.")
+     fig_labels.append("fig:codebase-metrics-pairplot")
      #df = df[df['since_adoption_commits'] > 20]
      #figures.append(plot_pairplot_hex_2(df))
      #df = df[df['since_adoption_commits'] > 50]
@@ -360,7 +183,7 @@ def generate_report(args: argparse.Namespace):
 
 
      # Generate PDF
-     generate_visualization_report(figures, "rq2/file_vs_commit_ratio.pdf", separate_files=True)
+     generate_visualization_report(figures, "rq2/file_vs_commit_ratio.pdf", separate_files=True, captions=captions, labels=fig_labels)
 
 # load matched.csv
 # load analysis report

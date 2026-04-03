@@ -4,6 +4,65 @@ Shared LaTeX generation utilities for report generation.
 Consolidates duplicated functionality across multiple report scripts.
 """
 
+import re
+from typing import Dict, Any
+
+
+def build_sanitized_caption(template: str, counts: Dict[str, Any]) -> str:
+    """
+    Build a caption from a template and counts dict.
+    
+    Validates that all \\command references in the template exist as keys in counts.
+    Sanitizes the caption for LaTeX while preserving \\command references.
+    
+    Args:
+        template: Caption template with \\commandName references
+        counts: Dictionary of values to use in caption
+        
+    Returns:
+        Sanitized caption text
+        
+    Raises:
+        ValueError: If any required keys are missing from counts dict
+    """
+    # Extract all \command patterns from template
+    command_pattern = r'\\([a-zA-Z]+(?:[a-zA-Z0-9]*)?)'
+    commands_in_template = re.findall(command_pattern, template)
+    
+    # Validate all commands exist in counts
+    missing_keys = []
+    for cmd_name in commands_in_template:
+        if cmd_name not in counts:
+            missing_keys.append(cmd_name)
+    
+    if missing_keys:
+        raise ValueError(f"Missing required keys in counts dict: {missing_keys}")
+    
+    # Replace commands with placeholders to protect them (use no special chars)
+    sanitized = template
+    placeholders = {}
+    for i, cmd_name in enumerate(set(commands_in_template)):
+        placeholder = f"CMDPLACEHOLDER{i}CMDEND"
+        placeholders[placeholder] = f"\\{cmd_name}"
+        sanitized = sanitized.replace(f"\\{cmd_name}", placeholder)
+    
+    # Escape LaTeX special characters
+    special_chars = [
+        ("_", "\\_"),
+        ("&", "\\&"),
+        ("%", "\\%"),
+        ("#", "\\#"),
+        ("$", "\\$"),
+    ]
+    for char, escaped in special_chars:
+        sanitized = sanitized.replace(char, escaped)
+    
+    # Restore commands
+    for placeholder, cmd in placeholders.items():
+        sanitized = sanitized.replace(placeholder, cmd)
+    
+    return sanitized
+
 
 def number_to_word(n: int) -> str:
     """

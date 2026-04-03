@@ -149,11 +149,6 @@ def find_and_select_report(experiment_dir: Path, use_default=True) -> Path | Non
             return None
 
 
-def find_files(directory: Path, filename: str) -> list[Path]:
-    """Recursively finds all files with a given name in a directory."""
-    search_pattern = str(directory / "**" / filename)
-    return [Path(p) for p in glob.glob(search_pattern, recursive=True)]
-
 
 def process_subdirectory(task: dict[str]) -> list[pd.DataFrame]:
     """
@@ -354,101 +349,44 @@ def aggregate_tool_metrics(df):
     return aggregated
 
 
-def combine_seaborn_figures(
-    fig_list: list[Figure],
-    nrows: int | None = None,
-    ncols: int | None = None,
-    figsize: tuple[float, float] | None = None,
-) -> Figure:
+def _sanitize_latex_caption(caption: str) -> str:
     """
-    Combine multiple seaborn figures into a single figure by pickling/unpickling.
+    Sanitize caption text for LaTeX while preserving \command references.
+    
+    Escapes special LaTeX characters except within \command patterns.
     """
-    n_plots = len(fig_list)
-
-    if nrows is None and ncols is None:
-        ncols = min(3, n_plots)
-        nrows = (n_plots + ncols - 1) // ncols
-    elif nrows is None:
-        nrows = (n_plots + ncols - 1) // ncols
-    elif ncols is None:
-        ncols = (n_plots + nrows - 1) // nrows
-
-    if figsize is None:
-        figsize = (6 * ncols, 4 * nrows)
-
-    # Create new figure
-    combined_fig, axes = plt.subplots(nrows, ncols, figsize=figsize, squeeze=False)
-
-    for idx, fig in enumerate(fig_list):
-        if idx >= nrows * ncols:
-            break
-
-        row = idx // ncols
-        col = idx % ncols
-        target_ax = axes[row, col]
-
-        # Get original axis
-        if fig.axes:
-            orig_ax = fig.axes[0]
-
-            try:
-                # Copy the content manually
-                target_ax.clear()
-                for line in orig_ax.get_lines():
-                    target_ax.plot(
-                        line.get_xdata(),
-                        line.get_ydata(),
-                        color=line.get_color(),
-                        linewidth=line.get_linewidth(),
-                        linestyle=line.get_linestyle(),
-                        marker=line.get_marker(),
-                        label=line.get_label(),
-                    )
-
-                for patch in orig_ax.patches:
-                    from matplotlib.patches import Rectangle
-
-                    new_patch = Rectangle(
-                        patch.get_xy(),
-                        patch.get_width(),
-                        patch.get_height(),
-                        facecolor=patch.get_facecolor(),
-                        edgecolor=patch.get_edgecolor(),
-                        linewidth=patch.get_linewidth(),
-                        alpha=patch.get_alpha(),
-                    )
-                    target_ax.add_patch(new_patch)
-
-                # Copy text elements
-                target_ax.set_xlabel(orig_ax.get_xlabel())
-                target_ax.set_ylabel(orig_ax.get_ylabel())
-                target_ax.set_title(orig_ax.get_title())
-                target_ax.set_xlim(orig_ax.get_xlim())
-                target_ax.set_ylim(orig_ax.get_ylim())
-
-                # Copy legend
-                if orig_ax.get_legend():
-                    handles, labels = orig_ax.get_legend_handles_labels()
-                    if handles:
-                        target_ax.legend(handles, labels)
-
-            except Exception as e:
-                print(f"Warning: Could not fully copy plot {idx}: {e}")
-
-        plt.close(fig)
-
-    # Hide unused subplots
-    for i in range(n_plots, nrows * ncols):
-        row = i // ncols
-        col = i % ncols
-        axes[row, col].set_visible(False)
-
-    plt.tight_layout()
-    return combined_fig
+    # Extract all \command patterns to preserve them
+    command_pattern = r'\\[a-zA-Z]+(?:[a-zA-Z0-9]*)?'
+    commands = re.findall(command_pattern, caption)
+    
+    # Replace commands with placeholders
+    sanitized = caption
+    placeholders = {}
+    for i, cmd in enumerate(commands):
+        placeholder = f"__CMD_{i}__"
+        placeholders[placeholder] = cmd
+        sanitized = sanitized.replace(cmd, placeholder, 1)
+    
+    # Escape LaTeX special characters
+    special_chars = [
+        ("_", "\\_"),
+        ("&", "\\&"),
+        ("%", "\\%"),
+        ("#", "\\#"),
+        ("$", "\\$"),
+    ]
+    for char, escaped in special_chars:
+        sanitized = sanitized.replace(char, escaped)
+    
+    # Restore commands
+    for placeholder, cmd in placeholders.items():
+        sanitized = sanitized.replace(placeholder, cmd)
+    
+    return sanitized
 
 
 def generate_visualization_report(
-    figures: list[Figure], partial_path: str | Path, separate_files: bool = False
+    figures: list[Figure], partial_path: str | Path, separate_files: bool = False, captions: list[str] | None = None, labels: list[str] | None = None, open_result: bool = False
 ):
     """
     Generates a PDF report with matplotlib Figures.
@@ -458,6 +396,9 @@ def generate_visualization_report(
         partial_path: Relative path including filename (e.g., 'output/report.pdf')
         separate_files: If True, save each figure in an individual PDF file.
                        If False (default), save all figures in a single multi-page PDF.
+        captions: Optional list of caption strings matching figures (saved as .txt files when separate_files=True)
+        labels: Optional list of figure labels matching figures (saved on line 1 of .txt files when separate_files=True)
+        open_result: If True, open the generated PDF(s) or directory automatically. Default is False.
 
     Raises:
         RuntimeError: If input path has not been set
@@ -485,19 +426,31 @@ def generate_visualization_report(
             print(f"🖼️  Saving figure {i + 1}/{len(figures)} to {pdf_path.name}...")
             fig.savefig(pdf_path, bbox_inches="tight", dpi=300)
             plt.close(fig)
+            
+            # Save caption file if provided (label on line 1, then caption)
+            if captions and i < len(captions) and captions[i]:
+                caption_path = pdf_path.with_suffix(".txt")
+                caption_lines = []
+                # Add label on first line if provided
+                if labels and i < len(labels):
+                    caption_lines.append(labels[i])
+                # Add caption
+                caption_lines.append(captions[i])
+                caption_path.write_text("\n".join(caption_lines))
 
         print(f"✅ Individual PDF files saved to: {pdf_dir}")
 
-        try:
-            if platform.system() == "Darwin":
-                os.system(f"open '{pdf_dir}'")
-            elif platform.system() == "Windows":
-                os.startfile(str(pdf_dir))
-            elif platform.system() == "Linux":
-                os.system(f"xdg-open '{pdf_dir}'")
-            print("🔓 PDF directory opened automatically.")
-        except Exception as e:
-            print(f"📄 Could not open directory automatically. You can open it at: {e}")
+        if open_result:
+            try:
+                if platform.system() == "Darwin":
+                    os.system(f"open '{pdf_dir}'")
+                elif platform.system() == "Windows":
+                    os.startfile(str(pdf_dir))
+                elif platform.system() == "Linux":
+                    os.system(f"xdg-open '{pdf_dir}'")
+                print("🔓 PDF directory opened automatically.")
+            except Exception as e:
+                print(f"📄 Could not open directory automatically. You can open it at: {e}")
     else:
         # Original behavior: single multi-page PDF
         print(f"📊 Generating PDF report with {len(figures)} visualizations...")
@@ -508,16 +461,17 @@ def generate_visualization_report(
                 plt.close(fig)
         print(f"✅ Multi-page report saved as: {output_path}")
 
-        try:
-            if platform.system() == "Darwin":
-                os.system(f"open '{output_path}'")
-            elif platform.system() == "Windows":
-                os.startfile(str(output_path))
-            elif platform.system() == "Linux":
-                os.system(f"xdg-open '{output_path}'")
-            print("🔓 PDF opened automatically.")
-        except Exception as e:
-            print(f"📄 Could not open PDF automatically. You can open it at: {e}")
+        if open_result:
+            try:
+                if platform.system() == "Darwin":
+                    os.system(f"open '{output_path}'")
+                elif platform.system() == "Windows":
+                    os.startfile(str(output_path))
+                elif platform.system() == "Linux":
+                    os.system(f"xdg-open '{output_path}'")
+                print("🔓 PDF opened automatically.")
+            except Exception as e:
+                print(f"📄 Could not open PDF automatically. You can open it at: {e}")
 
 
 def filter_df(

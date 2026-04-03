@@ -22,28 +22,6 @@ from reports.common import (
 )
 
 
-def load_and_merge_data(metrics_file: Path, repo_info_file: Path) -> pd.DataFrame:
-    """
-    Loads project metrics and repo info, then merges them on github_url.
-    """
-    print(f"Loading metrics from {metrics_file}")
-    df_metrics = pd.read_csv(metrics_file)
-
-    print(f"Loading repo info from {repo_info_file}")
-    df_repo_info = pd.read_csv(repo_info_file)
-
-    # Create github_url from name
-    if "name" in df_repo_info.columns:
-        df_repo_info["github_url"] = "https://github.com/" + df_repo_info["name"]
-    else:
-        raise ValueError("Repo info file must contain a 'name' column.")
-
-    # Merge
-    merged_df = pd.merge(df_metrics, df_repo_info, on="github_url", how="inner")
-    print(f"Merged data has {len(merged_df)} rows.")
-    return merged_df
-
-
 def get_significant_languages(row, min_percentage_threshold):
     if pd.isna(row["languages"]):
         return []
@@ -451,6 +429,8 @@ def generate_figs(df, args, partial_path, commit_use=False):
     )
 
     figures = []
+    captions = []
+    labels = []
 
     # add this label that is not very informative to increase vertical resolution
     for l in ["hacktoberfest", "golang", "cpp", "python3", "csharp", "c-plus-plus"]:
@@ -482,6 +462,8 @@ def generate_figs(df, args, partial_path, commit_use=False):
         )
     if fig_topics:
         figures.append(fig_topics)
+        captions.append("Adoption rate versus project frequency for repository topics meeting the frequency threshold, highlighting how specific categorizations correlate with AI tool adoption patterns.")
+        labels.append("fig:topics-adoption-frequency")
 
     if False:
         # Plot for labels
@@ -510,9 +492,11 @@ def generate_figs(df, args, partial_path, commit_use=False):
     )
     if fig_languages:
         figures.append(fig_languages)
+        captions.append("Distribution of AI tool adoption across programming languages by project frequency, showing adoption patterns stratified by language significance.")
+        labels.append("fig:languages-adoption-frequency")
 
     if figures:
-        generate_visualization_report(figures, partial_path, separate_files=True)
+        generate_visualization_report(figures, partial_path, separate_files=True, captions=captions, labels=labels)
     else:
         print("No figures were generated.")
 
