@@ -232,7 +232,7 @@ def copy_repo_files(task: dict) -> dict:
     return {"success": True, "url": task.get("url", str(source_path))}
 
 
-def clone_missing_repos(root_dir: str, max_workers: int = 4, check_repos: bool = False, output_dir: str = None, min_ai_commits: int = None):
+def clone_missing_repos(root_dir: str, max_workers: int = 4, check_repos: bool = False, output_dir: str = None, min_ai_commits: int = None, sample_size: int = None):
     """Clone repositories for non-adopter analysis directories."""
     root_path = Path(root_dir)
     output_path = Path(output_dir) if output_dir else None
@@ -262,6 +262,14 @@ def clone_missing_repos(root_dir: str, max_workers: int = 4, check_repos: bool =
         log_files = filtered_log_files
         if skipped_count > 0:
             print(f"  Skipped {skipped_count} repos with ≤{min_ai_commits} AI commits")
+        print()
+
+    # Sample if sample_size is set
+    if sample_size is not None and sample_size < len(log_files):
+        random.shuffle(log_files)
+        original_count = len(log_files)
+        log_files = log_files[:sample_size]
+        print(f"  Sampling {sample_size} repos from {original_count}")
         print()
 
     # Extract tasks from log files
@@ -579,6 +587,8 @@ if __name__ == "__main__":
                         help="Preview deletions without actually deleting (use with --prune)")
     parser.add_argument("--min-ai-commits", type=int, metavar="N", default=None,
                         help="Only clone repos with more than N AI commits")
+    parser.add_argument("--sample", type=int, metavar="N", default=None,
+                        help="Randomly sample N repos instead of processing all")
     parser.add_argument("--clones-only", action="store_true",
                         help="Only count repos that have commit_stats_main.csv AND a git clone (use with --ai-stats)")
     args = parser.parse_args()
@@ -590,4 +600,4 @@ if __name__ == "__main__":
     elif args.prune is not None:
         prune_repos(args.root_directory, min_ai_commits=args.prune, dry_run=args.dry_run)
     else:
-        clone_missing_repos(args.root_directory, max_workers=args.max_workers, check_repos=args.check_repos, output_dir=args.output_dir, min_ai_commits=args.min_ai_commits)
+        clone_missing_repos(args.root_directory, max_workers=args.max_workers, check_repos=args.check_repos, output_dir=args.output_dir, min_ai_commits=args.min_ai_commits, sample_size=args.sample)
