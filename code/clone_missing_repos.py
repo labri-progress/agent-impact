@@ -5,10 +5,11 @@ This script reads analysis.log files from a directory of repositories,
 extracts their GitHub URLs, and performs shallow clones for each one in parallel.
 With --check-repos, it first verifies shallow clones for issues before re-cloning.
 With --copy-files, it copies analysis files from source to output without cloning.
-With --ai-stats, it counts AI commits from commit_stats_main.csv files.
+With --ai-stats, it counts AI commits from commit_stats_main.csv files (use --clones-only to filter).
 With --prune MIN, it removes repos with fewer than MIN AI commits (use --dry-run to preview).
 With --min-ai-commits N, it only clones repos with more than N AI commits.
 With --sample N, it randomly samples N repos instead of processing all.
+With --clones-only, only repos with both commit_stats_main.csv AND a git clone are counted.
 """
 
 import argparse
@@ -87,6 +88,17 @@ def get_ai_commit_count(repo_dir: Path) -> int:
         return sum(1 for s in stats if s.auth_type in ("AI", "AI-FOLLOWUP"))
     except Exception:
         return 0
+
+
+def has_git_clone(repo_dir: Path) -> bool:
+    """Check if repo has a git clone (shallow or full)."""
+    # Check shallow clone location
+    shallow_git = repo_dir / "clones" / "shallow" / ".git"
+    if shallow_git.exists():
+        return True
+    # Check full clone
+    full_git = repo_dir / ".git"
+    return full_git.exists()
 
 def needs_reclone(shallow_path: Path) -> bool:
     """Check if a shallow repo needs re-cloning."""
@@ -461,7 +473,7 @@ def prune_repos(root_dir: str, min_ai_commits: int, dry_run: bool = True):
     print(f"\nDone. Kept {kept}, removed {len(to_delete)} repos.")
 
 
-def count_ai_commits_stats(root_dir: str, list_zero_ai: bool = False):
+def count_ai_commits_stats(root_dir: str, list_zero_ai: bool = False, clones_only: bool = False):
     """Count AI commits from commit_stats_main.csv files and output distribution statistics."""
     root_path = Path(root_dir)
     
@@ -498,6 +510,14 @@ def count_ai_commits_stats(root_dir: str, list_zero_ai: bool = False):
     if not csv_files:
         print(f"No commit_stats_main.csv files found in {root_dir}")
         return
+    
+    # Filter to repos with git clones if clones_only is set
+    if clones_only:
+        original_count = len(csv_files)
+        csv_files = [f for f in csv_files if has_git_clone(f.parent)]
+        filtered_count = original_count - len(csv_files)
+        if filtered_count > 0:
+            print(f"Filtered out {filtered_count} repos without git clones")
     
     print(f"Found {len(csv_files)} repositories with commit_stats_main.csv")
     
@@ -559,10 +579,12 @@ if __name__ == "__main__":
                         help="Preview deletions without actually deleting (use with --prune)")
     parser.add_argument("--min-ai-commits", type=int, metavar="N", default=None,
                         help="Only clone repos with more than N AI commits")
+    parser.add_argument("--clones-only", action="store_true",
+                        help="Only count repos that have commit_stats_main.csv AND a git clone (use with --ai-stats)")
     args = parser.parse_args()
 
     if args.ai_stats:
-        count_ai_commits_stats(args.root_directory, list_zero_ai=args.list_zero_ai)
+        count_ai_commits_stats(args.root_directory, list_zero_ai=args.list_zero_ai, clones_only=args.clones_only)
     elif args.copy_files:
         copy_missing_files(args.root_directory, max_workers=args.max_workers, output_dir=args.output_dir)
     elif args.prune is not None:
