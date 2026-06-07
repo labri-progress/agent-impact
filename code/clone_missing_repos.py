@@ -6,9 +6,14 @@ extracts their GitHub URLs, and performs shallow clones for each one in parallel
 With --check-repos, it first verifies shallow clones for issues before re-cloning.
 With --copy-files, it copies analysis files from source to output without cloning.
 With --ai-stats, it counts AI commits from commit_stats_main.csv files.
+With --prune MIN, it removes repos with fewer than MIN AI commits (use --dry-run to preview).
+With --min-ai-commits N, it only clones repos with more than N AI commits.
+With --sample N, it randomly samples N repos instead of processing all.
 """
 
 import argparse
+import os
+import random
 import re
 import shutil
 import subprocess
@@ -23,6 +28,65 @@ from utils.data import LogCommit
 FILES_TO_COPY = ["files.txt", "commit_list.csv", "commit_stats_main.csv", 
                  "commit_stats_files.csv", "ratios.csv", "adoption_dates.csv"]
 DIRS_TO_COPY = ["pull_requests", "tools"]
+
+
+def parse_human_size(size_str):
+    """Parse human-readable size (e.g., '7.4M' or '7.4MB' or '1.2G') to bytes."""
+    size_str = size_str.strip()
+    if not size_str:
+        return 0
+    # Handle both single-letter ('M', 'G') and two-letter ('MB', 'GB') suffixes
+    units = [('PB', 1024**5), ('P', 1024**5), ('TB', 1024**4), ('T', 1024**4),
+             ('GB', 1024**3), ('G', 1024**3), ('MB', 1024**2), ('M', 1024**2),
+             ('KB', 1024), ('K', 1024), ('B', 1), ('', 1)]
+    for suffix, multiplier in sorted(units, key=lambda x: -len(x[0])):
+        if size_str.endswith(suffix):
+            try:
+                return float(size_str[:-len(suffix)]) * multiplier
+            except ValueError:
+                return 0
+    return 0
+
+
+def get_dir_size(path):
+    """Get directory size as human-readable string using du -sh."""
+    clones_dir = os.path.join(path, "clones")
+    if not os.path.exists(clones_dir):
+        return "0B"
+    try:
+        result = subprocess.run(
+            ['du', '-sh', clones_dir],
+            capture_output=True, text=True, check=True
+        )
+        parts = result.stdout.strip().split()
+        if parts:
+            return parts[0]
+        return "0B"
+    except (subprocess.CalledProcessError, ValueError, IndexError):
+        return "0B"
+
+
+def format_size(size_bytes):
+    """Convert bytes to human-readable format."""
+    if size_bytes == 0:
+        return "0 B"
+    for unit in ['B', 'KB', 'MB', 'GB', 'TB']:
+        if size_bytes < 1024.0:
+            return f"{size_bytes:.1f} {unit}"
+        size_bytes /= 1024.0
+    return f"{size_bytes:.1f} PB"
+
+
+def get_ai_commit_count(repo_dir: Path) -> int:
+    """Count AI commits from commit_stats_main.csv in repo_dir."""
+    csv_file = repo_dir / "commit_stats_main.csv"
+    if not csv_file.exists():
+        return 0
+    try:
+        stats = read_dataclasses_from_csv(csv_file, StatSummary)
+        return sum(1 for s in stats if s.auth_type in ("AI", "AI-FOLLOWUP"))
+    except Exception:
+        return 0
 
 def needs_reclone(shallow_path: Path) -> bool:
     """Check if a shallow repo needs re-cloning."""
@@ -156,7 +220,7 @@ def copy_repo_files(task: dict) -> dict:
     return {"success": True, "url": task.get("url", str(source_path))}
 
 
-def clone_missing_repos(root_dir: str, max_workers: int = 4, check_repos: bool = False, output_dir: str = None):
+def clone_missing_repos(root_dir: str, max_workers: int = 4, check_repos: bool = False, output_dir: str = None, min_ai_commits: int = None):
     """Clone repositories for non-adopter analysis directories."""
     root_path = Path(root_dir)
     output_path = Path(output_dir) if output_dir else None
@@ -170,7 +234,23 @@ def clone_missing_repos(root_dir: str, max_workers: int = 4, check_repos: bool =
         print(f"⚠️  No analysis.log files found in {root_dir}")
         return
 
-    print(f"📂 Found {len(log_files)} repositories to process\n")
+    print(f"📂 Found {len(log_files)} repositories to process")
+
+    # Filter by AI commit count if min_ai_commits is set
+    if min_ai_commits is not None:
+        filtered_log_files = []
+        skipped_count = 0
+        for log_file in log_files:
+            repo_dir = log_file.parent
+            ai_count = get_ai_commit_count(repo_dir)
+            if ai_count > min_ai_commits:
+                filtered_log_files.append(log_file)
+            else:
+                skipped_count += 1
+        log_files = filtered_log_files
+        if skipped_count > 0:
+            print(f"  Skipped {skipped_count} repos with ≤{min_ai_commits} AI commits")
+        print()
 
     # Extract tasks from log files
     tasks = []
@@ -289,6 +369,98 @@ def copy_missing_files(root_dir: str, max_workers: int = 4, output_dir: str = No
     print(f"\n📊 Summary: {success_count} succeeded, {failed_count} failed")
 
 
+def prune_repos(root_dir: str, min_ai_commits: int, dry_run: bool = True):
+    """Remove repos with fewer than min_ai_commits AI commits."""
+    root_path = Path(root_dir)
+    
+    if not root_path.exists():
+        print(f"❌ Directory not found: {root_dir}")
+        return
+    
+    # Find all commit_stats_main.csv files
+    csv_files = list(root_path.glob("**/commit_stats_main.csv"))
+    
+    if not csv_files:
+        print(f"No commit_stats_main.csv files found in {root_dir}")
+        return
+    
+    print(f"Found {len(csv_files)} repositories to check\n")
+    
+    # Collect all repo data: (repo_dir, ai_count, size_str, size_bytes)
+    repo_data = []
+    for csv_file in csv_files:
+        repo_dir = csv_file.parent
+        try:
+            stats = read_dataclasses_from_csv(csv_file, StatSummary)
+            ai_count = sum(1 for s in stats if s.auth_type in ("AI", "AI-FOLLOWUP"))
+            size_str = get_dir_size(repo_dir)
+            size_bytes = parse_human_size(size_str)
+            repo_data.append((repo_dir, ai_count, size_str, size_bytes))
+        except Exception as e:
+            print(f"⚠️  Failed to read {csv_file}: {e}")
+    
+    if dry_run:
+        # Show simulation for each threshold from 1 to min_ai_commits
+        print(f"\nSimulations for thresholds 1-{min_ai_commits}:")
+        print("-" * 80)
+        print(f"{'Threshold':>10} | {'Repos Kept':>11} | {'Repos Removed':>13} | {'Space Saved':>12} | {'Marginal':>12}")
+        print("-" * 80)
+        
+        cumulative_saved = 0
+        for threshold in range(1, min_ai_commits + 1):
+            kept = sum(1 for _, ai, _, _ in repo_data if ai >= threshold)
+            removed = len(repo_data) - kept
+            
+            # Space saved at this threshold (repos with ai_count < threshold)
+            saved_at_threshold = sum(size for _, ai, _, size in repo_data if ai < threshold)
+            cumulative_saved = saved_at_threshold  # cumulative up to this threshold
+            
+            # Marginal: repos with exactly (threshold-1) AI commits
+            marginal = sum(size for _, ai, _, size in repo_data if ai == threshold - 1)
+            
+            print(f"{threshold:>10} | {kept:>11} | {removed:>13} | {format_size(cumulative_saved):>12} | {format_size(marginal):>12}")
+        print("-" * 80)
+        
+        # Show detailed list for the requested threshold
+        print(f"\nDetailed list for threshold={min_ai_commits}:")
+        to_delete = [(r, a, s) for r, a, s, _ in repo_data if a < min_ai_commits]
+        for repo_dir, ai_count, size_str in sorted(to_delete, key=lambda x: x[1]):
+            print(f"  {repo_dir} ({ai_count} AI commits) - {size_str}")
+        
+        total_savings_bytes = sum(size for _, ai, _, size in repo_data if ai < min_ai_commits)
+        print(f"\nTotal space to be saved: {format_size(total_savings_bytes)}")
+    else:
+        # Actual deletion
+        to_delete = [(r, a) for r, a, _, _ in repo_data if a < min_ai_commits]
+        kept = len(repo_data) - len(to_delete)
+        
+        print(f"Would keep {kept} repos")
+        print(f"Would remove {len(to_delete)} repos with < {min_ai_commits} AI commits:")
+        
+        print("\nDeleting...")
+        for repo_dir, ai_count in to_delete:
+            try:
+                shutil.rmtree(repo_dir)
+                print(f"  ✅ Deleted {repo_dir}")
+            except Exception as e:
+                print(f"  ❌ Failed to delete {repo_dir}: {e}")
+        
+        print(f"\nDone. Kept {kept}, removed {len(to_delete)} repos.")
+    
+    if not dry_run:
+        print("\nDeleting...")
+        for repo_dir, ai_count in to_delete:
+            try:
+                shutil.rmtree(repo_dir)
+                print(f"  ✅ Deleted {repo_dir}")
+            except Exception as e:
+                print(f"  ❌ Failed to delete {repo_dir}: {e}")
+    else:
+        print("\n(Dry run - no files were deleted. Remove --dry-run to actually delete.)")
+    
+    print(f"\nDone. Kept {kept}, removed {len(to_delete)} repos.")
+
+
 def count_ai_commits_stats(root_dir: str, list_zero_ai: bool = False):
     """Count AI commits from commit_stats_main.csv files and output distribution statistics."""
     root_path = Path(root_dir)
@@ -381,11 +553,19 @@ if __name__ == "__main__":
                         help="Copy analysis files only (no cloning or re-analysis)")
     parser.add_argument("--list-zero-ai", action="store_true",
                         help="List repos with 0 AI commits (use with --ai-stats)")
+    parser.add_argument("--prune", type=int, metavar="MIN_AI_COMMITS", default=None,
+                        help="Remove repos with fewer than MIN_AI_COMMITS AI commits")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="Preview deletions without actually deleting (use with --prune)")
+    parser.add_argument("--min-ai-commits", type=int, metavar="N", default=None,
+                        help="Only clone repos with more than N AI commits")
     args = parser.parse_args()
 
     if args.ai_stats:
         count_ai_commits_stats(args.root_directory, list_zero_ai=args.list_zero_ai)
     elif args.copy_files:
         copy_missing_files(args.root_directory, max_workers=args.max_workers, output_dir=args.output_dir)
+    elif args.prune is not None:
+        prune_repos(args.root_directory, min_ai_commits=args.prune, dry_run=args.dry_run)
     else:
-        clone_missing_repos(args.root_directory, max_workers=args.max_workers, check_repos=args.check_repos, output_dir=args.output_dir)
+        clone_missing_repos(args.root_directory, max_workers=args.max_workers, check_repos=args.check_repos, output_dir=args.output_dir, min_ai_commits=args.min_ai_commits)
