@@ -144,10 +144,12 @@ class RepoAnalyzer:
         sample: set[str] = set(),
         resume: bool = False,
         just_heuristics: bool = False,
+        discard_repos: bool = False,
     ):
         self.github_url = github_url
         self.analysis_period = analysis_period
         self.sample = sample
+        self.discard_repos = discard_repos
         # when True, assume all the base data is there to resume the analysis
         self.resume = resume
         # when True, assume all the external data (from github, from repos) is there
@@ -511,15 +513,6 @@ class RepoAnalyzer:
                     logging.info(f"{k}: {v}")
                 for k, v in summary.percent.items():
                     logging.info(f"{k}: {v}")
-            else:
-                logging.info(
-                    "this project is not a tool or commit adopter, deleting clones"
-                )
-                if "december-1st" in str(self.clone_dir()):
-                    logging.info(f"deleting: {str(self.clone_dir())}")
-                    shutil.rmtree(self.clone_dir())
-                else:
-                    logging.info(f"NOT deleting: {str(self.clone_dir())}")
 
         # Use context manager for automatic cleanup
         with logging.repository_logger(log_path, repo_name):
@@ -567,6 +560,15 @@ class RepoAnalyzer:
                 error = traceback.format_exc()
                 logging.error("An exception occurred during analysis", exc_info=True)
             finally:
+                # Handle repo cleanup
+                logging.info(f"cleanup check: discard_repos={self.discard_repos}, output_dir={self.output_dir}")
+                if self.discard_repos:
+                    logging.info("deleting clones (--discard-repos flag set for early-april experiment)")
+                    try:
+                        shutil.rmtree(self.clone_dir())
+                    except Exception as e:
+                        logging.error(f"Failed to delete clones: {e}")
+                
                 end = datetime.now()
                 summary.github_url = self.github_url
                 for _, dictratio in summary_ratios.items():

@@ -286,18 +286,19 @@ def read_github_urls_and_paths(filepath: str) -> set[tuple[str, str]]:
 
 
 def analysis_worker(task: dict[str, Any]) -> OverallResults:
-    """
-    Worker function that records timing and calls the main analysis function.
-    """
-    analyzer = RepoAnalyzer(
-        exp_name=task['exp_name'],
-        github_url=task['github_url'],
-        analysis_period=task['analysis_period'],
-        sample=task['sample'],
-        base_dir=task['base_dir'],
-        resume = task['resume']
-    )
-    return analyzer.do_analysis()
+     """
+     Worker function that records timing and calls the main analysis function.
+     """
+     analyzer = RepoAnalyzer(
+         exp_name=task['exp_name'],
+         github_url=task['github_url'],
+         analysis_period=task['analysis_period'],
+         sample=task['sample'],
+         base_dir=task['base_dir'],
+         resume=task['resume'],
+         discard_repos=task.get('discard_repos', False)
+     )
+     return analyzer.do_analysis()
 
 def get_classification_dir(result: AnalysisResult) -> str:
     """Determines the classification directory based on the analysis status."""
@@ -331,6 +332,7 @@ def main():
     parser.add_argument("--analyze-all", action="store_true", help="Analyze all projects, not just a sample. If set, sample_list is optional and defaults to project_list.")
     parser.add_argument("--resume", action="store_true",help="Resume the analysis")
     parser.add_argument("--retry", action="store_true", help="Retry failed or missing projects from a previous run.")
+    parser.add_argument("--discard-repos", action="store_true", help="Delete cloned repositories after analysis to save disk space (only for early-april experiment).")
 
     args = parser.parse_args()
 
@@ -366,7 +368,8 @@ def main():
                     'analysis_period': args.analysis_date,
                     'sample': sample_urls,
                     'base_dir': args.output_dir,
-                    'resume': False # Retry a fresh analysis for the selected projects, unlike resume
+                    'resume': False, # Retry a fresh analysis for the selected projects, unlike resume
+                    'discard_repos': args.discard_repos
                 }
                 for url in project_urls
             ]
@@ -398,7 +401,8 @@ def main():
                 'analysis_period': args.analysis_date,
                 'sample': sample_urls,
                 'base_dir': args.output_dir,
-                'resume': False
+                'resume': False,
+                'discard_repos': args.discard_repos
             }
             for url in project_urls
         ]
