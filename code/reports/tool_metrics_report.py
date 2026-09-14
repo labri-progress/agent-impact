@@ -90,6 +90,185 @@ def plot_pairplot_hex_2(df: pd.DataFrame) -> plt.Figure:
     g.fig.tight_layout()
     return g.fig
 
+def plot_distributions_row(df: pd.DataFrame) -> plt.Figure:
+    """
+    Distribution plots of key metrics arranged horizontally.
+    Shows KDE curves with Y-axis normalized to percentages (% of max density).
+    Applies log scaling to X-axis where data spans > 3 orders of magnitude.
+    """
+    sns.set_theme(style="white")
+    
+    # Select and rename columns for readability
+    rename_map = {
+        'total_files': 'Files',
+        'total_lines': 'Lines of Code',
+        'total_changes': 'Code Changes',
+        'adoption_ratio': 'Commit Ratio'
+    }
+    
+    metrics_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
+    metrics_df = metrics_df[(metrics_df > 0).all(axis=1)]
+    
+    # Decide which columns need log scaling (span > 3 orders of magnitude)
+    use_log = {}
+    for col in rename_map.values():
+        rng = metrics_df[col].max() / max(metrics_df[col].min(), 1)
+        use_log[col] = rng > 1e3
+    
+    fig, axes = plt.subplots(1, 4, figsize=(20, 4.5))
+    
+    for ax, (orig_col, display_col) in zip(axes, rename_map.items()):
+        data = metrics_df[display_col]
+        
+        # Create KDE plot on log scale if needed
+        if use_log[display_col]:
+            sns.kdeplot(data=np.log10(data), ax=ax, fill=True, color="steelblue", linewidth=2, cut=0)
+            # Format X-axis ticks as real values
+            x_ticks = ax.get_xticks()
+            ax.set_xticklabels([f"{10**t:.0f}" if t > 0 else f"{10**t:.2g}" for t in x_ticks])
+            xlabel = display_col + " (log scale)"
+        else:
+            sns.kdeplot(data=data, ax=ax, fill=True, color="steelblue", linewidth=2, cut=0)
+            xlabel = display_col
+        
+        # Convert Y-axis values to percentages of max density
+        ymax = ax.get_ylim()[1]
+        y_ticks = ax.get_yticks()
+        ax.set_yticklabels([f"{y/ymax*100:.0f}%" for y in y_ticks])
+        
+        ax.set_xlabel(xlabel, fontsize=11, fontweight='bold')
+        ax.set_ylabel("Density (% of max)", fontsize=11)
+        ax.tick_params(axis='both', labelsize=10)
+        ax.grid(alpha=0.3, axis='y')
+    
+    fig.suptitle("Distribution of Key Metrics", fontsize=14, fontweight='bold', y=1.02)
+    fig.tight_layout()
+    return fig
+
+
+def format_large_number(x):
+    """Format large numbers as K, M, B for readability."""
+    if x >= 1e9:
+        return f"{x/1e9:.0f}B"
+    elif x >= 1e6:
+        return f"{x/1e6:.0f}M"
+    elif x >= 1e3:
+        return f"{x/1e3:.0f}K"
+    else:
+        return f"{int(x):,}"
+
+
+def plot_distributions_overlap_row(df: pd.DataFrame) -> plt.Figure:
+    """
+    Histogram of key metrics arranged horizontally.
+    Shows actual data distribution with Y-axis normalized to percentages (% of max).
+    Applies log scaling to X-axis where data spans > 3 orders of magnitude.
+    """
+    sns.set_theme(style="white")
+    
+    # Select and rename columns for readability
+    rename_map = {
+        'total_files': 'Files',
+        'total_lines': 'Lines of Code',
+        'total_changes': 'Code Changes',
+        'adoption_ratio': 'Commit Ratio'
+    }
+    
+    metrics_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
+    metrics_df = metrics_df[(metrics_df > 0).all(axis=1)]
+    
+    # Decide which columns need log scaling (span > 3 orders of magnitude)
+    use_log = {}
+    for col in rename_map.values():
+        rng = metrics_df[col].max() / max(metrics_df[col].min(), 1)
+        use_log[col] = rng > 1e3
+    
+    fig, axes = plt.subplots(1, 4, figsize=(20, 4.5))
+    
+    for ax, (orig_col, display_col) in zip(axes, rename_map.items()):
+        data = metrics_df[display_col]
+        
+        # Create histogram on log scale if needed
+        if use_log[display_col]:
+            bins = np.logspace(np.log10(data.min()), np.log10(data.max()), 30)
+            ax.hist(data, bins=bins, color="steelblue", alpha=0.7, edgecolor='black', linewidth=0.5)
+            ax.set_xscale('log')
+            # Set ticks manually to readable values
+            min_log = np.log10(data.min())
+            max_log = np.log10(data.max())
+            tick_powers = np.arange(np.floor(min_log), np.ceil(max_log) + 1)
+            tick_values = 10.0 ** tick_powers
+            ax.set_xticks(tick_values)
+            ax.set_xticklabels([format_large_number(x) for x in tick_values])
+            xlabel = display_col + " (log scale)"
+        else:
+            ax.hist(data, bins=30, color="steelblue", alpha=0.7, edgecolor='black', linewidth=0.5)
+            xlabel = display_col
+        
+        ax.set_xlabel(xlabel, fontsize=11, fontweight='bold')
+        ax.set_ylabel("Count", fontsize=11)
+        ax.tick_params(axis='both', labelsize=10)
+        ax.grid(alpha=0.3, axis='y')
+    
+    fig.tight_layout()
+    return fig
+
+
+def plot_raw_distributions_row(df: pd.DataFrame) -> plt.Figure:
+    """
+    Raw histogram of key metrics arranged horizontally (no density estimation).
+    Shows actual data distribution with Y-axis normalized to percentages (% of max).
+    Applies log scaling to X-axis where data spans > 3 orders of magnitude.
+    """
+    sns.set_theme(style="white")
+    
+    # Select and rename columns for readability
+    rename_map = {
+        'total_files': 'Files',
+        'total_lines': 'Lines of Code',
+        'total_changes': 'Code Changes',
+        'adoption_ratio': 'Commit Ratio'
+    }
+    
+    metrics_df = df[list(rename_map.keys())].rename(columns=rename_map).dropna()
+    metrics_df = metrics_df[(metrics_df > 0).all(axis=1)]
+    
+    # Decide which columns need log scaling (span > 3 orders of magnitude)
+    use_log = {}
+    for col in rename_map.values():
+        rng = metrics_df[col].max() / max(metrics_df[col].min(), 1)
+        use_log[col] = rng > 1e3
+    
+    fig, axes = plt.subplots(1, 4, figsize=(20, 4.5))
+    
+    for ax, (orig_col, display_col) in zip(axes, rename_map.items()):
+        data = metrics_df[display_col]
+        
+        # Create histogram on log scale if needed
+        if use_log[display_col]:
+            bins = np.logspace(np.log10(data.min()), np.log10(data.max()), 30)
+            ax.hist(data, bins=bins, color="steelblue", alpha=0.7, edgecolor='black', linewidth=0.5)
+            ax.set_xscale('log')
+            xlabel = display_col + " (log scale)"
+        else:
+            ax.hist(data, bins=30, color="steelblue", alpha=0.7, edgecolor='black', linewidth=0.5)
+            xlabel = display_col
+        
+        # Convert Y-axis values to percentages of max
+        ymax = ax.get_ylim()[1]
+        y_ticks = ax.get_yticks()
+        ax.set_yticklabels([f"{y/ymax*100:.0f}%" for y in y_ticks])
+        
+        ax.set_xlabel(xlabel, fontsize=11, fontweight='bold')
+        ax.set_ylabel("Count (% of max)", fontsize=11)
+        ax.tick_params(axis='both', labelsize=10)
+        ax.grid(alpha=0.3, axis='y')
+    
+    fig.suptitle("Raw Distribution of Key Metrics", fontsize=14, fontweight='bold', y=1.02)
+    fig.tight_layout()
+    return fig
+
+
 def plot_binned_histograms(df: pd.DataFrame) -> plt.Figure:
     """Binned histograms for total_files, total_lines, total_changes."""
     sns.set_style("whitegrid")
@@ -164,6 +343,9 @@ def generate_report(args: argparse.Namespace):
      figures = []
      captions = []
      fig_labels = []
+     figures.append(plot_distributions_overlap_row(df))
+     captions.append("Overlapped histogram (blue) and kernel density estimate (red) of key metrics showing both actual data distribution and smoothed curve.")
+     fig_labels.append("fig:codebase-metrics-distributions-overlap")
      #figures.append(plot_histograms(df))
      figures.append(plot_binned_histograms(df))
      captions.append("Binned analysis showing project distribution across intensity categories for files, lines, and changes.")
