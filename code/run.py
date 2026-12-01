@@ -346,6 +346,9 @@ def get_classification_dir(result: AnalysisResult) -> str:
         return "commit_only_adopters"
     elif result.ignored_tools:
         return "ignored_tools_only_adopters"
+    elif result.former_tool_use:
+        # had tool matches in a previous run, none visible at HEAD anymore
+        return "no_longer_visible_adopters"
     else:
         return "non_adopters"
 

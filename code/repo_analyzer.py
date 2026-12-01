@@ -320,7 +320,10 @@ class RepoAnalyzer:
             repo, kept_metrics, added_results, tool_path, as_of
         )
 
-        # removed tool paths: keep the ever-matched rows, flagged not-at-HEAD
+        # removed tool paths: keep the ever-matched rows, flagged not-at-HEAD,
+        # and move the content snapshot to tools/deleted/ (kept for manual
+        # inspection; the location says the file is gone at HEAD)
+        deleted_dir = tool_path / "deleted"
         for p in removed_paths:
             tr = old_matches[p]
             tr.present_at_head = False
@@ -329,7 +332,21 @@ class RepoAnalyzer:
                 m.present_at_head = False
                 if m.first_missing_at is None:
                     m.first_missing_at = as_of
+                src = tool_path / Path(m.file_path).name
+                if src.exists():
+                    deleted_dir.mkdir(parents=True, exist_ok=True)
+                    dest = deleted_dir / src.name
+                    if dest.exists():
+                        dest.unlink()
+                    shutil.move(str(src), str(dest))
+                    m.file_path = str(dest)
                 tool_stats.append(m)
+        # a path that reappeared at HEAD: drop any stale deleted/ snapshot
+        for m in tool_stats:
+            if m.present_at_head:
+                stale = deleted_dir / Path(m.file_path).name
+                if stale.exists():
+                    stale.unlink()
 
         all_results = [new_matches[p] for p in sorted(new_paths)] + [
             old_matches[p] for p in sorted(removed_paths)
@@ -656,6 +673,7 @@ class RepoAnalyzer:
         commit_use = False
         tool_use = False
         ignored_tools = False
+        former_tool_use = False
         adoption_date = None
         last_file_change = None
         ratio = None
@@ -711,6 +729,16 @@ class RepoAnalyzer:
                 logging.info("starting analysis")
                 tool_results = self.analyze_repo_for_files()
                 logging.info("tool analysis finished")
+                if self.watermark is not None:
+                    # former adopter: had tool matches before, none visible at
+                    # HEAD now (rows kept in tool_metrics.csv, flagged)
+                    tm_csv = self.tool_dir() / "tool_metrics.csv"
+                    if os.path.exists(tm_csv):
+                        all_tm = read_dataclasses_from_csv(tm_csv, ToolMetrics)
+                        former_tool_use = (
+                            any(not m.present_at_head for m in all_tm)
+                            and not any(m.present_at_head for m in all_tm)
+                        )
 
                 ignored_matches = self.analyze_repo_gitignore()
                 if ignored_matches:
@@ -799,6 +827,7 @@ class RepoAnalyzer:
                         sampled=sampled,
                         duration=(end - start),
                         error=error,
+                        former_tool_use=former_tool_use,
                     ),
                     summary,
                     summary_ratios,

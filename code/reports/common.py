@@ -226,7 +226,9 @@ def load_data_basic(
         Merged and processed DataFrame with all data
     """
     if exclude_dirs is None:
-        exclude_dirs = ["non_adopters", "analysis_error"]
+        # no_longer_visible_adopters: former adopters kept for manual
+        # inspection (reports/former_adopters.py), excluded from default stats
+        exclude_dirs = ["non_adopters", "analysis_error", "no_longer_visible_adopters"]
 
     # Phase 1: Get top-level subdirectories (fast)
     subdirectories = []

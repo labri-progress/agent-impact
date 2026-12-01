@@ -121,7 +121,38 @@ def test_refresh_removed_tool_file_flagged_not_at_head():
         assert len(tm) == 1 and tm[0].present_at_head is False
         assert tm[0].first_missing_at == AS_OF
         assert tm[0].added_timestamp == T1  # history preserved
-    print("ok: removed tool file kept and flagged (present_at_head=False, first_missing_at=T)")
+        # snapshot moved to tools/deleted/, row points there
+        deleted = out / "tools" / "deleted" / "Generic_AGENTS.md"
+        assert deleted.exists() and deleted.read_text().startswith("agent rules")
+        assert not (out / "tools" / "Generic_AGENTS.md").exists()
+        assert "deleted" in tm[0].file_path
+    print("ok: removed tool file kept, flagged, snapshot moved to tools/deleted/")
+
+
+def test_classification_former_adopter():
+    import run as run_mod
+    from repo_analyzer import AnalysisResult
+    from datetime import timedelta
+
+    def res(**kw):
+        base = dict(github_url="u", path="", log_path="", tool_use=False,
+                    commit_use=False, ignored_tools=False, adoption_date=None,
+                    last_file_change=None, ratio=None, adoption_ratio=None,
+                    since_adoption_commits=None, recent_ratio=None, recent_commits=None,
+                    sampled=False, duration=timedelta(0), error="")
+        base.update(kw)
+        return AnalysisResult(**base)
+
+    assert run_mod.get_classification_dir(res(former_tool_use=True)) == "no_longer_visible_adopters"
+    # current tool_use keeps priority over former_tool_use
+    assert run_mod.get_classification_dir(res(tool_use=True, former_tool_use=True)) == "tool_only_adopters"
+    assert run_mod.get_classification_dir(res()) == "non_adopters"
+    # reports exclude the new category by default
+    import inspect as _inspect
+    import reports.common as rc
+    src = _inspect.getsource(rc)
+    assert '"no_longer_visible_adopters"' in src
+    print("ok: no_longer_visible_adopters classification + report exclusion")
 
 
 def test_merge_window_commit_stats_by_sha():
@@ -162,4 +193,5 @@ if __name__ == "__main__":
     test_refresh_keeps_added_timestamp_updates_stats()
     test_refresh_removed_tool_file_flagged_not_at_head()
     test_merge_window_commit_stats_by_sha()
+    test_classification_former_adopter()
     print("all refresh tool-file tests passed")
