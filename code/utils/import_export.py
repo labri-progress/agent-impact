@@ -1,5 +1,6 @@
 import csv
 import json
+import os
 from dataclasses import asdict, is_dataclass, fields
 from typing import Any, Type, TypeVar, get_origin, get_args
 from pathlib import Path
@@ -72,11 +73,23 @@ def row_to_dataclass(row: dict, cls: Type[T]) -> T:
 # ---------- Main API ----------
 
 def write_dataclasses_to_csv(filename: Path, objects: list[Any], cls: type[T]):
-    with open(filename, "w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=[f.name for f in fields(cls)])
-        writer.writeheader()
-        for obj in objects:
-            writer.writerow(dataclass_to_row(obj))
+    """Write CSV atomically (tmp file + os.replace) so a crash mid-write never
+    leaves a truncated file that a later read-old-and-merge would ingest."""
+    filename = Path(filename)
+    tmp = Path(str(filename) + ".tmp")
+    try:
+        with open(tmp, "w", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=[f.name for f in fields(cls)])
+            writer.writeheader()
+            for obj in objects:
+                writer.writerow(dataclass_to_row(obj))
+        os.replace(tmp, filename)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def read_dataclasses_from_csv(filename: Path, cls: type[T]) -> list[T]:

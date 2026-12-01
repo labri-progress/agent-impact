@@ -18,6 +18,7 @@ extracts metadata for each file, such as its creation date and number of
 modifications.
 """
 
+import os
 import re
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
@@ -30,13 +31,22 @@ from utils.repository import GitRepository
 
 
 def write_file_list(output_path: Path, file_list: list[str]) -> None:
-    """Writes the list of files to a text file."""
+    """Writes the list of files to a text file atomically (tmp + os.replace)."""
+    output_path = Path(output_path)
+    tmp = Path(str(output_path) + ".tmp")
     try:
-        with open(output_path, "w", encoding="utf-8") as f:
+        with open(tmp, "w", encoding="utf-8") as f:
             _ = f.write("\n".join(file_list))
-    except IOError as e:
-        logging.error(f"Error writing file list for {output_path}: {e}")
-        raise RuntimeError("error writing file list")
+        os.replace(tmp, output_path)
+    except BaseException as e:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        if isinstance(e, IOError):
+            logging.error(f"Error writing file list for {output_path}: {e}")
+            raise RuntimeError("error writing file list")
+        raise
 
 
 def read_file_list(input_path: Path) -> list[str]:
