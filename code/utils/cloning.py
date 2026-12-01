@@ -22,6 +22,23 @@ def _inject_pat(url: str, token: str) -> str:
         return f"https://{token}@{parsed.netloc}{parsed.path}"
     return url
 
+# git stderr phrases that indicate a transient network failure (flaky
+# connection), as opposed to a permanent one (404, auth, too large, ...)
+RETRYABLE_CLONE_ERRORS = [
+    'rate limit', 'too many requests', '429', 'api rate limit',
+    'connection reset', 'connection refused', 'connection timed out',
+    'timed out', 'network is unreachable', 'could not resolve host',
+    'no route to host', 'early eof', 'broken pipe', 'recv failure',
+    'ssl', 'http/2 stream', 'temporary failure in name resolution',
+    'failed to connect', '502', '503', '504',
+]
+
+def is_retryable_clone_error(stderr: str) -> bool:
+    """True if a git clone stderr looks like a transient (network/rate-limit)
+    failure worth retrying with backoff."""
+    msg = (stderr or "").lower()
+    return any(phrase in msg for phrase in RETRYABLE_CLONE_ERRORS)
+
 def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool = False, shallow_since: str = None, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5, timeout: int = 600) -> bool:
     """
     Clones a repository with various strategies and robust retry logic.
@@ -89,18 +106,18 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
                 logging.info(f"✅ Successfully cloned {repo_url} to {dest_path}")
                 return True
             else:
-                error_msg = result.stderr.strip().lower()
-                if any(phrase in error_msg for phrase in ['rate limit', 'too many requests', '429', 'api rate limit']):
+                error_msg = result.stderr.strip()
+                if is_retryable_clone_error(error_msg):
                     if attempt < max_retries - 1:
-                        wait_time = retry_delay * (2 ** attempt)
-                        logging.warning(f"⏱️  Rate limited, waiting {wait_time} seconds before retry...")
+                        wait_time = retry_delay * (2 ** attempt) + random.uniform(0, 1)
+                        logging.warning(f"⏱️  Transient clone failure ({error_msg.splitlines()[0] if error_msg else 'unknown'}), waiting {wait_time:.1f}s before retry...")
                         time.sleep(wait_time)
                         continue
                     else:
-                        logging.error(f"❌ Rate limited and max retries reached for {repo_url}")
+                        logging.error(f"❌ Transient clone failure and max retries reached for {repo_url}: {error_msg}")
                         return False
 
-                logging.error(f"❌ Failed to clone {repo_url}: {result.stderr.strip()}")
+                logging.error(f"❌ Failed to clone {repo_url}: {error_msg}")
                 return False
 
         except subprocess.TimeoutExpired:

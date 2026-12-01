@@ -30,7 +30,7 @@ from heuristics import is_commit_adopter
 from pr_merge_types import PullRequestStats, analyze_pr_merges, empty_pr_stats
 from utils import cloning, logging, watermark
 from utils.data import Author, BasePullRequest, LogCommit, PRCommit, PullRequest
-from utils.github import get_repo_name_from_url
+from utils.github import get_repo_name_from_url, is_transient_error
 from utils.import_export import read_dataclasses_from_csv, write_dataclasses_to_csv
 from utils.metrics import AuthorType, CommitStats, FileStats
 from utils.repository import GitRepository
@@ -562,8 +562,12 @@ class RepoAnalyzer:
                 else:
                     logging.info("analysis ends here")
 
-            except Exception:
+            except Exception as e:
                 error = traceback.format_exc()
+                if is_transient_error(e):
+                    # tag so --retry/--refresh treat it as transient: the repo
+                    # keeps its old watermark and is re-fetched at window cost
+                    error = "network: " + error
                 logging.error("An exception occurred during analysis", exc_info=True)
             finally:
                 # Handle repo cleanup

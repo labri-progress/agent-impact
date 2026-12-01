@@ -1,7 +1,9 @@
 # code/aie/api/github.py
 import os
 import configparser
+import random
 import requests
+import sys
 import time
 import threading
 from collections import deque
@@ -9,6 +11,58 @@ from typing import List, Dict, Optional, Union
 import base64
 from datetime import datetime
 from urllib.parse import urlparse
+
+# Connection-level errors worth retrying with backoff (flaky internet).
+NETWORK_ERRORS = (
+    requests.exceptions.ConnectionError,
+    requests.exceptions.Timeout,
+    requests.exceptions.ChunkedEncodingError,
+)
+# HTTP statuses that are transient: rate limiting and gateway/proxy failures.
+RETRYABLE_STATUS_CODES = {429, 502, 503, 504}
+# (connect, read) timeout so a blackholed connection fails fast instead of
+# hanging until the OS TCP timeout.
+DEFAULT_TIMEOUT = (10, 60)
+
+
+def is_transient_error(e: BaseException) -> bool:
+    """True for network-level errors and retryable HTTP statuses — these are
+    tagged 'network:' in AnalysisResult.error so retry/refresh can treat them
+    as transient (the repo keeps its old watermark and is re-fetched later)."""
+    if isinstance(e, NETWORK_ERRORS):
+        return True
+    if isinstance(e, requests.exceptions.HTTPError):
+        resp = getattr(e, 'response', None)
+        return resp is not None and resp.status_code in RETRYABLE_STATUS_CODES
+    return False
+
+
+def retry_with_backoff(fn, *, deadline: float = 600.0, initial_backoff: float = 1.0,
+                       max_backoff: float = 60.0, what: str = "request"):
+    """Run fn() retrying connection errors and retryable HTTP statuses with
+    exponential backoff + jitter. `deadline` is a per-call budget in seconds
+    (default 10 min) so a multi-minute outage is ridden out instead of
+    erroring the repo; when the budget is exhausted the last error is raised."""
+    start = time.monotonic()
+    attempt = 0
+    while True:
+        err: BaseException
+        try:
+            return fn()
+        except requests.exceptions.HTTPError as e:
+            if not is_transient_error(e):
+                raise
+            err = e
+        except NETWORK_ERRORS as e:
+            err = e
+        elapsed = time.monotonic() - start
+        backoff = min(max_backoff, initial_backoff * (2 ** attempt)) + random.uniform(0, 1)
+        if elapsed + backoff > deadline:
+            raise err
+        print(f"network issue during {what} (attempt {attempt + 1}): {err}; "
+              f"retrying in {backoff:.1f}s", file=sys.stderr)
+        time.sleep(backoff)
+        attempt += 1
 
 
 def get_github_tokens() -> List[str]:
@@ -234,28 +288,38 @@ class GitHubAPI:
         return response
 
     def _make_request(self, method: str, url: str, api_type: str = 'rest', **kwargs) -> requests.Response:
-            """Makes an HTTP request with proper API type handling."""
-            while True:
-                token = self.token_pool.get_token(api_type)
-                if not token:
-                    raise ValueError("No GitHub tokens available. Set AIE_GITHUB_TOKENS or create config/tokens.ini.")
+            """Makes an HTTP request with proper API type handling.
 
-                headers = kwargs.get('headers', {})
-                headers['Authorization'] = f'Bearer {token}' if api_type == 'graphql' else f'token {token}'
-                kwargs['headers'] = headers
+            Retries connection errors and 429/502/503/504 with backoff
+            (per-call deadline, default 10 min) so flaky connections and
+            multi-minute outages don't fail the whole repo; every call has
+            an explicit (connect, read) timeout."""
+            kwargs.setdefault('timeout', DEFAULT_TIMEOUT)
 
-                response = self.session.request(method, url, **kwargs)
+            def attempt() -> requests.Response:
+                while True:
+                    token = self.token_pool.get_token(api_type)
+                    if not token:
+                        raise ValueError("No GitHub tokens available. Set AIE_GITHUB_TOKENS or create config/tokens.ini.")
 
-                # Always update the pool with fresh headers
-                self.token_pool.update_rate_limit(token, response.headers, api_type)
+                    headers = kwargs.get('headers', {})
+                    headers['Authorization'] = f'Bearer {token}' if api_type == 'graphql' else f'token {token}'
+                    kwargs['headers'] = headers
 
-                if response.status_code == 403 and 'rate limit' in response.text.lower():
-                    api_name = "GraphQL" if api_type == 'graphql' else "REST"
-                    print(f"⚠️ Token {token[:8]}...{token[-4:]} hit {api_name} rate limit. Retrying with another token...")
-                    continue
+                    response = self.session.request(method, url, **kwargs)
 
-                response.raise_for_status()
-                return response
+                    # Always update the pool with fresh headers
+                    self.token_pool.update_rate_limit(token, response.headers, api_type)
+
+                    if response.status_code == 403 and 'rate limit' in response.text.lower():
+                        api_name = "GraphQL" if api_type == 'graphql' else "REST"
+                        print(f"⚠️ Token {token[:8]}...{token[-4:]} hit {api_name} rate limit. Retrying with another token...")
+                        continue
+
+                    response.raise_for_status()
+                    return response
+
+            return retry_with_backoff(attempt, what=f"{method} {url}")
 
 
 
