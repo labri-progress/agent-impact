@@ -265,12 +265,18 @@ def phase_F(work: Path):
     repo_dir, tool = target
     print(f"  target: {repo_dir.name} ({tool.tool} {tool.file_path})")
 
+    # real github_url from the baseline report (dir names can't be
+    # reliably reverse-mapped when the repo name contains dashes)
+    report = latest_report(exp)
+    row = next(r for r in repo_rows(report) if r.path and r.path.endswith(repo_dir.name))
+    url = row.github_url
+
     orig_get_file_list = repo_analyzer.get_file_list
-    real_list = orig_get_file_list(f"https://github.com/{repo_dir.name.replace('-', '/', 1)}")
+    real_list = orig_get_file_list(url)
     dropped = [p for p in real_list if p != tool.file_path]
-    repo_analyzer.get_file_list = lambda url: dropped  # simulate deletion at HEAD
+    repo_analyzer.get_file_list = lambda u: dropped  # simulate deletion at HEAD
     try:
-        a = RepoAnalyzer(exp_name="e2e", github_url=f"https://github.com/{repo_dir.name.replace('-', '/', 1)}",
+        a = RepoAnalyzer(exp_name="e2e", github_url=url,
                          base_dir=str(repo_dir),
                          watermark=datetime(2026, 9, 1, tzinfo=timezone.utc),
                          as_of=datetime(2027, 1, 5, tzinfo=timezone.utc))
