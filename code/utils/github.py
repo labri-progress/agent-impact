@@ -28,12 +28,18 @@ DEFAULT_TIMEOUT = (10, 60)
 def is_transient_error(e: BaseException) -> bool:
     """True for network-level errors and retryable HTTP statuses — these are
     tagged 'network:' in AnalysisResult.error so retry/refresh can treat them
-    as transient (the repo keeps its old watermark and is re-fetched later)."""
-    if isinstance(e, NETWORK_ERRORS):
-        return True
-    if isinstance(e, requests.exceptions.HTTPError):
-        resp = getattr(e, 'response', None)
-        return resp is not None and resp.status_code in RETRYABLE_STATUS_CODES
+    as transient (the repo keeps its old watermark and is re-fetched later).
+    Walks the __cause__ chain so wrapper exceptions (e.g. RuntimeError from
+    get_file_list) still classify correctly."""
+    seen = 0
+    while e is not None and seen < 10:
+        if isinstance(e, NETWORK_ERRORS):
+            return True
+        if isinstance(e, requests.exceptions.HTTPError):
+            resp = getattr(e, 'response', None)
+            return resp is not None and resp.status_code in RETRYABLE_STATUS_CODES
+        e = e.__cause__ or e.__context__
+        seen += 1
     return False
 
 

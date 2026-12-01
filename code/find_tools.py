@@ -85,13 +85,14 @@ def get_file_list(repo_url: str) -> list[str]:
             logging.error("shallow clone also failed")
             raise RuntimeError("shallow clone failed")
 
-    except TimeoutError:
+    except TimeoutError as e:
         logging.error(f"❌ Timeout processing {owner}/{repo}")
-        raise RuntimeError("Timeout processing file list")
+        raise RuntimeError("Timeout processing file list") from e
 
     except Exception as e:
         logging.error(f"❌ Failed to get file list for {owner}/{repo}: {e}")
-        raise RuntimeError("failed to get file list")
+        # chained so is_transient_error can recognize network failures
+        raise RuntimeError("failed to get file list") from e
 
     return file_list
 
