@@ -313,6 +313,10 @@ def build_refresh_tasks(
     else:
         # refresh without input list: all repos in the baseline report
         urls = set(baseline)
+    if not urls:
+        # input list missing/empty: fall back to the baseline report's repos
+        print("Input list empty or not found; refreshing all repos in the baseline report.", file=sys.stderr)
+        urls = set(baseline)
 
     all_reports = sorted(exp_dir.glob('analysis_report_*.csv'), key=_report_sort_key, reverse=True)
 
@@ -470,9 +474,7 @@ def main():
     signal.signal(signal.SIGINT, signal_handler)
 
     parser = argparse.ArgumentParser(description="Run the data analysis experiment")
-    parser.add_argument("project_list", nargs='?', default=None, help="CSV file containing github_url of projects to analyse (optional with --refresh: defaults to the baseline report's URLs)")
-    parser.add_argument("sample_list", nargs='?', help="CSV file containing github_url of projects to sample for further analysis (optional with --analyze-all)")
-    parser.add_argument("experiment_name", help="name of the experiment")
+    parser.add_argument("positional", nargs='*', help="project_list [sample_list] experiment_name — with --refresh, the project_list may be omitted: run.py EXPERIMENT --refresh ...")
     parser.add_argument('--max-workers', type=int, default=os.cpu_count(), help="Number of projects to process in parallel.")
     parser.add_argument('--analysis-date', type=str, default='2025-01-01', help="Default start of analysis date in YYYY-MM-DD format.")
     parser.add_argument('--output-dir', type=str, default='../temp', help="Base directory for experiment output.")
@@ -486,6 +488,23 @@ def main():
     parser.add_argument("--as-of", type=str, default=None, help="Pretend 'now' is this date/datetime (YYYY-MM-DD or ISO 8601) so refreshes are reproducible. Defaults to the run start time.")
 
     args = parser.parse_args()
+
+    # positional layout: project_list [sample_list] experiment_name;
+    # with --refresh, a single positional is just the experiment name
+    p = args.positional
+    if len(p) > 3:
+        parser.error("too many positional arguments (expected: project_list [sample_list] experiment_name)")
+    if args.refresh and len(p) == 1:
+        args.project_list, args.sample_list, args.experiment_name = None, None, p[0]
+    elif len(p) == 3:
+        args.project_list, args.sample_list, args.experiment_name = p
+    elif len(p) == 2:
+        args.project_list, args.sample_list, args.experiment_name = p[0], None, p[1]
+    else:
+        args.project_list, args.sample_list, args.experiment_name = (p + [None, None, None])[:3]
+    del args.positional
+    if not args.experiment_name:
+        parser.error("experiment_name is required")
 
     try:
         as_of = parse_date_arg(args.as_of) if args.as_of else datetime.now(timezone.utc)
