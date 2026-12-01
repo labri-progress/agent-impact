@@ -5,7 +5,13 @@ from compute_metrics import RatioMetrics
 from pr_merge_types import PullRequestStats
 from utils.parallel import run_parallel
 from utils.github import GITHUB_API
-from utils.watermark import parse_date_arg, write_experiment_manifest
+from utils.watermark import (
+    parse_date_arg,
+    parse_iso,
+    read_experiment_manifest,
+    resolve_watermark,
+    write_experiment_manifest,
+)
 import csv
 import os
 import argparse
@@ -75,8 +81,11 @@ def find_and_select_report(experiment_dir: Path) -> Path | None:
             print("\nSelection cancelled.", file=sys.stderr)
             return None
 
-def save_results_to_csv(overall_results: list[OverallResults], experiment_name: str, resume: bool, base_dir: str, final:bool=False, tasks: list[dict] | None = None, interrupt_state: dict | None = None):
-    """Saves the collected analysis results to a CSV file."""
+def save_results_to_csv(overall_results: list[OverallResults], experiment_name: str, resume: bool, base_dir: str, final:bool=False, tasks: list[dict] | None = None, interrupt_state: dict | None = None, retry_only: bool = False):
+    """Saves the collected analysis results to a CSV file.
+
+    retry_only=True (used by --refresh): only write the retry_list (errored
+    + interrupted rows); the report itself is written via save_combined_results."""
     T = TypeVar("T")
     def write(fname:str,data:list[Any],cls:type[T], num_name:bool=True):
         resume_str : str = "_resume" if resume else ""
@@ -99,9 +108,10 @@ def save_results_to_csv(overall_results: list[OverallResults], experiment_name: 
         if results:
             write("tmp_analysis", results, AnalysisResult)
     else:
-        successes = [r for r in results if not r.error]
-        if successes:
-            write("analysis_report", successes, AnalysisResult)
+        if not retry_only:
+            successes = [r for r in results if not r.error]
+            if successes:
+                write("analysis_report", successes, AnalysisResult)
 
         retry = [r for r in results if r.error]
 
@@ -120,7 +130,7 @@ def save_results_to_csv(overall_results: list[OverallResults], experiment_name: 
         if retry:
             write("retry_list", retry, AnalysisResult, False)
 
-        if overall_results:
+        if overall_results and not retry_only:
             stats: list[PullRequestStats]= [r[1] for r in overall_results]
             write("pull_requests_stats", stats, PullRequestStats)
             all_ratios: dict[str, list[RatioMetrics]] = defaultdict(list)
@@ -246,6 +256,95 @@ def signal_handler(sig, frame):
     # We don't exit here immediately to allow run_parallel to finish gracefully.
     raise KeyboardInterrupt
 
+def _report_sort_key(path: Path) -> int:
+    try:
+        return int(path.stem.split('_')[-1])
+    except (ValueError, IndexError):
+        return 0
+
+
+def build_refresh_tasks(
+    args,
+    original_report_path: Path,
+    exp_dir: Path,
+    sample_urls: set[str],
+    as_of,
+    refresh_since,
+) -> tuple[list[dict], dict[str, AnalysisResult]]:
+    """Build (github_url, base_dir, watermark) tasks for --refresh.
+
+    Per repo: W = min(state.json, inferred from cached CSVs, --refresh-since,
+    experiment manifest). New URLs get a full analysis (watermark=None);
+    repos whose cache is missing fall back to a full clone. Interrupted
+    baseline rows have path="" — resolved from the newest earlier report
+    with a non-empty path."""
+    report_rows = import_export.read_dataclasses_from_csv(original_report_path, AnalysisResult)
+    baseline: dict[str, AnalysisResult] = {}
+    for row in report_rows:
+        baseline[row.github_url] = row  # last wins
+
+    manifest = read_experiment_manifest(exp_dir)
+    manifest_w = None
+    if manifest is not None:
+        if manifest.get("analysis_period") == args.analysis_date:
+            manifest_w = parse_iso(manifest.get("watermark"))
+        else:
+            print(
+                f"manifest analysis_period {manifest.get('analysis_period')!r} != "
+                f"--analysis-date {args.analysis_date!r}: ignoring manifest watermark",
+                file=sys.stderr,
+            )
+
+    if args.only_failed:
+        urls = set(get_projects_to_retry(args.project_list, original_report_path))
+    else:
+        urls = set(read_urls_from_csv(args.project_list))
+
+    all_reports = sorted(exp_dir.glob('analysis_report_*.csv'), key=_report_sort_key, reverse=True)
+
+    def resolve_path(url: str) -> str | None:
+        row = baseline.get(url)
+        if row and row.path:
+            return row.path
+        for rep in all_reports:  # newest first
+            try:
+                for r in import_export.read_dataclasses_from_csv(rep, AnalysisResult):
+                    if r.github_url == url and r.path:
+                        return r.path
+            except Exception:
+                continue
+        return None
+
+    tasks: list[dict] = []
+    for url in sorted(urls):
+        path = resolve_path(url)
+        w = None
+        base = args.output_dir
+        if path and os.path.isdir(path):
+            base = path
+            w = resolve_watermark(Path(path), args.analysis_date, refresh_since)
+            if manifest_w is not None:
+                w = min(w, manifest_w) if w is not None else manifest_w
+            cache_ok = (Path(path) / "files.txt").exists() or (Path(path) / "commit_list.csv").exists()
+            if not cache_ok:
+                print(f"{url}: cache CSVs missing, falling back to full analysis", file=sys.stderr)
+                w = None
+        # else: new URL -> full analysis into working/
+        tasks.append({
+            'github_url': url,
+            'exp_name': args.experiment_name,
+            'analysis_period': args.analysis_date,
+            'sample': sample_urls,
+            'base_dir': base,
+            'resume': False,
+            'discard_repos': args.discard_repos,
+            'as_of': as_of,
+            'refresh_since': refresh_since,
+            'watermark': w,
+        })
+    return tasks, baseline
+
+
 def read_urls_from_csv(filepath: str) -> set[str]:
     """Reads a set of URLs from a CSV file, assuming a 'github_url' column.
     If github_url is missing, reconstructs from 'project_name' or 'name' column."""
@@ -366,6 +465,8 @@ def main():
     parser.add_argument("--analyze-all", action="store_true", help="Analyze all projects, not just a sample. If set, sample_list is optional and defaults to project_list.")
     parser.add_argument("--resume", action="store_true",help="Resume the analysis")
     parser.add_argument("--retry", action="store_true", help="Retry failed or missing projects from a previous run.")
+    parser.add_argument("--refresh", action="store_true", help="Incremental refresh: reuse each repo's cached data up to its watermark W and fetch only the new window [W, T].")
+    parser.add_argument("--only-failed", action="store_true", help="With --refresh: only re-fetch repos missing or errored in the baseline report.")
     parser.add_argument("--discard-repos", action="store_true", help="Delete cloned repositories after analysis to save disk space (only for early-april experiment).")
     parser.add_argument("--refresh-since", type=str, default=None, help="Bootstrap watermark floor (YYYY-MM-DD) for incremental refreshes of repos without state.json, e.g. the September-2026 run. Effective W = min(state.json, inferred from cached CSVs, this value).")
     parser.add_argument("--as-of", type=str, default=None, help="Pretend 'now' is this date/datetime (YYYY-MM-DD or ISO 8601) so refreshes are reproducible. Defaults to the run start time.")
@@ -389,16 +490,24 @@ def main():
     sample_urls = read_urls_from_csv(args.sample_list)
     tasks = []
     original_report_path = None
+    baseline: dict[str, AnalysisResult] = {}
 
 
-    if args.retry or args.resume:
+    if args.retry or args.resume or args.refresh:
         # find which report to start with
         exp_dir = Path(args.output_dir) / args.experiment_name
         original_report_path = find_and_select_report(exp_dir)
         if not original_report_path:
             return
 
-        if args.retry:
+        if args.refresh:
+            tasks, baseline = build_refresh_tasks(
+                args, original_report_path, exp_dir, sample_urls, as_of, refresh_since
+            )
+            if not tasks:
+                print("No projects to refresh. Exiting.")
+                return
+        elif args.retry:
             project_urls = get_projects_to_retry(args.project_list, original_report_path)
             if not project_urls:
                 print("No projects to retry. Exiting.")
@@ -477,21 +586,28 @@ def main():
             new_parent_dir = exp_path / classification
             new_parent_dir.mkdir(parents=True, exist_ok=True)
             new_path = new_parent_dir / repo_name
-            result.path = str(new_path)
 
-            try:
-                # If the destination already exists (e.g., from a previous run), remove it.
-                if new_path.exists():
-                    shutil.rmtree(new_path)
+            # refresh: repos that keep their class are already in place —
+            # only move on a class change (or from working/)
+            if new_path.resolve() != old_path.resolve():
+                result.path = str(new_path)
+                try:
+                    # If the destination already exists (e.g., from a previous run), remove it.
+                    if new_path.exists():
+                        shutil.rmtree(new_path)
 
-                shutil.move(str(old_path), str(new_path))
+                    shutil.move(str(old_path), str(new_path))
 
-                new_log_path = new_path / Path(result.log_path).name
-                result.log_path = str(new_log_path)
+                    new_log_path = new_path / Path(result.log_path).name
+                    result.log_path = str(new_log_path)
 
-            except Exception as e:
-                print(f"Error moving directory for {repo_name} from {old_path} to {new_path}: {e}", file=sys.stderr)
-                # Keep original result if move fails
+                except Exception as e:
+                    print(f"Error moving directory for {repo_name} from {old_path} to {new_path}: {e}", file=sys.stderr)
+                    # Keep original result if move fails
+
+        # refresh: keep the sampled flag from the baseline report
+        if args.refresh and result.github_url in baseline:
+            result.sampled = baseline[result.github_url].sampled
 
         analysis_results.append((result, stats, ratio))
         if not args.resume and len(analysis_results) > 0 and len(analysis_results) % 500 == 0:
@@ -526,6 +642,15 @@ def main():
 
         if args.retry and original_report_path:
             save_combined_results(analysis_results, original_report_path, args.experiment_name, args.output_dir)
+        elif args.refresh and original_report_path:
+            # successes replace their baseline rows in the combined report;
+            # errored/interrupted repos go to retry_list for the next refresh
+            ok = [r for r in analysis_results if not r[0].error]
+            failed = [r for r in analysis_results if r[0].error]
+            save_combined_results(ok, original_report_path, args.experiment_name, args.output_dir)
+            save_results_to_csv(failed, args.experiment_name, False, args.output_dir,
+                                final=True, tasks=tasks, interrupt_state=interrupt_state,
+                                retry_only=True)
         else:
             save_results_to_csv(analysis_results, args.experiment_name, args.resume, args.output_dir, final=True, tasks=tasks, interrupt_state=interrupt_state)
 

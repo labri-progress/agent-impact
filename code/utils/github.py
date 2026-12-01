@@ -471,6 +471,19 @@ class GitHubAPI:
         return data
 
 
+    def get_repo_pushed_at(self, owner: str, repo: str) -> Optional[datetime]:
+        """REST: last push time of a repo (used to skip repos with no new
+        commits since the watermark during refresh)."""
+        try:
+            resp = self._make_request('get', f"{self.base_url}/repos/{owner}/{repo}")
+            pushed = resp.json().get('pushed_at')
+            if not pushed:
+                return None
+            return datetime.fromisoformat(pushed.replace('Z', '+00:00'))
+        except Exception as e:
+            print(f"could not get pushed_at for {owner}/{repo}: {e}", file=sys.stderr)
+            return None
+
     def run_graphQL_query(self, query, variables):
         """GraphQL query with proper rate limit handling."""
         url = "https://api.github.com/graphql"

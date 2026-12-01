@@ -33,7 +33,12 @@ from pr_merge_types import ClassifiedPR, PullRequestStats, analyze_pr_merges, em
 from tag_commits import CommitTagger
 from utils import cloning, logging, watermark
 from utils.data import Author, BasePullRequest, LogCommit, PRCommit, PullRequest
-from utils.github import get_repo_name_from_url, is_transient_error
+from utils.github import (
+    GITHUB_API,
+    get_repo_name_from_url,
+    is_transient_error,
+    parse_github_url,
+)
 from utils.import_export import (
     merge_dataclasses_to_csv,
     read_dataclasses_from_csv,
@@ -727,6 +732,21 @@ class RepoAnalyzer:
         with logging.repository_logger(log_path, repo_name):
             try:
                 logging.info("starting analysis")
+                if self.watermark is not None and not self.resume:
+                    # cheap screen: no pushes since W -> no new commits, so
+                    # recompute ratios from the cache only (no clone, no PR fetch)
+                    owner, repo_name_part = parse_github_url(self.github_url)
+                    pushed = (
+                        GITHUB_API.get_repo_pushed_at(owner, repo_name_part)
+                        if owner
+                        else None
+                    )
+                    if pushed is not None and pushed <= self.watermark:
+                        logging.info(
+                            f"no pushes since watermark {self.watermark}; "
+                            "cache-only recompute"
+                        )
+                        self.resume = True
                 tool_results = self.analyze_repo_for_files()
                 logging.info("tool analysis finished")
                 if self.watermark is not None:
