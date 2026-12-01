@@ -92,3 +92,5 @@ CODEBUDDY.md,AI_FILE,Codebuddy
 .pi/prompts/,AI_FILE,Pi
 .pi/extensions/,AI_FILE,Pi
 .rovodev/,AI_FILE, Atlassian Rovodev
+.specstory/,AI_FILE, SpecStory
+.superpowers/,AI_FILE,Superpowers
