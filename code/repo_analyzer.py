@@ -28,7 +28,7 @@ from find_tools import (
 from get_pull_requests import get_pull_requests
 from heuristics import is_commit_adopter
 from pr_merge_types import PullRequestStats, analyze_pr_merges, empty_pr_stats
-from utils import cloning, logging
+from utils import cloning, logging, watermark
 from utils.data import Author, BasePullRequest, LogCommit, PRCommit, PullRequest
 from utils.github import get_repo_name_from_url
 from utils.import_export import read_dataclasses_from_csv, write_dataclasses_to_csv
@@ -145,11 +145,17 @@ class RepoAnalyzer:
         resume: bool = False,
         just_heuristics: bool = False,
         discard_repos: bool = False,
+        as_of: datetime | None = None,
+        refresh_since: datetime | None = None,
     ):
         self.github_url = github_url
         self.analysis_period = analysis_period
         self.sample = sample
         self.discard_repos = discard_repos
+        # as_of: pretend "now" is this time (reproducible refreshes, --as-of);
+        # refresh_since: CLI watermark floor when the repo has no state.json.
+        self.as_of = as_of
+        self.refresh_since = refresh_since
         # when True, assume all the base data is there to resume the analysis
         self.resume = resume
         # when True, assume all the external data (from github, from repos) is there
@@ -573,6 +579,19 @@ class RepoAnalyzer:
                 summary.github_url = self.github_url
                 for _, dictratio in summary_ratios.items():
                     dictratio.name = self.github_url
+                # Watermark-last: all of this repo's CSVs are written by now,
+                # so on success we can advance its watermark to the run's
+                # as-of time. On error the old state.json stays and the next
+                # refresh re-fetches the window (idempotent via sha/PR dedup).
+                if not error:
+                    try:
+                        watermark.write_repo_state(
+                            self.output_dir,
+                            self.analysis_period,
+                            self.as_of or end,
+                        )
+                    except OSError as e:
+                        logging.error(f"Failed to write state.json: {e}")
                 return (
                     AnalysisResult(
                         github_url=self.github_url,

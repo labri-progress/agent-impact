@@ -1,10 +1,11 @@
 from collections import defaultdict
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 from repo_analyzer import OverallResults, AnalysisResult, RepoAnalyzer
 from compute_metrics import RatioMetrics
 from pr_merge_types import PullRequestStats
 from utils.parallel import run_parallel
 from utils.github import GITHUB_API
+from utils.watermark import parse_date_arg, write_experiment_manifest
 import csv
 import os
 import argparse
@@ -323,7 +324,9 @@ def analysis_worker(task: dict[str, Any]) -> OverallResults:
          sample=task['sample'],
          base_dir=task['base_dir'],
          resume=task['resume'],
-         discard_repos=task.get('discard_repos', False)
+         discard_repos=task.get('discard_repos', False),
+         as_of=task.get('as_of'),
+         refresh_since=task.get('refresh_since'),
      )
      return analyzer.do_analysis()
 
@@ -360,8 +363,16 @@ def main():
     parser.add_argument("--resume", action="store_true",help="Resume the analysis")
     parser.add_argument("--retry", action="store_true", help="Retry failed or missing projects from a previous run.")
     parser.add_argument("--discard-repos", action="store_true", help="Delete cloned repositories after analysis to save disk space (only for early-april experiment).")
+    parser.add_argument("--refresh-since", type=str, default=None, help="Bootstrap watermark floor (YYYY-MM-DD) for incremental refreshes of repos without state.json, e.g. the September-2026 run. Effective W = min(state.json, inferred from cached CSVs, this value).")
+    parser.add_argument("--as-of", type=str, default=None, help="Pretend 'now' is this date/datetime (YYYY-MM-DD or ISO 8601) so refreshes are reproducible. Defaults to the run start time.")
 
     args = parser.parse_args()
+
+    try:
+        as_of = parse_date_arg(args.as_of) if args.as_of else datetime.now(timezone.utc)
+        refresh_since = parse_date_arg(args.refresh_since) if args.refresh_since else None
+    except ValueError as e:
+        parser.error(f"invalid --as-of/--refresh-since value: {e}")
 
     # Determine sample list
     if args.analyze_all:
@@ -396,7 +407,9 @@ def main():
                     'sample': sample_urls,
                     'base_dir': args.output_dir,
                     'resume': False, # Retry a fresh analysis for the selected projects, unlike resume
-                    'discard_repos': args.discard_repos
+                    'discard_repos': args.discard_repos,
+                    'as_of': as_of,
+                    'refresh_since': refresh_since,
                 }
                 for url in project_urls
             ]
@@ -409,7 +422,9 @@ def main():
                     'analysis_period': args.analysis_date,
                     'sample': sample_urls,
                     'base_dir':path,
-                    'resume': True # we don't download stuff
+                    'resume': True, # we don't download stuff
+                    'as_of': as_of,
+                    'refresh_since': refresh_since,
                 }
                 for url, path in project_urls_paths
             ]
@@ -429,7 +444,9 @@ def main():
                 'sample': sample_urls,
                 'base_dir': args.output_dir,
                 'resume': False,
-                'discard_repos': args.discard_repos
+                'discard_repos': args.discard_repos,
+                'as_of': as_of,
+                'refresh_since': refresh_since,
             }
             for url in project_urls
         ]
@@ -507,6 +524,16 @@ def main():
             save_combined_results(analysis_results, original_report_path, args.experiment_name, args.output_dir)
         else:
             save_results_to_csv(analysis_results, args.experiment_name, args.resume, args.output_dir, final=True, tasks=tasks, interrupt_state=interrupt_state)
+
+        # Watermark-last: write the experiment manifest only after the report
+        # was saved and the run was not interrupted, so the next --refresh
+        # needs no argument and a crash simply re-fetches the window.
+        if not shutdown_flag and tasks:
+            write_experiment_manifest(
+                Path(args.output_dir) / args.experiment_name,
+                args.analysis_date,
+                as_of,
+            )
 
 if __name__ == "__main__":
     main()
