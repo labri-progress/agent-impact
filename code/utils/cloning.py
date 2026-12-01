@@ -73,20 +73,24 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
 
     repo_url_with_auth = _inject_pat(repo_url, token)
 
-    clone_command = ['git', 'clone']
-    if shallow_since:
-        clone_command.extend(['--shallow-since', shallow_since])
-    elif shallow:
-        clone_command.extend(['--depth', '1'])
+    def build_command(since):
+        cmd = ['git', 'clone']
+        if since:
+            cmd.extend(['--shallow-since', since])
+        elif shallow:
+            cmd.extend(['--depth', '1'])
+        if partial:
+            cmd.append('--filter=blob:none')
+        if no_checkout:
+            cmd.append('--no-checkout')
+        cmd.extend([repo_url_with_auth, dest_path])
+        return cmd
 
-    if partial:
-        clone_command.append('--filter=blob:none')
-    if no_checkout:
-        clone_command.append('--no-checkout')
+    clone_command = build_command(shallow_since)
+    fell_back_from_shallow = False
 
-    clone_command.extend([repo_url_with_auth, dest_path])
-
-    for attempt in range(max_retries):
+    attempt = 0
+    while attempt < max_retries:
         try:
             if attempt > 0:
                 logging.info(f"🔄 Retrying '{repo_url}' (attempt {attempt + 1}/{max_retries})...")
@@ -112,11 +116,22 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
                         wait_time = retry_delay * (2 ** attempt) + random.uniform(0, 1)
                         logging.warning(f"⏱️  Transient clone failure ({error_msg.splitlines()[0] if error_msg else 'unknown'}), waiting {wait_time:.1f}s before retry...")
                         time.sleep(wait_time)
+                        attempt += 1
                         continue
                     else:
                         logging.error(f"❌ Transient clone failure and max retries reached for {repo_url}: {error_msg}")
                         return False
 
+                # --shallow-since fails with "error processing shallow info"
+                # when the repo has no commits after the date: fall back once
+                # to a full clone (merge dedup absorbs any overlap); this does
+                # not consume a retry attempt
+                if shallow_since and not fell_back_from_shallow and 'shallow' in error_msg:
+                    fell_back_from_shallow = True
+                    logging.warning(f"⚠️  shallow-since clone failed for {repo_url} (no commits in window?); retrying full clone")
+                    shutil.rmtree(dest_path, ignore_errors=True)
+                    clone_command = build_command(None)
+                    continue
                 logging.error(f"❌ Failed to clone {repo_url}: {error_msg}")
                 return False
 
@@ -124,14 +139,17 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
             logging.warning(f"⏰ Timeout while cloning {repo_url}")
             if attempt < max_retries - 1:
                 time.sleep(retry_delay * (2 ** attempt))
+                attempt += 1
                 continue
             return False
         except Exception as e:
             logging.error(f"❌ An unexpected error occurred while cloning {repo_url}: {str(e)}")
             if attempt < max_retries - 1:
                 time.sleep(retry_delay * (2 ** attempt))
+                attempt += 1
                 continue
             return False
+        attempt += 1
 
     return False
 

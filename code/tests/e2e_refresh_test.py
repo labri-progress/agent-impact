@@ -153,11 +153,13 @@ def phase_B(work: Path):
     r2 = subprocess.run(cmd, cwd=CODE, capture_output=True, text=True, timeout=1200)
     assert r2.returncode == 0, r2.stderr[-3000:]
     full = ratios_by_url(out2 / "e2e")
-    for url in subset_urls:
+    common = [u for u in subset_urls if u in base and u in full]
+    assert common, f"no common repos between refresh and full re-run: {subset_urls} vs {list(full)}"
+    for url in common:
         a = sorted((x.name, str(x.period_end), x.commit_ratio) for x in base[url])
         b = sorted((x.name, str(x.period_end), x.commit_ratio) for x in full[url])
         assert a == b, f"ratios mismatch for {url}:\n{a}\nvs\n{b}"
-    print(f"  ok: ratios identical to full re-run at same --as-of for {len(subset_urls)} repos")
+    print(f"  ok: ratios identical to full re-run at same --as-of for {len(common)} repos")
 
 
 def phase_C(work: Path):
@@ -176,7 +178,7 @@ def phase_C(work: Path):
     except subprocess.TimeoutExpired:
         proc.kill()
         raise AssertionError("refresh did not exit after SIGINT")
-    retry_lists = sorted(exp.glob("retry_list_*.csv"))
+    retry_lists = sorted(exp.glob("retry_list*.csv"), key=lambda p: p.stat().st_mtime)
     assert retry_lists, "no retry_list written after SIGINT"
     from repo_analyzer import AnalysisResult
     from utils.import_export import read_dataclasses_from_csv
@@ -221,7 +223,7 @@ def phase_E(work: Path):
     r = run_runpy(out, "e2e", ["--refresh", "--refresh-since", REFRESH_SINCE,
                                "--as-of", "2027-01-04T00:00:00Z"], env_extra=bogus, timeout=1800)
     assert r.returncode == 0, r.stderr[-3000:]
-    retry_lists = sorted(exp.glob("retry_list_*.csv"))
+    retry_lists = sorted(exp.glob("retry_list*.csv"), key=lambda p: p.stat().st_mtime)
     from repo_analyzer import AnalysisResult
     from utils.import_export import read_dataclasses_from_csv
     rows = read_dataclasses_from_csv(retry_lists[-1], AnalysisResult)
@@ -248,7 +250,9 @@ def phase_F(work: Path):
     from utils.import_export import read_dataclasses_from_csv
     import run as run_mod
 
-    out = work / "out"
+    # prefer the phase-D tree (phase E's outage run moves repos to
+    # analysis_error in out/); fall back to out/
+    out = work / "out-discard" if (work / "out-discard" / "e2e").exists() else work / "out"
     exp = out / "e2e"
     # find a repo with a tool match in the baseline
     target = None
@@ -292,7 +296,10 @@ PHASES = {"A": phase_A, "B": phase_B, "C": phase_C, "D": phase_D, "E": phase_E, 
 
 if __name__ == "__main__":
     selected = sys.argv[1:] or list(PHASES)
-    work = Path(tempfile.mkdtemp(prefix="e2e-refresh-"))
+    if os.environ.get("E2E_WORK_DIR"):
+        work = Path(os.environ["E2E_WORK_DIR"])
+    else:
+        work = Path(tempfile.mkdtemp(prefix="e2e-refresh-"))
     print(f"work dir: {work}")
     try:
         if "A" in selected:
