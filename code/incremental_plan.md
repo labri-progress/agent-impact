@@ -60,7 +60,9 @@ re-run.
    day overlap> --filter=blob:none --no-checkout`, plus the existing plain
    `--shallow-since=<W − 1 day overlap>` clone for numstat (today
    `shallow_clone_repo` uses `analysis_period`; in refresh mode use `W`;
-   the overlap day is absorbed by sha-dedup). Cost scales with window
+   the overlap day is absorbed by sha-dedup). If `--shallow-since` fails
+   with "error processing shallow info" (no commits in the window, e.g. a
+   recent tag push), `clone_repo` falls back once to a full clone. Cost scales with window
    activity, not total history. Delete both at the end if `--discard-repos`.
 3. **Commits**: `git log --since=W` on the window partial clone → merge into
    `commit_list.csv` **by sha**. Numstat for new SHAs from the window shallow
@@ -69,10 +71,13 @@ re-run.
    sha**. Overlap-day boundary commits have no parents in a shallow clone and
    would be dropped by `filter_orphan_commits`; they are already cached, and
    sha-dedup absorbs the overlap.
-4. **PRs**: GraphQL `filterBy: {since: W, until: T}` → merge `pr_list.csv`
-   **by `number`** (keep newest `updated_at` — re-fetched PRs carry fresher
-   labels/commits), `pr_commits.csv` **by `(pr_number, sha)`**. `until=T`
-   makes a refresh reproducible.
+4. **PRs**: fetch with `since=W` (the DESC-ordered `pullRequests` query bounds
+   the fetch at `since`; `Repository.pullRequests` does **not** accept
+   `filterBy` since/until — verified against the API — so `until=T` is applied
+   client-side) → merge `pr_list.csv` **by `number`** (keep newest
+   `updated_at` — re-fetched PRs carry fresher labels/commits),
+   `pr_commits.csv` **by `(pr_number, sha)`**. `until=T` makes a refresh
+   reproducible.
 5. **Tool files**: one Trees API call on HEAD, diff the new file list against
    cached `files.txt` (matching is path-only: `path_matches`,
    `heuristics.py:76`, a regex over the path string — no content needed):
@@ -101,7 +106,9 @@ re-run.
    cached `files.txt`, orthogonal to refresh.
 6. **Derived data: recompute, don't merge.** `ratios.csv` / `adoption_dates.csv`
    depend on `now()` (period ends, `recent_adoption` = last 60 days), so always
-   recompute from the *merged* commit-stats cache with `end = T`. Add an
+   recompute from the *merged* commit-stats cache with `end = T` — in refresh
+   mode whenever a commit-stats cache exists, even if the window itself has no
+   AI-looking commits (otherwise past adopters keep stale period ends). Add an
    `--as-of` parameter to replace `datetime.now()` in `compute_all_ratios` so
    successive runs are comparable.
 7. **Persist**: rewrite the per-repo CSVs in place, write `state.json` with
