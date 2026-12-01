@@ -248,13 +248,14 @@ class RepoAnalyzer:
         return []
 
     def analyze_repo_for_files(self) -> list[ToolMetrics]:
-        if False and self.resume:
+        if self.resume:
             return self._read_tool_metrics()
         return self._analyze_repo_for_files()
 
     def _read_gitignore_matches(self) -> list[ToolMetrics]:
         tool_path = self.tool_dir()
-        tool_file = tool_path / "gitignore_tool_matches.csv"
+        # must match the name written in _analyze_repo_gitignore
+        tool_file = tool_path / "tool_ignored_files.csv"
         logging.info(f"reading file: {tool_file}")
         if os.path.exists(tool_file):
             logging.info("file found")
@@ -268,7 +269,14 @@ class RepoAnalyzer:
     def _analyze_repo_gitignore(self) -> list[ToolMetrics]:
         tool_path = self.tool_dir()
         if self.just_heuristics:
-            ignored_file_lines = read_file_list(tool_path / "tool_ignored_files.csv")
+            # the cache is a ToolMetrics CSV; re-match from the stored paths
+            cache_file = tool_path / "tool_ignored_files.csv"
+            cached = (
+                read_dataclasses_from_csv(cache_file, ToolMetrics)
+                if os.path.exists(cache_file)
+                else []
+            )
+            ignored_file_lines = [m.file_path for m in cached]
             ignore_matches = find_gitignore_matches(ignored_file_lines, tool_path)
         else:
             ignore_matches = get_gitignore_file_tools(self.github_url, tool_path)
