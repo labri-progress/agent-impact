@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "agent_impact",
+  "project_id": "7bb7ff0c-e912-44b6-af4e-31701abfba23"
+}
