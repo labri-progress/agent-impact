@@ -386,15 +386,17 @@ def _iso_datetime(d: str) -> str:
 def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | None = None,
               page_size: int = 50, max_results: int = 5000,
               max_retries: int = 3, initial_backoff: float = 2.0):
-    """Fetch PRs updated since `since_date`. When `until_date` is given, use
-    the server-side filterBy since/until (QUERY_DATE) so a refresh fetches
-    only the window [since, until] and is reproducible; otherwise keep the
-    historical fetch-all-then-filter-client-side behavior."""
+    """Fetch PRs updated since `since_date` (ordered by UPDATED_AT DESC, so the
+    fetch is bounded by `since_date` server-side). When `until_date` is given
+    (refresh mode), PRs updated after it are skipped client-side, bounding the
+    window to [since, until] and making refreshes reproducible. Note: the
+    pullRequests field does not accept filterBy since/until, hence client-side."""
     cursor = None
     count = 0
     rates = None
     since_iso = _iso_datetime(since_date)
-    query = QUERY_DATE if until_date is not None else (QUERY if simple_labels else QUERY_TL)
+    until_iso = _iso_datetime(until_date) if until_date is not None else None
+    query = QUERY if simple_labels else QUERY_TL
 
     def printrates(rl):
         if rl and should_print:
@@ -403,9 +405,6 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | 
 
     while True:
         variables = {"owner": owner, "name": repo, "pageSize": page_size, "cursor": cursor}
-        if until_date is not None:
-            variables["since"] = since_iso
-            variables["until"] = _iso_datetime(until_date)
 
         # Retry logic for this page
         for attempt in range(max_retries):
@@ -450,6 +449,8 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | 
             if pr['updatedAt'] < since_iso:
                 printrates(rates)
                 return
+            if until_iso is not None and pr['updatedAt'] > until_iso:
+                continue  # newer than the refresh window end
             if max_results and count >= max_results:
                 printrates(rates)
                 return

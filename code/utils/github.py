@@ -37,12 +37,15 @@ def is_transient_error(e: BaseException) -> bool:
     return False
 
 
-def retry_with_backoff(fn, *, deadline: float = 600.0, initial_backoff: float = 1.0,
+def retry_with_backoff(fn, *, deadline: float | None = None, initial_backoff: float = 1.0,
                        max_backoff: float = 60.0, what: str = "request"):
     """Run fn() retrying connection errors and retryable HTTP statuses with
     exponential backoff + jitter. `deadline` is a per-call budget in seconds
-    (default 10 min) so a multi-minute outage is ridden out instead of
-    erroring the repo; when the budget is exhausted the last error is raised."""
+    (default 10 min, override with AIE_RETRY_DEADLINE) so a multi-minute
+    outage is ridden out instead of erroring the repo; when the budget is
+    exhausted the last error is raised."""
+    if deadline is None:
+        deadline = float(os.environ.get("AIE_RETRY_DEADLINE", "600"))
     start = time.monotonic()
     attempt = 0
     while True:

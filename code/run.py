@@ -590,7 +590,6 @@ def main():
             # refresh: repos that keep their class are already in place —
             # only move on a class change (or from working/)
             if new_path.resolve() != old_path.resolve():
-                result.path = str(new_path)
                 try:
                     # If the destination already exists (e.g., from a previous run), remove it.
                     if new_path.exists():
@@ -598,6 +597,7 @@ def main():
 
                     shutil.move(str(old_path), str(new_path))
 
+                    result.path = str(new_path)
                     new_log_path = new_path / Path(result.log_path).name
                     result.log_path = str(new_log_path)
 
