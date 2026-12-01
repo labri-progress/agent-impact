@@ -327,6 +327,7 @@ def analysis_worker(task: dict[str, Any]) -> OverallResults:
          discard_repos=task.get('discard_repos', False),
          as_of=task.get('as_of'),
          refresh_since=task.get('refresh_since'),
+         watermark=task.get('watermark'),
      )
      return analyzer.do_analysis()
 

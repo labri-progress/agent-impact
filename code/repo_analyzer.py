@@ -5,7 +5,7 @@ import shutil
 import traceback
 from collections import defaultdict
 from dataclasses import asdict, dataclass, fields
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from compute_metrics import (
@@ -150,15 +150,19 @@ class RepoAnalyzer:
         discard_repos: bool = False,
         as_of: datetime | None = None,
         refresh_since: datetime | None = None,
+        watermark: datetime | None = None,
     ):
         self.github_url = github_url
         self.analysis_period = analysis_period
         self.sample = sample
         self.discard_repos = discard_repos
         # as_of: pretend "now" is this time (reproducible refreshes, --as-of);
-        # refresh_since: CLI watermark floor when the repo has no state.json.
+        # refresh_since: CLI watermark floor when the repo has no state.json;
+        # watermark: resolved W for this repo — when set, we are in refresh
+        # mode and clones/queries cover only the window [W, T].
         self.as_of = as_of
         self.refresh_since = refresh_since
+        self.watermark = watermark
         # when True, assume all the base data is there to resume the analysis
         self.resume = resume
         # when True, assume all the external data (from github, from repos) is there
@@ -180,6 +184,15 @@ class RepoAnalyzer:
     def clone_dir(self) -> Path:
         return ensure(self.output_dir / "clones")
 
+    def _clone_since(self) -> str:
+        """Window start for clones. In refresh mode: W minus a 1-day overlap
+        (the overlap day is absorbed by sha-dedup when merging). Full runs
+        keep the historical behavior (analysis_period for the numstat clone,
+        full history for the partial clone)."""
+        if self.watermark is not None:
+            return (self.watermark - timedelta(days=1)).date().isoformat()
+        return self.analysis_period
+
     def pr_dir(self) -> Path:
         return ensure(self.output_dir / "pull_requests")
 
@@ -190,8 +203,12 @@ class RepoAnalyzer:
         clone_path = self.clone_dir() / "partial"
         if not os.path.exists(clone_path):
             logging.info("starting partial cloning")
+            # refresh mode: window clone (blob:none, shallow-since=W-1d);
+            # full runs: full partial clone as before
+            shallow_since = self._clone_since() if self.watermark is not None else None
             success = cloning.clone_repo(
-                self.github_url, clone_path, partial=True, no_checkout=True
+                self.github_url, clone_path,
+                shallow_since=shallow_since, partial=True, no_checkout=True
             )
             logging.info(f"partial cloning result: {success}")
         return GitRepository(clone_path)
@@ -203,7 +220,7 @@ class RepoAnalyzer:
             success = cloning.clone_repo(
                 self.github_url,
                 clone_path,
-                shallow_since=self.analysis_period,
+                shallow_since=self._clone_since(),
                 no_checkout=True,
             )
             logging.info(f"shallow cloning result: {success}")
@@ -294,11 +311,22 @@ class RepoAnalyzer:
     def _analyze_repo_for_commits(self) -> tuple[list[PullRequest], list[LogCommit]]:
 
         logging.info("getting pull requests from github repo")
-        prs = get_pull_requests(self.github_url, self.analysis_period)
+        if self.watermark is not None:
+            # refresh mode: bounded, reproducible window [W, T] via the
+            # server-side filterBy since/until (QUERY_DATE)
+            since = self.watermark.isoformat()
+            until = (self.as_of or datetime.now(timezone.utc)).isoformat()
+            prs = get_pull_requests(self.github_url, since, until_date=until)
+        else:
+            prs = get_pull_requests(self.github_url, self.analysis_period)
         logging.info(f"got {len(prs)} pull requests")
         logging.info("getting commits from first clone log")
         repo = self.partial_clone_repo()
-        start_date = datetime.fromisoformat(self.analysis_period)
+        start_date = (
+            self.watermark.replace(tzinfo=None)
+            if self.watermark is not None
+            else datetime.fromisoformat(self.analysis_period)
+        )
         commits = repo.get_commit_info(include_merges=True, start_date=start_date)
         logging.info(f"got {len(commits)} commits")
 
@@ -465,7 +493,7 @@ class RepoAnalyzer:
         )
 
         summary_ratios, all_commit_ratios = compute_all_ratios(
-            commit_stats, self.analysis_period, earliest
+            commit_stats, self.analysis_period, earliest, as_of=self.as_of
         )
         logging.info("found the following ratios for project")
         write_dataclasses_to_csv(
