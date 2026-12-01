@@ -696,7 +696,11 @@ class RepoAnalyzer:
         def run_commit_analysis_internal(tool_results: list[ToolMetrics]):
             tool_adopter = len(tool_results) > 0
             prs, commits = self.analyze_repo_for_commits()
-            if tool_adopter or is_commit_adopter(prs, commits):
+            # in refresh mode the window may contain no AI-looking commits
+            # even for past adopters: if a commit-stats cache exists, always
+            # recompute ratios from the merged cache at the new as_of
+            has_cache = (self.output_dir / "commit_stats_main.csv").exists()
+            if tool_adopter or is_commit_adopter(prs, commits) or (self.watermark is not None and has_cache):
                 logging.info(
                     "this project is a tool or commit adopter, doing further analysis"
                 )
