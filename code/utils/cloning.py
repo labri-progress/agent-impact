@@ -89,6 +89,13 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
     clone_command = build_command(shallow_since)
     fell_back_from_shallow = False
 
+    def fail(msg: str) -> bool:
+        """Log, remove any partial clone dir (so the next run doesn't mistake
+        it for a valid clone via os.path.exists), and report failure."""
+        logging.error(msg)
+        shutil.rmtree(dest_path, ignore_errors=True)
+        return False
+
     attempt = 0
     while attempt < max_retries:
         try:
@@ -119,8 +126,7 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
                         attempt += 1
                         continue
                     else:
-                        logging.error(f"❌ Transient clone failure and max retries reached for {repo_url}: {error_msg}")
-                        return False
+                        return fail(f"❌ Transient clone failure and max retries reached for {repo_url}: {error_msg}")
 
                 # --shallow-since fails with "error processing shallow info"
                 # when the repo has no commits after the date: fall back once
@@ -132,8 +138,7 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
                     shutil.rmtree(dest_path, ignore_errors=True)
                     clone_command = build_command(None)
                     continue
-                logging.error(f"❌ Failed to clone {repo_url}: {error_msg}")
-                return False
+                return fail(f"❌ Failed to clone {repo_url}: {error_msg}")
 
         except subprocess.TimeoutExpired:
             logging.warning(f"⏰ Timeout while cloning {repo_url}")
@@ -141,17 +146,16 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
                 time.sleep(retry_delay * (2 ** attempt))
                 attempt += 1
                 continue
-            return False
+            return fail(f"❌ Timeout while cloning {repo_url} and max retries reached")
         except Exception as e:
-            logging.error(f"❌ An unexpected error occurred while cloning {repo_url}: {str(e)}")
             if attempt < max_retries - 1:
                 time.sleep(retry_delay * (2 ** attempt))
                 attempt += 1
                 continue
-            return False
+            return fail(f"❌ An unexpected error occurred while cloning {repo_url}: {str(e)}")
         attempt += 1
 
-    return False
+    return fail(f"❌ Failed to clone {repo_url} after {max_retries} attempts")
 
 def get_file_list_by_clone(repo_url: str, token: str = None, timeout: int = 600) -> List[str]:
     """
