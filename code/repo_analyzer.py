@@ -123,6 +123,9 @@ class AnalysisResult:
     sampled: bool
     duration: timedelta
     error: str
+    # True when the repo had tool matches in a previous run but none are
+    # visible at HEAD anymore (classified no_longer_visible_adopters)
+    former_tool_use: bool = False
 
 
 OverallResults = tuple[AnalysisResult, PullRequestStats, dict[str, RatioMetrics]]

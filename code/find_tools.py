@@ -100,6 +100,9 @@ def get_file_list(repo_url: str) -> list[str]:
 class ToolResult:
     tool: str
     file_path: str
+    # False when the path matched the tool heuristics in a previous run but is
+    # no longer present at HEAD (see incremental_plan.md, "Former adopters")
+    present_at_head: bool = True
 
 
 def find_repo_tools(file_list: list[str]) -> list[ToolResult]:
@@ -137,6 +140,10 @@ class ToolMetrics:
     last_modification: datetime
     lines: int
     modifications: int
+    # False when the file was a tool match in a previous run but is gone at
+    # HEAD now; first_missing_at records when that was first observed
+    present_at_head: bool = True
+    first_missing_at: datetime | None = None
 
 
 # use this to get the gitignore
