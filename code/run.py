@@ -295,10 +295,24 @@ def build_refresh_tasks(
                 file=sys.stderr,
             )
 
+    if not sample_urls:
+        # refresh without an input/sample list: sample = the baseline repos
+        sample_urls = set(baseline)
+
     if args.only_failed:
-        urls = set(get_projects_to_retry(args.project_list, original_report_path))
-    else:
+        if args.project_list:
+            urls = set(get_projects_to_retry(args.project_list, original_report_path))
+        else:
+            # no input list: retry exactly the baseline's non-404 error rows
+            urls = {
+                u for u, r in baseline.items()
+                if r.error and "404 Client Error: Not Found" not in r.error
+            }
+    elif args.project_list:
         urls = set(read_urls_from_csv(args.project_list))
+    else:
+        # refresh without input list: all repos in the baseline report
+        urls = set(baseline)
 
     all_reports = sorted(exp_dir.glob('analysis_report_*.csv'), key=_report_sort_key, reverse=True)
 
@@ -379,7 +393,7 @@ def read_urls_from_csv(filepath: str) -> set[str]:
                     # Try project_name first, then name
                     project_name = row.get('project_name') if has_project_name else row.get('name')
                     if project_name:
-                        reconstructed_url = f"https://www.github.com/{project_name}"
+                        reconstructed_url = f"https://github.com/{project_name}"
                         urls.add(reconstructed_url)
     except Exception as e:
         print(f"Error reading {filepath}: {e}", file=sys.stderr)
@@ -456,7 +470,7 @@ def main():
     signal.signal(signal.SIGINT, signal_handler)
 
     parser = argparse.ArgumentParser(description="Run the data analysis experiment")
-    parser.add_argument("project_list", help="CSV file containing github_url of projects to analyse")
+    parser.add_argument("project_list", nargs='?', default=None, help="CSV file containing github_url of projects to analyse (optional with --refresh: defaults to the baseline report's URLs)")
     parser.add_argument("sample_list", nargs='?', help="CSV file containing github_url of projects to sample for further analysis (optional with --analyze-all)")
     parser.add_argument("experiment_name", help="name of the experiment")
     parser.add_argument('--max-workers', type=int, default=os.cpu_count(), help="Number of projects to process in parallel.")
@@ -480,14 +494,18 @@ def main():
         parser.error(f"invalid --as-of/--refresh-since value: {e}")
 
     # Determine sample list
+    if not args.project_list and not args.refresh:
+        print("Error: project_list is required unless --refresh is specified", file=sys.stderr)
+        return
+
     if args.analyze_all:
         if not args.sample_list:
             args.sample_list = args.project_list
-    elif not args.sample_list:
+    elif not args.sample_list and not args.refresh:
         print("Error: sample_list is required unless --analyze-all is specified", file=sys.stderr)
         return
 
-    sample_urls = read_urls_from_csv(args.sample_list)
+    sample_urls = read_urls_from_csv(args.sample_list) if args.sample_list else set()
     tasks = []
     original_report_path = None
     baseline: dict[str, AnalysisResult] = {}
