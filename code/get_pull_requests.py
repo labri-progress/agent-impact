@@ -376,11 +376,25 @@ def fetch_prs(owner: str, repo: str, since_date: str, page_size: int =50, max_re
 
 should_print = False
 
-def fetch_prs_retries(owner: str, repo: str, since_date: str, page_size: int = 50, max_results: int = 5000,
+def _iso_datetime(d: str) -> str:
+    """Normalize a date/datetime to full RFC3339 for GraphQL DateTime variables."""
+    if d and "T" not in d:
+        return d + "T00:00:00Z"
+    return d
+
+
+def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | None = None,
+              page_size: int = 50, max_results: int = 5000,
               max_retries: int = 3, initial_backoff: float = 2.0):
+    """Fetch PRs updated since `since_date`. When `until_date` is given, use
+    the server-side filterBy since/until (QUERY_DATE) so a refresh fetches
+    only the window [since, until] and is reproducible; otherwise keep the
+    historical fetch-all-then-filter-client-side behavior."""
     cursor = None
     count = 0
     rates = None
+    since_iso = _iso_datetime(since_date)
+    query = QUERY_DATE if until_date is not None else (QUERY if simple_labels else QUERY_TL)
 
     def printrates(rl):
         if rl and should_print:
@@ -389,11 +403,14 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, page_size: int = 5
 
     while True:
         variables = {"owner": owner, "name": repo, "pageSize": page_size, "cursor": cursor}
+        if until_date is not None:
+            variables["since"] = since_iso
+            variables["until"] = _iso_datetime(until_date)
 
         # Retry logic for this page
         for attempt in range(max_retries):
             try:
-                data = GITHUB_API.run_graphQL_query(QUERY if simple_labels else QUERY_TL, variables)
+                data = GITHUB_API.run_graphQL_query(query, variables)
                 rates = data["rateLimit"]
                 pagenum = count / page_size
                 if should_print: print(f"{owner}/{repo}:{'.' * int(pagenum)}")
@@ -430,7 +447,7 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, page_size: int = 5
         pr_connection = data["repository"]["pullRequests"]
 
         for pr in pr_connection["nodes"]:
-            if pr['updatedAt'] < since_date:
+            if pr['updatedAt'] < since_iso:
                 printrates(rates)
                 return
             if max_results and count >= max_results:
@@ -531,10 +548,10 @@ def build_commit(data: dict[str,str], pr_number: int) -> PRCommit:
     return PRCommit(sha=sha, author=auth, co_authors=[], date=date, message=message, pr_number=pr_number)
 
 
-def get_pull_requests(url: str, since_date: str) -> list[PullRequest]:
+def get_pull_requests(url: str, since_date: str, until_date: str | None = None) -> list[PullRequest]:
     owner, repo = parse_github_url(url)
     prs = []
-    for pr in fetch_prs_retries(owner, repo, since_date, page_size=25, max_results=10000):
+    for pr in fetch_prs_retries(owner, repo, since_date, until_date=until_date, page_size=25, max_results=10000):
         pr_number = int(pr["number"])
         pr_url = f"https://github.com/{owner}/{repo}/pull/{pr_number}"
         pr_title = pr["title"]
