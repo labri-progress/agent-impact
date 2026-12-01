@@ -130,6 +130,31 @@ def infer_watermark_from_repo(repo_dir: Path) -> datetime | None:
     return None
 
 
+# aggregated stats for the "--refresh-since later than inferred" case, so the
+# warning prints once as a summary instead of once per repo
+_min_rule_warnings = {"count": 0, "example_repo": None, "example_inferred": None,
+                      "refresh_since": None}
+
+
+def reset_min_rule_warnings() -> None:
+    _min_rule_warnings.update(count=0, example_repo=None, example_inferred=None,
+                             refresh_since=None)
+
+
+def print_min_rule_summary() -> None:
+    """Print a single summary if --refresh-since was later than some repos'
+    inferred watermark (the min rule kept the earlier value, so no
+    un-fetched data is skipped)."""
+    if _min_rule_warnings["count"]:
+        print(
+            f"--refresh-since {_min_rule_warnings['refresh_since']} is later than the "
+            f"inferred watermark for {_min_rule_warnings['count']} repo(s) (e.g. "
+            f"{_min_rule_warnings['example_inferred']} for {_min_rule_warnings['example_repo']}); "
+            f"the min rule keeps the earlier inferred value, so no un-fetched data is skipped.",
+            file=sys.stderr,
+        )
+
+
 def resolve_watermark(
     repo_dir: Path,
     analysis_period: str,
@@ -160,12 +185,10 @@ def resolve_watermark(
 
     if refresh_since is not None:
         if inferred and refresh_since > inferred:
-            print(
-                f"--refresh-since {refresh_since.isoformat()} is later than the "
-                f"inferred watermark {inferred.isoformat()} for {repo_dir}; the "
-                f"inferred value wins (min rule) so no un-fetched data is skipped.",
-                file=sys.stderr,
-            )
+            _min_rule_warnings["count"] += 1
+            if _min_rule_warnings["example_repo"] is None:
+                _min_rule_warnings.update(example_repo=repo_dir, example_inferred=inferred,
+                                          refresh_since=refresh_since.isoformat())
         candidates.append(refresh_since)
 
     if not candidates:

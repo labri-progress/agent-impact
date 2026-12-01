@@ -8,7 +8,9 @@ from utils.github import GITHUB_API
 from utils.watermark import (
     parse_date_arg,
     parse_iso,
+    print_min_rule_summary,
     read_experiment_manifest,
+    reset_min_rule_warnings,
     resolve_watermark,
     write_experiment_manifest,
 )
@@ -278,6 +280,7 @@ def build_refresh_tasks(
     repos whose cache is missing fall back to a full clone. Interrupted
     baseline rows have path="" — resolved from the newest earlier report
     with a non-empty path."""
+    reset_min_rule_warnings()
     report_rows = import_export.read_dataclasses_from_csv(original_report_path, AnalysisResult)
     baseline: dict[str, AnalysisResult] = {}
     for row in report_rows:
@@ -360,6 +363,7 @@ def build_refresh_tasks(
             'refresh_since': refresh_since,
             'watermark': w,
         })
+    print_min_rule_summary()
     return tasks, baseline
 
 
