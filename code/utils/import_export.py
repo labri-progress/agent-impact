@@ -131,3 +131,26 @@ def read_dataclasses_from_csv(filename: Path, cls: type[T]) -> list[T]:
     with open(filename, newline="") as f:
         reader = csv.DictReader(f)
         return [row_to_dataclass(row, cls) for row in reader]
+
+
+def merge_dataclasses_to_csv(filename: Path, new_objects: list[Any], cls: type[T], key_fn) -> None:
+    """Read-old + merge by key + atomic write; new objects win on key conflict.
+
+    Used in refresh mode so re-fetching a window (overlap day, conservative
+    watermark) stays idempotent. If the old file exists but cannot be parsed,
+    it is preserved as <name>.corrupt-<ts> and the merge starts fresh."""
+    filename = Path(filename)
+    old: list[Any] = []
+    if filename.exists():
+        try:
+            old = read_dataclasses_from_csv(filename, cls)
+        except Exception:
+            backup = Path(str(filename) + f".corrupt-{int(datetime.now(timezone.utc).timestamp())}")
+            os.replace(filename, backup)
+            old = []
+    merged: dict[Any, Any] = {}
+    for obj in old:
+        merged[key_fn(obj)] = obj
+    for obj in new_objects:
+        merged[key_fn(obj)] = obj
+    write_dataclasses_to_csv(filename, list(merged.values()), cls)

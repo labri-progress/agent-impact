@@ -31,7 +31,11 @@ from pr_merge_types import PullRequestStats, analyze_pr_merges, empty_pr_stats
 from utils import cloning, logging, watermark
 from utils.data import Author, BasePullRequest, LogCommit, PRCommit, PullRequest
 from utils.github import get_repo_name_from_url, is_transient_error
-from utils.import_export import read_dataclasses_from_csv, write_dataclasses_to_csv
+from utils.import_export import (
+    merge_dataclasses_to_csv,
+    read_dataclasses_from_csv,
+    write_dataclasses_to_csv,
+)
 from utils.metrics import AuthorType, CommitStats, FileStats
 from utils.repository import GitRepository
 
@@ -184,6 +188,15 @@ class RepoAnalyzer:
     def clone_dir(self) -> Path:
         return ensure(self.output_dir / "clones")
 
+    def _write_csv(self, path: Path, objects: list, cls, key_fn=None) -> None:
+        """Write a per-repo CSV. In refresh mode (watermark set) merge with the
+        old file by key so re-fetched windows are idempotent; otherwise
+        overwrite (fresh full runs, just_heuristics re-matches)."""
+        if key_fn is not None and self.watermark is not None:
+            merge_dataclasses_to_csv(path, objects, cls, key_fn)
+        else:
+            write_dataclasses_to_csv(path, objects, cls)
+
     def _clone_since(self) -> str:
         """Window start for clones. In refresh mode: W minus a 1-day overlap
         (the overlap day is absorbed by sha-dedup when merging). Full runs
@@ -331,20 +344,26 @@ class RepoAnalyzer:
         logging.info(f"got {len(commits)} commits")
 
         csv_prs = [BasePullRequest.from_subclass(pr) for pr in prs]
-        write_dataclasses_to_csv(
-            self.pr_dir() / "pr_list.csv", csv_prs, BasePullRequest
+        # refresh: merge by PR number, re-fetched PRs win (fresher updated_at)
+        self._write_csv(
+            self.pr_dir() / "pr_list.csv", csv_prs, BasePullRequest,
+            key_fn=lambda p: p.number,
         )
         logging.info(f"wrote {len(prs)} pull requests")
-        write_dataclasses_to_csv(
-            self.output_dir / "commit_list.csv", commits, LogCommit
+        # refresh: merge by sha
+        self._write_csv(
+            self.output_dir / "commit_list.csv", commits, LogCommit,
+            key_fn=lambda c: c.sha,
         )
         logging.info(f"wrote {len(commits)} commits")
 
         all_pr_commits: list[PRCommit] = []
         for pr in prs:
             all_pr_commits.extend(pr.commits)
-        write_dataclasses_to_csv(
-            self.pr_dir() / f"pr_commits.csv", all_pr_commits, PRCommit
+        # refresh: merge by (pr_number, sha)
+        self._write_csv(
+            self.pr_dir() / "pr_commits.csv", all_pr_commits, PRCommit,
+            key_fn=lambda c: (c.pr_number, c.sha),
         )
         logging.info(f"wrote {len(all_pr_commits)}  PR commits")
 
@@ -396,11 +415,14 @@ class RepoAnalyzer:
             for fs in stat.file_stats
         ]
 
-        write_dataclasses_to_csv(
-            self.output_dir / "commit_stats_main.csv", main_stats, StatSummary
+        # refresh: merge by sha / (commit_sha, path)
+        self._write_csv(
+            self.output_dir / "commit_stats_main.csv", main_stats, StatSummary,
+            key_fn=lambda s: s.sha,
         )
-        write_dataclasses_to_csv(
-            self.output_dir / "commit_stats_files.csv", file_stats, CachedFileStat
+        self._write_csv(
+            self.output_dir / "commit_stats_files.csv", file_stats, CachedFileStat,
+            key_fn=lambda fs: (fs.commit_sha, fs.path),
         )
         logging.info(
             f"Wrote {len(main_stats)} commits and {len(file_stats)} file changes to cache."
