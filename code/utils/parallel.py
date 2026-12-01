@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor, as_compl
 from typing import Callable, Optional
 from tqdm import tqdm
 
-def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str = 'thread', description: str = "Processing tasks", timeout: int = None, result_callback: Optional[Callable] = None):
+def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str = 'thread', description: str = "Processing tasks", timeout: int = None, result_callback: Optional[Callable] = None, interrupt_state: Optional[dict] = None):
     """
     Runs a worker function over a list of tasks in parallel.
 
@@ -21,6 +21,9 @@ def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str 
         timeout: An optional timeout in seconds for each individual task.
         result_callback: An optional function to call with the result of each
                          completed task.
+        interrupt_state: An optional dict to populate with 'in_progress' and
+                         'pending' task URLs if the run is interrupted by
+                         KeyboardInterrupt.
 
     Returns:
         A list of results from the worker function.
@@ -35,7 +38,9 @@ def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str 
         raise ValueError("executor_type must be either 'thread' or 'process'")
 
     results = []
-    with Executor(max_workers=max_workers) as executor:
+    future_to_task = {}
+    executor = Executor(max_workers=max_workers)
+    try:
         # Create a future for each task
         future_to_task = {executor.submit(worker_func, task): task for task in tasks}
         
@@ -53,12 +58,22 @@ def run_parallel(worker_func, tasks: list, max_workers: int, executor_type: str 
                 # Optionally update progress bar description with task info
                 if 'url' in task:
                     progress_bar.set_postfix_str(task['url'].split('/')[-1])
-            except KeyboardInterrupt:
-                print(f"Task {task.get('url', 'unknown')} interrupted. Shutting down.", file=sys.stderr)
-                raise
             except Exception as exc:
                 print(f"Task {task.get('url', 'unknown')} generated an exception: {exc}", file=sys.stderr)
                 # Optionally, you could append an error result here
                 # results.append({"error": str(exc), "task": task})
+
+    except KeyboardInterrupt:
+        if interrupt_state is not None:
+            interrupt_state['in_progress'] = [
+                future_to_task[f]['github_url'] for f in future_to_task if f.running()
+            ]
+            interrupt_state['pending'] = [
+                future_to_task[f]['github_url'] for f in future_to_task
+                if not f.running() and not f.done()
+            ]
+        raise
+    finally:
+        executor.shutdown(wait=True, cancel_futures=True)
 
     return results

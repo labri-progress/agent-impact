@@ -1,4 +1,5 @@
 from collections import defaultdict
+from datetime import timedelta
 from repo_analyzer import OverallResults, AnalysisResult, RepoAnalyzer
 from compute_metrics import RatioMetrics
 from pr_merge_types import PullRequestStats
@@ -18,6 +19,17 @@ from utils import import_export
 analysis_results: list[OverallResults] = []
 # Global flag to handle graceful shutdown
 shutdown_flag = False
+
+def _make_interrupted_result(url: str, status: str) -> AnalysisResult:
+    """Creates a synthetic AnalysisResult for a repo that was interrupted."""
+    return AnalysisResult(
+        github_url=url, path="", log_path="",
+        tool_use=False, commit_use=False, ignored_tools=False,
+        adoption_date=None, last_file_change=None,
+        ratio=None, adoption_ratio=None,
+        since_adoption_commits=None, recent_ratio=None, recent_commits=None,
+        sampled=False, duration=timedelta(0), error=status,
+    )
 
 def find_and_select_report(experiment_dir: Path) -> Path | None:
     """Finds analysis reports and lets the user select one."""
@@ -62,7 +74,7 @@ def find_and_select_report(experiment_dir: Path) -> Path | None:
             print("\nSelection cancelled.", file=sys.stderr)
             return None
 
-def save_results_to_csv(overall_results: list[OverallResults], experiment_name: str, resume: bool, base_dir: str, final:bool=False):
+def save_results_to_csv(overall_results: list[OverallResults], experiment_name: str, resume: bool, base_dir: str, final:bool=False, tasks: list[dict] | None = None, interrupt_state: dict | None = None):
     """Saves the collected analysis results to a CSV file."""
     T = TypeVar("T")
     def write(fname:str,data:list[Any],cls:type[T], num_name:bool=True):
@@ -78,29 +90,44 @@ def save_results_to_csv(overall_results: list[OverallResults], experiment_name: 
         except IOError as e:
             print(f"Error writing to file {summary_file}: {e}", file=sys.stderr)
 
-    if not overall_results:
-        print("No results to save.")
-        return
     output_path = Path(base_dir) / experiment_name
     output_path.mkdir(parents=True, exist_ok=True)
     results: list[AnalysisResult] = [r[0] for r in overall_results]
 
     if not final:
-        # just dump the first one
-        write("tmp_analysis", results, AnalysisResult)
+        if results:
+            write("tmp_analysis", results, AnalysisResult)
     else:
         successes = [r for r in results if not r.error]
-        write("analysis_report", successes, AnalysisResult)
+        if successes:
+            write("analysis_report", successes, AnalysisResult)
+
         retry = [r for r in results if r.error]
-        write("retry_list", retry, AnalysisResult, False)
-        stats: list[PullRequestStats]= [r[1] for r in overall_results]
-        write("pull_requests_stats", stats, PullRequestStats)
-        all_ratios: dict[str, list[RatioMetrics]] = defaultdict(list)
-        for _,_,ratios in overall_results:
-            for name, ratio in ratios.items():
-                all_ratios[name].append(ratio)
-        for name, ratios in all_ratios.items():
-            write(f"{name}_ratios", ratios, RatioMetrics)
+
+        if tasks is not None:
+            completed_urls = {r.github_url for r in results}
+            all_task_urls = {t['github_url'] for t in tasks}
+            not_completed = all_task_urls - completed_urls
+            pending_urls = set(interrupt_state.get('pending', [])) if interrupt_state else set()
+            in_progress_urls = not_completed - pending_urls
+
+            for url in in_progress_urls:
+                retry.append(_make_interrupted_result(url, "interrupted: in_progress"))
+            for url in pending_urls:
+                retry.append(_make_interrupted_result(url, "interrupted: pending"))
+
+        if retry:
+            write("retry_list", retry, AnalysisResult, False)
+
+        if overall_results:
+            stats: list[PullRequestStats]= [r[1] for r in overall_results]
+            write("pull_requests_stats", stats, PullRequestStats)
+            all_ratios: dict[str, list[RatioMetrics]] = defaultdict(list)
+            for _,_,ratios in overall_results:
+                for name, ratio in ratios.items():
+                    all_ratios[name].append(ratio)
+            for name, ratios in all_ratios.items():
+                write(f"{name}_ratios", ratios, RatioMetrics)
 
 
 
@@ -458,13 +485,15 @@ def main():
 
     try:
         print(f"Starting analysis with {args.max_workers} workers... Press Ctrl+C to interrupt and save progress.")
+        interrupt_state = {}
         _ = run_parallel(
             worker_func=analysis_worker,
             tasks=tasks,
             max_workers=args.max_workers,
             executor_type='process' if args.resume else 'thread',
             description=f"Analyzing {len(tasks)} projects",
-            result_callback=result_callback
+            result_callback=result_callback,
+            interrupt_state=interrupt_state
         )
     except Exception as e:
         print(f"An unexpected error occurred during parallel execution: {e}", file=sys.stderr)
@@ -477,7 +506,7 @@ def main():
         if args.retry and original_report_path:
             save_combined_results(analysis_results, original_report_path, args.experiment_name, args.output_dir)
         else:
-            save_results_to_csv(analysis_results, args.experiment_name, args.resume, args.output_dir, final=True)
+            save_results_to_csv(analysis_results, args.experiment_name, args.resume, args.output_dir, final=True, tasks=tasks, interrupt_state=interrupt_state)
 
 if __name__ == "__main__":
     main()
