@@ -17,17 +17,20 @@ from compute_metrics import (
 from find_tools import (
     ToolMetrics,
     ToolResult,
+    encode_path,
     find_gitignore_matches,
     find_repo_tools,
     get_file_list,
     get_gitignore_file_tools,
     read_file_list,
     tool_file_stats,
+    tool_file_stats_refresh,
     write_file_list,
 )
 from get_pull_requests import get_pull_requests
 from heuristics import is_commit_adopter
-from pr_merge_types import PullRequestStats, analyze_pr_merges, empty_pr_stats
+from pr_merge_types import ClassifiedPR, PullRequestStats, analyze_pr_merges, empty_pr_stats
+from tag_commits import CommitTagger
 from utils import cloning, logging, watermark
 from utils.data import Author, BasePullRequest, LogCommit, PRCommit, PullRequest
 from utils.github import get_repo_name_from_url, is_transient_error
@@ -172,7 +175,8 @@ class RepoAnalyzer:
         # when True, assume all the external data (from github, from repos) is there
         # and re-run the analysis with changes to the heuristics, creating new files of the files depending on the heuristics
         self.just_heuristics = resume
-        if resume or just_heuristics:
+        if resume or just_heuristics or watermark is not None:
+            # refresh reuses the repo's existing directory (a6w passes its path)
             self.output_dir = ensure(Path(base_dir))
         else:
             self.output_dir = ensure(
@@ -241,6 +245,8 @@ class RepoAnalyzer:
 
     def _analyze_repo_for_files(self) -> list[ToolMetrics]:
         logging.info(f"Starting analysis for {self.github_url}")
+        if self.watermark is not None:
+            return self._analyze_repo_for_files_refresh()
         if self.just_heuristics:
             file_list = read_file_list(self.output_dir / "files.txt")
         else:
@@ -263,6 +269,80 @@ class RepoAnalyzer:
             return tool_stats
 
         return []
+
+    def _analyze_repo_for_files_refresh(self) -> list[ToolMetrics]:
+        """Refresh mode: diff the HEAD file list against the cached files.txt.
+
+        - added paths: new tool matches, history from the window clone
+        - kept paths: cached added_timestamp preserved, stats updated from
+          the window clone + blob at HEAD (tool_file_stats_refresh)
+        - removed paths that were tool matches: rows are KEPT with
+          present_at_head=False / first_missing_at=T (former adopters)
+        tool_files.csv / tool_metrics.csv hold the full ever-matched set;
+        files.txt is replaced wholesale by the new HEAD list after the diff.
+        Returns only the metrics still present at HEAD (drives tool_use).
+        """
+        files_txt = self.output_dir / "files.txt"
+        old_files = read_file_list(files_txt) if os.path.exists(files_txt) else []
+        new_files = get_file_list(self.github_url)
+        _ = old_files  # old list only needed for the diff via old_matches below
+
+        tool_path = self.tool_dir()
+        tool_files_csv = tool_path / "tool_files.csv"
+        tool_metrics_csv = tool_path / "tool_metrics.csv"
+        old_matches: dict[str, ToolResult] = {}
+        if os.path.exists(tool_files_csv):
+            old_matches = {
+                tr.file_path: tr
+                for tr in read_dataclasses_from_csv(tool_files_csv, ToolResult)
+            }
+        old_metrics_by_snap: dict[str, ToolMetrics] = {}
+        if os.path.exists(tool_metrics_csv):
+            old_metrics_by_snap = {
+                Path(tm.file_path).name: tm
+                for tm in read_dataclasses_from_csv(tool_metrics_csv, ToolMetrics)
+            }
+
+        def old_metric_for(tr: ToolResult) -> ToolMetrics | None:
+            return old_metrics_by_snap.get(f"{tr.tool}_{encode_path(tr.file_path)}")
+
+        new_matches = {tr.file_path: tr for tr in find_repo_tools(new_files)}
+        old_paths, new_paths = set(old_matches), set(new_matches)
+        added_paths = new_paths - old_paths
+        removed_paths = old_paths - new_paths
+        kept_paths = new_paths & old_paths
+        as_of = self.as_of or datetime.now(timezone.utc)
+
+        repo = self.partial_clone_repo()  # window clone in refresh mode
+        kept_metrics = {p: old_metric_for(old_matches[p]) for p in kept_paths}
+        added_results = [new_matches[p] for p in added_paths]
+        tool_stats = tool_file_stats_refresh(
+            repo, kept_metrics, added_results, tool_path, as_of
+        )
+
+        # removed tool paths: keep the ever-matched rows, flagged not-at-HEAD
+        for p in removed_paths:
+            tr = old_matches[p]
+            tr.present_at_head = False
+            m = old_metric_for(tr)
+            if m is not None:
+                m.present_at_head = False
+                if m.first_missing_at is None:
+                    m.first_missing_at = as_of
+                tool_stats.append(m)
+
+        all_results = [new_matches[p] for p in sorted(new_paths)] + [
+            old_matches[p] for p in sorted(removed_paths)
+        ]
+        # both CSVs hold the full ever-matched set -> overwrite, not merge
+        write_dataclasses_to_csv(tool_files_csv, all_results, ToolResult)
+        write_dataclasses_to_csv(tool_metrics_csv, tool_stats, ToolMetrics)
+        write_file_list(files_txt, new_files)
+        logging.info(
+            f"refresh tool files: {len(added_paths)} added, {len(kept_paths)} kept, "
+            f"{len(removed_paths)} removed (kept as not-at-HEAD)"
+        )
+        return [m for m in tool_stats if m.present_at_head]
 
     def _read_tool_metrics(self) -> list[ToolMetrics]:
         tool_path = self.tool_dir()
@@ -477,6 +557,44 @@ class RepoAnalyzer:
             )
         return reconstructed_stats
 
+    def _merge_window_commit_stats(
+        self,
+        classified_prs: list[ClassifiedPR],
+        old_stats: list[CommitStats],
+    ) -> list[CommitStats]:
+        """Refresh mode: classify only the window's commits (window shallow
+        clone), then merge with the cached stats by sha. Old commits referenced
+        by PRs updated since W are reclassified via commit_mapping; merge
+        commits newly covered by an updated PR are dropped, mirroring
+        classify_commits_classified_prs."""
+        repo = self.shallow_clone_repo()
+        all_stats = repo.get_commit_stats(
+            all_branches=False, include_merges=True, filter_orphan_commits=True
+        )
+        new_stats = classify_commits_classified_prs(all_stats, classified_prs)
+
+        tagger = CommitTagger(similarity_threshold=0.4)
+        merged = {s.commit.sha: s for s in old_stats}
+        remove: set[str] = set()
+        for cl_pr in classified_prs:
+            for hash, typetool in tagger.process_pr(cl_pr.pr).items():
+                mapped = cl_pr.commit_mapping.get(hash, hash)
+                if mapped in merged:
+                    merged[mapped].update_type(typetool)
+            match cl_pr.merge_type:
+                case "rebase" | "merge" | "partial-rebase" | "merge (fast-forward)":
+                    remove.add(cl_pr.pr.merge_commit_sha)
+                case _:
+                    pass
+        for s in new_stats:
+            merged[s.commit.sha] = s
+        result = [s for sha, s in merged.items() if sha not in remove]
+        logging.info(
+            f"window merge: {len(new_stats)} new/updated commits, "
+            f"{len(remove)} merge commits removed, total {len(result)}"
+        )
+        return result
+
     def compute_adoption_and_metrics(
         self,
         pull_requests: list[PullRequest],
@@ -486,7 +604,8 @@ class RepoAnalyzer:
         logging.info("computing commit stats")
 
         commit_stats: list[CommitStats] | None = None
-        if self.resume:
+        refresh = self.watermark is not None
+        if self.resume or refresh:
             commit_stats = self._read_commit_stats_from_cache()
 
         if commit_stats is None:
@@ -497,6 +616,11 @@ class RepoAnalyzer:
                 all_branches=False, include_merges=True, filter_orphan_commits=True
             )
             commit_stats = classify_commits_classified_prs(all_stats, classified_prs)
+            self._write_commit_stats_to_cache(commit_stats)
+        elif refresh:
+            logging.info(f"Refresh: merging window classification into {len(commit_stats)} cached commit stats.")
+            classified_prs, summary = analyze_pr_merges(pull_requests, commits, 50)
+            commit_stats = self._merge_window_commit_stats(classified_prs, commit_stats)
             self._write_commit_stats_to_cache(commit_stats)
         else:
             logging.info(f"Loaded {len(commit_stats)} commit stats from cache.")

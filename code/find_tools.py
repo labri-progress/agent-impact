@@ -156,6 +156,92 @@ class ToolMetrics:
 #    decode: bool = True
 # ) -> Union[str, bytes, Dict]:
 #
+def tool_file_stats_refresh(
+    repo: GitRepository,
+    kept: dict[str, ToolMetrics | None],
+    added: list[ToolResult],
+    tool_output_dir: Path,
+    as_of: datetime,
+) -> list[ToolMetrics]:
+    """Refresh variant of tool_file_stats for the window [W, T]:
+
+    - kept paths (matched before and still at HEAD): preserve the cached
+      added_timestamp (a window clone cannot see their true first commit);
+      update last_modification / modifications (old + window delta) / lines
+      and refresh the content snapshot from the blob at HEAD.
+    - added paths (newly matched): full history from the window clone.
+    A kept path that was previously flagged missing flips back to
+    present_at_head=True.
+    """
+    logging.info("getting file stats for the refresh window")
+    repo.populate_index()
+    paths = list(kept.keys()) + [a.file_path for a in added]
+    window_hist = repo.get_file_history_metrics(file_paths=paths) if paths else {}
+
+    results: list[ToolMetrics] = []
+    for a in added:
+        hist = window_hist.get(a.file_path) or {}
+        content = repo.get_file_content_from_blob(a.file_path)
+        dest_file = tool_output_dir / f"{a.tool}_{encode_path(a.file_path)}"
+        with open(dest_file, "w", encoding="utf-8") as f_out:
+            _ = f_out.write(content)
+        added_ts = (
+            datetime.fromtimestamp(hist["added_timestamp"], tz=timezone.utc)
+            if hist.get("added_timestamp")
+            else as_of
+        )
+        last_mod = (
+            datetime.fromtimestamp(hist["last_mod"], tz=timezone.utc)
+            if hist.get("last_mod")
+            else as_of
+        )
+        results.append(
+            ToolMetrics(a.tool, str(dest_file), added_ts, last_mod,
+                        len(content.splitlines()), hist.get("modifications", 0))
+        )
+
+    for path, old in kept.items():
+        hist = window_hist.get(path) or {}
+        content = repo.get_file_content_from_blob(path)
+        # snapshot basename is stable across runs/experiment dirs
+        name = Path(old.file_path).name if old is not None else f"{path_matches(path)}_{encode_path(path)}"
+        dest_file = tool_output_dir / name
+        with open(dest_file, "w", encoding="utf-8") as f_out:
+            _ = f_out.write(content)
+        if old is not None:
+            added_ts = old.added_timestamp  # preserved: window clone can't see it
+            mods = old.modifications + hist.get("modifications", 0)
+            last_mod = old.last_modification
+            if hist.get("last_mod"):
+                w_last = datetime.fromtimestamp(hist["last_mod"], tz=timezone.utc)
+                if w_last > last_mod:
+                    last_mod = w_last
+            tool = old.tool
+            present = True
+            first_missing = None
+        else:
+            added_ts = (
+                datetime.fromtimestamp(hist["added_timestamp"], tz=timezone.utc)
+                if hist.get("added_timestamp")
+                else as_of
+            )
+            mods = hist.get("modifications", 0)
+            last_mod = (
+                datetime.fromtimestamp(hist["last_mod"], tz=timezone.utc)
+                if hist.get("last_mod")
+                else as_of
+            )
+            tool = path_matches(path)
+            present = True
+            first_missing = None
+        results.append(
+            ToolMetrics(tool, str(dest_file), added_ts, last_mod,
+                        len(content.splitlines()), mods,
+                        present_at_head=present, first_missing_at=first_missing)
+        )
+    return results
+
+
 def get_gitignore_file_tools(repo_url: str, tool_output_dir: Path) -> list[ToolMetrics]:
     """
     gets the gitignore file by API, if present, and check for tool declarations there
