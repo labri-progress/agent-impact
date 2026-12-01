@@ -474,10 +474,10 @@ def main():
     signal.signal(signal.SIGINT, signal_handler)
 
     parser = argparse.ArgumentParser(description="Run the data analysis experiment")
-    parser.add_argument("positional", nargs='*', help="project_list [sample_list] experiment_name — with --refresh, the project_list may be omitted: run.py EXPERIMENT --refresh ...")
+    parser.add_argument("positional", nargs='*', help="project_list [sample_list] experiment_name — with --refresh, either just EXPERIMENT, or the experiment directory itself: run.py ../temp/new_600 --refresh ...")
     parser.add_argument('--max-workers', type=int, default=os.cpu_count(), help="Number of projects to process in parallel.")
     parser.add_argument('--analysis-date', type=str, default='2025-01-01', help="Default start of analysis date in YYYY-MM-DD format.")
-    parser.add_argument('--output-dir', type=str, default='../temp', help="Base directory for experiment output.")
+    parser.add_argument('--output-dir', type=str, default=None, help="Base directory for experiment output (default: ../temp; with '--refresh DIR', the parent of DIR).")
     parser.add_argument("--analyze-all", action="store_true", help="Analyze all projects, not just a sample. If set, sample_list is optional and defaults to project_list.")
     parser.add_argument("--resume", action="store_true",help="Resume the analysis")
     parser.add_argument("--retry", action="store_true", help="Retry failed or missing projects from a previous run.")
@@ -494,7 +494,13 @@ def main():
     p = args.positional
     if len(p) > 3:
         parser.error("too many positional arguments (expected: project_list [sample_list] experiment_name)")
-    if args.refresh and len(p) == 1:
+    if args.refresh and len(p) == 1 and os.path.isdir(p[0]):
+        # single positional that is a directory: it IS the experiment dir
+        exp_dir = Path(p[0]).resolve()
+        args.project_list, args.sample_list, args.experiment_name = None, None, exp_dir.name
+        if args.output_dir is None:
+            args.output_dir = str(exp_dir.parent)
+    elif args.refresh and len(p) == 1:
         args.project_list, args.sample_list, args.experiment_name = None, None, p[0]
     elif len(p) == 3:
         args.project_list, args.sample_list, args.experiment_name = p
@@ -505,6 +511,8 @@ def main():
     del args.positional
     if not args.experiment_name:
         parser.error("experiment_name is required")
+    if args.output_dir is None:
+        args.output_dir = '../temp'
 
     try:
         as_of = parse_date_arg(args.as_of) if args.as_of else datetime.now(timezone.utc)
