@@ -193,6 +193,9 @@ class RepoAnalyzer:
         self.watermark = watermark
         # when True, assume all the base data is there to resume the analysis
         self.resume = resume
+        # set by the pushed_at screen: no pushes since the watermark, so the
+        # refresh window is empty and the window clone/merge can be skipped
+        self.no_pushes_since_watermark = False
         # when True, assume all the external data (from github, from repos) is there
         # and re-run the analysis with changes to the heuristics, creating new files of the files depending on the heuristics
         self.just_heuristics = resume
@@ -659,7 +662,7 @@ class RepoAnalyzer:
             )
             commit_stats = classify_commits_classified_prs(all_stats, classified_prs)
             self._write_commit_stats_to_cache(commit_stats)
-        elif refresh:
+        elif refresh and not self.no_pushes_since_watermark:
             logging.info(f"Refresh: merging window classification into {len(commit_stats)} cached commit stats.")
             classified_prs, summary = analyze_pr_merges(pull_requests, commits, 50)
             commit_stats = self._merge_window_commit_stats(classified_prs, commit_stats)
@@ -771,6 +774,7 @@ class RepoAnalyzer:
                             "cache-only recompute"
                         )
                         self.resume = True
+                        self.no_pushes_since_watermark = True
                 tool_results = self.analyze_repo_for_files()
                 logging.info("tool analysis finished")
                 if self.watermark is not None:

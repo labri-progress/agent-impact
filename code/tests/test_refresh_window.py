@@ -4,6 +4,7 @@ Run from code/:  uv run python tests/test_refresh_window.py
 """
 import inspect
 import sys
+import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -11,8 +12,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from compute_metrics import compute_all_ratios
 from get_pull_requests import _iso_datetime, fetch_prs_retries, get_pull_requests
-from repo_analyzer import CachedFileStat, RepoAnalyzer, flatten_file_stats
+from repo_analyzer import CachedFileStat, RepoAnalyzer, StatSummary, flatten_file_stats
 from utils.data import Author, LogCommit
+from utils.import_export import write_dataclasses_to_csv
 from utils.metrics import CommitStats, FileStats
 
 
@@ -79,10 +81,56 @@ def test_flatten_file_stats_accepts_cached_rows():
     print("ok: flatten_file_stats tags fresh and cached rows with commit_sha")
 
 
+class _CloneCalled(Exception):
+    pass
+
+
+def test_no_pushes_skips_window_clone():
+    # pushed_at screen says "no pushes since W": the refresh window is empty,
+    # so compute_adoption_and_metrics must not clone/merge, just use the cache.
+    with tempfile.TemporaryDirectory() as td:
+        rd = Path(td)
+        commit = LogCommit(
+            sha="abc123", author=Author("a", "A", "a@x"), co_authors=[],
+            message="m", date=datetime(2026, 5, 1, tzinfo=timezone.utc),
+            parents=["p"], in_main_branch=True,
+        )
+        write_dataclasses_to_csv(
+            rd / "commit_stats_main.csv",
+            [StatSummary.from_log_commit("Human", "", commit)], StatSummary,
+        )
+        write_dataclasses_to_csv(
+            rd / "commit_stats_files.csv",
+            [CachedFileStat(path="f.py", type="code", added_lines=1,
+                            deleted_lines=0, commit_sha="abc123")],
+            CachedFileStat,
+        )
+
+        def make(flag):
+            a = RepoAnalyzer(exp_name="t", github_url="https://github.com/a/b",
+                             base_dir=str(rd),
+                             watermark=datetime(2026, 9, 1, tzinfo=timezone.utc))
+            a.shallow_clone_repo = lambda: (_ for _ in ()).throw(_CloneCalled())
+            a.no_pushes_since_watermark = flag
+            return a
+
+        # fast path: no pushes since W -> cache only, no clone
+        earliest, summary, ratios = make(True).compute_adoption_and_metrics([], [], [])
+        assert "overall" in ratios
+        # without the flag, refresh would attempt the window clone/merge
+        try:
+            make(False).compute_adoption_and_metrics([], [], [])
+            raise SystemExit("expected the window clone to be attempted")
+        except _CloneCalled:
+            pass
+    print("ok: no_pushes_since_watermark skips the window clone, refresh merge otherwise")
+
+
 if __name__ == "__main__":
     test_clone_since_window()
     test_iso_datetime()
     test_pr_fetch_window_signature()
     test_compute_all_ratios_as_of()
     test_flatten_file_stats_accepts_cached_rows()
+    test_no_pushes_skips_window_clone()
     print("all refresh-window tests passed")
