@@ -41,7 +41,8 @@ def plot_pairplot_hex_2(df: pd.DataFrame) -> plt.Figure:
     pair_df_scaled = pair_df.copy()
     for col, log_it in zip(pair_df.columns, use_log):
         if log_it:
-            pair_df_scaled[col] = np.log10(pair_df[col])
+            # astype(float): int columns may be object dtype, which np.log10 rejects
+            pair_df_scaled[col] = np.log10(pair_df[col].astype(float))
     # Keep track of which are log scaled
     log_cols = {col for col, log_it in zip(pair_df.columns, use_log) if log_it}
     # --- 2️⃣ Plot grid ---

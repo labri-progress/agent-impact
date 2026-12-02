@@ -246,9 +246,16 @@ def generate_latex_table(
          all_data[sanitized_metric] = {}
          screen_names[sanitized_metric] = screen_names[metric]
          for focus_metric, sanitized_focus_metric in zip(focus_metrics, foc_metric):
-             adoption_data, bin_edges, test_result = compute_adoption_by_metric(
-                 df, metric, target=focus_metric
-             )
+             try:
+                 adoption_data, bin_edges, test_result = compute_adoption_by_metric(
+                     df, metric, target=focus_metric
+                 )
+             except ValueError as e:
+                 # e.g. a metric is all-NaN after filtering (young projects only):
+                 # skip it instead of aborting the whole report
+                 print(f"skipping {metric} vs {focus_metric}: {e}")
+                 all_data[sanitized_metric][sanitized_focus_metric] = None
+                 continue
              chi2_results.append(test_result)
 
              all_data[sanitized_metric][sanitized_focus_metric] = {
@@ -266,7 +273,11 @@ def generate_latex_table(
     for metric in plot_metric:
         sparkline_data[metric] = {}
         for focus_metric in foc_metric:
-            adoption_df = all_data[metric][focus_metric]["adoption"]
+            entry = all_data[metric][focus_metric]
+            if entry is None:
+                sparkline_data[metric][focus_metric] = []
+                continue
+            adoption_df = entry["adoption"]
             values = [
                 row['tool_adoption_rate'] * scale_factor
                 for _, row in adoption_df.iterrows()
@@ -286,12 +297,15 @@ def generate_latex_table(
     latex_commands.extend(sparkline_cmds)
 
     if sparkonly:
-        return "\n".join(latex_commands)
+        # keep the documented (latex_code, chi2_results) tuple contract
+        return "\n".join(latex_commands), chi2_results
 
     # Generate LaTeX commands for values
     for metric in plot_metric:
         for focus_metric in foc_metric:
             data = all_data[metric][focus_metric]
+            if data is None:
+                continue
             bin_edges = data["bin_edges"]
             adoption = data["adoption"]
 
@@ -336,7 +350,8 @@ def generate_latex_table(
 
         # Get number of actual deciles (might be less than 10 due to duplicates)
         first_focus = foc_metric[0]
-        n_deciles = len(all_data[metric][first_focus]["adoption"])
+        first_data = all_data[metric][first_focus]
+        n_deciles = len(first_data["adoption"]) if first_data is not None else 0
 
         # Row 1: Decile boundaries
         row1 = "\\midrule\n"
