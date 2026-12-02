@@ -121,7 +121,28 @@ def test_build_refresh_tasks():
         assert {t["github_url"] for t in tasks2} == {
             "https://github.com/c/d", "https://github.com/new/f"
         }
-    print("ok: build_refresh_tasks watermarks, fallbacks, path resolution, --only-failed")
+
+        # refresh-mode retry_list.csv: errored/interrupted rows live there,
+        # not in the report. --only-failed must pick them up (404 excluded).
+        write_dataclasses_to_csv(
+            exp / "retry_list.csv",
+            [
+                _row("https://github.com/a/b", "", error="interrupted: pending"),
+                _row("https://github.com/g/h", "", error="network: 502 after retries"),
+                _row("https://github.com/e/d", "", error="404 Client Error: Not Found"),
+            ],
+            AnalysisResult,
+        )
+        args.project_list = None  # retry_list path is the no-input-list branch
+        tasks3, _ = run.build_refresh_tasks(
+            args, exp / "analysis_report_10.csv", exp, set(), as_of, REFRESH_SINCE
+        )
+        # baseline error (c/d) + retry_list errors (a/b, g/h); 404 (e/d) excluded
+        assert {t["github_url"] for t in tasks3} == {
+            "https://github.com/a/b", "https://github.com/c/d",
+            "https://github.com/g/h",
+        }
+    print("ok: build_refresh_tasks watermarks, fallbacks, path resolution, --only-failed (+retry_list)")
 
 
 if __name__ == "__main__":

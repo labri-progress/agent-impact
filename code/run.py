@@ -311,6 +311,16 @@ def build_refresh_tasks(
                 u for u, r in baseline.items()
                 if r.error and "404 Client Error: Not Found" not in r.error
             }
+            # refresh mode: errored/interrupted rows are recorded in
+            # retry_list.csv (the report keeps clean baseline rows)
+            retry_list = exp_dir / "retry_list.csv"
+            if retry_list.exists():
+                try:
+                    for r in import_export.read_dataclasses_from_csv(retry_list, AnalysisResult):
+                        if r.error and "404 Client Error: Not Found" not in r.error:
+                            urls.add(r.github_url)
+                except Exception as e:
+                    print(f"Warning: could not read {retry_list}: {e}", file=sys.stderr)
     elif args.project_list:
         urls = set(read_urls_from_csv(args.project_list))
     else:
