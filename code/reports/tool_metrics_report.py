@@ -188,23 +188,41 @@ def plot_distributions_overlap_row(df: pd.DataFrame) -> plt.Figure:
     
     for ax, (orig_col, display_col) in zip(axes, rename_map.items()):
         data = metrics_df[display_col]
-        
+        n_bins = 30
+
         # Create histogram on log scale if needed
         if use_log[display_col]:
-            bins = np.logspace(np.log10(data.min()), np.log10(data.max()), 30)
+            min_log = np.log10(data.min())
+            max_log = np.log10(data.max())
+            bins = np.logspace(min_log, max_log, n_bins)
             ax.hist(data, bins=bins, color="steelblue", alpha=0.7, edgecolor='black', linewidth=0.5)
             ax.set_xscale('log')
             # Set ticks manually to readable values
-            min_log = np.log10(data.min())
-            max_log = np.log10(data.max())
             tick_powers = np.arange(np.floor(min_log), np.ceil(max_log) + 1)
             tick_values = 10.0 ** tick_powers
             ax.set_xticks(tick_values)
             ax.set_xticklabels([format_large_number(x) for x in tick_values])
             xlabel = display_col + " (log scale)"
+            # KDE on log10 values, scaled to counts so it overlays the histogram
+            try:
+                kde = stats.gaussian_kde(np.log10(data.astype(float)))
+                grid = np.linspace(min_log, max_log, 200)
+                bin_w_log = (max_log - min_log) / n_bins
+                ax.plot(10.0 ** grid, kde(grid) * len(data) * bin_w_log,
+                        color="red", linewidth=2)
+            except np.linalg.LinAlgError:
+                pass  # constant data: no KDE
         else:
-            ax.hist(data, bins=30, color="steelblue", alpha=0.7, edgecolor='black', linewidth=0.5)
+            ax.hist(data, bins=n_bins, color="steelblue", alpha=0.7, edgecolor='black', linewidth=0.5)
             xlabel = display_col
+            # KDE scaled to counts so it overlays the histogram
+            try:
+                kde = stats.gaussian_kde(data.astype(float))
+                grid = np.linspace(data.min(), data.max(), 200)
+                bin_w = (data.max() - data.min()) / n_bins
+                ax.plot(grid, kde(grid) * len(data) * bin_w, color="red", linewidth=2)
+            except np.linalg.LinAlgError:
+                pass  # constant data: no KDE
         
         ax.set_xlabel(xlabel, fontsize=11, fontweight='bold')
         ax.set_ylabel("Count", fontsize=11)
