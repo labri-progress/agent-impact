@@ -705,9 +705,11 @@ def main():
             # successes replace their baseline rows in the combined report;
             # errored/interrupted repos go to retry_list for the next refresh
             ok = [r for r in analysis_results if not r[0].error]
-            failed = [r for r in analysis_results if r[0].error]
             save_combined_results(ok, original_report_path, args.experiment_name, args.output_dir)
-            save_results_to_csv(failed, args.experiment_name, False, args.output_dir,
+            # pass all results, not just failures: save_results_to_csv derives
+            # "not completed" as all tasks minus the urls it receives, so passing
+            # only failures would mark every succeeded repo as interrupted
+            save_results_to_csv(analysis_results, args.experiment_name, False, args.output_dir,
                                 final=True, tasks=tasks, interrupt_state=interrupt_state,
                                 retry_only=True)
         else:
