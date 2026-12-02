@@ -11,7 +11,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from compute_metrics import compute_all_ratios
 from get_pull_requests import _iso_datetime, fetch_prs_retries, get_pull_requests
-from repo_analyzer import RepoAnalyzer
+from repo_analyzer import CachedFileStat, RepoAnalyzer, flatten_file_stats
+from utils.data import Author, LogCommit
+from utils.metrics import CommitStats, FileStats
 
 
 def test_clone_since_window():
@@ -52,9 +54,35 @@ def test_compute_all_ratios_as_of():
     print("ok: compute_all_ratios honors as_of, defaults to now")
 
 
+def test_flatten_file_stats_accepts_cached_rows():
+    # Regression: in refresh mode the merged stats contain CachedFileStat rows
+    # read back from commit_stats_files.csv (they already carry commit_sha);
+    # flattening must not raise "multiple values for keyword argument".
+    commit = LogCommit(
+        sha="abc123", author=Author("a", "A", "a@x"), co_authors=[],
+        message="m", date=datetime(2026, 5, 1, tzinfo=timezone.utc),
+        parents=["p"], in_main_branch=True,
+    )
+    stats = [
+        CommitStats(commit=commit, type="AI", tool="copilot",
+                    file_stats=[FileStats(path="src/a.py", type="code",
+                                          added_lines=3, deleted_lines=1)]),
+        CommitStats(commit=commit, type="Human",
+                    file_stats=[CachedFileStat(path="src/b.py", type="code",
+                                               added_lines=1, deleted_lines=0,
+                                               commit_sha="abc123")]),
+    ]
+    flat = flatten_file_stats(stats)
+    assert len(flat) == 2
+    assert all(f.commit_sha == "abc123" for f in flat)
+    assert sorted(f.path for f in flat) == ["src/a.py", "src/b.py"]
+    print("ok: flatten_file_stats tags fresh and cached rows with commit_sha")
+
+
 if __name__ == "__main__":
     test_clone_since_window()
     test_iso_datetime()
     test_pr_fetch_window_signature()
     test_compute_all_ratios_as_of()
+    test_flatten_file_stats_accepts_cached_rows()
     print("all refresh-window tests passed")

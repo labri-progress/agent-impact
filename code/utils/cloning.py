@@ -39,6 +39,16 @@ def is_retryable_clone_error(stderr: str) -> bool:
     msg = (stderr or "").lower()
     return any(phrase in msg for phrase in RETRYABLE_CLONE_ERRORS)
 
+
+def is_valid_clone(path: Path) -> bool:
+    """True if path is an existing, usable git clone (not a partial leftover
+    from a killed clone)."""
+    if not os.path.isdir(os.path.join(path, '.git')):
+        return False
+    result = subprocess.run(['git', '-C', str(path), 'rev-parse', '--git-dir'],
+                            capture_output=True, timeout=30)
+    return result.returncode == 0
+
 def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool = False, shallow_since: str = None, partial: bool = False, no_checkout: bool = False, max_retries: int = 3, retry_delay: int = 5, timeout: int = 600) -> bool:
     """
     Clones a repository with various strategies and robust retry logic.
@@ -73,11 +83,11 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
 
     repo_url_with_auth = _inject_pat(repo_url, token)
 
-    def build_command(since):
+    def build_command(since, depth1=False):
         cmd = ['git', 'clone']
         if since:
             cmd.extend(['--shallow-since', since])
-        elif shallow:
+        elif shallow or depth1:
             cmd.extend(['--depth', '1'])
         if partial:
             cmd.append('--filter=blob:none')
@@ -129,14 +139,15 @@ def clone_repo(repo_url: str, dest_path: Path, token: str = None, shallow: bool 
                         return fail(f"❌ Transient clone failure and max retries reached for {repo_url}: {error_msg}")
 
                 # --shallow-since fails with "error processing shallow info"
-                # when the repo has no commits after the date: fall back once
-                # to a full clone (merge dedup absorbs any overlap); this does
-                # not consume a retry attempt
+                # when the repo has no commits after the date: in that case the
+                # window is empty, so a --depth 1 clone (HEAD tree/blobs only)
+                # is enough and cheap; merge dedup absorbs the boundary commit.
+                # The fallback does not consume a retry attempt.
                 if shallow_since and not fell_back_from_shallow and 'shallow' in error_msg:
                     fell_back_from_shallow = True
-                    logging.warning(f"⚠️  shallow-since clone failed for {repo_url} (no commits in window?); retrying full clone")
+                    logging.warning(f"⚠️  shallow-since clone failed for {repo_url} (no commits in window?); retrying with --depth 1")
                     shutil.rmtree(dest_path, ignore_errors=True)
-                    clone_command = build_command(None)
+                    clone_command = build_command(None, depth1=True)
                     continue
                 return fail(f"❌ Failed to clone {repo_url}: {error_msg}")
 

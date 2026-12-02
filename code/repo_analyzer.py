@@ -59,6 +59,22 @@ class CachedFileStat(FileStats):
     commit_sha: str = ""
 
 
+def flatten_file_stats(commit_stats: list[CommitStats]) -> list[CachedFileStat]:
+    """Flatten CommitStats file stats, tagging each row with its commit sha.
+
+    Rows read back from the cache are already CachedFileStat (they carry
+    commit_sha), so the sha is set on the dict — passing it as a keyword
+    alongside **asdict(fs) raises "multiple values for commit_sha".
+    """
+    out: list[CachedFileStat] = []
+    for stat in commit_stats:
+        for fs in stat.file_stats:
+            d = asdict(fs)
+            d["commit_sha"] = stat.commit.sha
+            out.append(CachedFileStat(**d))
+    return out
+
+
 @dataclass
 class StatSummary(LogCommit):
     auth_type: AuthorType
@@ -221,31 +237,39 @@ class RepoAnalyzer:
     def tool_dir(self) -> Path:
         return ensure(self.output_dir / "tools")
 
+    def _ensure_clone(self, clone_path: Path, **clone_kwargs) -> GitRepository:
+        """Return a valid clone at clone_path, re-cloning if the existing dir
+        is a broken leftover (e.g. from a killed clone in a previous run)."""
+        if os.path.exists(clone_path) and not cloning.is_valid_clone(clone_path):
+            logging.warning(f"removing invalid existing clone at {clone_path}")
+            shutil.rmtree(clone_path, ignore_errors=True)
+        if not os.path.exists(clone_path):
+            success = cloning.clone_repo(self.github_url, clone_path, **clone_kwargs)
+            logging.info(f"cloning result: {success}")
+        return GitRepository(clone_path)
+
     def partial_clone_repo(self) -> GitRepository:
         clone_path = self.clone_dir() / "partial"
-        if not os.path.exists(clone_path):
+        if not os.path.exists(clone_path) or not cloning.is_valid_clone(clone_path):
             logging.info("starting partial cloning")
             # refresh mode: window clone (blob:none, shallow-since=W-1d);
             # full runs: full partial clone as before
             shallow_since = self._clone_since() if self.watermark is not None else None
-            success = cloning.clone_repo(
-                self.github_url, clone_path,
-                shallow_since=shallow_since, partial=True, no_checkout=True
+            return self._ensure_clone(
+                clone_path,
+                shallow_since=shallow_since, partial=True, no_checkout=True,
             )
-            logging.info(f"partial cloning result: {success}")
         return GitRepository(clone_path)
 
     def shallow_clone_repo(self) -> GitRepository:
         clone_path = self.clone_dir() / "shallow"
-        if not os.path.exists(clone_path):
+        if not os.path.exists(clone_path) or not cloning.is_valid_clone(clone_path):
             logging.info("starting shallow cloning")
-            success = cloning.clone_repo(
-                self.github_url,
+            return self._ensure_clone(
                 clone_path,
                 shallow_since=self._clone_since(),
                 no_checkout=True,
             )
-            logging.info(f"shallow cloning result: {success}")
         return GitRepository(clone_path)
 
     def _analyze_repo_for_files(self) -> list[ToolMetrics]:
@@ -511,11 +535,7 @@ class RepoAnalyzer:
     def _write_commit_stats_to_cache(self, commit_stats: list[CommitStats]):
         """Flattens and writes CommitStats to two CSV files for caching."""
         main_stats = [StatSummary.from_stats(stat) for stat in commit_stats]
-        file_stats = [
-            CachedFileStat(commit_sha=stat.commit.sha, **asdict(fs))
-            for stat in commit_stats
-            for fs in stat.file_stats
-        ]
+        file_stats = flatten_file_stats(commit_stats)
 
         # refresh: merge by sha / (commit_sha, path)
         self._write_csv(
