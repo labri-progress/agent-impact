@@ -47,11 +47,13 @@ def retry_with_backoff(fn, *, deadline: float | None = None, initial_backoff: fl
                        max_backoff: float = 60.0, what: str = "request"):
     """Run fn() retrying connection errors and retryable HTTP statuses with
     exponential backoff + jitter. `deadline` is a per-call budget in seconds
-    (default 10 min, override with AIE_RETRY_DEADLINE) so a multi-minute
+    (default 3 min, override with AIE_RETRY_DEADLINE) so a multi-minute
     outage is ridden out instead of erroring the repo; when the budget is
-    exhausted the last error is raised."""
+    exhausted the last error is raised. The budget only counts time spent
+    retrying after errors — a slow but successful call is bounded by the
+    request timeout, not by this deadline."""
     if deadline is None:
-        deadline = float(os.environ.get("AIE_RETRY_DEADLINE", "600"))
+        deadline = float(os.environ.get("AIE_RETRY_DEADLINE", "180"))
     start = time.monotonic()
     attempt = 0
     while True:
@@ -296,13 +298,14 @@ class GitHubAPI:
         response.raise_for_status()
         return response
 
-    def _make_request(self, method: str, url: str, api_type: str = 'rest', **kwargs) -> requests.Response:
+    def _make_request(self, method: str, url: str, api_type: str = 'rest', deadline: float | None = None, **kwargs) -> requests.Response:
             """Makes an HTTP request with proper API type handling.
 
             Retries connection errors and 429/502/503/504 with backoff
-            (per-call deadline, default 10 min) so flaky connections and
-            multi-minute outages don't fail the whole repo; every call has
-            an explicit (connect, read) timeout."""
+            (per-call deadline, default 3 min, override with the `deadline`
+            arg or AIE_RETRY_DEADLINE) so flaky connections and multi-minute
+            outages don't fail the whole repo; every call has an explicit
+            (connect, read) timeout."""
             kwargs.setdefault('timeout', DEFAULT_TIMEOUT)
 
             def attempt() -> requests.Response:
@@ -328,7 +331,7 @@ class GitHubAPI:
                     response.raise_for_status()
                     return response
 
-            return retry_with_backoff(attempt, what=f"{method} {url}")
+            return retry_with_backoff(attempt, what=f"{method} {url}", deadline=deadline)
 
 
 
@@ -493,12 +496,13 @@ class GitHubAPI:
             print(f"could not get pushed_at for {owner}/{repo}: {e}", file=sys.stderr)
             return None
 
-    def run_graphQL_query(self, query, variables):
-        """GraphQL query with proper rate limit handling."""
+    def run_graphQL_query(self, query, variables, deadline: float | None = None):
+        """GraphQL query with proper rate limit handling. `deadline` overrides
+        the per-call retry budget (see retry_with_backoff) for this query."""
         url = "https://api.github.com/graphql"
         payload = {"query": query, "variables": variables}
 
-        response = self._make_request('post', url, api_type='graphql', json=payload)
+        response = self._make_request('post', url, api_type='graphql', json=payload, deadline=deadline)
 
         data = response.json()
         if "errors" in data:

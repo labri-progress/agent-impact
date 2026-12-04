@@ -105,6 +105,64 @@ def test_is_retryable_clone_error():
     print("ok: is_retryable_clone_error")
 
 
+def _pr_page(numbers, has_next, cursor):
+    return {
+        "rateLimit": {"cost": 1, "remaining": 4999, "resetAt": "2026-01-01T00:00:00Z"},
+        "repository": {"pullRequests": {
+            "nodes": [{"updatedAt": f"2026-01-{n:02d}T00:00:00Z", "number": n} for n in numbers],
+            "pageInfo": {"hasNextPage": has_next, "endCursor": cursor},
+        }},
+    }
+
+
+class _FakeAPI:
+    """Stands in for GITHUB_API: plays a script of exceptions/pages and
+    records the pageSize/cursor/deadline of every GraphQL call."""
+    def __init__(self, script):
+        self.script = list(script)
+        self.calls = []
+
+    def run_graphQL_query(self, query, variables, deadline=None):
+        self.calls.append({
+            "pageSize": variables["pageSize"],
+            "cursor": variables["cursor"],
+            "deadline": deadline,
+        })
+        item = self.script.pop(0)
+        if isinstance(item, Exception):
+            raise item
+        return item
+
+
+def test_fetch_prs_retries_degrades_page_size_on_retry():
+    import get_pull_requests as gpr
+
+    fake = _FakeAPI([
+        requests.exceptions.ConnectionError("down"),   # network error on attempt 1
+        _http_error(502),                               # gateway error on attempt 2
+        _pr_page([1, 2], True, "c1"),                   # attempt 3 succeeds, more pages
+        _pr_page([3], False, "c2"),                     # next page (sticky size check)
+    ])
+    old = gpr.GITHUB_API
+    gpr.GITHUB_API = fake
+    try:
+        prs = list(gpr.fetch_prs_retries(
+            "o", "r", "2020-01-01", page_size=25, max_results=100,
+            max_retries=3, initial_backoff=0.001,
+        ))
+    finally:
+        gpr.GITHUB_API = old
+
+    assert [p["number"] for p in prs] == [1, 2, 3]  # all PRs still fetched
+    sizes = [c["pageSize"] for c in fake.calls]
+    assert sizes == [25, 12, 12, 12], sizes  # shrinks on retry, sticky on later pages
+    deadlines = [c["deadline"] for c in fake.calls]
+    # first attempt of each page gets the default budget; retries get 120s
+    assert deadlines == [None, 120.0, 120.0, None], deadlines
+    assert fake.calls[3]["cursor"] == "c1"  # pagination continues across the size change
+    print("ok: page retries shrink page size (25->12, sticky) and use the retry deadline")
+
+
 if __name__ == "__main__":
     test_is_transient_error()
     test_retry_with_backoff_eventually_succeeds()
@@ -112,4 +170,5 @@ if __name__ == "__main__":
     test_retry_with_backoff_does_not_retry_permanent()
     test_retry_with_backoff_deadline()
     test_is_retryable_clone_error()
+    test_fetch_prs_retries_degrades_page_size_on_retry()
     print("all network-resilience tests passed")

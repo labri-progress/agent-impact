@@ -385,7 +385,8 @@ def _iso_datetime(d: str) -> str:
 
 def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | None = None,
               page_size: int = 50, max_results: int = 5000,
-              max_retries: int = 3, initial_backoff: float = 2.0):
+              max_retries: int = 3, initial_backoff: float = 2.0,
+              retry_page_size: int = 12, retry_deadline: float = 120.0):
     """Fetch PRs updated since `since_date` (ordered by UPDATED_AT DESC, so the
     fetch is bounded by `since_date` server-side). When `until_date` is given
     (refresh mode), PRs updated after it are skipped client-side, bounding the
@@ -394,6 +395,7 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | 
     cursor = None
     count = 0
     rates = None
+    cur_page = page_size  # shrinks to retry_page_size on retries, sticky for this repo
     since_iso = _iso_datetime(since_date)
     until_iso = _iso_datetime(until_date) if until_date is not None else None
     query = QUERY if simple_labels else QUERY_TL
@@ -404,14 +406,21 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | 
             print(f"[rateLimit] cost={rl['cost']}, remaining={rl['remaining']}, resetAt={rl['resetAt']}")
 
     while True:
-        variables = {"owner": owner, "name": repo, "pageSize": page_size, "cursor": cursor}
+        variables = {"owner": owner, "name": repo, "pageSize": cur_page, "cursor": cursor}
 
-        # Retry logic for this page
+        # Retry logic for this page. The first attempt gets the default retry
+        # budget; retries fail faster (retry_deadline) and ask for a smaller
+        # page (retry_page_size, sticky for the rest of this repo): with
+        # commits inlined per PR, a full page can sit at GitHub's per-query
+        # cost ceiling and get killed with a 502 under load, while a smaller
+        # page is cheap to serve. Pagination is cursor-based, so changing the
+        # page size mid-stream is safe.
         for attempt in range(max_retries):
+            deadline = None if attempt == 0 else retry_deadline
             try:
-                data = GITHUB_API.run_graphQL_query(query, variables)
+                data = GITHUB_API.run_graphQL_query(query, variables, deadline=deadline)
                 rates = data["rateLimit"]
-                pagenum = count / page_size
+                pagenum = count / cur_page
                 if should_print: print(f"{owner}/{repo}:{'.' * int(pagenum)}")
                 break  # Success
 
@@ -423,6 +432,10 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | 
                     logging.error(f"Failed after {max_retries} attempts: {e}")
                     raise
 
+                if cur_page > retry_page_size:
+                    cur_page = retry_page_size
+                    variables["pageSize"] = cur_page
+                    logging.info(f"reducing page size to {cur_page} for this and subsequent pages")
                 backoff = initial_backoff * (2 ** attempt) + random.uniform(0, 1)
                 logging.info(f"Network error (attempt {attempt + 1}/{max_retries}): {e}")
                 logging.info(f"Retrying in {backoff:.1f} seconds...")
@@ -435,6 +448,10 @@ def fetch_prs_retries(owner: str, repo: str, since_date: str, until_date: str | 
                         logging.error(f"Failed after {max_retries} attempts: {e}")
                         raise
 
+                    if cur_page > retry_page_size:
+                        cur_page = retry_page_size
+                        variables["pageSize"] = cur_page
+                        logging.info(f"reducing page size to {cur_page} for this and subsequent pages")
                     backoff = initial_backoff * (2 ** attempt) + random.uniform(0, 1)
                     logging.info(f"Gateway error {e.response.status_code} (attempt {attempt + 1}/{max_retries})")
                     logging.info(f"Retrying in {backoff:.1f} seconds...")
