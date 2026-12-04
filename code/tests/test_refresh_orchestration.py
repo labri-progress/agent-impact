@@ -145,6 +145,24 @@ def test_build_refresh_tasks():
     print("ok: build_refresh_tasks watermarks, fallbacks, path resolution, --only-failed (+retry_list)")
 
 
+def test_shuffle_tasks():
+    tasks = [{"github_url": f"https://github.com/o/{i}"} for i in range(500)]
+    original = [t["github_url"] for t in tasks]
+
+    # deterministic: same seed -> same order, and it is a permutation
+    a = run.shuffle_tasks([dict(t) for t in tasks], 0)
+    b = run.shuffle_tasks([dict(t) for t in tasks], 0)
+    assert [t["github_url"] for t in a] == [t["github_url"] for t in b]
+    assert sorted(t["github_url"] for t in a) == sorted(original)
+    # actually shuffled (not the original sorted order)
+    assert [t["github_url"] for t in a] != original
+    # different seed -> (almost surely) different order
+    c = run.shuffle_tasks([dict(t) for t in tasks], 1)
+    assert [t["github_url"] for t in c] != [t["github_url"] for t in a]
+    print("ok: shuffle_tasks is deterministic per seed, permutes, and varies with seed")
+
+
 if __name__ == "__main__":
     test_build_refresh_tasks()
+    test_shuffle_tasks()
     print("all refresh-orchestration tests passed")

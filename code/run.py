@@ -17,6 +17,7 @@ from utils.watermark import (
 import csv
 import os
 import argparse
+import random
 import sys
 import signal
 import shutil
@@ -377,6 +378,19 @@ def build_refresh_tasks(
     return tasks, baseline
 
 
+def shuffle_tasks(tasks: list[dict], seed: int) -> list[dict]:
+    """Shuffle the task list in place, deterministically for a given seed.
+
+    run_parallel submits all tasks to the executor up front, so order does not
+    gate execution (a slow repo only occupies its own worker slot), but it
+    decides which repos run in the first wave and which are left pending on a
+    Ctrl+C. Shuffling spreads slow/failing repos (which cluster at the head of
+    an alphabetically sorted list or of a retry list) across the whole run.
+    """
+    random.Random(seed).shuffle(tasks)
+    return tasks
+
+
 def read_urls_from_csv(filepath: str) -> set[str]:
     """Reads a set of URLs from a CSV file, assuming a 'github_url' column.
     If github_url is missing, reconstructs from 'project_name' or 'name' column."""
@@ -500,6 +514,7 @@ def main():
     parser.add_argument("--discard-repos", action="store_true", help="Delete cloned repositories after analysis to save disk space (only for early-april experiment).")
     parser.add_argument("--refresh-since", type=str, default=None, help="Bootstrap watermark floor (YYYY-MM-DD) for incremental refreshes of repos without state.json, e.g. the September-2026 run. Effective W = min(state.json, inferred from cached CSVs, this value).")
     parser.add_argument("--as-of", type=str, default=None, help="Pretend 'now' is this date/datetime (YYYY-MM-DD or ISO 8601) so refreshes are reproducible. Defaults to the run start time.")
+    parser.add_argument("--task-shuffle-seed", type=int, default=0, help="Shuffle the task order with this seed before analysis (default 0) so slow/failing repos are spread across the run. Same seed = same order, so resumed runs are reproducible. Pass a negative value to keep the original (input/alphabetical) order.")
 
     args = parser.parse_args()
 
@@ -678,6 +693,12 @@ def main():
             print(f"\n--- Reached {len(analysis_results)} projects. Saving intermediate results... ---")
             save_results_to_csv(list(analysis_results), args.experiment_name, args.resume, args.output_dir)
             print(f"\n--- Intermediate save complete. Resuming analysis... ---")
+
+    if args.task_shuffle_seed >= 0:
+        shuffle_tasks(tasks, args.task_shuffle_seed)
+        print(f"Shuffled {len(tasks)} tasks (seed={args.task_shuffle_seed}).")
+    else:
+        print(f"Keeping original task order ({len(tasks)} tasks).")
 
     try:
         print(f"Starting analysis with {args.max_workers} workers... Press Ctrl+C to interrupt and save progress.")
